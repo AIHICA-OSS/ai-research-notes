@@ -1,6 +1,7 @@
 # 本库地图（inline review Obsidian 知识库）
 
 > 位置：`C:\Users\BTPA\Documents\Obsidian Vault\inline review`（它是父级 `Obsidian Vault` 里嵌套的一个独立 vault）
+> 远端：https://github.com/AIHICA-OSS/ai-research-notes （public，main；用 gh CLI 的 GitHub API 上传，本机未装 git）
 > 环境：Obsidian 1.15.1（zh-CN，黑暗主题）、Windows、无 git 仓库；DSH 桌面 profile 常驻。
 > 主题：**语义路由 / 时序预测 / 异常检测** 三个 AI 方向，6 篇中文深度综述 + 时间线图。
 

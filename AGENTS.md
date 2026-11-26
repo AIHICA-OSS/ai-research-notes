@@ -8,6 +8,7 @@
 - 位置：`C:\Users\BTPA\Documents\Obsidian Vault\inline review`（父级 `Obsidian Vault` 中嵌套的独立 vault）。
 - 内容：**语义路由 / 时序预测 / 异常检测** 三个 AI 方向的 6 篇中文深度笔记（概览 + 前沿论文各 3 篇）、3 张时间线图、79 个图谱单元（`图谱/<方向>/关键词/`）、82 条技术术语注释（`图谱/<方向>/术语/`、`图谱/通用/术语/`）、2 个 Bases 数据库、1 个合并索引。
 - 使用方式：用户在 Obsidian 1.15.1（zh-CN）里阅读/点击/编辑；6 篇研究笔记是主要阅读面，正文内联了大量可点击双链。
+- **远端仓库**：https://github.com/AIHICA-OSS/ai-research-notes（public，main 单提交）。本机**没有安装 git**，也没有本地 `.git`；本次用 GitHub CLI（`C:\Program Files\GitHub CLI\gh.exe`，账号 AIHICA-OSS）走 GitHub API（blob→tree→commit→ref）直接上传。后续如果要本地版本管理，先装 Git for Windows；否则继续用 gh api 增量更新。上传时排除 `.dsh/snapshots/`、`.obsidian/workspace.json`、`.DS_Store`（已写入 `.gitignore`）。
 
 ## 红线（违反会弄坏用户库）
 
