@@ -1,0 +1,298 @@
+[
+ {
+  "title": "A Time Series is Worth 64 Words: Long-term Forecasting with Transformers",
+  "year": "2022",
+  "citations": 6778,
+  "stars": 5,
+  "verdict": "Patching + 通道独立两大原则确立现代预测 Transformer 的公共底座，2024–2026 几乎所有 TSFM（TimesFM 系、TTM、TiRex）都复用它。",
+  "use": "精读"
+ },
+ {
+  "title": "Toto 2.0: Time Series Forecasting Enters the Scaling Era",
+  "year": "2026",
+  "citations": null,
+  "stars": 5,
+  "verdict": "u-μP 单一配方从 4M 到 2.5B 稳定提升并在 BOOM/GIFT-Eval/TIME 三榜 SOTA，首次把 TSFM 带入可验证的 scaling 时代（开放权重）。",
+  "use": "精读"
+ },
+ {
+  "title": "Chronos-2: From Univariate to Universal Forecasting",
+  "year": "2025",
+  "citations": null,
+  "stars": 5,
+  "verdict": "Group Attention 一次打通单变量/多变量/协变量零样本预测，配 0.01–0.99 极端分位数，是笔记判定的 2026 工业主流路线代表。",
+  "use": "精读"
+ },
+ {
+  "title": "Sundial: A Family of Highly Capable Time Series Foundation Models",
+  "year": "2025",
+  "citations": 264,
+  "stars": 5,
+  "verdict": "TimeFlow Loss 以连续流匹配替代离散量化，是 2025 代际\"生成式概率 TSFM\"的核心范式（Aurora 沿用），ICML 2025 Oral 且开源。",
+  "use": "精读"
+ },
+ {
+  "title": "A decoder-only foundation model for time-series forecasting",
+  "year": "2023",
+  "citations": 1177,
+  "stars": 5,
+  "verdict": "初代 decoder-only Patch TSFM 的范式定义文本，开源并被 BigQuery/AI Edge 工业落地，TimesFM-3 的 2D 交替注意力仍与此一脉相承。",
+  "use": "精读"
+ },
+ {
+  "title": "Moirai 2.0: When Less Is More for Time Series Forecasting",
+  "year": "2025",
+  "citations": null,
+  "stars": 4,
+  "verdict": "用 Decoder-only + 单 Patch + 分位数损失做\"减法\"，参数量缩小 30 倍仍居 GIFT-Eval 头部，直接验证 2025 末的代际收敛。",
+  "use": "泛读"
+ },
+ {
+  "title": "Chronos: Learning the Language of Time Series",
+  "year": "2024",
+  "citations": 2027,
+  "stars": 4,
+  "verdict": "把数值缩放分桶后复用 T5 的离散量化路线，是 TSFM 四大预训练范式之一，也是理解\"量化损失 vs 连续回归\"争论的原点。",
+  "use": "泛读"
+ },
+ {
+  "title": "Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting",
+  "year": "2020",
+  "citations": 12770,
+  "stars": 4,
+  "verdict": "LTSF 任务与 ETT 基准的开创者、领域引用最高文献；ProbSparse 与生成式解码后被 DLinear 等证伪，恰是理解\"Transformer 在时序为何失效\"的最佳对照。",
+  "use": "泛读"
+ },
+ {
+  "title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+  "year": "2025",
+  "citations": 188,
+  "stars": 4,
+  "verdict": "35M 参数纯 xLSTM + 连续 Patch 掩码在 GIFT-Eval 以极低成本逼近大模型，是非 Transformer 骨干复兴与开源可复现的代表。",
+  "use": "泛读"
+ },
+ {
+  "title": "It's TIME: Towards the Next Generation of Time Series Forecasting Benchmarks",
+  "year": "2026",
+  "citations": null,
+  "stars": 4,
+  "verdict": "50 个 2024–2025 新采集数据集、98 任务、严格时间切分的防污染基准（ICML 2026），是新代际公平比较的候选标准。",
+  "use": "泛读"
+ },
+ {
+  "title": "Are Transformers Effective for Time Series Forecasting?",
+  "year": "2022",
+  "citations": 6211,
+  "stars": 4,
+  "verdict": "\"移动平均分解 + 单层线性\"反超当时全部 Transformer，迫使领域重估归纳偏置；技术穿刺必读的负结果，也是最强简单基线。",
+  "use": "泛读"
+ },
+ {
+  "title": "From Tables to Time: Extending TabPFN-v2 to Time Series Forecasting",
+  "year": "2025",
+  "citations": 156,
+  "stars": 4,
+  "verdict": "把预测转成表格回归、复用纯合成先验 TabPFN-v2，无需时序预训练即达 SOTA 且天然免疫数据泄露，是\"合成先验 + ICL\"路线的代表。",
+  "use": "泛读"
+ },
+ {
+  "title": "iTransformer: Inverted Transformers Are Effective for Time Series Forecasting",
+  "year": "2023",
+  "citations": 3935,
+  "stars": 4,
+  "verdict": "把整条变量序列当 Token 的倒置注意力，是多变量\"通道相关\"路线的标准基线，也是理解 CI/CD 取舍的关键对照。",
+  "use": "泛读"
+ },
+ {
+  "title": "Aurora: Towards Universal Generative Multimodal Time Series Forecasting",
+  "year": "2025",
+  "citations": null,
+  "stars": 4,
+  "verdict": "首个零样本多模态生成式 TSFM（模态引导注意力 + 原型引导流匹配），开辟文本情境化预测赛道，ICLR 2026。",
+  "use": "泛读"
+ },
+ {
+  "title": "Chronos-2: A foundation model for multivariate time series forecasting",
+  "year": "2026",
+  "citations": null,
+  "stars": 4,
+  "verdict": "Chronos-2 的 41 页扩展版（更多实验与不确定性分析），与 2025 预印本同源，精读时优先使用此版全文。",
+  "use": "泛读"
+ },
+ {
+  "title": "GIFT-Eval: A Benchmark For General Time Series Forecasting Model Evaluation",
+  "year": "2024",
+  "citations": 337,
+  "stars": 4,
+  "verdict": "23 数据集、14.4 万序列、防泄露预训练集的 TSFM 统一评测，已成为一切代际对比的事实标准（TimesFM-3、Toto 2.0 均以其报数）。",
+  "use": "泛读"
+ },
+ {
+  "title": "TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables",
+  "year": "2024",
+  "citations": 985,
+  "stars": 4,
+  "verdict": "专攻外生变量：内生 Patch 自注意力 + 外生交叉注意力 + 全局内生 Token，是协变量建模这一最大业务缺口的标准参考。",
+  "use": "泛读"
+ },
+ {
+  "title": "Tiny Time Mixers (TTMs): Fast Pre-trained Models for Enhanced Zero/Few-Shot Forecasting of Multivariate Time Series",
+  "year": "2024",
+  "citations": 356,
+  "stars": 4,
+  "verdict": "1M 参数起的 MLP-Mixer 预训练模型，可在笔记本 CPU 上零样本推理与微调，是工程可用性维度最高的 TSFM 路线。",
+  "use": "泛读"
+ },
+ {
+  "title": "Unified Training of Universal Time Series Forecasting Transformers",
+  "year": "2024",
+  "citations": 1123,
+  "stars": 4,
+  "verdict": "Any-variate Attention + 多频率投影的统一训练奠基作（ICML 2024 Oral），其复杂设计已被 Moirai 2.0 大幅简化，宜作代际演化对照阅读。",
+  "use": "泛读"
+ },
+ {
+  "title": "TempoPFN: Synthetic Pre-training of Linear RNNs for Zero-shot Time Series Forecasting",
+  "year": "2025",
+  "citations": null,
+  "stars": 3,
+  "verdict": "纯合成数据 + 线性 RNN 的 PFN 式零样本模型，其合成先验已被 Toto 2.0 采纳（占预训练 57.5%），是被低估的\"数据引擎\"论文。",
+  "use": "选读"
+ },
+ {
+  "title": "TimeMixer++: A General Time Series Pattern Machine for Universal Predictive Analysis",
+  "year": "2024",
+  "citations": 246,
+  "stars": 3,
+  "verdict": "把多尺度多周期时序重构为 2D 多分辨率时间图像的通用模式机，ICLR 2025 Oral、横跨 8 类任务，与 TSFM 主线互补。",
+  "use": "选读"
+ },
+ {
+  "title": "GIFT-Eval-CTX: A Benchmark For Contextual Forecasting Model Evaluation",
+  "year": "2026",
+  "citations": 1,
+  "stars": 3,
+  "verdict": "首个隔离\"未来文本信息\"的情境化预测基准（1 万样本），把事件/多模态驱动预测纳入可评测范围，赛道新但社区验证不足。",
+  "use": "选读"
+ },
+ {
+  "title": "fev-bench: A Realistic Benchmark for Time Series Forecasting",
+  "year": "2025",
+  "citations": null,
+  "stars": 3,
+  "verdict": "100 项含协变量/缺失值的真实任务基准，补上单变量基准脱离业务的短板，也是 Chronos-2 的核心战场所在地。",
+  "use": "选读"
+ },
+ {
+  "title": "This Time is Different: An Observability Perspective on Time Series Foundation Models",
+  "year": "2025",
+  "citations": 112,
+  "stars": 3,
+  "verdict": "面向云可观测性高维指标的垂直 TSFM，并给出 BOOM 基准，是 Toto 2.0 scaling 结论的前置论文。",
+  "use": "选读"
+ },
+ {
+  "title": "Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting",
+  "year": "2021",
+  "citations": 7128,
+  "stars": 3,
+  "verdict": "把趋势-季节分解与 FFT 自相关嵌入 Transformer 的 1.x 代里程碑，但范式已被 Patch 与线性路线取代，读其分解模块足矣。",
+  "use": "选读"
+ },
+ {
+  "title": "DeepAR: Probabilistic Forecasting with Autoregressive Recurrent Networks",
+  "year": "2017",
+  "citations": 4072,
+  "stars": 3,
+  "verdict": "全局自回归概率预测的奠基作（似然训练 + MC 采样），其概率头思想已被所有 TSFM 吸收，但自回归 RNN 骨架已退出前沿。",
+  "use": "选读"
+ },
+ {
+  "title": "N-BEATS: Neural basis expansion analysis for interpretable time series forecasting",
+  "year": "2019",
+  "citations": 2421,
+  "stars": 3,
+  "verdict": "残差堆叠 + 基函数分解的可解释纯 MLP 路线，是 N-HiTS/TTM 与神经预测库的谱系鼻祖，今天主要作为基准与教学范本。",
+  "use": "选读"
+ },
+ {
+  "title": "Time-MoE: Billion-Scale Time Series Foundation Models with Mixture of Experts",
+  "year": "2024",
+  "citations": 315,
+  "stars": 3,
+  "verdict": "首个十亿级稀疏 MoE TSFM 与 3,000 亿点语料 Time-300B，规模探索意义大，但复现与推理成本高。",
+  "use": "选读"
+ },
+ {
+  "title": "TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting",
+  "year": "2024",
+  "citations": 1834,
+  "stars": 3,
+  "verdict": "多尺度下采样 + 季节/趋势混合的轻量架构，是性价比路线代表；直接读其升级版 TimeMixer++ 更划算。",
+  "use": "选读"
+ },
+ {
+  "title": "N-HiTS: Neural Hierarchical Interpolation for Time Series Forecasting",
+  "year": "2022",
+  "citations": null,
+  "stars": 3,
+  "verdict": "多速率采样 + 分层插值把长程预测成本压到极低，是 GIFT-Eval 等 TSFM 基准的标配快速基线（引用未获取，按同类基线定位）。",
+  "use": "选读"
+ },
+ {
+  "title": "Timer-S1: A Billion-Scale Time Series Foundation Model with Serial Scaling",
+  "year": "2026",
+  "citations": 36,
+  "stars": 3,
+  "verdict": "十亿级\"串行 scaling\"TSFM 技术报告（THUML，2026.03），验证 TSFM 沿串行扩展的路径；摘要缺失，细节需读原文确认。",
+  "use": "选读"
+ },
+ {
+  "title": "Timer: Generative Pre-trained Transformers Are Large Time Series Models",
+  "year": "2024",
+  "citations": 483,
+  "stars": 3,
+  "verdict": "THUML 生成式预训练 TSFM 的第一代，奠定 Timer 系列基调，具体设计随后被 Timer-XL 吸收替代。",
+  "use": "选读"
+ },
+ {
+  "title": "Timer-XL: Long-Context Transformers for Unified Time Series Forecasting",
+  "year": "2024",
+  "citations": 176,
+  "stars": 3,
+  "verdict": "把 next-token 预测推广到多变量 2D TimeAttention 的统一预测，是 Timer 系列承上启下的一环。",
+  "use": "选读"
+ },
+ {
+  "title": "Moirai-MoE: Empowering Time Series Foundation Models with Sparse Mixture of Experts",
+  "year": "2024",
+  "citations": 221,
+  "stars": 3,
+  "verdict": "用 Token 级稀疏 MoE 替代多频率投影做自动频率专业化，是 Moirai 2.0 之前的过渡方案。",
+  "use": "选读"
+ },
+ {
+  "title": "Is Mamba Effective for Time Series Forecasting?",
+  "year": "2024",
+  "citations": 472,
+  "stars": 3,
+  "verdict": "把选择性状态空间模型（Mamba）引入 TSF 并证明线性复杂度可行，是 SSM 骨干的关键验证，但未成为后续主流。",
+  "use": "选读"
+ },
+ {
+  "title": "Monash Time Series Forecasting Archive",
+  "year": "2021",
+  "citations": 496,
+  "stars": 2,
+  "verdict": "跨 9 领域 50 子集的时序数据档案，是 M4 之外单变量评测的数据底座，按资源清单查阅即可、无需通读。",
+  "use": "背景"
+ },
+ {
+  "title": "A Comparative Study on Forecasting of Retail Sales",
+  "year": "2022",
+  "citations": 37,
+  "stars": 2,
+  "verdict": "以 M5 零售赛题实证 LightGBM 等表格化模型的统治力，是笔记 GBDT 路线的唯一载体，属工程实践参考而非方法创新。",
+  "use": "背景"
+ }
+]

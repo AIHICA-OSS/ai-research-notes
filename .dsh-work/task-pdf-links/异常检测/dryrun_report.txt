@@ -1,0 +1,94 @@
+APPLY=True  manifest d/l rows=43  nodes=23  matched_nodes=22  links=46  files_to_write=22
+problems: NONE
+
+[matched] ADBench  arxiv_ids=['2206.09426']
+   2022_ADBench__arXiv-2206.09426.pdf | 2022 · ADBench | via ['arxiv:2206.09426', 'url:https://arxiv.org/abs/2206.09426']
+
+[matched] Adapting PFNs for TAD  arxiv_ids=['2601.17301', '2602.03018', '2610.06693']
+   2026_Adapting prior-data fitted networks for tabular anomaly detection__arXiv-2610.06693.pdf | 2026 · Adapting prior-data fitted networks for tabular anomaly dete | via ['arxiv:2610.06693']
+   2026_From Zero to Hero__arXiv-2602.03018.pdf | 2026 · From Zero to Hero | via ['arxiv:2602.03018', 'url:https://arxiv.org/abs/2602.03018']
+   2026_Tabular Foundation Models are Strong Graph Anomaly Detectors__arXiv-2601.17301.pdf | 2026 · Tabular Foundation Models are Strong Graph Anomaly Detectors | via ['arxiv:2601.17301']
+
+[matched] AnomalyCLIP  arxiv_ids=['2310.18961']
+   2023_AnomalyCLIP__arXiv-2310.18961.pdf | 2023 · AnomalyCLIP | via ['arxiv:2310.18961', 'url:https://arxiv.org/abs/2310.18961']
+
+[matched] CATCH  arxiv_ids=['2410.12261']
+   2024_CATCH__arXiv-2410.12261.pdf | 2024 · CATCH | via ['arxiv:2410.12261', 'url:https://arxiv.org/abs/2410.12261']
+
+[matched] CrossAD  arxiv_ids=['2510.12489']
+   2025_CrossAD__arXiv-2510.12489.pdf | 2025 · CrossAD | via ['arxiv:2510.12489', 'url:https://arxiv.org/abs/2510.12489']
+
+[matched] DADA  arxiv_ids=['2405.15273']
+   2024_Towards a General Time Series Anomaly Detector with Adaptive Bottlenecks and Dual__arXiv-2405.15273.pdf | 2024 · Towards a General Time Series Anomaly Detector with Adaptive | via ['arxiv:2405.15273']
+
+[matched] Dinomaly  arxiv_ids=['2405.14325']
+   2024_Dinomaly__arXiv-2405.14325.pdf | 2024 · Dinomaly | via ['arxiv:2405.14325', 'url:https://arxiv.org/abs/2405.14325']
+
+[matched] FoMo-0D  arxiv_ids=['2409.05672', '2602.03018', '2603.17570']
+   2024_FoMo-0D__arXiv-2409.05672.pdf | 2024 · FoMo-0D | via ['arxiv:2409.05672', 'url:https://arxiv.org/abs/2409.05672']
+   2026_FoMo X__arXiv-2603.17570.pdf | 2026 · FoMo X | via ['arxiv:2603.17570']
+   2026_From Zero to Hero__arXiv-2602.03018.pdf | 2026 · From Zero to Hero | via ['arxiv:2602.03018', 'url:https://arxiv.org/abs/2602.03018']
+
+[matched] GADBench  arxiv_ids=['2306.12251']
+   2023_GADBench__arXiv-2306.12251.pdf | 2023 · GADBench | via ['arxiv:2306.12251', 'url:https://arxiv.org/abs/2306.12251']
+
+[matched] MMAD  arxiv_ids=['2308.15366', '2410.09453', '2504.11914']
+   2023_AnomalyGPT__arXiv-2308.15366.pdf | 2023 · AnomalyGPT | via ['arxiv:2308.15366', 'url:https://arxiv.org/abs/2308.15366']
+   2024_MMAD__arXiv-2410.09453.pdf | 2024 · MMAD | via ['arxiv:2410.09453', 'url:https://arxiv.org/abs/2410.09453']
+   2025_AnomalyR1__arXiv-2504.11914.pdf | 2025 · AnomalyR1 | via ['arxiv:2504.11914', 'url:https://arxiv.org/abs/2504.11914']
+
+[matched] MOMENT  arxiv_ids=['2402.03885']
+   2024_MOMENT__arXiv-2402.03885.pdf | 2024 · MOMENT | via ['arxiv:2402.03885', 'url:https://arxiv.org/abs/2402.03885']
+
+[matched] MVTec AD  arxiv_ids=[]
+   2019_MVTec AD__CVPR-2019.pdf | 2019 · MVTec AD -- A Comprehensive Real-World Dataset for Unsupervi | via ['url:https://openaccess.thecvf.com/content_CVPR_2019/html/Bergmann_MVTec_AD_--_A_Comprehensive_Real-World_Dataset_for_Unsupervised_Anomaly_CVPR_2019_paper.html']
+
+[matched] MVTec AD 2  arxiv_ids=['2410.09453', '2503.21622']
+   2024_MMAD__arXiv-2410.09453.pdf | 2024 · MMAD | via ['arxiv:2410.09453', 'url:https://arxiv.org/abs/2410.09453']
+   2025_The MVTec AD 2 Dataset__arXiv-2503.21622.pdf | 2025 · The MVTec AD 2 Dataset | via ['arxiv:2503.21622']
+
+[matched] MuSc  arxiv_ids=['2401.16753', '2511.10047']
+   2024_MuSc__arXiv-2401.16753.pdf | 2024 · MuSc | via ['arxiv:2401.16753', 'url:https://arxiv.org/abs/2401.16753']
+   2025_MuSc-V2__arXiv-2511.10047.pdf | 2025 · MuSc-V2 | via ['arxiv:2511.10047']
+
+[unmatched] SMD、SMAP、MSL  arxiv_ids=[]
+
+[matched] TAB  arxiv_ids=['2506.18046']
+   2025_TAB__arXiv-2506.18046.pdf | 2025 · TAB | via ['arxiv:2506.18046']
+
+[matched] TSB-AD  arxiv_ids=['2506.18046']
+   2025_TAB__arXiv-2506.18046.pdf | 2025 · TAB | via ['arxiv:2506.18046']
+
+[matched] VisA  arxiv_ids=['2207.14315']
+   2022_SPot-the-Difference Self-Supervised Pre-training for Anomaly Detection and Segmentation__arXiv-2207.14315.pdf | 2022 · SPot-the-Difference Self-Supervised Pre-training for Anomaly | via ['arxiv:2207.14315', 'url:https://arxiv.org/abs/2207.14315']
+
+[matched] VisualAD  arxiv_ids=['2407.15795', '2503.06661', '2603.07952']
+   2024_AdaCLIP__arXiv-2407.15795.pdf | 2024 · AdaCLIP | via ['arxiv:2407.15795', 'url:https://arxiv.org/abs/2407.15795']
+   2025_AA-CLIP__arXiv-2503.06661.pdf | 2025 · AA-CLIP | via ['arxiv:2503.06661', 'url:https://arxiv.org/abs/2503.06661']
+   2026_VisualAD__arXiv-2603.07952.pdf | 2026 · VisualAD | via ['arxiv:2603.07952', 'url:https://arxiv.org/abs/2603.07952']
+
+[matched] 图与日志异常检测  arxiv_ids=['2306.12251', '2601.17301']
+   2017_DeepLog__CCS-2017.pdf | 2017 · DeepLog | via ['url:https://users.cs.utah.edu/~lifeifei/papers/deeplog.pdf']
+   2023_GADBench__arXiv-2306.12251.pdf | 2023 · GADBench | via ['arxiv:2306.12251', 'url:https://arxiv.org/abs/2306.12251']
+   2026_多模态遥测故障覆盖研究__TU-Delft-2026.pdf | 2026 · Multi-modal Telemetry Fault Coverage (TU Delft technical rep | via ['url:https://repository.tudelft.nl/file/File_368e65a3-682c-489a-9040-d1dbd32018bb']
+   2026_Tabular Foundation Models are Strong Graph Anomaly Detectors__arXiv-2601.17301.pdf | 2026 · Tabular Foundation Models are Strong Graph Anomaly Detectors | via ['arxiv:2601.17301']
+
+[matched] 时序异常检测  arxiv_ids=['2110.02642', '2201.07284', '2402.03885', '2410.12261', '2510.12489']
+   2021_Anomaly Transformer__arXiv-2110.02642.pdf | 2021 · Anomaly Transformer | via ['arxiv:2110.02642', 'url:https://arxiv.org/abs/2110.02642']
+   2022_TranAD__arXiv-2201.07284.pdf | 2022 · TranAD | via ['arxiv:2201.07284', 'url:https://arxiv.org/abs/2201.07284']
+   2024_CATCH__arXiv-2410.12261.pdf | 2024 · CATCH | via ['arxiv:2410.12261', 'url:https://arxiv.org/abs/2410.12261']
+   2024_MOMENT__arXiv-2402.03885.pdf | 2024 · MOMENT | via ['arxiv:2402.03885', 'url:https://arxiv.org/abs/2402.03885']
+   2025_CrossAD__arXiv-2510.12489.pdf | 2025 · CrossAD | via ['arxiv:2510.12489', 'url:https://arxiv.org/abs/2510.12489']
+
+[matched] 表格与通用异常检测  arxiv_ids=['2409.05672', '2610.06693']
+   2018_Deep One-Class Classification__ICML-2018.pdf | 2018 · Deep One-Class Classification | via ['url:https://proceedings.mlr.press/v80/ruff18a.html']
+   2024_FoMo-0D__arXiv-2409.05672.pdf | 2024 · FoMo-0D | via ['arxiv:2409.05672', 'url:https://arxiv.org/abs/2409.05672']
+   2026_Adapting prior-data fitted networks for tabular anomaly detection__arXiv-2610.06693.pdf | 2026 · Adapting prior-data fitted networks for tabular anomaly dete | via ['arxiv:2610.06693']
+
+[matched] 视觉与工业异常检测  arxiv_ids=['2011.08785', '2103.04257', '2106.08265', '2303.14814', '2303.15140', '2405.14325']
+   2020_PaDiM__arXiv-2011.08785.pdf | 2020 · PaDiM | via ['arxiv:2011.08785', 'url:https://arxiv.org/abs/2011.08785']
+   2021_Student-Teacher Feature Pyramid Matching for Anomaly Detection__arXiv-2103.04257.pdf | 2021 · Student-Teacher Feature Pyramid Matching for Anomaly Detecti | via ['arxiv:2103.04257', 'url:https://arxiv.org/abs/2103.04257']
+   2021_Towards Total Recall in Industrial Anomaly Detection__arXiv-2106.08265.pdf | 2021 · Towards Total Recall in Industrial Anomaly Detection | via ['arxiv:2106.08265', 'url:https://arxiv.org/abs/2106.08265']
+   2023_SimpleNet__arXiv-2303.15140.pdf | 2023 · SimpleNet | via ['arxiv:2303.15140', 'url:https://arxiv.org/abs/2303.15140']
+   2023_WinCLIP__arXiv-2303.14814.pdf | 2023 · WinCLIP | via ['arxiv:2303.14814', 'url:https://arxiv.org/abs/2303.14814']
+   2024_Dinomaly__arXiv-2405.14325.pdf | 2024 · Dinomaly | via ['arxiv:2405.14325', 'url:https://arxiv.org/abs/2405.14325']

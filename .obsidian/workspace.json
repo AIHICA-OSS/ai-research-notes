@@ -1,0 +1,360 @@
+{
+  "main": {
+    "id": "2ef2663e1429de4f",
+    "type": "split",
+    "children": [
+      {
+        "id": "2d250a452971de9f",
+        "type": "tabs",
+        "dimension": 46.455331412103746,
+        "children": [
+          {
+            "id": "0517798d325b0133",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "论文PDF/00_技术穿透路线.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00_技术穿透路线"
+            }
+          },
+          {
+            "id": "a6474db7ae8726a6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AGENTS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AGENTS"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "844e4e8aa49621e3",
+        "type": "tabs",
+        "dimension": 53.54466858789625,
+        "children": [
+          {
+            "id": "473f9a7e6579c91c",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "graph",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-git-fork",
+              "title": "关系图谱"
+            }
+          },
+          {
+            "id": "7de1f7328888e5f1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "图谱/通用/术语/自注意力机制.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "自注意力机制"
+            }
+          },
+          {
+            "id": "153de493d168e6b7",
+            "type": "leaf",
+            "state": {
+              "type": "3d-graph-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "3d graph"
+            }
+          },
+          {
+            "id": "a0207c4856652ed4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "图谱/异常检测/关键词/CATCH.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "CATCH"
+            }
+          },
+          {
+            "id": "4a797a3d1ad06dbb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AGENTS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AGENTS"
+            }
+          },
+          {
+            "id": "e152ae188e0a8c3a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "图谱/语义路由/关键词/R2-Bench.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "R2-Bench"
+            }
+          },
+          {
+            "id": "48259c88738e3b31",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "图谱/语义路由/关键词/R2-Router.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "R2-Router"
+            }
+          },
+          {
+            "id": "29ef1ee4be4dbc04",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:C:/Users/BTPA/AppData/Local/hermes/profiles/work/SOUL.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "SOUL"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ac1c944d15e5084a",
+    "type": "split",
+    "children": [
+      {
+        "id": "29fc908ced6583a7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cc2f34fbce097b39",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "d3cab2d0376ad5a4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#异常检测",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "d3bb21d37a06fcce",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 242.1666717529297
+  },
+  "right": {
+    "id": "5d656c8c55c16d11",
+    "type": "split",
+    "children": [
+      {
+        "id": "a0e00bda7d5b40af",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ee05373699e84e41",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "e6c46e66ec580471",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "06e3778be0a2f441",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "69f3bc1cb8e98740",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "62767890c3f51adb",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "new-3d-graph:Open 3d graph": false
+    }
+  },
+  "active": "cc2f34fbce097b39",
+  "lastOpenFiles": [
+    "AGENTS.md",
+    "图谱/语义路由/术语/路由最优性.md",
+    "图谱/语义路由/术语/拉格朗日对偶.md",
+    "技术穿透/语义路由篇.md",
+    "技术穿透/代码/复现说明.md",
+    "技术穿透/异常检测篇.md",
+    "技术穿透/代码/README.md",
+    "技术穿透/代码/parse_catch_table2.py",
+    "技术穿透/代码/fetch_arxiv_html.py",
+    "技术穿透/代码",
+    "技术穿透/时序预测篇.md",
+    "论文PDF/00_论文价值分级.md",
+    "技术穿透/最佳方案细拆解.md",
+    "技术穿透/00_总览.md",
+    "00_研究笔记总览.md",
+    "图谱/异常检测/关键词/MVTec AD 2.md",
+    "技术穿透报告.md",
+    "图谱节点.base",
+    "研究笔记数据库.base",
+    "技术穿透",
+    "论文PDF/00_技术穿透路线.md",
+    "论文PDF/00_论文清单.md",
+    "论文PDF/价值分级_异常检测.md",
+    "论文PDF/价值分级_语义路由.md",
+    "论文PDF/价值分级_时序预测.md",
+    "图谱/异常检测/关键词/DADA.md",
+    "图谱/通用/术语/Zero-shot 与 Few-shot（零样本与少样本）.md",
+    "图谱/异常检测/关键词/Adapting PFNs for TAD.md",
+    "图谱/异常检测/关键词/GADBench.md",
+    "图谱/异常检测/关键词/表格与通用异常检测.md",
+    "图谱/通用/术语/Fine-tuning（微调）.md",
+    "图谱/时序预测/关键词/传统统计模型.md",
+    "论文PDF/时序预测/2024_Chronos__arXiv-2403.07815.pdf",
+    "论文PDF/异常检测/2026_Normality Constraint Learning__arXiv-2610.06453.pdf",
+    "论文PDF/异常检测/2024_Towards a General Time Series Anomaly Detector with Adaptive Bottlenecks and Dual__arXiv-2405.15273.pdf",
+    "论文PDF/异常检测/2025_AnomalyR1__arXiv-2504.11914.pdf",
+    "images/01_semantic_routing_timeline.png",
+    "images/03_anomaly_detection_timeline.png",
+    "images/02_time_series_timeline.png"
+  ]
+}

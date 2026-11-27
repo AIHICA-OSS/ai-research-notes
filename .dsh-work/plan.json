@@ -1,0 +1,3565 @@
+[
+ {
+  "key": "arXiv:1704.04110",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-1704.04110",
+  "arxiv": "1704.04110",
+  "title": "DeepAR: Probabilistic Forecasting with Autoregressive Recurrent Networks",
+  "authors": [
+   "David Salinas",
+   "Valentin Flunkert",
+   "Jan Gasthaus"
+  ],
+  "year": "2017",
+  "venue": "arXiv preprint",
+  "category": "cs.AI",
+  "url": "https://arxiv.org/abs/1704.04110",
+  "pdf_url": "https://arxiv.org/pdf/1704.04110",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "DeepAR",
+   "DeepAR (Salinas et al., 2017/2020)"
+  ],
+  "filename": "论文PDF/时序预测/2017_DeepAR__arXiv-1704.04110.pdf",
+  "status": "downloaded",
+  "bytes": 568897,
+  "sha256": "c668d936226b0a9ecafbff457562fbdce2126e56e9dac12d44e1de2cd8eada70",
+  "error": ""
+ },
+ {
+  "key": "arXiv:1905.10437",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-1905.10437",
+  "arxiv": "1905.10437",
+  "title": "N-BEATS: Neural basis expansion analysis for interpretable time series forecasting",
+  "authors": [
+   "Boris N. Oreshkin",
+   "Dmitri Carpov",
+   "Nicolas Chapados",
+   "Yoshua Bengio"
+  ],
+  "year": "2019",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/1905.10437",
+  "pdf_url": "https://arxiv.org/pdf/1905.10437",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "N-BEATS (ICLR 2020)"
+  ],
+  "filename": "论文PDF/时序预测/2019_N-BEATS__arXiv-1905.10437.pdf",
+  "status": "downloaded",
+  "bytes": 1099359,
+  "sha256": "09878c6971ee060b7dc767a33282fe04c01eada8531dcac548ecae3dac1bb3e7",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2011.08785",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2011.08785",
+  "arxiv": "2011.08785",
+  "title": "PaDiM: a Patch Distribution Modeling Framework for Anomaly Detection and Localization",
+  "authors": [
+   "Thomas Defard",
+   "Aleksandr Setkov",
+   "Angelique Loesch",
+   "Romaric Audigier"
+  ],
+  "year": "2020",
+  "venue": "7 pages, 2 figures, 8 tables, accepted at the 1st",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2011.08785",
+  "pdf_url": "https://arxiv.org/pdf/2011.08785",
+  "docs": [
+   "05"
+  ],
+  "labels": [
+   "PaDiM (ICPR 2021)"
+  ],
+  "filename": "论文PDF/异常检测/2020_PaDiM__arXiv-2011.08785.pdf",
+  "status": "downloaded",
+  "bytes": 1201762,
+  "sha256": "f00a3650715b1478784d93be1ad365e9dbb8bcb7381433404bbaa6b227650bed",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2012.07436",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2012.07436",
+  "arxiv": "2012.07436",
+  "title": "Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting",
+  "authors": [
+   "Haoyi Zhou",
+   "Shanghang Zhang",
+   "Jieqi Peng",
+   "Shuai Zhang",
+   "Jianxin Li",
+   "Hui Xiong",
+   "Wancai Zhang"
+  ],
+  "year": "2020",
+  "venue": "8 pages (main), 5 pages (appendix) and to be appeared in",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2012.07436",
+  "pdf_url": "https://arxiv.org/pdf/2012.07436",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "Informer",
+   "Informer (AAAI 2021)",
+   "Informer"
+  ],
+  "filename": "论文PDF/时序预测/2020_Informer__arXiv-2012.07436.pdf",
+  "status": "downloaded",
+  "bytes": 7291729,
+  "sha256": "95d8d427005e4dab28932b2630886931fc095996fdd4a65d0e050bae801ffc37",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2103.04257",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2103.04257",
+  "arxiv": "2103.04257",
+  "title": "Student-Teacher Feature Pyramid Matching for Anomaly Detection",
+  "authors": [
+   "Guodong Wang",
+   "Shumin Han",
+   "Errui Ding",
+   "Di Huang"
+  ],
+  "year": "2021",
+  "venue": "BMVC'2021",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2103.04257",
+  "pdf_url": "https://arxiv.org/pdf/2103.04257",
+  "docs": [
+   "05"
+  ],
+  "labels": [
+   "STFPM (BMVC 2021)"
+  ],
+  "filename": "论文PDF/异常检测/2021_Student-Teacher Feature Pyramid Matching for Anomaly Detection__arXiv-2103.04257.pdf",
+  "status": "downloaded",
+  "bytes": 2649959,
+  "sha256": "ad665483527f46805bd5249e901a799a27ca88798b2d5f801ed9ed32b5de5098",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2105.06643",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2105.06643",
+  "arxiv": "2105.06643",
+  "title": "Monash Time Series Forecasting Archive",
+  "authors": [
+   "Rakshitha Godahewa",
+   "Christoph Bergmeir",
+   "Geoffrey I. Webb",
+   "Rob J. Hyndman",
+   "Pablo Montero-Manso"
+  ],
+  "year": "2021",
+  "venue": "33 pages, 3 figures, 15 tables",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2105.06643",
+  "pdf_url": "https://arxiv.org/pdf/2105.06643",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "Monash Archive"
+  ],
+  "filename": "论文PDF/时序预测/2021_Monash Time Series Forecasting Archive__arXiv-2105.06643.pdf",
+  "status": "downloaded",
+  "bytes": 1425168,
+  "sha256": "6bebe3493fe88e1dcb7e1a2d71b0205fac06c4b5ea179adce9a563061330e6c6",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2106.08265",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2106.08265",
+  "arxiv": "2106.08265",
+  "title": "Towards Total Recall in Industrial Anomaly Detection",
+  "authors": [
+   "Karsten Roth",
+   "Latha Pemula",
+   "Joaquin Zepeda",
+   "Bernhard Schölkopf",
+   "Thomas Brox",
+   "Peter Gehler"
+  ],
+  "year": "2021",
+  "venue": "CVPR 2022",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2106.08265",
+  "pdf_url": "https://arxiv.org/pdf/2106.08265",
+  "docs": [
+   "05"
+  ],
+  "labels": [
+   "PatchCore (CVPR 2022)",
+   "PatchCore"
+  ],
+  "filename": "论文PDF/异常检测/2021_Towards Total Recall in Industrial Anomaly Detection__arXiv-2106.08265.pdf",
+  "status": "downloaded",
+  "bytes": 15850530,
+  "sha256": "371ef2388859aa2a102442c37f55cc6f4a87350ae83036b3174ea0726c3ccddd",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2106.13008",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2106.13008",
+  "arxiv": "2106.13008",
+  "title": "Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting",
+  "authors": [
+   "Haixu Wu",
+   "Jiehui Xu",
+   "Jianmin Wang",
+   "Mingsheng Long"
+  ],
+  "year": "2021",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2106.13008",
+  "pdf_url": "https://arxiv.org/pdf/2106.13008",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "Autoformer (NeurIPS 2021)"
+  ],
+  "filename": "论文PDF/时序预测/2021_Autoformer__arXiv-2106.13008.pdf",
+  "status": "downloaded",
+  "bytes": 12212707,
+  "sha256": "6ec6743b8d3df87a91ecd7b17d83123c0132f5ab87dffeb6318c05e2cb13f11b",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2109.05257",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2109.05257",
+  "arxiv": "2109.05257",
+  "title": "Towards a Rigorous Evaluation of Time-series Anomaly Detection",
+  "authors": [
+   "Siwon Kim",
+   "Kukjin Choi",
+   "Hyun-Soo Choi",
+   "Byunghan Lee",
+   "Sungroh Yoon"
+  ],
+  "year": "2021",
+  "venue": "11 pages, 8 figures",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2109.05257",
+  "pdf_url": "https://arxiv.org/pdf/2109.05257",
+  "docs": [
+   "05"
+  ],
+  "labels": [
+   "arXiv:2109.05257"
+  ],
+  "filename": "论文PDF/异常检测/2021_Towards a Rigorous Evaluation of Time-series Anomaly Detection__arXiv-2109.05257.pdf",
+  "status": "downloaded",
+  "bytes": 6891116,
+  "sha256": "f1f8a5bb461fc1c8456cddc161250b7c2a782370b1ea1d6baf7fd8bbbd45ba46",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2110.02642",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2110.02642",
+  "arxiv": "2110.02642",
+  "title": "Anomaly Transformer: Time Series Anomaly Detection with Association Discrepancy",
+  "authors": [
+   "Jiehui Xu",
+   "Haixu Wu",
+   "Jianmin Wang",
+   "Mingsheng Long"
+  ],
+  "year": "2021",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2110.02642",
+  "pdf_url": "https://arxiv.org/pdf/2110.02642",
+  "docs": [
+   "05"
+  ],
+  "labels": [
+   "Anomaly Transformer (ICLR 2022)"
+  ],
+  "filename": "论文PDF/异常检测/2021_Anomaly Transformer__arXiv-2110.02642.pdf",
+  "status": "downloaded",
+  "bytes": 10668204,
+  "sha256": "ff8d3bb627fce9914eb8a9e78c4139e4852771dbee801da2c766dea028a17053",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2201.07284",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2201.07284",
+  "arxiv": "2201.07284",
+  "title": "TranAD: Deep Transformer Networks for Anomaly Detection in Multivariate Time Series Data",
+  "authors": [
+   "Shreshth Tuli",
+   "Giuliano Casale",
+   "Nicholas R. Jennings"
+  ],
+  "year": "2022",
+  "venue": "in VLDB 2022",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2201.07284",
+  "pdf_url": "https://arxiv.org/pdf/2201.07284",
+  "docs": [
+   "05"
+  ],
+  "labels": [
+   "TranAD (VLDB 2022)"
+  ],
+  "filename": "论文PDF/异常检测/2022_TranAD__arXiv-2201.07284.pdf",
+  "status": "downloaded",
+  "bytes": 1962802,
+  "sha256": "fed0023e6fda9297e5246fb11a43e11d18585534db43fb445a9e739681155002",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2201.12886",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2201.12886",
+  "arxiv": "2201.12886",
+  "title": "N-HiTS: Neural Hierarchical Interpolation for Time Series Forecasting",
+  "authors": [
+   "Cristian Challu",
+   "Kin G. Olivares",
+   "Boris N. Oreshkin",
+   "Federico Garza",
+   "Max Mergenthaler-Canseco",
+   "Artur Dubrawski"
+  ],
+  "year": "2022",
+  "venue": "the Thirty-Seventh AAAI Conference on Artificial",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2201.12886",
+  "pdf_url": "https://arxiv.org/pdf/2201.12886",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "N-HiTS (AAAI 2023)"
+  ],
+  "filename": "论文PDF/时序预测/2022_N-HiTS__arXiv-2201.12886.pdf",
+  "status": "downloaded",
+  "bytes": 2260584,
+  "sha256": "d8450c02ec3026fca6064769904ff4faa59808ac2daf9d226565ec0a57acec5b",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2203.06848",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2203.06848",
+  "arxiv": "2203.06848",
+  "title": "A Comparative Study on Forecasting of Retail Sales",
+  "authors": [
+   "Md Rashidul Hasan",
+   "Muntasir A Kabir",
+   "Rezoan A Shuvro",
+   "Pankaz Das"
+  ],
+  "year": "2022",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2203.06848",
+  "pdf_url": "https://arxiv.org/pdf/2203.06848",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "LightGBM",
+   "LightGBM"
+  ],
+  "filename": "论文PDF/时序预测/2022_A Comparative Study on Forecasting of Retail Sales__arXiv-2203.06848.pdf",
+  "status": "downloaded",
+  "bytes": 1079446,
+  "sha256": "6c6d42641d6eb9c270e5e0155959d880d368427e8576acaf72531f8bf934459d",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2205.13504",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2205.13504",
+  "arxiv": "2205.13504",
+  "title": "Are Transformers Effective for Time Series Forecasting?",
+  "authors": [
+   "Ailing Zeng",
+   "Muxi Chen",
+   "Lei Zhang",
+   "Qiang Xu"
+  ],
+  "year": "2022",
+  "venue": "Code is available at https://github.com/cure-lab/LTSF-Linear",
+  "category": "cs.AI",
+  "url": "https://arxiv.org/abs/2205.13504",
+  "pdf_url": "https://arxiv.org/pdf/2205.13504",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "DLinear (AAAI 2023)",
+   "DLinear"
+  ],
+  "filename": "论文PDF/时序预测/2022_Are Transformers Effective for Time Series Forecasting__arXiv-2205.13504.pdf",
+  "status": "downloaded",
+  "bytes": 1584902,
+  "sha256": "97abddd1821cc72942c8d7ddde7e99466bb91f1bddc37c2b54e0e97be7b5be1b",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2206.07647",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2206.07647",
+  "arxiv": "2206.07647",
+  "title": "Hyperparameter Sensitivity in Deep Outlier Detection: Analysis and a Scalable Hyper-Ensemble Solution",
+  "authors": [
+   "Xueying Ding",
+   "Lingxiao Zhao",
+   "Leman Akoglu"
+  ],
+  "year": "2022",
+  "venue": "19 pages, The code is available at:",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2206.07647",
+  "pdf_url": "https://arxiv.org/pdf/2206.07647",
+  "docs": [
+   "05"
+  ],
+  "labels": [
+   "Hyperparameter Sensitivity in Deep OD"
+  ],
+  "filename": "论文PDF/异常检测/2022_Hyperparameter Sensitivity in Deep Outlier Detection_ Analysis and a Scalable__arXiv-2206.07647.pdf",
+  "status": "downloaded",
+  "bytes": 2083986,
+  "sha256": "2da7e532b0884ea28e3558ee5a1a4413cb83ae4eed7ddc3b3a7d4588537f0bd2",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2206.09426",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2206.09426",
+  "arxiv": "2206.09426",
+  "title": "ADBench: Anomaly Detection Benchmark",
+  "authors": [
+   "Songqiao Han",
+   "Xiyang Hu",
+   "Hailiang Huang",
+   "Mingqi Jiang",
+   "Yue Zhao"
+  ],
+  "year": "2022",
+  "venue": "NeurIPS 2022. All authors contribute equally and are listed",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2206.09426",
+  "pdf_url": "https://arxiv.org/pdf/2206.09426",
+  "docs": [
+   "05"
+  ],
+  "labels": [
+   "ADBench",
+   "NeurIPS 2022 / arXiv:2206.09426"
+  ],
+  "filename": "论文PDF/异常检测/2022_ADBench__arXiv-2206.09426.pdf",
+  "status": "downloaded",
+  "bytes": 2851559,
+  "sha256": "482b4a489c07afaf930077df744d758649c7112951c6bcc90ca66a290785355c",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2207.14315",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2207.14315",
+  "arxiv": "2207.14315",
+  "title": "SPot-the-Difference Self-Supervised Pre-training for Anomaly Detection and Segmentation",
+  "authors": [
+   "Yang Zou",
+   "Jongheon Jeong",
+   "Latha Pemula",
+   "Dongqing Zhang",
+   "Onkar Dabeer"
+  ],
+  "year": "2022",
+  "venue": "European Conference on Computer Vision 2022",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2207.14315",
+  "pdf_url": "https://arxiv.org/pdf/2207.14315",
+  "docs": [
+   "05"
+  ],
+  "labels": [
+   "VisA (ECCV 2022)",
+   "ECCV 2022 / arXiv:2207.14315"
+  ],
+  "filename": "论文PDF/异常检测/2022_SPot-the-Difference Self-Supervised Pre-training for Anomaly Detection and Segmentation__arXiv-2207.14315.pdf",
+  "status": "downloaded",
+  "bytes": 27468796,
+  "sha256": "8924ebdbf1d32373a9f221395a614ff912922b01d201aba91ad216c0e641c9b3",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2211.14730",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2211.14730",
+  "arxiv": "2211.14730",
+  "title": "A Time Series is Worth 64 Words: Long-term Forecasting with Transformers",
+  "authors": [
+   "Yuqi Nie",
+   "Nam H. Nguyen",
+   "Phanwadee Sinthong",
+   "Jayant Kalagnanam"
+  ],
+  "year": "2022",
+  "venue": "ICLR 2023",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2211.14730",
+  "pdf_url": "https://arxiv.org/pdf/2211.14730",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "PatchTST (ICLR 2023)",
+   "PatchTST"
+  ],
+  "filename": "论文PDF/时序预测/2022_A Time Series is Worth 64 Words__arXiv-2211.14730.pdf",
+  "status": "downloaded",
+  "bytes": 4027069,
+  "sha256": "ffd4021d25b4959883242f256b0fe4ec42f477f66db78c61bfacf7baa7848b0e",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2303.14814",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2303.14814",
+  "arxiv": "2303.14814",
+  "title": "WinCLIP: Zero-/Few-Shot Anomaly Classification and Segmentation",
+  "authors": [
+   "Jongheon Jeong",
+   "Yang Zou",
+   "Taewan Kim",
+   "Dongqing Zhang",
+   "Avinash Ravichandran",
+   "Onkar Dabeer"
+  ],
+  "year": "2023",
+  "venue": "Conference on Computer Vision and Pattern Recognition",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2303.14814",
+  "pdf_url": "https://arxiv.org/pdf/2303.14814",
+  "docs": [
+   "05"
+  ],
+  "labels": [
+   "WinCLIP",
+   "WinCLIP"
+  ],
+  "filename": "论文PDF/异常检测/2023_WinCLIP__arXiv-2303.14814.pdf",
+  "status": "downloaded",
+  "bytes": 22852859,
+  "sha256": "7c8b42bc0a3c5c22fef0550686b8a63be2cd1bb9a9b9c77b3f9184260f4b9d34",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2303.15140",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2303.15140",
+  "arxiv": "2303.15140",
+  "title": "SimpleNet: A Simple Network for Image Anomaly Detection and Localization",
+  "authors": [
+   "Zhikang Liu",
+   "Yiming Zhou",
+   "Yuansheng Xu",
+   "Zilei Wang"
+  ],
+  "year": "2023",
+  "venue": "CVPR 2023",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2303.15140",
+  "pdf_url": "https://arxiv.org/pdf/2303.15140",
+  "docs": [
+   "05"
+  ],
+  "labels": [
+   "SimpleNet (CVPR 2023)",
+   "SimpleNet"
+  ],
+  "filename": "论文PDF/异常检测/2023_SimpleNet__arXiv-2303.15140.pdf",
+  "status": "downloaded",
+  "bytes": 5804232,
+  "sha256": "a4760fffcc2bce2348159f31ff970368ceffe3dbdee33a2659e87f4ed8694027",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2305.05176",
+  "direction": "语义路由",
+  "kind": "arxiv",
+  "source_id": "arXiv-2305.05176",
+  "arxiv": "2305.05176",
+  "title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+  "authors": [
+   "Lingjiao Chen",
+   "Matei Zaharia",
+   "James Zou"
+  ],
+  "year": "2023",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2305.05176",
+  "pdf_url": "https://arxiv.org/pdf/2305.05176",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "FrugalGPT",
+   "FrugalGPT",
+   "arXiv:2305.05176",
+   "arXiv:2305.05176"
+  ],
+  "filename": "论文PDF/语义路由/2023_FrugalGPT__arXiv-2305.05176.pdf",
+  "status": "downloaded",
+  "bytes": 1171365,
+  "sha256": "035ae8b90333dad8b7817fc8f55e7c4cbca435368c5c1a4dbf7bba9e5db87473",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2306.12251",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2306.12251",
+  "arxiv": "2306.12251",
+  "title": "GADBench: Revisiting and Benchmarking Supervised Graph Anomaly Detection",
+  "authors": [
+   "Jianheng Tang",
+   "Fengrui Hua",
+   "Ziqi Gao",
+   "Peilin Zhao",
+   "Jia Li"
+  ],
+  "year": "2023",
+  "venue": "NeurIPS 2023 Datasets and Benchmarks Track camera ready",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2306.12251",
+  "pdf_url": "https://arxiv.org/pdf/2306.12251",
+  "docs": [
+   "05"
+  ],
+  "labels": [
+   "GADBench (NeurIPS 2023)",
+   "NeurIPS 2023 / arXiv:2306.12251"
+  ],
+  "filename": "论文PDF/异常检测/2023_GADBench__arXiv-2306.12251.pdf",
+  "status": "downloaded",
+  "bytes": 3883816,
+  "sha256": "3dadd647a42d80a045d4028d14526a4e5a7bb8a96eb65b4a5a6a12492c8ada7b",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2308.15366",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2308.15366",
+  "arxiv": "2308.15366",
+  "title": "AnomalyGPT: Detecting Industrial Anomalies Using Large Vision-Language Models",
+  "authors": [
+   "Zhaopeng Gu",
+   "Bingke Zhu",
+   "Guibo Zhu",
+   "Yingying Chen",
+   "Ming Tang",
+   "Jinqiao Wang"
+  ],
+  "year": "2023",
+  "venue": "AAAI 2024; Project page: https://anomalygpt.github.io",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2308.15366",
+  "pdf_url": "https://arxiv.org/pdf/2308.15366",
+  "docs": [
+   "05",
+   "06"
+  ],
+  "labels": [
+   "AnomalyGPT",
+   "AnomalyGPT (AAAI 2024 Oral)"
+  ],
+  "filename": "论文PDF/异常检测/2023_AnomalyGPT__arXiv-2308.15366.pdf",
+  "status": "downloaded",
+  "bytes": 14894050,
+  "sha256": "f05615c13f01c8bd38cb1718e2a7000530402923984b2a2137ee9fbc275e7341",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2310.06625",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2310.06625",
+  "arxiv": "2310.06625",
+  "title": "iTransformer: Inverted Transformers Are Effective for Time Series Forecasting",
+  "authors": [
+   "Yong Liu",
+   "Tengge Hu",
+   "Haoran Zhang",
+   "Haixu Wu",
+   "Shiyu Wang",
+   "Lintao Ma",
+   "Mingsheng Long"
+  ],
+  "year": "2023",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2310.06625",
+  "pdf_url": "https://arxiv.org/pdf/2310.06625",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "iTransformer (ICLR 2024 Spotlight)",
+   "iTransformer",
+   "iTransformer"
+  ],
+  "filename": "论文PDF/时序预测/2023_iTransformer__arXiv-2310.06625.pdf",
+  "status": "downloaded",
+  "bytes": 6345202,
+  "sha256": "83e889795af52c672090255493266e3ea93e7b2a32c528f58074f2f9f757ffc5",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2310.10688",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2310.10688",
+  "arxiv": "2310.10688",
+  "title": "A decoder-only foundation model for time-series forecasting",
+  "authors": [
+   "Abhimanyu Das",
+   "Weihao Kong",
+   "Rajat Sen",
+   "Yichen Zhou"
+  ],
+  "year": "2023",
+  "venue": "arXiv preprint",
+  "category": "cs.CL",
+  "url": "https://arxiv.org/abs/2310.10688",
+  "pdf_url": "https://arxiv.org/pdf/2310.10688",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "TimesFM",
+   "1.0 论文",
+   "TimesFM 1.0 (ICML 2024)"
+  ],
+  "filename": "论文PDF/时序预测/2023_A decoder-only foundation model for time-series forecasting__arXiv-2310.10688.pdf",
+  "status": "downloaded",
+  "bytes": 2990058,
+  "sha256": "3969aae97301f8300da392a7c5309776d8a12ebfe71f64f22fbc28125be2e72c",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2310.18961",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2310.18961",
+  "arxiv": "2310.18961",
+  "title": "AnomalyCLIP: Object-agnostic Prompt Learning for Zero-shot Anomaly Detection",
+  "authors": [
+   "Qihang Zhou",
+   "Guansong Pang",
+   "Yu Tian",
+   "Shibo He",
+   "Jiming Chen"
+  ],
+  "year": "2023",
+  "venue": "ICLR 2024",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2310.18961",
+  "pdf_url": "https://arxiv.org/pdf/2310.18961",
+  "docs": [
+   "05",
+   "06"
+  ],
+  "labels": [
+   "AnomalyCLIP",
+   "AnomalyCLIP",
+   "AnomalyCLIP",
+   "arXiv:2310.18961"
+  ],
+  "filename": "论文PDF/异常检测/2023_AnomalyCLIP__arXiv-2310.18961.pdf",
+  "status": "downloaded",
+  "bytes": 43655054,
+  "sha256": "866380d391bd39c304153aa19ac8520aba412d5615c74a9d542170f7c4c8a7b4",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2401.03955",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2401.03955",
+  "arxiv": "2401.03955",
+  "title": "Tiny Time Mixers (TTMs): Fast Pre-trained Models for Enhanced Zero/Few-Shot Forecasting of Multivariate Time Series",
+  "authors": [
+   "Vijay Ekambaram",
+   "Arindam Jati",
+   "Pankaj Dayama",
+   "Sumanta Mukherjee",
+   "Nam H. Nguyen",
+   "Wesley M. Gifford",
+   "Chandra Reddy",
+   "Jayant Kalagnanam"
+  ],
+  "year": "2024",
+  "venue": "the 38th Conference on Neural Information Processing",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2401.03955",
+  "pdf_url": "https://arxiv.org/pdf/2401.03955",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "TTM",
+   "arXiv:2401.03955",
+   "IBM TTM (NeurIPS 2024)",
+   "TTM"
+  ],
+  "filename": "论文PDF/时序预测/2024_Tiny Time Mixers (TTMs)__arXiv-2401.03955.pdf",
+  "status": "downloaded",
+  "bytes": 1633342,
+  "sha256": "10ff2240a68f8fbb205534c0613ca45dd8b5c3dde19ca11d018fd531586571b7",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2401.16753",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2401.16753",
+  "arxiv": "2401.16753",
+  "title": "MuSc: Zero-Shot Industrial Anomaly Classification and Segmentation with Mutual Scoring of the Unlabeled Images",
+  "authors": [
+   "Xurui Li",
+   "Ziming Huang",
+   "Feng Xue",
+   "Yu Zhou"
+  ],
+  "year": "2024",
+  "venue": "ICLR2024",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2401.16753",
+  "pdf_url": "https://arxiv.org/pdf/2401.16753",
+  "docs": [
+   "05",
+   "06"
+  ],
+  "labels": [
+   "MuSc",
+   "MuSc",
+   "arXiv:2401.16753",
+   "arXiv:2401.16753"
+  ],
+  "filename": "论文PDF/异常检测/2024_MuSc__arXiv-2401.16753.pdf",
+  "status": "downloaded",
+  "bytes": 15603812,
+  "sha256": "8c43bcda57ee736ffb6518dd8516df234420a83f6d6c6c8e3164fcb948a3700b",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2402.02368",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2402.02368",
+  "arxiv": "2402.02368",
+  "title": "Timer: Generative Pre-trained Transformers Are Large Time Series Models",
+  "authors": [
+   "Yong Liu",
+   "Haoran Zhang",
+   "Chenyu Li",
+   "Xiangdong Huang",
+   "Jianmin Wang",
+   "Mingsheng Long"
+  ],
+  "year": "2024",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2402.02368",
+  "pdf_url": "https://arxiv.org/pdf/2402.02368",
+  "docs": [
+   "04"
+  ],
+  "labels": [
+   "Timer"
+  ],
+  "filename": "论文PDF/时序预测/2024_Timer__arXiv-2402.02368.pdf",
+  "status": "downloaded",
+  "bytes": 6048158,
+  "sha256": "a81ab2ff761d9c6de56e20a8767f1b23e5b6dd437f28e2ae2fcf30bbd57f5c9b",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2402.02592",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2402.02592",
+  "arxiv": "2402.02592",
+  "title": "Unified Training of Universal Time Series Forecasting Transformers",
+  "authors": [
+   "Gerald Woo",
+   "Chenghao Liu",
+   "Akshat Kumar",
+   "Caiming Xiong",
+   "Silvio Savarese",
+   "Doyen Sahoo"
+  ],
+  "year": "2024",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2402.02592",
+  "pdf_url": "https://arxiv.org/pdf/2402.02592",
+  "docs": [
+   "04"
+  ],
+  "labels": [
+   "1.0",
+   "Moirai 1.0 (ICML 2024 Oral)"
+  ],
+  "filename": "论文PDF/时序预测/2024_Unified Training of Universal Time Series Forecasting Transformers__arXiv-2402.02592.pdf",
+  "status": "downloaded",
+  "bytes": 1552629,
+  "sha256": "36b9156218e2bb35e382329de55bc3291eb06ef9f14696e67fa7f8c1de07ad4c",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2402.03885",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2402.03885",
+  "arxiv": "2402.03885",
+  "title": "MOMENT: A Family of Open Time-series Foundation Models",
+  "authors": [
+   "Mononito Goswami",
+   "Konrad Szafer",
+   "Arjun Choudhry",
+   "Yifu Cai",
+   "Shuo Li",
+   "Artur Dubrawski"
+  ],
+  "year": "2024",
+  "venue": "ICML'24. This is a revision. See changelog in the Appendix",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2402.03885",
+  "pdf_url": "https://arxiv.org/pdf/2402.03885",
+  "docs": [
+   "05",
+   "06"
+  ],
+  "labels": [
+   "MOMENT (ICML 2024)",
+   "MOMENT",
+   "arXiv:2402.03885",
+   "arXiv:2402.03885"
+  ],
+  "filename": "论文PDF/异常检测/2024_MOMENT__arXiv-2402.03885.pdf",
+  "status": "downloaded",
+  "bytes": 3735815,
+  "sha256": "037108e4be01e9ae7643bbe54bd4f65c9b5710d53f336c05054e68be645124e2",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2402.19072",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2402.19072",
+  "arxiv": "2402.19072",
+  "title": "TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables",
+  "authors": [
+   "Yuxuan Wang",
+   "Haixu Wu",
+   "Jiaxiang Dong",
+   "Guo Qin",
+   "Haoran Zhang",
+   "Yong Liu",
+   "Yunzhong Qiu",
+   "Jianmin Wang",
+   "Mingsheng Long"
+  ],
+  "year": "2024",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2402.19072",
+  "pdf_url": "https://arxiv.org/pdf/2402.19072",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "TimeXer",
+   "TimeXer (NeurIPS 2024)",
+   "TimeXer",
+   "arXiv:2402.19072"
+  ],
+  "filename": "论文PDF/时序预测/2024_TimeXer__arXiv-2402.19072.pdf",
+  "status": "downloaded",
+  "bytes": 11131173,
+  "sha256": "0e19a3360dc22c5c72bdd55ed5d74ef9de8a5a38f79bce293f6eb4086ada90c4",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2403.07815",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2403.07815",
+  "arxiv": "2403.07815",
+  "title": "Chronos: Learning the Language of Time Series",
+  "authors": [
+   "Abdul Fatir Ansari",
+   "Lorenzo Stella",
+   "Caner Turkmen",
+   "Xiyuan Zhang",
+   "Pedro Mercado",
+   "Huibin Shen",
+   "Oleksandr Shchur",
+   "Syama Sundar Rangapuram",
+   "Sebastian Pineda Arango",
+   "Shubham Kapoor",
+   "Jasper Zschiegner",
+   "Danielle C. Maddix",
+   "Hao Wang",
+   "Michael W. Mahoney",
+   "Kari Torkkola",
+   "Andrew Gordon Wilson",
+   "Michael Bohlke-Schneider",
+   "Yuyang Wang"
+  ],
+  "year": "2024",
+  "venue": "Code and model checkpoints available at",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2403.07815",
+  "pdf_url": "https://arxiv.org/pdf/2403.07815",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "Chronos",
+   "1.0",
+   "Chronos (TMLR 2024)"
+  ],
+  "filename": "论文PDF/时序预测/2024_Chronos__arXiv-2403.07815.pdf",
+  "status": "downloaded",
+  "bytes": 2919325,
+  "sha256": "46fb566d9e70ea63487babe197a036e3522919dddcd776d673257ad32fcd7df7",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2403.10802",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2403.10802",
+  "arxiv": "2403.10802",
+  "title": "Anomaly Detection Based on Isolation Mechanisms: A Survey",
+  "authors": [
+   "Yang Cao",
+   "Haolong Xiang",
+   "Hang Zhang",
+   "Ye Zhu",
+   "Kai Ming Ting"
+  ],
+  "year": "2024",
+  "venue": "Machine Intelligence Research (2025)",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2403.10802",
+  "pdf_url": "https://arxiv.org/pdf/2403.10802",
+  "docs": [
+   "05"
+  ],
+  "labels": [
+   "Isolation-Based AD Survey, 2024"
+  ],
+  "filename": "论文PDF/异常检测/2024_Anomaly Detection Based on Isolation Mechanisms_ A Survey__arXiv-2403.10802.pdf",
+  "status": "downloaded",
+  "bytes": 3037269,
+  "sha256": "aac0b4a7409bd5edad4cc619ffa493117e6007ef1ca648e213be16c698627704",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2403.11144",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2403.11144",
+  "arxiv": "2403.11144",
+  "title": "Is Mamba Effective for Time Series Forecasting?",
+  "authors": [
+   "Zihan Wang",
+   "Fanheng Kong",
+   "Shi Feng",
+   "Ming Wang",
+   "Xiaocui Yang",
+   "Han Zhao",
+   "Daling Wang",
+   "Yifei Zhang"
+  ],
+  "year": "2024",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2403.11144",
+  "pdf_url": "https://arxiv.org/pdf/2403.11144",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "S-Mamba (2024)"
+  ],
+  "filename": "论文PDF/时序预测/2024_Is Mamba Effective for Time Series Forecasting__arXiv-2403.11144.pdf",
+  "status": "downloaded",
+  "bytes": 1897709,
+  "sha256": "11f25c26b33a50455c835cd4062d9314b417716c8a6d35356249efa56d230751",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2403.12031",
+  "direction": "语义路由",
+  "kind": "arxiv",
+  "source_id": "arXiv-2403.12031",
+  "arxiv": "2403.12031",
+  "title": "RouterBench: A Benchmark for Multi-LLM Routing System",
+  "authors": [
+   "Qitian Jason Hu",
+   "Jacob Bieker",
+   "Xiuyu Li",
+   "Nan Jiang",
+   "Benjamin Keigwin",
+   "Gaurav Ranganath",
+   "Kurt Keutzer",
+   "Shriyash Kaustubh Upadhyay"
+  ],
+  "year": "2024",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2403.12031",
+  "pdf_url": "https://arxiv.org/pdf/2403.12031",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "arXiv:2403.12031",
+   "arXiv:2403.12031",
+   "arXiv:2403.12031"
+  ],
+  "filename": "论文PDF/语义路由/2024_RouterBench__arXiv-2403.12031.pdf",
+  "status": "downloaded",
+  "bytes": 1878517,
+  "sha256": "1df05ba3e75ad24c3f8e00039a4a35704eb0f8df44088616f8244936e0a9aa01",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2404.14618",
+  "direction": "语义路由",
+  "kind": "arxiv",
+  "source_id": "arXiv-2404.14618",
+  "arxiv": "2404.14618",
+  "title": "Hybrid LLM: Cost-Efficient and Quality-Aware Query Routing",
+  "authors": [
+   "Dujian Ding",
+   "Ankur Mallick",
+   "Chi Wang",
+   "Robert Sim",
+   "Subhabrata Mukherjee",
+   "Victor Ruhle",
+   "Laks V. S. Lakshmanan",
+   "Ahmed Hassan Awadallah"
+  ],
+  "year": "2024",
+  "venue": "ICLR 2024 (main conference)",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2404.14618",
+  "pdf_url": "https://arxiv.org/pdf/2404.14618",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "Hybrid LLM (ICLR 2024)",
+   "Hybrid LLM",
+   "arXiv:2404.14618",
+   "arXiv:2404.14618"
+  ],
+  "filename": "论文PDF/语义路由/2024_Hybrid LLM__arXiv-2404.14618.pdf",
+  "status": "downloaded",
+  "bytes": 4833670,
+  "sha256": "c0ebc21073112b8f8e51c7ea279eeac4d5b62be88c69a5cd2bccc2d58ec28cbb",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2405.14325",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2405.14325",
+  "arxiv": "2405.14325",
+  "title": "Dinomaly: The Less Is More Philosophy in Multi-Class Unsupervised Anomaly Detection",
+  "authors": [
+   "Jia Guo",
+   "Shuai Lu",
+   "Weihang Zhang",
+   "Fang Chen",
+   "Huiqi Li",
+   "Hongen Liao"
+  ],
+  "year": "2024",
+  "venue": "IEEE/CVF CVPR 2025",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2405.14325",
+  "pdf_url": "https://arxiv.org/pdf/2405.14325",
+  "docs": [
+   "05",
+   "06"
+  ],
+  "labels": [
+   "Dinomaly",
+   "Dinomaly (CVPR 2025)",
+   "Dinomaly",
+   "arXiv:2405.14325"
+  ],
+  "filename": "论文PDF/异常检测/2024_Dinomaly__arXiv-2405.14325.pdf",
+  "status": "downloaded",
+  "bytes": 20363122,
+  "sha256": "07d1e3459ad6942e91cec0627b4b51527c280082643b0bdc7c467dc8aab31ba9",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2405.14616",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2405.14616",
+  "arxiv": "2405.14616",
+  "title": "TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting",
+  "authors": [
+   "Shiyu Wang",
+   "Haixu Wu",
+   "Xiaoming Shi",
+   "Tengge Hu",
+   "Huakun Luo",
+   "Lintao Ma",
+   "James Y. Zhang",
+   "Jun Zhou"
+  ],
+  "year": "2024",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2405.14616",
+  "pdf_url": "https://arxiv.org/pdf/2405.14616",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "TimeMixer (ICLR 2024)"
+  ],
+  "filename": "论文PDF/时序预测/2024_TimeMixer__arXiv-2405.14616.pdf",
+  "status": "downloaded",
+  "bytes": 5791173,
+  "sha256": "a599b338e44af70d8e9c87be3c5417bde7864b2c92074e1346703f3e2b641e3d",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2405.15273",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2405.15273",
+  "arxiv": "2405.15273",
+  "title": "Towards a General Time Series Anomaly Detector with Adaptive Bottlenecks and Dual Adversarial Decoders",
+  "authors": [
+   "Qichao Shentu",
+   "Beibu Li",
+   "Kai Zhao",
+   "Yang Shu",
+   "Zhongwen Rao",
+   "Lujia Pan",
+   "Bin Yang",
+   "Chenjuan Guo"
+  ],
+  "year": "2024",
+  "venue": "the 13th International Conference on Learning",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2405.15273",
+  "pdf_url": "https://arxiv.org/pdf/2405.15273",
+  "docs": [
+   "05",
+   "06"
+  ],
+  "labels": [
+   "DADA (2025)",
+   "DADA",
+   "arXiv:2405.15273",
+   "arXiv:2405.15273"
+  ],
+  "filename": "论文PDF/异常检测/2024_Towards a General Time Series Anomaly Detector with Adaptive Bottlenecks and Dual__arXiv-2405.15273.pdf",
+  "status": "downloaded",
+  "bytes": 2299190,
+  "sha256": "2dac55616ee5dd2ba48068eb2d6575ec71a17ee295ce8ae95652a68d90678936",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2406.18665",
+  "direction": "语义路由",
+  "kind": "arxiv",
+  "source_id": "arXiv-2406.18665",
+  "arxiv": "2406.18665",
+  "title": "RouteLLM: Learning to Route LLMs with Preference Data",
+  "authors": [
+   "Isaac Ong",
+   "Amjad Almahairi",
+   "Vincent Wu",
+   "Wei-Lin Chiang",
+   "Tianhao Wu",
+   "Joseph E. Gonzalez",
+   "M Waleed Kadous",
+   "Ion Stoica"
+  ],
+  "year": "2024",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2406.18665",
+  "pdf_url": "https://arxiv.org/pdf/2406.18665",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "RouteLLM",
+   "RouteLLM (ICLR 2025)",
+   "RouteLLM",
+   "RouteLLM"
+  ],
+  "filename": "论文PDF/语义路由/2024_RouteLLM__arXiv-2406.18665.pdf",
+  "status": "downloaded",
+  "bytes": 809166,
+  "sha256": "c9bc9c8171cab95bb3832cde8767c6b5e0925cd62930e51ddbd60d7cb2616741",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2407.15795",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2407.15795",
+  "arxiv": "2407.15795",
+  "title": "AdaCLIP: Adapting CLIP with Hybrid Learnable Prompts for Zero-Shot Anomaly Detection",
+  "authors": [
+   "Yunkang Cao",
+   "Jiangning Zhang",
+   "Luca Frittoli",
+   "Yuqi Cheng",
+   "Weiming Shen",
+   "Giacomo Boracchi"
+  ],
+  "year": "2024",
+  "venue": "ECCV 2024",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2407.15795",
+  "pdf_url": "https://arxiv.org/pdf/2407.15795",
+  "docs": [
+   "06"
+  ],
+  "labels": [
+   "AdaCLIP (ECCV 2024)"
+  ],
+  "filename": "论文PDF/异常检测/2024_AdaCLIP__arXiv-2407.15795.pdf",
+  "status": "downloaded",
+  "bytes": 20439732,
+  "sha256": "07d2d55154ddc8df4cc14fc2461ddda5a7124cc92416954bb737cc9f0a4fbe3e",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2409.05672",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2409.05672",
+  "arxiv": "2409.05672",
+  "title": "FoMo-0D: A Foundation Model for Zero-shot Tabular Outlier Detection",
+  "authors": [
+   "Yuchen Shen",
+   "Haomin Wen",
+   "Leman Akoglu"
+  ],
+  "year": "2024",
+  "venue": "TMLR",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2409.05672",
+  "pdf_url": "https://arxiv.org/pdf/2409.05672",
+  "docs": [
+   "05",
+   "06"
+  ],
+  "labels": [
+   "FoMo-0D",
+   "FoMo-0D (2024/2025)",
+   "FoMo-0D",
+   "arXiv:2409.05672"
+  ],
+  "filename": "论文PDF/异常检测/2024_FoMo-0D__arXiv-2409.05672.pdf",
+  "status": "downloaded",
+  "bytes": 2776418,
+  "sha256": "aa39483f777c48cc30cf716cc992781d3b0aa739ff14167ba2fd7d7f56f0d35f",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2409.16040",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2409.16040",
+  "arxiv": "2409.16040",
+  "title": "Time-MoE: Billion-Scale Time Series Foundation Models with Mixture of Experts",
+  "authors": [
+   "Xiaoming Shi",
+   "Shiyu Wang",
+   "Yuqi Nie",
+   "Dianqi Li",
+   "Zhou Ye",
+   "Qingsong Wen",
+   "Ming Jin"
+  ],
+  "year": "2024",
+  "venue": "the 13th International Conference on Learning",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2409.16040",
+  "pdf_url": "https://arxiv.org/pdf/2409.16040",
+  "docs": [
+   "04"
+  ],
+  "labels": [
+   "arXiv:2409.16040",
+   "Time-MoE (ICLR 2025 Spotlight)",
+   "Time-MoE"
+  ],
+  "filename": "论文PDF/时序预测/2024_Time-MoE__arXiv-2409.16040.pdf",
+  "status": "downloaded",
+  "bytes": 4911519,
+  "sha256": "6777a5dcf0286aa9c042e3d4914d2faf8ededbf1f84b493e27a04989d2d2178d",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2409.19886",
+  "direction": "语义路由",
+  "kind": "arxiv",
+  "source_id": "arXiv-2409.19886",
+  "arxiv": "2409.19886",
+  "title": "RouterDC: Query-Based Router by Dual Contrastive Learning for Assembling Large Language Models",
+  "authors": [
+   "Shuhao Chen",
+   "Weisen Jiang",
+   "Baijiong Lin",
+   "James T. Kwok",
+   "Yu Zhang"
+  ],
+  "year": "2024",
+  "venue": "NeurIPS 2024",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2409.19886",
+  "pdf_url": "https://arxiv.org/pdf/2409.19886",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "RouterDC (NeurIPS 2024)",
+   "arXiv:2409.19886",
+   "arXiv:2409.19886"
+  ],
+  "filename": "论文PDF/语义路由/2024_RouterDC__arXiv-2409.19886.pdf",
+  "status": "downloaded",
+  "bytes": 2121270,
+  "sha256": "8ec57607f04f95ac459f8d07f59ec9c5a5fc62517bbd45cf6524c9c2da4630b9",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2410.02223",
+  "direction": "语义路由",
+  "kind": "arxiv",
+  "source_id": "arXiv-2410.02223",
+  "arxiv": "2410.02223",
+  "title": "EmbedLLM: Learning Compact Representations of Large Language Models",
+  "authors": [
+   "Richard Zhuang",
+   "Tianhao Wu",
+   "Zhaojin Wen",
+   "Andrew Li",
+   "Jiantao Jiao",
+   "Kannan Ramchandran"
+  ],
+  "year": "2024",
+  "venue": "arXiv preprint",
+  "category": "cs.CL",
+  "url": "https://arxiv.org/abs/2410.02223",
+  "pdf_url": "https://arxiv.org/pdf/2410.02223",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "EmbedLLM (ICLR 2025 Spotlight)",
+   "EmbedLLM",
+   "arXiv:2410.02223",
+   "arXiv:2410.02223"
+  ],
+  "filename": "论文PDF/语义路由/2024_EmbedLLM__arXiv-2410.02223.pdf",
+  "status": "downloaded",
+  "bytes": 1762137,
+  "sha256": "d7c66d0953af60675ded179e3b6308547afed8579055bc7abe7ae8a4c04c69c8",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2410.03834",
+  "direction": "语义路由",
+  "kind": "arxiv",
+  "source_id": "arXiv-2410.03834",
+  "arxiv": "2410.03834",
+  "title": "GraphRouter: A Graph-based Router for LLM Selections",
+  "authors": [
+   "Tao Feng",
+   "Yanzhen Shen",
+   "Jiaxuan You"
+  ],
+  "year": "2024",
+  "venue": "arXiv preprint",
+  "category": "cs.AI",
+  "url": "https://arxiv.org/abs/2410.03834",
+  "pdf_url": "https://arxiv.org/pdf/2410.03834",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "GraphRouter (ICLR 2025)",
+   "GraphRouter",
+   "arXiv:2410.03834",
+   "arXiv:2410.03834"
+  ],
+  "filename": "论文PDF/语义路由/2024_GraphRouter__arXiv-2410.03834.pdf",
+  "status": "downloaded",
+  "bytes": 778781,
+  "sha256": "99b4763fa3fa25a59c9de83a96144f1a77dab4a49e47e26abe23b13a88aeac20",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2410.04803",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2410.04803",
+  "arxiv": "2410.04803",
+  "title": "Timer-XL: Long-Context Transformers for Unified Time Series Forecasting",
+  "authors": [
+   "Yong Liu",
+   "Guo Qin",
+   "Xiangdong Huang",
+   "Jianmin Wang",
+   "Mingsheng Long"
+  ],
+  "year": "2024",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2410.04803",
+  "pdf_url": "https://arxiv.org/pdf/2410.04803",
+  "docs": [
+   "04"
+  ],
+  "labels": [
+   "Timer-XL",
+   "Timer-XL (ICLR 2025)"
+  ],
+  "filename": "论文PDF/时序预测/2024_Timer-XL__arXiv-2410.04803.pdf",
+  "status": "downloaded",
+  "bytes": 4081435,
+  "sha256": "2aa4a314c2bc0a42b40d1a59b9770fd377ed639a14fdeac9f1727c00f9fab438",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2410.09453",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2410.09453",
+  "arxiv": "2410.09453",
+  "title": "MMAD: A Comprehensive Benchmark for Multimodal Large Language Models in Industrial Anomaly Detection",
+  "authors": [
+   "Xi Jiang",
+   "Jian Li",
+   "Hanqiu Deng",
+   "Yong Liu",
+   "Bin-Bin Gao",
+   "Yifeng Zhou",
+   "Jialin Li",
+   "Chengjie Wang",
+   "Feng Zheng"
+  ],
+  "year": "2024",
+  "venue": "ICLR 2025. The code and data are available at",
+  "category": "cs.AI",
+  "url": "https://arxiv.org/abs/2410.09453",
+  "pdf_url": "https://arxiv.org/pdf/2410.09453",
+  "docs": [
+   "05",
+   "06"
+  ],
+  "labels": [
+   "MMAD",
+   "MMAD (ICLR 2025)",
+   "arXiv:2410.09453",
+   "arXiv:2410.09453"
+  ],
+  "filename": "论文PDF/异常检测/2024_MMAD__arXiv-2410.09453.pdf",
+  "status": "downloaded",
+  "bytes": 9774014,
+  "sha256": "ccd55e1984bff732f3e68de2c1e2a6f1e94fa1f57a20ccb1e5da82b5082e7104",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2410.10393",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2410.10393",
+  "arxiv": "2410.10393",
+  "title": "GIFT-Eval: A Benchmark For General Time Series Forecasting Model Evaluation",
+  "authors": [
+   "Taha Aksu",
+   "Gerald Woo",
+   "Juncheng Liu",
+   "Xu Liu",
+   "Chenghao Liu",
+   "Silvio Savarese",
+   "Caiming Xiong",
+   "Doyen Sahoo"
+  ],
+  "year": "2024",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2410.10393",
+  "pdf_url": "https://arxiv.org/pdf/2410.10393",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "arXiv:2410.10393",
+   "GIFT-Eval",
+   "GIFT-Eval",
+   "GIFT-Eval"
+  ],
+  "filename": "论文PDF/时序预测/2024_GIFT-Eval__arXiv-2410.10393.pdf",
+  "status": "downloaded",
+  "bytes": 1029049,
+  "sha256": "e9e5edc2842d64f78598a5832bc0db244a6ae919dfb6d6845e2510317c05e91c",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2410.10469",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2410.10469",
+  "arxiv": "2410.10469",
+  "title": "Moirai-MoE: Empowering Time Series Foundation Models with Sparse Mixture of Experts",
+  "authors": [
+   "Xu Liu",
+   "Juncheng Liu",
+   "Gerald Woo",
+   "Taha Aksu",
+   "Yuxuan Liang",
+   "Roger Zimmermann",
+   "Chenghao Liu",
+   "Silvio Savarese",
+   "Caiming Xiong",
+   "Doyen Sahoo"
+  ],
+  "year": "2024",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2410.10469",
+  "pdf_url": "https://arxiv.org/pdf/2410.10469",
+  "docs": [
+   "04"
+  ],
+  "labels": [
+   "MoE",
+   "Moirai-MoE (2024.10)"
+  ],
+  "filename": "论文PDF/时序预测/2024_Moirai-MoE__arXiv-2410.10469.pdf",
+  "status": "downloaded",
+  "bytes": 901980,
+  "sha256": "b0550e9c7407acf25b80cc04fd4e03686f6ea4ded4528bc50b392782a731994a",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2410.12261",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2410.12261",
+  "arxiv": "2410.12261",
+  "title": "CATCH: Channel-Aware multivariate Time Series Anomaly Detection via Frequency Patching",
+  "authors": [
+   "Xingjian Wu",
+   "Xiangfei Qiu",
+   "Zhengyu Li",
+   "Yihang Wang",
+   "Jilin Hu",
+   "Chenjuan Guo",
+   "Hui Xiong",
+   "Bin Yang"
+  ],
+  "year": "2024",
+  "venue": "ICLR 2025",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2410.12261",
+  "pdf_url": "https://arxiv.org/pdf/2410.12261",
+  "docs": [
+   "05",
+   "06"
+  ],
+  "labels": [
+   "CATCH (ICLR 2025)",
+   "CATCH",
+   "arXiv:2410.12261",
+   "arXiv:2410.12261"
+  ],
+  "filename": "论文PDF/异常检测/2024_CATCH__arXiv-2410.12261.pdf",
+  "status": "downloaded",
+  "bytes": 2450790,
+  "sha256": "7bb18834c337810be427efe056e4e8aac9d4f163a9d8b8f59375470202ff53dd",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2410.16032",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2410.16032",
+  "arxiv": "2410.16032",
+  "title": "TimeMixer++: A General Time Series Pattern Machine for Universal Predictive Analysis",
+  "authors": [
+   "Shiyu Wang",
+   "Jiawei Li",
+   "Xiaoming Shi",
+   "Zhou Ye",
+   "Baichuan Mo",
+   "Wenze Lin",
+   "Shengtong Ju",
+   "Zhixuan Chu",
+   "Ming Jin"
+  ],
+  "year": "2024",
+  "venue": "the 13th International Conference on Learning",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2410.16032",
+  "pdf_url": "https://arxiv.org/pdf/2410.16032",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "TimeMixer++ (ICLR 2025 Oral)",
+   "TimeMixer++",
+   "arXiv:2410.16032",
+   "TimeMixer++ (ICLR 2025 Oral)"
+  ],
+  "filename": "论文PDF/时序预测/2024_TimeMixer++__arXiv-2410.16032.pdf",
+  "status": "downloaded",
+  "bytes": 12284654,
+  "sha256": "c5226ea71f148aa9a717c9710fceb7f5b158b388cf1939f2c833b5250c5a3fa5",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2412.12154",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2412.12154",
+  "arxiv": "2412.12154",
+  "title": "PyOD 2: A Python Library for Outlier Detection with LLM-powered Model Selection",
+  "authors": [
+   "Sihan Chen",
+   "Zhuangzhuang Qian",
+   "Wingchun Siu",
+   "Xingcan Hu",
+   "Jiaqi Li",
+   "Shawn Li",
+   "Yuehan Qin",
+   "Tiankai Yang",
+   "Zhuo Xiao",
+   "Wanghao Ye",
+   "Yichi Zhang",
+   "Yushun Dong",
+   "Yue Zhao"
+  ],
+  "year": "2024",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2412.12154",
+  "pdf_url": "https://arxiv.org/pdf/2412.12154",
+  "docs": [
+   "05"
+  ],
+  "labels": [
+   "PyOD 2 (2024)"
+  ],
+  "filename": "论文PDF/异常检测/2024_PyOD 2__arXiv-2412.12154.pdf",
+  "status": "downloaded",
+  "bytes": 908522,
+  "sha256": "fad26f592e23b75a5843ff07a8a835758e12ec73914eb65513079b29540c0880",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2501.02945",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2501.02945",
+  "arxiv": "2501.02945",
+  "title": "From Tables to Time: Extending TabPFN-v2 to Time Series Forecasting",
+  "authors": [
+   "Shi Bin Hoo",
+   "Samuel Müller",
+   "David Salinas",
+   "Frank Hutter"
+  ],
+  "year": "2025",
+  "venue": "This revision extends the previous version by adding",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2501.02945",
+  "pdf_url": "https://arxiv.org/pdf/2501.02945",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "TabPFN-TS",
+   "arXiv:2501.02945",
+   "TabPFN-TS (2025–2026)",
+   "TabPFN-TS"
+  ],
+  "filename": "论文PDF/时序预测/2025_From Tables to Time__arXiv-2501.02945.pdf",
+  "status": "downloaded",
+  "bytes": 12193812,
+  "sha256": "5c52bf655b9e419a0b6beb41be3b1b718fbe9eaa1275cdd8aaa7eecd96527b33",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2502.00816",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2502.00816",
+  "arxiv": "2502.00816",
+  "title": "Sundial: A Family of Highly Capable Time Series Foundation Models",
+  "authors": [
+   "Yong Liu",
+   "Guo Qin",
+   "Zhiyuan Shi",
+   "Zhi Chen",
+   "Caiyin Yang",
+   "Xiangdong Huang",
+   "Jianmin Wang",
+   "Mingsheng Long"
+  ],
+  "year": "2025",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2502.00816",
+  "pdf_url": "https://arxiv.org/pdf/2502.00816",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "Sundial",
+   "Sundial",
+   "arXiv:2502.00816",
+   "Sundial (ICML 2025 Oral)"
+  ],
+  "filename": "论文PDF/时序预测/2025_Sundial__arXiv-2502.00816.pdf",
+  "status": "downloaded",
+  "bytes": 4712017,
+  "sha256": "ba4f90898a650c838dfa8996c1592fb90bb140e463d286839ac52f812c4410f2",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2502.20576",
+  "direction": "语义路由",
+  "kind": "arxiv",
+  "source_id": "arXiv-2502.20576",
+  "arxiv": "2502.20576",
+  "title": "OmniRouter: Budget and Performance Controllable Multi-LLM Routing",
+  "authors": [
+   "Kai Mei",
+   "Wujiang Xu",
+   "Minghao Guo",
+   "Shuhang Lin",
+   "Yongfeng Zhang"
+  ],
+  "year": "2025",
+  "venue": "arXiv preprint",
+  "category": "cs.DB",
+  "url": "https://arxiv.org/abs/2502.20576",
+  "pdf_url": "https://arxiv.org/pdf/2502.20576",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "OmniRouter (2025)",
+   "OmniRouter",
+   "arXiv:2502.20576",
+   "arXiv:2502.20576"
+  ],
+  "filename": "论文PDF/语义路由/2025_OmniRouter__arXiv-2502.20576.pdf",
+  "status": "downloaded",
+  "bytes": 711115,
+  "sha256": "3720970b819be0e7a9d5fd66e99dbc98610430803565dc1c7e27d5d35d2d455e",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2503.06661",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2503.06661",
+  "arxiv": "2503.06661",
+  "title": "AA-CLIP: Enhancing Zero-shot Anomaly Detection via Anomaly-Aware CLIP",
+  "authors": [
+   "Wenxin Ma",
+   "Xu Zhang",
+   "Qingsong Yao",
+   "Fenghe Tang",
+   "Chenxu Wu",
+   "Yingtai Li",
+   "Rui Yan",
+   "Zihang Jiang",
+   "S. Kevin Zhou"
+  ],
+  "year": "2025",
+  "venue": "8 pages, 7 figures",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2503.06661",
+  "pdf_url": "https://arxiv.org/pdf/2503.06661",
+  "docs": [
+   "06"
+  ],
+  "labels": [
+   "AA-CLIP (CVPR 2025)"
+  ],
+  "filename": "论文PDF/异常检测/2025_AA-CLIP__arXiv-2503.06661.pdf",
+  "status": "downloaded",
+  "bytes": 21572952,
+  "sha256": "f8e29127a8cf054624d9f70289748d8997d12112ae5e903ff90a9fa08ef82b93",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2503.21622",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2503.21622",
+  "arxiv": "2503.21622",
+  "title": "The MVTec AD 2 Dataset: Advanced Scenarios for Unsupervised Anomaly Detection",
+  "authors": [
+   "Lars Heckler-Kram",
+   "Jan-Hendrik Neudeck",
+   "Ulla Scheler",
+   "Rebecca König",
+   "Carsten Steger"
+  ],
+  "year": "2025",
+  "venue": "paper under review; dataset first released for the VAND3.0",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2503.21622",
+  "pdf_url": "https://arxiv.org/pdf/2503.21622",
+  "docs": [
+   "05",
+   "06"
+  ],
+  "labels": [
+   "MVTec AD 2",
+   "MVTec AD 2"
+  ],
+  "filename": "论文PDF/异常检测/2025_The MVTec AD 2 Dataset__arXiv-2503.21622.pdf",
+  "status": "downloaded",
+  "bytes": 22597649,
+  "sha256": "bf9df9d7f71e2775647952b36cdea2431f48e33ec20aa254fca82029791479a9",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2504.11914",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2504.11914",
+  "arxiv": "2504.11914",
+  "title": "AnomalyR1: A GRPO-based End-to-end MLLM for Industrial Anomaly Detection",
+  "authors": [
+   "Yuhao Chao",
+   "Jie Liu",
+   "Jie Tang",
+   "Gangshan Wu"
+  ],
+  "year": "2025",
+  "venue": "arXiv preprint",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2504.11914",
+  "pdf_url": "https://arxiv.org/pdf/2504.11914",
+  "docs": [
+   "06"
+  ],
+  "labels": [
+   "AnomalyR1",
+   "AnomalyR1 (arXiv:2504.11914)",
+   "AnomalyR1"
+  ],
+  "filename": "论文PDF/异常检测/2025_AnomalyR1__arXiv-2504.11914.pdf",
+  "status": "downloaded",
+  "bytes": 679877,
+  "sha256": "a05455d124c2b99c574e73f6b936d609761e2cdcd3e0ed96c881276a67d1ec81",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2505.14766",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2505.14766",
+  "arxiv": "2505.14766",
+  "title": "This Time is Different: An Observability Perspective on Time Series Foundation Models",
+  "authors": [
+   "Ben Cohen",
+   "Emaad Khwaja",
+   "Youssef Doubli",
+   "Salahidine Lemaachi",
+   "Chris Lettieri",
+   "Charles Masson",
+   "Hugo Miccinilli",
+   "Elise Ramé",
+   "Qiqi Ren",
+   "Afshin Rostamizadeh",
+   "Jean Ogier du Terrail",
+   "Anna-Monica Toon",
+   "Kan Wang",
+   "Stephan Xie",
+   "Zongzhe Xu",
+   "Viktoriya Zhukova",
+   "David Asker",
+   "Ameet Talwalkar",
+   "Othmane Abou-Amal"
+  ],
+  "year": "2025",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2505.14766",
+  "pdf_url": "https://arxiv.org/pdf/2505.14766",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "arXiv:2505.14766",
+   "1.0",
+   "Toto 1.0 (NeurIPS 2025)"
+  ],
+  "filename": "论文PDF/时序预测/2025_This Time is Different__arXiv-2505.14766.pdf",
+  "status": "downloaded",
+  "bytes": 3775357,
+  "sha256": "9cfe94b8cd6ef4b089160ada1aa069bb1921702c301db51f60672ff77848bf0e",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2505.23719",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2505.23719",
+  "arxiv": "2505.23719",
+  "title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+  "authors": [
+   "Andreas Auer",
+   "Patrick Podest",
+   "Daniel Klotz",
+   "Sebastian Böck",
+   "Günter Klambauer",
+   "Sepp Hochreiter"
+  ],
+  "year": "2025",
+  "venue": "presented at NeurIPS 2025",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2505.23719",
+  "pdf_url": "https://arxiv.org/pdf/2505.23719",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "TiRex (NeurIPS 2025)",
+   "TiRex",
+   "TiRex",
+   "arXiv:2505.23719"
+  ],
+  "filename": "论文PDF/时序预测/2025_TiRex__arXiv-2505.23719.pdf",
+  "status": "downloaded",
+  "bytes": 2223695,
+  "sha256": "0497772375f595d72f2405862cbdbb3295e7d91c6baa29f3b5ba93e48d1fb121",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2506.09033",
+  "direction": "语义路由",
+  "kind": "arxiv",
+  "source_id": "arXiv-2506.09033",
+  "arxiv": "2506.09033",
+  "title": "Router-R1: Teaching LLMs Multi-Round Routing and Aggregation via Reinforcement Learning",
+  "authors": [
+   "Haozhen Zhang",
+   "Tao Feng",
+   "Jiaxuan You"
+  ],
+  "year": "2025",
+  "venue": "NeurIPS 2025. Code is available at",
+  "category": "cs.CL",
+  "url": "https://arxiv.org/abs/2506.09033",
+  "pdf_url": "https://arxiv.org/pdf/2506.09033",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "Router-R1 (NeurIPS 2025)",
+   "Router-R1",
+   "arXiv:2506.09033",
+   "arXiv:2506.09033"
+  ],
+  "filename": "论文PDF/语义路由/2025_Router-R1__arXiv-2506.09033.pdf",
+  "status": "downloaded",
+  "bytes": 943614,
+  "sha256": "178736092d1b93396b3dc0e273e5c90e0ca42f02958516138f47fb3959cdfcc2",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2506.18046",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2506.18046",
+  "arxiv": "2506.18046",
+  "title": "TAB: Unified Benchmarking of Time Series Anomaly Detection Methods",
+  "authors": [
+   "Xiangfei Qiu",
+   "Zhe Li",
+   "Wanghui Qiu",
+   "Shiyan Hu",
+   "Lekui Zhou",
+   "Xingjian Wu",
+   "Zhengyu Li",
+   "Chenjuan Guo",
+   "Aoying Zhou",
+   "Zhenli Sheng",
+   "Jilin Hu",
+   "Christian S. Jensen",
+   "Bin Yang"
+  ],
+  "year": "2025",
+  "venue": "PVLDB2025",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2506.18046",
+  "pdf_url": "https://arxiv.org/pdf/2506.18046",
+  "docs": [
+   "05",
+   "06"
+  ],
+  "labels": [
+   "TAB Survey, VLDB 2025",
+   "VLDB 2025 / arXiv:2506.18046",
+   "TAB",
+   "TAB"
+  ],
+  "filename": "论文PDF/异常检测/2025_TAB__arXiv-2506.18046.pdf",
+  "status": "downloaded",
+  "bytes": 3347589,
+  "sha256": "27a027972858d5bd4265b1d7f5a888809ee304d22f00552dfdc8fca686c8e633",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2509.22295",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2509.22295",
+  "arxiv": "2509.22295",
+  "title": "Aurora: Towards Universal Generative Multimodal Time Series Forecasting",
+  "authors": [
+   "Xingjian Wu",
+   "Jianxin Jin",
+   "Wanghui Qiu",
+   "Peng Chen",
+   "Yang Shu",
+   "Bin Yang",
+   "Chenjuan Guo"
+  ],
+  "year": "2025",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2509.22295",
+  "pdf_url": "https://arxiv.org/pdf/2509.22295",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "Aurora",
+   "arXiv:2509.22295",
+   "Aurora (ICLR 2026)",
+   "Aurora"
+  ],
+  "filename": "论文PDF/时序预测/2025_Aurora__arXiv-2509.22295.pdf",
+  "status": "downloaded",
+  "bytes": 4674840,
+  "sha256": "4d5d0a1f57b78ce1ba92a1c0ce65ddf0c8b33951ddbee6e631149d5d29e26d18",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2509.26468",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2509.26468",
+  "arxiv": "2509.26468",
+  "title": "fev-bench: A Realistic Benchmark for Time Series Forecasting",
+  "authors": [
+   "Oleksandr Shchur",
+   "Abdul Fatir Ansari",
+   "Caner Turkmen",
+   "Lorenzo Stella",
+   "Nick Erickson",
+   "Pablo Guerron",
+   "Michael Bohlke-Schneider",
+   "Yuyang Wang"
+  ],
+  "year": "2025",
+  "venue": "Publushed at NeurIPS 2026, Evaluations & Datasets Track",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2509.26468",
+  "pdf_url": "https://arxiv.org/pdf/2509.26468",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "arXiv:2509.26468",
+   "fev-bench",
+   "fev-bench",
+   "fev-bench"
+  ],
+  "filename": "论文PDF/时序预测/2025_fev-bench__arXiv-2509.26468.pdf",
+  "status": "downloaded",
+  "bytes": 698418,
+  "sha256": "9f40157fdf00b9fe5b6e661355bece435c1df4eb8e77a2a8faaa8dba4c24edc1",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2510.00202",
+  "direction": "语义路由",
+  "kind": "arxiv",
+  "source_id": "arXiv-2510.00202",
+  "arxiv": "2510.00202",
+  "title": "RouterArena: An Open Platform for Comprehensive Comparison of LLM Routers",
+  "authors": [
+   "Yifan Lu",
+   "Rixin Liu",
+   "Jiayi Yuan",
+   "Xingqi Cui",
+   "Shenrun Zhang",
+   "Hongyi Liu",
+   "Jiarong Xing"
+  ],
+  "year": "2025",
+  "venue": "22 pages, 13 figures, 9 tables",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2510.00202",
+  "pdf_url": "https://arxiv.org/pdf/2510.00202",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "RouterArena",
+   "arXiv:2510.00202",
+   "RouterArena"
+  ],
+  "filename": "论文PDF/语义路由/2025_RouterArena__arXiv-2510.00202.pdf",
+  "status": "downloaded",
+  "bytes": 2777520,
+  "sha256": "be15ce7b4dc92ecfff8ec81a7dd1f47ab839859fff628499068c6ba7f824973e",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2510.08731",
+  "direction": "语义路由",
+  "kind": "arxiv",
+  "source_id": "arXiv-2510.08731",
+  "arxiv": "2510.08731",
+  "title": "When to Reason: Semantic Router for vLLM",
+  "authors": [
+   "Chen Wang",
+   "Xunzhuo Liu",
+   "Yuhan Liu",
+   "Yue Zhu",
+   "Xiangxi Mo",
+   "Junchen Jiang",
+   "Huamin Chen"
+  ],
+  "year": "2025",
+  "venue": "5 pages, excluding references and appendix. To be appeared",
+  "category": "cs.ET",
+  "url": "https://arxiv.org/abs/2510.08731",
+  "pdf_url": "https://arxiv.org/pdf/2510.08731",
+  "docs": [
+   "02"
+  ],
+  "labels": [
+   "arXiv:2510.08731",
+   "arXiv:2510.08731",
+   "vLLM Semantic Router"
+  ],
+  "filename": "论文PDF/语义路由/2025_When to Reason__arXiv-2510.08731.pdf",
+  "status": "downloaded",
+  "bytes": 663516,
+  "sha256": "8fe476aa1a8b98564b332d7b8fe8f5d2bcf2d90ec3f26a751874cabce240f30f",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2510.12489",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2510.12489",
+  "arxiv": "2510.12489",
+  "title": "CrossAD: Time Series Anomaly Detection with Cross-scale Associations and Cross-window Modeling",
+  "authors": [
+   "Beibu Li",
+   "Qichao Shentu",
+   "Yang Shu",
+   "Hui Zhang",
+   "Ming Li",
+   "Ning Jin",
+   "Bin Yang",
+   "Chenjuan Guo"
+  ],
+  "year": "2025",
+  "venue": "the thirty-ninth annual conference on Neural Information",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2510.12489",
+  "pdf_url": "https://arxiv.org/pdf/2510.12489",
+  "docs": [
+   "05",
+   "06"
+  ],
+  "labels": [
+   "CrossAD (NeurIPS 2025)",
+   "CrossAD",
+   "arXiv:2510.12489",
+   "arXiv:2510.12489"
+  ],
+  "filename": "论文PDF/异常检测/2025_CrossAD__arXiv-2510.12489.pdf",
+  "status": "downloaded",
+  "bytes": 5332908,
+  "sha256": "03704683cc43303062227fa17de375ca7eeb8d9cdae3a7e9d68875a6cd887add",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2510.15821",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2510.15821",
+  "arxiv": "2510.15821",
+  "title": "Chronos-2: From Univariate to Universal Forecasting",
+  "authors": [
+   "Abdul Fatir Ansari",
+   "Oleksandr Shchur",
+   "Jaris Küken",
+   "Andreas Auer",
+   "Boran Han",
+   "Pedro Mercado",
+   "Syama Sundar Rangapuram",
+   "Huibin Shen",
+   "Lorenzo Stella",
+   "Xiyuan Zhang",
+   "Mononito Goswami",
+   "Shubham Kapoor",
+   "Danielle C. Maddix",
+   "Pablo Guerron",
+   "Tony Hu",
+   "Junming Yin",
+   "Nick Erickson",
+   "Prateek Mutalik Desai",
+   "Hao Wang",
+   "Huzefa Rangwala",
+   "George Karypis",
+   "Yuyang Wang",
+   "Michael Bohlke-Schneider"
+  ],
+  "year": "2025",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2510.15821",
+  "pdf_url": "https://arxiv.org/pdf/2510.15821",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "Chronos-2",
+   "Chronos-2",
+   "Chronos-2",
+   "Chronos-2"
+  ],
+  "filename": "论文PDF/时序预测/2025_Chronos-2__arXiv-2510.15821.pdf",
+  "status": "downloaded",
+  "bytes": 1521734,
+  "sha256": "73a0da2cbfafa5eda8e28041249ff889273a386acaffd35be13a688af1364edd",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2510.19208",
+  "direction": "语义路由",
+  "kind": "arxiv",
+  "source_id": "arXiv-2510.19208",
+  "arxiv": "2510.19208",
+  "title": "DiSRouter: Distributed Self-Routing for LLM Selections",
+  "authors": [
+   "Hang Zheng",
+   "Hongshen Xu",
+   "Yongkai Lin",
+   "Shuai Fan",
+   "Lu Chen",
+   "Kai Yu"
+  ],
+  "year": "2025",
+  "venue": "arXiv preprint",
+  "category": "cs.CL",
+  "url": "https://arxiv.org/abs/2510.19208",
+  "pdf_url": "https://arxiv.org/pdf/2510.19208",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "DiSRouter (ICLR 2026)",
+   "DiSRouter",
+   "arXiv:2510.19208",
+   "arXiv:2510.19208"
+  ],
+  "filename": "论文PDF/语义路由/2025_DiSRouter__arXiv-2510.19208.pdf",
+  "status": "downloaded",
+  "bytes": 1461473,
+  "sha256": "4c9817fd092c6a1545a2c16dc2cc75f0e4f4f69bff6fde822625f7e546cb5266",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2510.25502",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2510.25502",
+  "arxiv": "2510.25502",
+  "title": "TempoPFN: Synthetic Pre-training of Linear RNNs for Zero-shot Time Series Forecasting",
+  "authors": [
+   "Vladyslav Moroshan",
+   "Julien Siems",
+   "Arber Zela",
+   "Timur Carstensen",
+   "Frank Hutter"
+  ],
+  "year": "2025",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2510.25502",
+  "pdf_url": "https://arxiv.org/pdf/2510.25502",
+  "docs": [
+   "04"
+  ],
+  "labels": [
+   "TempoPFN"
+  ],
+  "filename": "论文PDF/时序预测/2025_TempoPFN__arXiv-2510.25502.pdf",
+  "status": "downloaded",
+  "bytes": 4504883,
+  "sha256": "e1f6212ae4c60c80c008254981ce506d842e9495ab1712a912cc6c2a90453bd3",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2511.10047",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2511.10047",
+  "arxiv": "2511.10047",
+  "title": "MuSc-V2: Zero-Shot Multimodal Industrial Anomaly Classification and Segmentation with Mutual Scoring of Unlabeled Samples",
+  "authors": [
+   "Xurui Li",
+   "Feng Xue",
+   "Yu Zhou"
+  ],
+  "year": "2025",
+  "venue": "TPAMI2026",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2511.10047",
+  "pdf_url": "https://arxiv.org/pdf/2511.10047",
+  "docs": [
+   "06"
+  ],
+  "labels": [
+   "MuSc-V2",
+   "MuSc-V2"
+  ],
+  "filename": "论文PDF/异常检测/2025_MuSc-V2__arXiv-2511.10047.pdf",
+  "status": "downloaded",
+  "bytes": 5233168,
+  "sha256": "880bf2408898002b68e68e0982f8dd595bffd2cb7c1d2b541954c232078bf645",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2511.11698",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2511.11698",
+  "arxiv": "2511.11698",
+  "title": "Moirai 2.0: When Less Is More for Time Series Forecasting",
+  "authors": [
+   "Chenghao Liu",
+   "Taha Aksu",
+   "Juncheng Liu",
+   "Xu Liu",
+   "Hanshu Yan",
+   "Quang Pham",
+   "Silvio Savarese",
+   "Doyen Sahoo",
+   "Caiming Xiong",
+   "Junnan Li"
+  ],
+  "year": "2025",
+  "venue": "16 pages, 13 figures, and 1 table",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2511.11698",
+  "pdf_url": "https://arxiv.org/pdf/2511.11698",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "Moirai 2.0",
+   "Moirai 2.0",
+   "2.0",
+   "Moirai 2.0 (2025.11)"
+  ],
+  "filename": "论文PDF/时序预测/2025_Moirai 2.0__arXiv-2511.11698.pdf",
+  "status": "downloaded",
+  "bytes": 2040154,
+  "sha256": "7e89950e330943da0e424df4aff318ad748efa397f9420ccc284f9ba60896a37",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2601.02695",
+  "direction": "语义路由",
+  "kind": "arxiv",
+  "source_id": "arXiv-2601.02695",
+  "arxiv": "2601.02695",
+  "title": "EvoRoute: Experience-Driven Self-Routing LLM Agent Systems",
+  "authors": [
+   "Guibin Zhang",
+   "Haiyang Yu",
+   "Kaiming Yang",
+   "Bingli Wu",
+   "Fei Huang",
+   "Yongbin Li",
+   "Shuicheng Yan"
+  ],
+  "year": "2026",
+  "venue": "arXiv preprint",
+  "category": "cs.CL",
+  "url": "https://arxiv.org/abs/2601.02695",
+  "pdf_url": "https://arxiv.org/pdf/2601.02695",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "EvoRoute (2026)",
+   "arXiv:2601.02695",
+   "EvoRoute"
+  ],
+  "filename": "论文PDF/语义路由/2026_EvoRoute__arXiv-2601.02695.pdf",
+  "status": "downloaded",
+  "bytes": 2512700,
+  "sha256": "e2d15a2b14a85fd0c0360f5947610b74306b2c0ab78ab09ece2937f95ac33e9d",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2601.07206",
+  "direction": "语义路由",
+  "kind": "arxiv",
+  "source_id": "arXiv-2601.07206",
+  "arxiv": "2601.07206",
+  "title": "LLMRouterBench: A Massive Benchmark and Unified Framework for LLM Routing",
+  "authors": [
+   "Hao Li",
+   "Yiqun Zhang",
+   "Zhaoyan Guo",
+   "Chenxu Wang",
+   "Shengji Tang",
+   "Qiaosheng Zhang",
+   "Yang Chen",
+   "Biqing Qi",
+   "Peng Ye",
+   "Lei Bai",
+   "Zhen Wang",
+   "Shuyue Hu"
+  ],
+  "year": "2026",
+  "venue": "arXiv preprint",
+  "category": "cs.AI",
+  "url": "https://arxiv.org/abs/2601.07206",
+  "pdf_url": "https://arxiv.org/pdf/2601.07206",
+  "docs": [
+   "01"
+  ],
+  "labels": [
+   "arXiv:2601.07206",
+   "LLMRouterBench (2026)"
+  ],
+  "filename": "论文PDF/语义路由/2026_LLMRouterBench__arXiv-2601.07206.pdf",
+  "status": "downloaded",
+  "bytes": 4813878,
+  "sha256": "c18dd0d6289e9edce33aeafc9f45f9c38c72cc120ed47d4d89054a4e74cfcaff",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2601.17301",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2601.17301",
+  "arxiv": "2601.17301",
+  "title": "Tabular Foundation Models are Strong Graph Anomaly Detectors",
+  "authors": [
+   "Yunhui Liu",
+   "Tieke He",
+   "Yongchao Liu",
+   "Can Yi",
+   "Hong Jin",
+   "Chuntao Hong"
+  ],
+  "year": "2026",
+  "venue": "WWW 2026 (Short Paper)",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2601.17301",
+  "pdf_url": "https://arxiv.org/pdf/2601.17301",
+  "docs": [
+   "05",
+   "06"
+  ],
+  "labels": [
+   "arXiv:2601.17301",
+   "arXiv:2601.17301"
+  ],
+  "filename": "论文PDF/异常检测/2026_Tabular Foundation Models are Strong Graph Anomaly Detectors__arXiv-2601.17301.pdf",
+  "status": "downloaded",
+  "bytes": 539777,
+  "sha256": "41706ff2efab709e96fba72abcc7cab621d0101df6f71b63350887a5b2f74268",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2601.17814",
+  "direction": "语义路由",
+  "kind": "arxiv",
+  "source_id": "arXiv-2601.17814",
+  "arxiv": "2601.17814",
+  "title": "MMR-Bench: A Comprehensive Benchmark for Multimodal LLM Routing",
+  "authors": [
+   "Haoxuan Ma",
+   "Guannan Lai",
+   "Han-Jia Ye"
+  ],
+  "year": "2026",
+  "venue": "arXiv preprint",
+  "category": "cs.AI",
+  "url": "https://arxiv.org/abs/2601.17814",
+  "pdf_url": "https://arxiv.org/pdf/2601.17814",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "MMR-Bench",
+   "arXiv:2601.17814",
+   "MMR-Bench (2026)"
+  ],
+  "filename": "论文PDF/语义路由/2026_MMR-Bench__arXiv-2601.17814.pdf",
+  "status": "downloaded",
+  "bytes": 1563043,
+  "sha256": "a46f7b70d5c37f3d3f05f967818389719caed4806d14f2ed472befb274aa0b9e",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2602.02823",
+  "direction": "语义路由",
+  "kind": "arxiv",
+  "source_id": "arXiv-2602.02823",
+  "arxiv": "2602.02823",
+  "title": "R2-Router: A New Paradigm for LLM Routing with Reasoning",
+  "authors": [
+   "Jiaqi Xue",
+   "Qian Lou",
+   "Jiarong Xing",
+   "Heng Huang"
+  ],
+  "year": "2026",
+  "venue": "ICML 2026",
+  "category": "cs.CL",
+  "url": "https://arxiv.org/abs/2602.02823",
+  "pdf_url": "https://arxiv.org/pdf/2602.02823",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "R2-Router",
+   "R2-Router (ICML 2026)",
+   "R2-Router",
+   "R2-Router"
+  ],
+  "filename": "论文PDF/语义路由/2026_R2-Router__arXiv-2602.02823.pdf",
+  "status": "downloaded",
+  "bytes": 1702748,
+  "sha256": "1b693b0dc5b19555c7fa6333aa22c943bfc94890fbf7118dab6c7481b723580f",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2602.03018",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2602.03018",
+  "arxiv": "2602.03018",
+  "title": "From Zero to Hero: Advancing Zero-Shot Foundation Models for Tabular Outlier Detection",
+  "authors": [
+   "Xueying Ding",
+   "Haomin Wen",
+   "Simon Klüttermann",
+   "Leman Akoglu"
+  ],
+  "year": "2026",
+  "venue": "41 Pages, ICML 2026",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2602.03018",
+  "pdf_url": "https://arxiv.org/pdf/2602.03018",
+  "docs": [
+   "06"
+  ],
+  "labels": [
+   "From Zero to Hero",
+   "Advancing Zero-Shot Foundation Models for Tabular Outlier Detection (arXiv:2602.03018)"
+  ],
+  "filename": "论文PDF/异常检测/2026_From Zero to Hero__arXiv-2602.03018.pdf",
+  "status": "downloaded",
+  "bytes": 4865952,
+  "sha256": "35d7d96bd24789c24c25cd4465312ed7f378a2a24d18cbf8bbb12a1fe38270a8",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2602.12147",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2602.12147",
+  "arxiv": "2602.12147",
+  "title": "It's TIME: Towards the Next Generation of Time Series Forecasting Benchmarks",
+  "authors": [
+   "Zhongzheng Qiao",
+   "Sheng Pan",
+   "Anni Wang",
+   "Viktoriya Zhukova",
+   "Yong Liu",
+   "Xudong Jiang",
+   "Qingsong Wen",
+   "Mingsheng Long",
+   "Ming Jin",
+   "Chenghao Liu"
+  ],
+  "year": "2026",
+  "venue": "ICML 2026. Camera-ready version",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2602.12147",
+  "pdf_url": "https://arxiv.org/pdf/2602.12147",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "arXiv:2602.12147",
+   "TIME",
+   "TIME (2026)"
+  ],
+  "filename": "论文PDF/时序预测/2026_It's TIME__arXiv-2602.12147.pdf",
+  "status": "downloaded",
+  "bytes": 5628120,
+  "sha256": "4ba2cf1bbdb95dd3a4b1fae99e437367b679645b1438c4666d341d60c4f49e44",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2603.04444",
+  "direction": "语义路由",
+  "kind": "arxiv",
+  "source_id": "arXiv-2603.04444",
+  "arxiv": "2603.04444",
+  "title": "vLLM Semantic Router: Signal Driven Decision Routing for Mixture-of-Modality Models",
+  "authors": [
+   "Xunzhuo Liu",
+   "Huamin Chen",
+   "Samzong Lu",
+   "Yossi Ovadia",
+   "Guohong Wen",
+   "Hao Wu",
+   "Zhengda Tan",
+   "Jintao Zhang",
+   "Senan Zedan",
+   "Yehudit Kerido",
+   "Liav Weiss",
+   "Haichen Zhang",
+   "Bishen Yu",
+   "Asaad Balum",
+   "Noa Limoy",
+   "Abdallah Samara",
+   "Baofa Fan",
+   "Brent Salisbury",
+   "Ryan Cook",
+   "Zhijie Wang",
+   "Qiping Pan",
+   "Rehan Khan",
+   "Avishek Goswami",
+   "Houston H. Zhang",
+   "Shuyi Wang",
+   "Ziang Tang",
+   "Fang Han",
+   "Zohaib Hassan",
+   "Jianqiao Zheng",
+   "Avinash Changrani",
+   "Xue",
+   "Liu",
+   "Bowei He"
+  ],
+  "year": "2026",
+  "venue": "Technical Report",
+  "category": "cs.NI",
+  "url": "https://arxiv.org/abs/2603.04444",
+  "pdf_url": "https://arxiv.org/pdf/2603.04444",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "vLLM Semantic Router",
+   "vLLM Semantic Router (2026)",
+   "vLLM SR",
+   "arXiv:2603.04444"
+  ],
+  "filename": "论文PDF/语义路由/2026_vLLM Semantic Router__arXiv-2603.04444.pdf",
+  "status": "downloaded",
+  "bytes": 28971129,
+  "sha256": "dd5e435440a28e8c7b8bd5a6e8c8065d6a528b3755e2652b79d06ced15ca398a",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2603.04445",
+  "direction": "语义路由",
+  "kind": "arxiv",
+  "source_id": "arXiv-2603.04445",
+  "arxiv": "2603.04445",
+  "title": "Dynamic Model Routing and Cascading for Efficient LLM Inference: A Survey",
+  "authors": [
+   "Yasmin Moslem",
+   "John D. Kelleher"
+  ],
+  "year": "2026",
+  "venue": "TMLR (2026). Work funded by ADAPT Centre, Trinity College",
+  "category": "cs.NI",
+  "url": "https://arxiv.org/abs/2603.04445",
+  "pdf_url": "https://arxiv.org/pdf/2603.04445",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "Dynamic Model Routing and Cascading for Efficient LLM Inference (arXiv:2603.04445)",
+   "arXiv:2603.04445",
+   "Dynamic Model Routing and Cascading for Efficient LLM Inference (arXiv:2603.04445)"
+  ],
+  "filename": "论文PDF/语义路由/2026_Dynamic Model Routing and Cascading for Efficient LLM Inference_ A Survey__arXiv-2603.04445.pdf",
+  "status": "downloaded",
+  "bytes": 4259746,
+  "sha256": "034b24ebf60d6dfe41a9e8f277fa129f45eaeff63e7acb38306d8d94d7c84831",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2603.07952",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2603.07952",
+  "arxiv": "2603.07952",
+  "title": "VisualAD: Language-Free Zero-Shot Anomaly Detection via Vision Transformer",
+  "authors": [
+   "Yanning Hou",
+   "Peiyuan Li",
+   "Zirui Liu",
+   "Yitong Wang",
+   "Yanran Ruan",
+   "Jianfeng Qiu",
+   "Ke Xu"
+  ],
+  "year": "2026",
+  "venue": "CVPR 2026",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2603.07952",
+  "pdf_url": "https://arxiv.org/pdf/2603.07952",
+  "docs": [
+   "05",
+   "06"
+  ],
+  "labels": [
+   "VisualAD",
+   "VisualAD",
+   "VisualAD",
+   "arXiv:2603.07952"
+  ],
+  "filename": "论文PDF/异常检测/2026_VisualAD__arXiv-2603.07952.pdf",
+  "status": "downloaded",
+  "bytes": 1541408,
+  "sha256": "15d9f9adeb136f44ba0218be87dacdc6d06643a8bb78f07449ae8e21bbfbd0fe",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2603.17570",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2603.17570",
+  "arxiv": "2603.17570",
+  "title": "FoMo X: Modular Explainability Signals for Outlier Detection Foundation Models",
+  "authors": [
+   "Simon Klüttermann",
+   "Tim Katzke",
+   "Phuong Huong Nguyen",
+   "Emmanuel Müller"
+  ],
+  "year": "2026",
+  "venue": "24 pages, 9 figures",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2603.17570",
+  "pdf_url": "https://arxiv.org/pdf/2603.17570",
+  "docs": [
+   "05",
+   "06"
+  ],
+  "labels": [
+   "FoMo-X",
+   "FoMo-X",
+   "FoMo-X",
+   "FoMo-X (arXiv:2603.17570)"
+  ],
+  "filename": "论文PDF/异常检测/2026_FoMo X__arXiv-2603.17570.pdf",
+  "status": "downloaded",
+  "bytes": 3643924,
+  "sha256": "74beacb3dcc85243b7f0b47019dfca3ca1b5f4612b07a4e6509d630607230380",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2605.20119",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2605.20119",
+  "arxiv": "2605.20119",
+  "title": "Toto 2.0: Time Series Forecasting Enters the Scaling Era",
+  "authors": [
+   "Emaad Khwaja",
+   "Chris Lettieri",
+   "Gerald Woo",
+   "Eden Belouadah",
+   "Marc Cenac",
+   "Guillaume Jarry",
+   "Enguerrand Paquin",
+   "Xunyi Zhao",
+   "Viktoriya Zhukov",
+   "Othmane Abou-Amal",
+   "Chenghao Liu",
+   "Ameet Talwalkar",
+   "David Asker"
+  ],
+  "year": "2026",
+  "venue": "Code: https://github.com/DataDog/toto Weights:",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2605.20119",
+  "pdf_url": "https://arxiv.org/pdf/2605.20119",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "Toto 2.0",
+   "2.0",
+   "Toto 2.0 (2026)",
+   "Toto 2.0"
+  ],
+  "filename": "论文PDF/时序预测/2026_Toto 2.0__arXiv-2605.20119.pdf",
+  "status": "downloaded",
+  "bytes": 5790203,
+  "sha256": "adcc77b3cee07dd4f3a18eb58e1ee88ffbb199f4c49df8a5da254bb9bd991647",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2605.26193",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2605.26193",
+  "arxiv": "2605.26193",
+  "title": "Bridging Classification and Reconstruction: Cooperative Time Series Anomaly Detection",
+  "authors": [
+   "Qideng Tang",
+   "Dai Chaofan",
+   "Wubin Ma",
+   "Yahui Wu",
+   "Haohao Zhou",
+   "Tao Zhang",
+   "Huan Li",
+   "Dalin Zhang"
+  ],
+  "year": "2026",
+  "venue": "15 pages, submitted to KDD 2026",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2605.26193",
+  "pdf_url": "https://arxiv.org/pdf/2605.26193",
+  "docs": [
+   "06"
+  ],
+  "labels": [
+   "CoAD (2026)"
+  ],
+  "filename": "论文PDF/异常检测/2026_Bridging Classification and Reconstruction__arXiv-2605.26193.pdf",
+  "status": "downloaded",
+  "bytes": 3961076,
+  "sha256": "cd362a277b6eea0bf9c731e9480ba035d9abaed9d9688df5eafc8b3ddd9f51ed",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2608.14641",
+  "direction": "语义路由",
+  "kind": "arxiv",
+  "source_id": "arXiv-2608.14641",
+  "arxiv": "2608.14641",
+  "title": "Task- and Session-Level Model Routing: A Common-Interface Hybrid Evaluation of Four Open-Source Routers Across Four Benchmarks",
+  "authors": [
+   "Kiran N. Kumar",
+   "Santhosh K. Saminathan"
+  ],
+  "year": "2026",
+  "venue": "34 pages, 25 tables",
+  "category": "cs.AI",
+  "url": "https://arxiv.org/abs/2608.14641",
+  "pdf_url": "https://arxiv.org/pdf/2608.14641",
+  "docs": [
+   "01"
+  ],
+  "labels": [
+   "arXiv:2608.14641"
+  ],
+  "filename": "论文PDF/语义路由/2026_Task- and Session-Level Model Routing__arXiv-2608.14641.pdf",
+  "status": "downloaded",
+  "bytes": 299348,
+  "sha256": "f29ca7ac2ffa5d493d5e043ee92fea033c24e8a8befe4b436ae5fbdc29c89ba3",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2610.06453",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2610.06453",
+  "arxiv": "2610.06453",
+  "title": "Normality Constraint Learning: Adapting Foundation Models for Time Series Anomaly Detection",
+  "authors": [
+   "Xiaohui Zhou",
+   "Yijie Wang",
+   "Hongzuo Xu",
+   "Weixuan Liang",
+   "Guansong Pang"
+  ],
+  "year": "2026",
+  "venue": "43 pages, 15 figures",
+  "category": "cs.AI",
+  "url": "https://arxiv.org/abs/2610.06453",
+  "pdf_url": "https://arxiv.org/pdf/2610.06453",
+  "docs": [
+   "05",
+   "06"
+  ],
+  "labels": [
+   "Adapting FMs for TSAD, 2026",
+   "Adapting FMs for TSAD, 2026"
+  ],
+  "filename": "论文PDF/异常检测/2026_Normality Constraint Learning__arXiv-2610.06453.pdf",
+  "status": "downloaded",
+  "bytes": 1886733,
+  "sha256": "eace09a4b1c7d6d63f48be9b0f548f9bd474b68744e065e1e46bb9391338d495",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2610.06693",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2610.06693",
+  "arxiv": "2610.06693",
+  "title": "Adapting prior-data fitted networks for tabular anomaly detection",
+  "authors": [
+   "Maximilian Bershtman",
+   "Niv Cohen"
+  ],
+  "year": "2026",
+  "venue": "Submitted for a review to ICLR 2027",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2610.06693",
+  "pdf_url": "https://arxiv.org/pdf/2610.06693",
+  "docs": [
+   "05",
+   "06"
+  ],
+  "labels": [
+   "Adapting PFNs for TAD, 2026",
+   "Adapting PFNs for TAD, 2026",
+   "arXiv:2610.06693",
+   "Adapting PFNs for Tabular Anomaly Detection (arXiv:2610.06693)"
+  ],
+  "filename": "论文PDF/异常检测/2026_Adapting prior-data fitted networks for tabular anomaly detection__arXiv-2610.06693.pdf",
+  "status": "downloaded",
+  "bytes": 655606,
+  "sha256": "0ad822aec87de8ad958e887b887b1abd0bc7756d9fa5522cf11af2633cda32ab",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2610.17794",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2610.17794",
+  "arxiv": "2610.17794",
+  "title": "GIFT-Eval-CTX: A Benchmark For Contextual Forecasting Model Evaluation",
+  "authors": [
+   "Xu Liu",
+   "Hanshu Yan",
+   "Taha Aksu",
+   "Quang Pham",
+   "Zhongzheng Qiao",
+   "Jun Hao Liew",
+   "Silvio Savarese",
+   "Doyen Sahoo",
+   "Junnan Li"
+  ],
+  "year": "2026",
+  "venue": "arXiv preprint",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2610.17794",
+  "pdf_url": "https://arxiv.org/pdf/2610.17794",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "arXiv:2610.17794",
+   "GIFT-Eval-CTX (2026)"
+  ],
+  "filename": "论文PDF/时序预测/2026_GIFT-Eval-CTX__arXiv-2610.17794.pdf",
+  "status": "downloaded",
+  "bytes": 546886,
+  "sha256": "b5550558625cac0ab684eed9001b7f3bbd8197a8649b80f278c44a7e93f22abf",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2610.41956",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2610.41956",
+  "arxiv": "2610.41956",
+  "title": "Chronos-2: A foundation model for multivariate time series forecasting",
+  "authors": [
+   "Abdul Fatir Ansari",
+   "Oleksandr Shchur",
+   "Jaris Küken",
+   "Andreas Auer",
+   "Boran Han",
+   "Pedro Mercado",
+   "Syama Sundar Rangapuram",
+   "Huibin Shen",
+   "Lorenzo Stella",
+   "Xiyuan Zhang",
+   "Mononito Goswami",
+   "Shubham Kapoor",
+   "Danielle C. Maddix",
+   "Pablo Guerron",
+   "Florian Saupe",
+   "Markus Reichstein",
+   "Tony Hu",
+   "Junming Yin",
+   "Nick Erickson",
+   "Prateek Mutalik Desai",
+   "Hao Wang",
+   "Huzefa Rangwala",
+   "George Karypis",
+   "Yuyang Wang",
+   "Michael Bohlke-Schneider"
+  ],
+  "year": "2026",
+  "venue": "41 pages, 9 figures. Extended version of the Chronos-2",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2610.41956",
+  "pdf_url": "https://arxiv.org/pdf/2610.41956",
+  "docs": [
+   "04"
+  ],
+  "labels": [
+   "2026 扩展版",
+   "2026 扩展版",
+   "Chronos-2 论文",
+   "Chronos-2"
+  ],
+  "filename": "论文PDF/时序预测/2026_Chronos-2__arXiv-2610.41956.pdf",
+  "status": "downloaded",
+  "bytes": 3555251,
+  "sha256": "01b063d39a234feb1af5781ae3a46fc08b31fe0c2f5cf0b83a3648d6a915d185",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2505.12594",
+  "direction": "异常检测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2505.12594",
+  "arxiv": "2505.12594",
+  "title": "AD-AGENT: A Multi-agent Framework for End-to-end Anomaly Detection",
+  "authors": [
+   "Tiankai Yang",
+   "Junjun Liu",
+   "Wingchun Siu",
+   "Jiahang Wang",
+   "Zhuangzhuang Qian",
+   "Chanjuan Song",
+   "Cheng Cheng",
+   "Xiyang Hu",
+   "Yue Zhao"
+  ],
+  "year": "2025",
+  "venue": "arXiv preprint",
+  "category": "cs.CL",
+  "url": "https://arxiv.org/abs/2505.12594",
+  "pdf_url": "https://arxiv.org/pdf/2505.12594",
+  "docs": [
+   "06"
+  ],
+  "labels": [],
+  "filename": "论文PDF/异常检测/2025_AD-AGENT__arXiv-2505.12594.pdf",
+  "status": "downloaded",
+  "note": "AD-AGENT（正文以项目主页形式提及，此为 arXiv 论文版）",
+  "bytes": 860937,
+  "sha256": "cd9fb792795d1fd6241c464ee15462b7fe074060219b44c68c328fedd5354930",
+  "error": ""
+ },
+ {
+  "key": "arXiv:2603.04791",
+  "direction": "时序预测",
+  "kind": "arxiv",
+  "source_id": "arXiv-2603.04791",
+  "arxiv": "2603.04791",
+  "title": "Timer-S1: A Billion-Scale Time Series Foundation Model with Serial Scaling",
+  "authors": [
+   "Yong Liu",
+   "Xingjian Su",
+   "Shiyu Wang",
+   "Haoran Zhang",
+   "Haixuan Liu",
+   "Yuxuan Wang",
+   "Zhou Ye",
+   "Yang Xiang",
+   "Jianmin Wang",
+   "Mingsheng Long"
+  ],
+  "year": "2026",
+  "venue": "arXiv preprint",
+  "category": "cs.AI",
+  "url": "https://arxiv.org/abs/2603.04791",
+  "pdf_url": "https://arxiv.org/pdf/2603.04791",
+  "docs": [
+   "04"
+  ],
+  "labels": [],
+  "filename": "论文PDF/时序预测/2026_Timer-S1__arXiv-2603.04791.pdf",
+  "status": "downloaded",
+  "note": "Timer-S1（正文链接为 ResearchGate 付费墙，此为 arXiv 版）",
+  "bytes": 2262150,
+  "sha256": "30acf5b589de19b17ad110261d95355677da95331019a05553171ad8101e3d32",
+  "error": ""
+ },
+ {
+  "key": "ACL:2026.findings-emnlp.2072",
+  "direction": "语义路由",
+  "kind": "acl",
+  "source_id": "EMNLP-2026",
+  "title": "A Systematic Survey of Large Language Model Routing",
+  "authors": [],
+  "year": "2026",
+  "venue": "Findings of EMNLP 2026",
+  "url": "https://aclanthology.org/2026.findings-emnlp.2072/",
+  "pdf_url": "https://aclanthology.org/2026.findings-emnlp.2072.pdf",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "filename": "论文PDF/语义路由/2026_A Systematic Survey of LLM Routing__EMNLP-2026.pdf",
+  "labels": [],
+  "status": "downloaded",
+  "bytes": 1393815,
+  "sha256": "e52f458237ee17462555a1da765afb0e4b09709549ad279f3b8cba8d4b33017e",
+  "error": ""
+ },
+ {
+  "key": "ACL:2026.findings-eacl.160",
+  "direction": "语义路由",
+  "kind": "acl",
+  "source_id": "EACL-2026",
+  "title": "DeepSieve: Information Sieving via LLM-as-a-Knowledge-Router",
+  "authors": [],
+  "year": "2026",
+  "venue": "Findings of EACL 2026",
+  "url": "https://aclanthology.org/2026.findings-eacl.160/",
+  "pdf_url": "https://aclanthology.org/2026.findings-eacl.160.pdf",
+  "docs": [
+   "01"
+  ],
+  "filename": "论文PDF/语义路由/2026_DeepSieve__EACL-2026.pdf",
+  "labels": [],
+  "status": "downloaded",
+  "bytes": 885369,
+  "sha256": "bd91b9215e6c2bc211653839591f241fa9d067e27c26082f607cd941ec3e8965",
+  "error": ""
+ },
+ {
+  "key": "PMLR:ruff18a",
+  "direction": "异常检测",
+  "kind": "pmlr",
+  "source_id": "ICML-2018",
+  "title": "Deep One-Class Classification",
+  "authors": [
+   "Lukas Ruff",
+   "Nico Görnitz",
+   "Lucas Deecke"
+  ],
+  "year": "2018",
+  "venue": "ICML 2018 (PMLR 80)",
+  "url": "https://proceedings.mlr.press/v80/ruff18a.html",
+  "pdf_url": "https://proceedings.mlr.press/v80/ruff18a/ruff18a.pdf",
+  "docs": [
+   "05"
+  ],
+  "filename": "论文PDF/异常检测/2018_Deep One-Class Classification__ICML-2018.pdf",
+  "labels": [],
+  "status": "downloaded",
+  "bytes": 673298,
+  "sha256": "077d0123efdb9b76c82a5b8522c2d2cc449302e6d764c80c8bcf7e5e3717c7d4",
+  "error": ""
+ },
+ {
+  "key": "JMLR:19-011",
+  "direction": "异常检测",
+  "kind": "jmlr",
+  "source_id": "JMLR-2019",
+  "title": "PyOD: A Python Toolbox for Scalable Outlier Detection",
+  "authors": [
+   "Yue Zhao",
+   "Zain Nasrullah",
+   "Zheng Li"
+  ],
+  "year": "2019",
+  "venue": "JMLR 20(96), 2019",
+  "url": "https://www.jmlr.org/papers/v20/19-011.html",
+  "pdf_url": "https://www.jmlr.org/papers/volume20/19-011/19-011.pdf",
+  "docs": [
+   "05"
+  ],
+  "filename": "论文PDF/异常检测/2019_PyOD A Python Toolbox__JMLR-2019.pdf",
+  "labels": [],
+  "status": "downloaded",
+  "bytes": 263450,
+  "sha256": "e10d0b18816b49fb5eba8f34824317e2a6a1e015571f23c702088949502077fe",
+  "error": ""
+ },
+ {
+  "key": "CCS:deeplog",
+  "direction": "异常检测",
+  "kind": "conference",
+  "source_id": "CCS-2017",
+  "title": "DeepLog: Anomaly Detection and Diagnosis from System Logs through Deep Learning",
+  "authors": [
+   "Min Du",
+   "Feifei Li",
+   "Guineng Zheng"
+  ],
+  "year": "2017",
+  "venue": "ACM CCS 2017",
+  "url": "https://users.cs.utah.edu/~lifeifei/papers/deeplog.pdf",
+  "pdf_url": "https://users.cs.utah.edu/~lifeifei/papers/deeplog.pdf",
+  "docs": [
+   "05"
+  ],
+  "filename": "论文PDF/异常检测/2017_DeepLog__CCS-2017.pdf",
+  "labels": [],
+  "status": "downloaded",
+  "bytes": 2192467,
+  "sha256": "713243f79c4a2b4b97ccb31e0b1ac0820099894aab3db62a3fba6cd83d462f66",
+  "error": ""
+ },
+ {
+  "key": "CVPR:mvtec",
+  "direction": "异常检测",
+  "kind": "cvf",
+  "source_id": "CVPR-2019",
+  "title": "MVTec AD -- A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection",
+  "authors": [
+   "Paul Bergmann",
+   "Michael Fauser",
+   "David Sattlegger"
+  ],
+  "year": "2019",
+  "venue": "CVPR 2019",
+  "url": "https://openaccess.thecvf.com/content_CVPR_2019/html/Bergmann_MVTec_AD_--_A_Comprehensive_Real-World_Dataset_for_Unsupervised_Anomaly_CVPR_2019_paper.html",
+  "pdf_url": "https://openaccess.thecvf.com/content_CVPR_2019/papers/Bergmann_MVTec_AD_--_A_Comprehensive_Real-World_Dataset_for_Unsupervised_Anomaly_CVPR_2019_paper.pdf",
+  "docs": [
+   "05"
+  ],
+  "filename": "论文PDF/异常检测/2019_MVTec AD__CVPR-2019.pdf",
+  "labels": [],
+  "status": "downloaded",
+  "bytes": 4248056,
+  "sha256": "5fd70366e9c0b1b3574b236ee7d83bfd5e7cd8f55394ad6e9e33dfb0959a85ea",
+  "error": ""
+ },
+ {
+  "key": "TU Delft:telemetry-2026",
+  "direction": "异常检测",
+  "kind": "report",
+  "source_id": "TU-Delft-2026",
+  "title": "Multi-modal Telemetry Fault Coverage (TU Delft technical report, 2026)",
+  "authors": [],
+  "year": "2026",
+  "venue": "TU Delft repository, 2026",
+  "url": "https://repository.tudelft.nl/file/File_368e65a3-682c-489a-9040-d1dbd32018bb",
+  "pdf_url": "https://repository.tudelft.nl/file/File_368e65a3-682c-489a-9040-d1dbd32018bb",
+  "docs": [
+   "05"
+  ],
+  "filename": "论文PDF/异常检测/2026_多模态遥测故障覆盖研究__TU-Delft-2026.pdf",
+  "labels": [],
+  "status": "downloaded",
+  "bytes": 875009,
+  "sha256": "b825e7efc451df048b673cbe84ae96eb28729b35e207f24b6989a5bdd77054d5",
+  "error": ""
+ },
+ {
+  "key": "INFORMS:m5",
+  "direction": "时序预测",
+  "kind": "paywall",
+  "title": "Forecasting at Scale (M5 competition, INFORMS Interfaces)",
+  "year": "2024",
+  "venue": "INFORMS Interfaces 2024",
+  "url": "https://pubsonline.informs.org/doi/10.1287/inte.2024.0126",
+  "docs": [
+   "03"
+  ],
+  "status": "unavailable",
+  "note": "出版商 403/付费墙，脚本无法合法下载"
+ },
+ {
+  "key": "OpenReview:R6kJtWsTGy",
+  "direction": "异常检测",
+  "kind": "blocked",
+  "title": "TSB-AD: Towards a Comprehensive Benchmark for Time-Series Anomaly Detection (ICLR 2025)",
+  "year": "2025",
+  "venue": "ICLR 2025 (OpenReview)",
+  "url": "https://openreview.net/forum?id=R6kJtWsTGy",
+  "docs": [
+   "05",
+   "06"
+  ],
+  "status": "unavailable",
+  "note": "OpenReview 对脚本请求返回 403，需浏览器手动下载"
+ },
+ {
+  "key": "ICDM:isolationforest",
+  "direction": "异常检测",
+  "kind": "landing",
+  "title": "Isolation Forest (ICDM 2008)",
+  "year": "2008",
+  "venue": "ICDM 2008",
+  "url": "https://www.semanticscholar.org/paper/Isolation-Based-Anomaly-Detection-Liu-Ting/dcd9f5d61bc9a70c40be84a8d78fbee822ffcd9e",
+  "docs": [
+   "05"
+  ],
+  "status": "unavailable",
+  "note": "仅检索页链接，未找到可直连的开放 PDF"
+ },
+ {
+  "key": "CSUR:chandola2009",
+  "direction": "异常检测",
+  "kind": "landing",
+  "title": "Anomaly Detection: A Survey (ACM Computing Surveys, 2009)",
+  "year": "2009",
+  "venue": "ACM Computing Surveys 41(3)",
+  "url": "https://scispace.com/papers/anomaly-detection-a-survey-1x33g9m0a3",
+  "docs": [
+   "05"
+  ],
+  "status": "unavailable",
+  "note": "仅检索页链接，未找到可直连的开放 PDF"
+ },
+ {
+  "key": "RG:timer-s1",
+  "direction": "时序预测",
+  "kind": "paywall",
+  "title": "Timer-S1: A Billion-Scale Time Series Foundation Model with Serial Scaling (ResearchGate)",
+  "year": "2026",
+  "venue": "ResearchGate",
+  "url": "https://www.researchgate.net/publication/401600997",
+  "docs": [
+   "04"
+  ],
+  "status": "unavailable",
+  "note": "ResearchGate 403/付费墙；已改用 arXiv:2603.04791 版本下载"
+ },
+ {
+  "key": "RG:forecasting-at-scale",
+  "direction": "时序预测",
+  "kind": "paywall",
+  "title": "Forecasting at Scale (ResearchGate copy)",
+  "year": "2018",
+  "venue": "ResearchGate",
+  "url": "https://www.researchgate.net/publication/344989540_Forecasting_at_scale",
+  "docs": [
+   "03"
+  ],
+  "status": "unavailable",
+  "note": "ResearchGate 403/付费墙，未获取"
+ }
+]

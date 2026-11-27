@@ -1,0 +1,170 @@
+[
+  {
+    "title": "RouteLLM: Learning to Route LLMs with Preference Data",
+    "year": "2024",
+    "citations": 882,
+    "stars": 5,
+    "verdict": "偏好数据路由的事实标准：Chatbot Arena 偏好矩阵分解 + CPT/PGR 指标，开源成熟、工业复现最多，吃透单篇即掌握预测式路由主干。",
+    "use": "精读"
+  },
+  {
+    "title": "vLLM Semantic Router: Signal Driven Decision Routing for Mixture-of-Modality Models",
+    "year": "2026",
+    "citations": 13,
+    "stars": 5,
+    "verdict": "信号驱动神经-符号系统级路由的工业天花板：13 类信号 + 布尔 DSL + HaluGate，vLLM 官方开源，对应笔记路线六主线。",
+    "use": "精读"
+  },
+  {
+    "title": "R2-Router: A New Paradigm for LLM Routing with Reasoning",
+    "year": "2026",
+    "citations": 28,
+    "stars": 5,
+    "verdict": "把路由从「选模型」推进到「模型 × 输出 Token 预算」二维决策并自建 R2-Bench，ICML 2026 最值得跟的新范式。",
+    "use": "精读"
+  },
+  {
+    "title": "LLMRouterBench: A Massive Benchmark and Unified Framework for LLM Routing",
+    "year": "2026",
+    "citations": 44,
+    "stars": 5,
+    "verdict": "39 万实例 × 33 模型 × 10 基线的统一重测，证明不少复杂路由打不过简单基线并强调固定层级对照——技术穿刺的实证底座。",
+    "use": "精读"
+  },
+  {
+    "title": "Router-R1: Teaching LLMs Multi-Round Routing and Aggregation via Reinforcement Learning",
+    "year": "2025",
+    "citations": 135,
+    "stars": 5,
+    "verdict": "NeurIPS 2025 的 RL 多轮「思考-路由-聚合」，把路由器从单跳分类器变成会推理的 agent，多跳任务范式代表。",
+    "use": "精读"
+  },
+  {
+    "title": "RouterBench: A Benchmark for Multi-LLM Routing System",
+    "year": "2024",
+    "citations": 426,
+    "stars": 4,
+    "verdict": "首个标准离线路由基准（40.5 万条推理结果、11 模型×8 数据集），评测口径奠基者，现已被 2026 新基准部分取代。",
+    "use": "泛读"
+  },
+  {
+    "title": "RouterArena: An Open Platform for Comprehensive Comparison of LLM Routers",
+    "year": "2025",
+    "citations": 34,
+    "stars": 4,
+    "verdict": "首个开放路由器对比平台与动态榜单，路由最优性/扰动鲁棒性指标的出处，适合评测选型阶段参考。",
+    "use": "泛读"
+  },
+  {
+    "title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+    "year": "2023",
+    "citations": 1563,
+    "stars": 4,
+    "verdict": "级联路由开山作、本方向引用最高，范式已成熟并被「预测初筛+级联升级」混合式超越，作经典补课。",
+    "use": "泛读"
+  },
+  {
+    "title": "EmbedLLM: Learning Compact Representations of Large Language Models",
+    "year": "2024",
+    "citations": 98,
+    "stars": 4,
+    "verdict": "ICLR 2025 Spotlight：为数百个 LLM 学统一低维嵌入，路由退化为线性映射，大规模动态模型池的代表方案。",
+    "use": "泛读"
+  },
+  {
+    "title": "GraphRouter: A Graph-based Router for LLM Selections",
+    "year": "2024",
+    "citations": 199,
+    "stars": 4,
+    "verdict": "任务-查询-LLM 异构图 + 少量探针边实现新模型零重训接入，是模型池高频迭代/冷启动问题的代表解法。",
+    "use": "泛读"
+  },
+  {
+    "title": "Hybrid LLM: Cost-Efficient and Quality-Aware Query Routing",
+    "year": "2024",
+    "citations": 678,
+    "stars": 4,
+    "verdict": "ICLR 2024 主会的难度预测路由代表作：预测「小模型相对大模型的质量损失」，测试时用单标量阈值滑调帕累托前沿，思想至今沿用。",
+    "use": "泛读"
+  },
+  {
+    "title": "EvoRoute: Experience-Driven Self-Routing LLM Agent Systems",
+    "year": "2026",
+    "citations": 22,
+    "stars": 4,
+    "verdict": "面向 Agent 轨迹的经验驱动自路由，正面提出「性能-成本-时延」三角困境，2026 Agentic 路由前沿（无开源）。",
+    "use": "泛读"
+  },
+  {
+    "title": "OmniRouter: Budget and Performance Controllable Multi-LLM Routing",
+    "year": "2025",
+    "citations": 56,
+    "stars": 4,
+    "verdict": "拉格朗日对偶把逐条贪心升级为全局预算/质量/并发约束优化，是生产配额管控的直接参考（官方代码未获取）。",
+    "use": "泛读"
+  },
+  {
+    "title": "MMR-Bench: A Comprehensive Benchmark for Multimodal LLM Routing",
+    "year": "2026",
+    "citations": 16,
+    "stars": 4,
+    "verdict": "面向多模态 LLM 的路由基准（11k 实例、10 MLLM×8 数据集），补齐多模态评测空白，引用低但卡位新。",
+    "use": "泛读"
+  },
+  {
+    "title": "DiSRouter: Distributed Self-Routing for LLM Selections",
+    "year": "2025",
+    "citations": 8,
+    "stars": 4,
+    "verdict": "ICLR 2026 去中心化自路由：取消中心路由器、模型自认知识边界后转交，引用极低但范式确属新，值得一读。",
+    "use": "泛读"
+  },
+  {
+    "title": "RouterDC: Query-Based Router by Dual Contrastive Learning for Assembling Large Language Models",
+    "year": "2024",
+    "citations": 222,
+    "stars": 4,
+    "verdict": "双对比学习解决「多个模型同时答对」导致单标签交叉熵失效的问题，NeurIPS 2024 代表作，开源可复现。",
+    "use": "泛读"
+  },
+  {
+    "title": "Dynamic Model Routing and Cascading for Efficient LLM Inference: A Survey",
+    "year": "2026",
+    "citations": 45,
+    "stars": 3,
+    "verdict": "TMLR 2026 综述，系统统一预测式/级联/混合管线的理论权衡，作框架参考即可，不必逐节精读。",
+    "use": "选读"
+  },
+  {
+    "title": "When to Reason: Semantic Router for vLLM",
+    "year": "2025",
+    "citations": 22,
+    "stars": 3,
+    "verdict": "「何时开启推理」的 5 页原始出处，工程价值高但已被 2026 vLLM SR 系统报告覆盖，作溯源式选读。",
+    "use": "选读"
+  },
+  {
+    "title": "A Systematic Survey of Large Language Model Routing",
+    "year": "2026",
+    "citations": 0,
+    "stars": 3,
+    "verdict": "EMNLP Findings 2026 全景综述，重点覆盖路由器安全攻击面与开放问题；摘要与引用未有效获取，按会议等级与笔记引用位置判断。",
+    "use": "选读"
+  },
+  {
+    "title": "DeepSieve: Information Sieving via LLM-as-a-Knowledge-Router",
+    "year": "2026",
+    "citations": 13,
+    "stars": 3,
+    "verdict": "LLM-as-Knowledge-Router 的知识源筛选取向，与「选模型」是近邻子问题而非主线，选读以了解路由概念外延。",
+    "use": "选读"
+  },
+  {
+    "title": "Task- and Session-Level Model Routing: A Common-Interface Hybrid Evaluation of Four Open-Source Routers Across Four Benchmarks",
+    "year": "2026",
+    "citations": 2,
+    "stars": 2,
+    "verdict": "2026-07 通用协议实测：多家开源路由器输出近似恒定层级、仅 vLLM SR 随内容显著变化；结论可作证据引用，原文不必通读。",
+    "use": "背景"
+  }
+]

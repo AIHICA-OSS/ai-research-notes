@@ -1,0 +1,1499 @@
+[
+ {
+  "id": "1704.04110",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03"
+  ],
+  "n": 2,
+  "label": "DeepAR",
+  "labels": [
+   "DeepAR",
+   "DeepAR (Salinas et al., 2017/2020)"
+  ]
+ },
+ {
+  "id": "1905.10437",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03"
+  ],
+  "n": 1,
+  "label": "N-BEATS (ICLR 2020)",
+  "labels": [
+   "N-BEATS (ICLR 2020)"
+  ]
+ },
+ {
+  "id": "2011.08785",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05"
+  ],
+  "n": 1,
+  "label": "PaDiM (ICPR 2021)",
+  "labels": [
+   "PaDiM (ICPR 2021)"
+  ]
+ },
+ {
+  "id": "2012.07436",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03"
+  ],
+  "n": 3,
+  "label": "Informer",
+  "labels": [
+   "Informer",
+   "Informer (AAAI 2021)",
+   "Informer"
+  ]
+ },
+ {
+  "id": "2103.04257",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05"
+  ],
+  "n": 1,
+  "label": "STFPM (BMVC 2021)",
+  "labels": [
+   "STFPM (BMVC 2021)"
+  ]
+ },
+ {
+  "id": "2105.06643",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03"
+  ],
+  "n": 1,
+  "label": "Monash Archive",
+  "labels": [
+   "Monash Archive"
+  ]
+ },
+ {
+  "id": "2106.08265",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05"
+  ],
+  "n": 2,
+  "label": "PatchCore (CVPR 2022)",
+  "labels": [
+   "PatchCore (CVPR 2022)",
+   "PatchCore"
+  ]
+ },
+ {
+  "id": "2106.13008",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03"
+  ],
+  "n": 1,
+  "label": "Autoformer (NeurIPS 2021)",
+  "labels": [
+   "Autoformer (NeurIPS 2021)"
+  ]
+ },
+ {
+  "id": "2109.05257",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05"
+  ],
+  "n": 1,
+  "label": "arXiv:2109.05257",
+  "labels": [
+   "arXiv:2109.05257"
+  ]
+ },
+ {
+  "id": "2110.02642",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05"
+  ],
+  "n": 1,
+  "label": "Anomaly Transformer (ICLR 2022)",
+  "labels": [
+   "Anomaly Transformer (ICLR 2022)"
+  ]
+ },
+ {
+  "id": "2201.07284",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05"
+  ],
+  "n": 1,
+  "label": "TranAD (VLDB 2022)",
+  "labels": [
+   "TranAD (VLDB 2022)"
+  ]
+ },
+ {
+  "id": "2201.12886",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03"
+  ],
+  "n": 1,
+  "label": "N-HiTS (AAAI 2023)",
+  "labels": [
+   "N-HiTS (AAAI 2023)"
+  ]
+ },
+ {
+  "id": "2203.06848",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03"
+  ],
+  "n": 2,
+  "label": "LightGBM",
+  "labels": [
+   "LightGBM",
+   "LightGBM"
+  ]
+ },
+ {
+  "id": "2205.13504",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03"
+  ],
+  "n": 2,
+  "label": "DLinear (AAAI 2023)",
+  "labels": [
+   "DLinear (AAAI 2023)",
+   "DLinear"
+  ]
+ },
+ {
+  "id": "2206.07647",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05"
+  ],
+  "n": 1,
+  "label": "Hyperparameter Sensitivity in Deep OD",
+  "labels": [
+   "Hyperparameter Sensitivity in Deep OD"
+  ]
+ },
+ {
+  "id": "2206.09426",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05"
+  ],
+  "n": 2,
+  "label": "ADBench",
+  "labels": [
+   "ADBench",
+   "NeurIPS 2022 / arXiv:2206.09426"
+  ]
+ },
+ {
+  "id": "2207.14315",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05"
+  ],
+  "n": 2,
+  "label": "VisA (ECCV 2022)",
+  "labels": [
+   "VisA (ECCV 2022)",
+   "ECCV 2022 / arXiv:2207.14315"
+  ]
+ },
+ {
+  "id": "2211.14730",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03"
+  ],
+  "n": 2,
+  "label": "PatchTST (ICLR 2023)",
+  "labels": [
+   "PatchTST (ICLR 2023)",
+   "PatchTST"
+  ]
+ },
+ {
+  "id": "2303.14814",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05"
+  ],
+  "n": 2,
+  "label": "WinCLIP",
+  "labels": [
+   "WinCLIP",
+   "WinCLIP"
+  ]
+ },
+ {
+  "id": "2303.15140",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05"
+  ],
+  "n": 2,
+  "label": "SimpleNet (CVPR 2023)",
+  "labels": [
+   "SimpleNet (CVPR 2023)",
+   "SimpleNet"
+  ]
+ },
+ {
+  "id": "2305.05176",
+  "dirs": [
+   "语义路由"
+  ],
+  "docs": [
+   "01",
+   "02"
+  ],
+  "n": 4,
+  "label": "FrugalGPT",
+  "labels": [
+   "FrugalGPT",
+   "FrugalGPT",
+   "arXiv:2305.05176",
+   "arXiv:2305.05176"
+  ]
+ },
+ {
+  "id": "2306.12251",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05"
+  ],
+  "n": 2,
+  "label": "GADBench (NeurIPS 2023)",
+  "labels": [
+   "GADBench (NeurIPS 2023)",
+   "NeurIPS 2023 / arXiv:2306.12251"
+  ]
+ },
+ {
+  "id": "2308.15366",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05",
+   "06"
+  ],
+  "n": 2,
+  "label": "AnomalyGPT",
+  "labels": [
+   "AnomalyGPT",
+   "AnomalyGPT (AAAI 2024 Oral)"
+  ]
+ },
+ {
+  "id": "2310.06625",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03"
+  ],
+  "n": 3,
+  "label": "iTransformer (ICLR 2024 Spotlight)",
+  "labels": [
+   "iTransformer (ICLR 2024 Spotlight)",
+   "iTransformer",
+   "iTransformer"
+  ]
+ },
+ {
+  "id": "2310.10688",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03",
+   "04"
+  ],
+  "n": 3,
+  "label": "TimesFM",
+  "labels": [
+   "TimesFM",
+   "1.0 论文",
+   "TimesFM 1.0 (ICML 2024)"
+  ]
+ },
+ {
+  "id": "2310.18961",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05",
+   "06"
+  ],
+  "n": 5,
+  "label": "AnomalyCLIP",
+  "labels": [
+   "AnomalyCLIP",
+   "AnomalyCLIP",
+   "AnomalyCLIP",
+   "arXiv:2310.18961"
+  ]
+ },
+ {
+  "id": "2401.03955",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03",
+   "04"
+  ],
+  "n": 4,
+  "label": "TTM",
+  "labels": [
+   "TTM",
+   "arXiv:2401.03955",
+   "IBM TTM (NeurIPS 2024)",
+   "TTM"
+  ]
+ },
+ {
+  "id": "2401.16753",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05",
+   "06"
+  ],
+  "n": 4,
+  "label": "MuSc",
+  "labels": [
+   "MuSc",
+   "MuSc",
+   "arXiv:2401.16753",
+   "arXiv:2401.16753"
+  ]
+ },
+ {
+  "id": "2402.02368",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "04"
+  ],
+  "n": 1,
+  "label": "Timer",
+  "labels": [
+   "Timer"
+  ]
+ },
+ {
+  "id": "2402.02592",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "04"
+  ],
+  "n": 2,
+  "label": "1.0",
+  "labels": [
+   "1.0",
+   "Moirai 1.0 (ICML 2024 Oral)"
+  ]
+ },
+ {
+  "id": "2402.03885",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05",
+   "06"
+  ],
+  "n": 5,
+  "label": "MOMENT (ICML 2024)",
+  "labels": [
+   "MOMENT (ICML 2024)",
+   "MOMENT",
+   "arXiv:2402.03885",
+   "arXiv:2402.03885"
+  ]
+ },
+ {
+  "id": "2402.19072",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03",
+   "04"
+  ],
+  "n": 5,
+  "label": "TimeXer",
+  "labels": [
+   "TimeXer",
+   "TimeXer (NeurIPS 2024)",
+   "TimeXer",
+   "arXiv:2402.19072"
+  ]
+ },
+ {
+  "id": "2403.07815",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03",
+   "04"
+  ],
+  "n": 3,
+  "label": "Chronos",
+  "labels": [
+   "Chronos",
+   "1.0",
+   "Chronos (TMLR 2024)"
+  ]
+ },
+ {
+  "id": "2403.10802",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05"
+  ],
+  "n": 1,
+  "label": "Isolation-Based AD Survey, 2024",
+  "labels": [
+   "Isolation-Based AD Survey, 2024"
+  ]
+ },
+ {
+  "id": "2403.11144",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03"
+  ],
+  "n": 1,
+  "label": "S-Mamba (2024)",
+  "labels": [
+   "S-Mamba (2024)"
+  ]
+ },
+ {
+  "id": "2403.12031",
+  "dirs": [
+   "语义路由"
+  ],
+  "docs": [
+   "01",
+   "02"
+  ],
+  "n": 3,
+  "label": "arXiv:2403.12031",
+  "labels": [
+   "arXiv:2403.12031",
+   "arXiv:2403.12031",
+   "arXiv:2403.12031"
+  ]
+ },
+ {
+  "id": "2404.14618",
+  "dirs": [
+   "语义路由"
+  ],
+  "docs": [
+   "01",
+   "02"
+  ],
+  "n": 4,
+  "label": "Hybrid LLM (ICLR 2024)",
+  "labels": [
+   "Hybrid LLM (ICLR 2024)",
+   "Hybrid LLM",
+   "arXiv:2404.14618",
+   "arXiv:2404.14618"
+  ]
+ },
+ {
+  "id": "2405.14325",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05",
+   "06"
+  ],
+  "n": 7,
+  "label": "Dinomaly",
+  "labels": [
+   "Dinomaly",
+   "Dinomaly (CVPR 2025)",
+   "Dinomaly",
+   "arXiv:2405.14325"
+  ]
+ },
+ {
+  "id": "2405.14616",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03"
+  ],
+  "n": 1,
+  "label": "TimeMixer (ICLR 2024)",
+  "labels": [
+   "TimeMixer (ICLR 2024)"
+  ]
+ },
+ {
+  "id": "2405.15273",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05",
+   "06"
+  ],
+  "n": 5,
+  "label": "DADA (2025)",
+  "labels": [
+   "DADA (2025)",
+   "DADA",
+   "arXiv:2405.15273",
+   "arXiv:2405.15273"
+  ]
+ },
+ {
+  "id": "2406.18665",
+  "dirs": [
+   "语义路由"
+  ],
+  "docs": [
+   "01",
+   "02"
+  ],
+  "n": 7,
+  "label": "RouteLLM",
+  "labels": [
+   "RouteLLM",
+   "RouteLLM (ICLR 2025)",
+   "RouteLLM",
+   "RouteLLM"
+  ]
+ },
+ {
+  "id": "2407.15795",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "06"
+  ],
+  "n": 1,
+  "label": "AdaCLIP (ECCV 2024)",
+  "labels": [
+   "AdaCLIP (ECCV 2024)"
+  ]
+ },
+ {
+  "id": "2409.05672",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05",
+   "06"
+  ],
+  "n": 6,
+  "label": "FoMo-0D",
+  "labels": [
+   "FoMo-0D",
+   "FoMo-0D (2024/2025)",
+   "FoMo-0D",
+   "arXiv:2409.05672"
+  ]
+ },
+ {
+  "id": "2409.16040",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "04"
+  ],
+  "n": 3,
+  "label": "arXiv:2409.16040",
+  "labels": [
+   "arXiv:2409.16040",
+   "Time-MoE (ICLR 2025 Spotlight)",
+   "Time-MoE"
+  ]
+ },
+ {
+  "id": "2409.19886",
+  "dirs": [
+   "语义路由"
+  ],
+  "docs": [
+   "01",
+   "02"
+  ],
+  "n": 3,
+  "label": "RouterDC (NeurIPS 2024)",
+  "labels": [
+   "RouterDC (NeurIPS 2024)",
+   "arXiv:2409.19886",
+   "arXiv:2409.19886"
+  ]
+ },
+ {
+  "id": "2410.02223",
+  "dirs": [
+   "语义路由"
+  ],
+  "docs": [
+   "01",
+   "02"
+  ],
+  "n": 4,
+  "label": "EmbedLLM (ICLR 2025 Spotlight)",
+  "labels": [
+   "EmbedLLM (ICLR 2025 Spotlight)",
+   "EmbedLLM",
+   "arXiv:2410.02223",
+   "arXiv:2410.02223"
+  ]
+ },
+ {
+  "id": "2410.03834",
+  "dirs": [
+   "语义路由"
+  ],
+  "docs": [
+   "01",
+   "02"
+  ],
+  "n": 4,
+  "label": "GraphRouter (ICLR 2025)",
+  "labels": [
+   "GraphRouter (ICLR 2025)",
+   "GraphRouter",
+   "arXiv:2410.03834",
+   "arXiv:2410.03834"
+  ]
+ },
+ {
+  "id": "2410.04803",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "04"
+  ],
+  "n": 2,
+  "label": "Timer-XL",
+  "labels": [
+   "Timer-XL",
+   "Timer-XL (ICLR 2025)"
+  ]
+ },
+ {
+  "id": "2410.09453",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05",
+   "06"
+  ],
+  "n": 5,
+  "label": "MMAD",
+  "labels": [
+   "MMAD",
+   "MMAD (ICLR 2025)",
+   "arXiv:2410.09453",
+   "arXiv:2410.09453"
+  ]
+ },
+ {
+  "id": "2410.10393",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03",
+   "04"
+  ],
+  "n": 4,
+  "label": "arXiv:2410.10393",
+  "labels": [
+   "arXiv:2410.10393",
+   "GIFT-Eval",
+   "GIFT-Eval",
+   "GIFT-Eval"
+  ]
+ },
+ {
+  "id": "2410.10469",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "04"
+  ],
+  "n": 2,
+  "label": "MoE",
+  "labels": [
+   "MoE",
+   "Moirai-MoE (2024.10)"
+  ]
+ },
+ {
+  "id": "2410.12261",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05",
+   "06"
+  ],
+  "n": 5,
+  "label": "CATCH (ICLR 2025)",
+  "labels": [
+   "CATCH (ICLR 2025)",
+   "CATCH",
+   "arXiv:2410.12261",
+   "arXiv:2410.12261"
+  ]
+ },
+ {
+  "id": "2410.16032",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03",
+   "04"
+  ],
+  "n": 4,
+  "label": "TimeMixer++ (ICLR 2025 Oral)",
+  "labels": [
+   "TimeMixer++ (ICLR 2025 Oral)",
+   "TimeMixer++",
+   "arXiv:2410.16032",
+   "TimeMixer++ (ICLR 2025 Oral)"
+  ]
+ },
+ {
+  "id": "2412.12154",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05"
+  ],
+  "n": 1,
+  "label": "PyOD 2 (2024)",
+  "labels": [
+   "PyOD 2 (2024)"
+  ]
+ },
+ {
+  "id": "2501.02945",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03",
+   "04"
+  ],
+  "n": 4,
+  "label": "TabPFN-TS",
+  "labels": [
+   "TabPFN-TS",
+   "arXiv:2501.02945",
+   "TabPFN-TS (2025–2026)",
+   "TabPFN-TS"
+  ]
+ },
+ {
+  "id": "2502.00816",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03",
+   "04"
+  ],
+  "n": 5,
+  "label": "Sundial",
+  "labels": [
+   "Sundial",
+   "Sundial",
+   "arXiv:2502.00816",
+   "Sundial (ICML 2025 Oral)"
+  ]
+ },
+ {
+  "id": "2502.20576",
+  "dirs": [
+   "语义路由"
+  ],
+  "docs": [
+   "01",
+   "02"
+  ],
+  "n": 4,
+  "label": "OmniRouter (2025)",
+  "labels": [
+   "OmniRouter (2025)",
+   "OmniRouter",
+   "arXiv:2502.20576",
+   "arXiv:2502.20576"
+  ]
+ },
+ {
+  "id": "2503.06661",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "06"
+  ],
+  "n": 1,
+  "label": "AA-CLIP (CVPR 2025)",
+  "labels": [
+   "AA-CLIP (CVPR 2025)"
+  ]
+ },
+ {
+  "id": "2503.21622",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05",
+   "06"
+  ],
+  "n": 2,
+  "label": "MVTec AD 2",
+  "labels": [
+   "MVTec AD 2",
+   "MVTec AD 2"
+  ]
+ },
+ {
+  "id": "2504.11914",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "06"
+  ],
+  "n": 3,
+  "label": "AnomalyR1",
+  "labels": [
+   "AnomalyR1",
+   "AnomalyR1 (arXiv:2504.11914)",
+   "AnomalyR1"
+  ]
+ },
+ {
+  "id": "2505.14766",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03",
+   "04"
+  ],
+  "n": 3,
+  "label": "arXiv:2505.14766",
+  "labels": [
+   "arXiv:2505.14766",
+   "1.0",
+   "Toto 1.0 (NeurIPS 2025)"
+  ]
+ },
+ {
+  "id": "2505.23719",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03",
+   "04"
+  ],
+  "n": 6,
+  "label": "TiRex (NeurIPS 2025)",
+  "labels": [
+   "TiRex (NeurIPS 2025)",
+   "TiRex",
+   "TiRex",
+   "arXiv:2505.23719"
+  ]
+ },
+ {
+  "id": "2506.09033",
+  "dirs": [
+   "语义路由"
+  ],
+  "docs": [
+   "01",
+   "02"
+  ],
+  "n": 5,
+  "label": "Router-R1 (NeurIPS 2025)",
+  "labels": [
+   "Router-R1 (NeurIPS 2025)",
+   "Router-R1",
+   "arXiv:2506.09033",
+   "arXiv:2506.09033"
+  ]
+ },
+ {
+  "id": "2506.18046",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05",
+   "06"
+  ],
+  "n": 4,
+  "label": "TAB Survey, VLDB 2025",
+  "labels": [
+   "TAB Survey, VLDB 2025",
+   "VLDB 2025 / arXiv:2506.18046",
+   "TAB",
+   "TAB"
+  ]
+ },
+ {
+  "id": "2509.22295",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03",
+   "04"
+  ],
+  "n": 4,
+  "label": "Aurora",
+  "labels": [
+   "Aurora",
+   "arXiv:2509.22295",
+   "Aurora (ICLR 2026)",
+   "Aurora"
+  ]
+ },
+ {
+  "id": "2509.26468",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03",
+   "04"
+  ],
+  "n": 5,
+  "label": "arXiv:2509.26468",
+  "labels": [
+   "arXiv:2509.26468",
+   "fev-bench",
+   "fev-bench",
+   "fev-bench"
+  ]
+ },
+ {
+  "id": "2510.00202",
+  "dirs": [
+   "语义路由"
+  ],
+  "docs": [
+   "01",
+   "02"
+  ],
+  "n": 3,
+  "label": "RouterArena",
+  "labels": [
+   "RouterArena",
+   "arXiv:2510.00202",
+   "RouterArena"
+  ]
+ },
+ {
+  "id": "2510.08731",
+  "dirs": [
+   "语义路由"
+  ],
+  "docs": [
+   "02"
+  ],
+  "n": 3,
+  "label": "arXiv:2510.08731",
+  "labels": [
+   "arXiv:2510.08731",
+   "arXiv:2510.08731",
+   "vLLM Semantic Router"
+  ]
+ },
+ {
+  "id": "2510.12489",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05",
+   "06"
+  ],
+  "n": 4,
+  "label": "CrossAD (NeurIPS 2025)",
+  "labels": [
+   "CrossAD (NeurIPS 2025)",
+   "CrossAD",
+   "arXiv:2510.12489",
+   "arXiv:2510.12489"
+  ]
+ },
+ {
+  "id": "2510.15821",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03",
+   "04"
+  ],
+  "n": 6,
+  "label": "Chronos-2",
+  "labels": [
+   "Chronos-2",
+   "Chronos-2",
+   "Chronos-2",
+   "Chronos-2"
+  ]
+ },
+ {
+  "id": "2510.19208",
+  "dirs": [
+   "语义路由"
+  ],
+  "docs": [
+   "01",
+   "02"
+  ],
+  "n": 5,
+  "label": "DiSRouter (ICLR 2026)",
+  "labels": [
+   "DiSRouter (ICLR 2026)",
+   "DiSRouter",
+   "arXiv:2510.19208",
+   "arXiv:2510.19208"
+  ]
+ },
+ {
+  "id": "2510.25502",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "04"
+  ],
+  "n": 1,
+  "label": "TempoPFN",
+  "labels": [
+   "TempoPFN"
+  ]
+ },
+ {
+  "id": "2511.10047",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "06"
+  ],
+  "n": 2,
+  "label": "MuSc-V2",
+  "labels": [
+   "MuSc-V2",
+   "MuSc-V2"
+  ]
+ },
+ {
+  "id": "2511.11698",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03",
+   "04"
+  ],
+  "n": 5,
+  "label": "Moirai 2.0",
+  "labels": [
+   "Moirai 2.0",
+   "Moirai 2.0",
+   "2.0",
+   "Moirai 2.0 (2025.11)"
+  ]
+ },
+ {
+  "id": "2601.02695",
+  "dirs": [
+   "语义路由"
+  ],
+  "docs": [
+   "01",
+   "02"
+  ],
+  "n": 3,
+  "label": "EvoRoute (2026)",
+  "labels": [
+   "EvoRoute (2026)",
+   "arXiv:2601.02695",
+   "EvoRoute"
+  ]
+ },
+ {
+  "id": "2601.07206",
+  "dirs": [
+   "语义路由"
+  ],
+  "docs": [
+   "01"
+  ],
+  "n": 2,
+  "label": "arXiv:2601.07206",
+  "labels": [
+   "arXiv:2601.07206",
+   "LLMRouterBench (2026)"
+  ]
+ },
+ {
+  "id": "2601.17301",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05",
+   "06"
+  ],
+  "n": 2,
+  "label": "arXiv:2601.17301",
+  "labels": [
+   "arXiv:2601.17301",
+   "arXiv:2601.17301"
+  ]
+ },
+ {
+  "id": "2601.17814",
+  "dirs": [
+   "语义路由"
+  ],
+  "docs": [
+   "01",
+   "02"
+  ],
+  "n": 3,
+  "label": "MMR-Bench",
+  "labels": [
+   "MMR-Bench",
+   "arXiv:2601.17814",
+   "MMR-Bench (2026)"
+  ]
+ },
+ {
+  "id": "2602.02823",
+  "dirs": [
+   "语义路由"
+  ],
+  "docs": [
+   "01",
+   "02"
+  ],
+  "n": 9,
+  "label": "R2-Router",
+  "labels": [
+   "R2-Router",
+   "R2-Router (ICML 2026)",
+   "R2-Router",
+   "R2-Router"
+  ]
+ },
+ {
+  "id": "2602.03018",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "06"
+  ],
+  "n": 2,
+  "label": "From Zero to Hero",
+  "labels": [
+   "From Zero to Hero",
+   "Advancing Zero-Shot Foundation Models for Tabular Outlier Detection (arXiv:2602.03018)"
+  ]
+ },
+ {
+  "id": "2602.12147",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03",
+   "04"
+  ],
+  "n": 3,
+  "label": "arXiv:2602.12147",
+  "labels": [
+   "arXiv:2602.12147",
+   "TIME",
+   "TIME (2026)"
+  ]
+ },
+ {
+  "id": "2603.04444",
+  "dirs": [
+   "语义路由"
+  ],
+  "docs": [
+   "01",
+   "02"
+  ],
+  "n": 6,
+  "label": "vLLM Semantic Router",
+  "labels": [
+   "vLLM Semantic Router",
+   "vLLM Semantic Router (2026)",
+   "vLLM SR",
+   "arXiv:2603.04444"
+  ]
+ },
+ {
+  "id": "2603.04445",
+  "dirs": [
+   "语义路由"
+  ],
+  "docs": [
+   "01",
+   "02"
+  ],
+  "n": 3,
+  "label": "Dynamic Model Routing and Cascading for Efficient LLM Inference (arXiv:2603.04445)",
+  "labels": [
+   "Dynamic Model Routing and Cascading for Efficient LLM Inference (arXiv:2603.04445)",
+   "arXiv:2603.04445",
+   "Dynamic Model Routing and Cascading for Efficient LLM Inference (arXiv:2603.04445)"
+  ]
+ },
+ {
+  "id": "2603.07952",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05",
+   "06"
+  ],
+  "n": 7,
+  "label": "VisualAD",
+  "labels": [
+   "VisualAD",
+   "VisualAD",
+   "VisualAD",
+   "arXiv:2603.07952"
+  ]
+ },
+ {
+  "id": "2603.17570",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05",
+   "06"
+  ],
+  "n": 5,
+  "label": "FoMo-X",
+  "labels": [
+   "FoMo-X",
+   "FoMo-X",
+   "FoMo-X",
+   "FoMo-X (arXiv:2603.17570)"
+  ]
+ },
+ {
+  "id": "2605.20119",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03",
+   "04"
+  ],
+  "n": 4,
+  "label": "Toto 2.0",
+  "labels": [
+   "Toto 2.0",
+   "2.0",
+   "Toto 2.0 (2026)",
+   "Toto 2.0"
+  ]
+ },
+ {
+  "id": "2605.26193",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "06"
+  ],
+  "n": 1,
+  "label": "CoAD (2026)",
+  "labels": [
+   "CoAD (2026)"
+  ]
+ },
+ {
+  "id": "2608.14641",
+  "dirs": [
+   "语义路由"
+  ],
+  "docs": [
+   "01"
+  ],
+  "n": 1,
+  "label": "arXiv:2608.14641",
+  "labels": [
+   "arXiv:2608.14641"
+  ]
+ },
+ {
+  "id": "2610.06453",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05",
+   "06"
+  ],
+  "n": 2,
+  "label": "Adapting FMs for TSAD, 2026",
+  "labels": [
+   "Adapting FMs for TSAD, 2026",
+   "Adapting FMs for TSAD, 2026"
+  ]
+ },
+ {
+  "id": "2610.06693",
+  "dirs": [
+   "异常检测"
+  ],
+  "docs": [
+   "05",
+   "06"
+  ],
+  "n": 4,
+  "label": "Adapting PFNs for TAD, 2026",
+  "labels": [
+   "Adapting PFNs for TAD, 2026",
+   "Adapting PFNs for TAD, 2026",
+   "arXiv:2610.06693",
+   "Adapting PFNs for Tabular Anomaly Detection (arXiv:2610.06693)"
+  ]
+ },
+ {
+  "id": "2610.17794",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "03",
+   "04"
+  ],
+  "n": 2,
+  "label": "arXiv:2610.17794",
+  "labels": [
+   "arXiv:2610.17794",
+   "GIFT-Eval-CTX (2026)"
+  ]
+ },
+ {
+  "id": "2610.41956",
+  "dirs": [
+   "时序预测"
+  ],
+  "docs": [
+   "04"
+  ],
+  "n": 4,
+  "label": "2026 扩展版",
+  "labels": [
+   "2026 扩展版",
+   "2026 扩展版",
+   "Chronos-2 论文",
+   "Chronos-2"
+  ]
+ }
+]

@@ -1,0 +1,1268 @@
+[
+ {
+  "key": "arXiv:1704.04110",
+  "direction": "时序预测",
+  "year": "2017",
+  "title": "DeepAR: Probabilistic Forecasting with Autoregressive Recurrent Networks",
+  "authors": [
+   "David Salinas",
+   "Valentin Flunkert",
+   "Jan Gasthaus"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "1704.04110",
+  "url": "https://arxiv.org/abs/1704.04110",
+  "local_file": "论文PDF/时序预测/2017_DeepAR__arXiv-1704.04110.pdf",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "DeepAR",
+   "DeepAR (Salinas et al., 2017/2020)"
+  ],
+  "abstract": "Probabilistic forecasting, i.e. estimating the probability distribution of a time series' future given its past, is a key enabler for optimizing business processes. In retail businesses, for example, forecasting demand is crucial for having the right inventory available at the right time at the right place. In this paper we propose DeepAR, a methodology for producing accurate probabilistic forecasts, based on training an auto regressive recurrent network model on a large number of related time series. We demonstrate how by applying deep learning techniques to forecasting, one can overcome many",
+  "published": "2017-04-13",
+  "citations": 4072,
+  "cites_src": "openalex-title",
+  "matched_title": "DeepAR: Probabilistic forecasting with autoregressive recurrent networks",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:1905.10437",
+  "direction": "时序预测",
+  "year": "2019",
+  "title": "N-BEATS: Neural basis expansion analysis for interpretable time series forecasting",
+  "authors": [
+   "Boris N. Oreshkin",
+   "Dmitri Carpov",
+   "Nicolas Chapados",
+   "Yoshua Bengio"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "1905.10437",
+  "url": "https://arxiv.org/abs/1905.10437",
+  "local_file": "论文PDF/时序预测/2019_N-BEATS__arXiv-1905.10437.pdf",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "N-BEATS (ICLR 2020)"
+  ],
+  "abstract": "We focus on solving the univariate times series point forecasting problem using deep learning. We propose a deep neural architecture based on backward and forward residual links and a very deep stack of fully-connected layers. The architecture has a number of desirable properties, being interpretable, applicable without modification to a wide array of target domains, and fast to train. We test the proposed architecture on several well-known datasets, including M3, M4 and TOURISM competition datasets containing time series from diverse domains. We demonstrate state-of-the-art performance for tw",
+  "published": "2019-05-24",
+  "citations": 2421,
+  "cites_src": "openalex-title",
+  "matched_title": "N-BEATS: Neural basis expansion analysis for interpretable time series forecasting",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2012.07436",
+  "direction": "时序预测",
+  "year": "2020",
+  "title": "Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting",
+  "authors": [
+   "Haoyi Zhou",
+   "Shanghang Zhang",
+   "Jieqi Peng",
+   "Shuai Zhang",
+   "Jianxin Li",
+   "Hui Xiong",
+   "Wancai Zhang"
+  ],
+  "venue": "8 pages (main), 5 pages (appendix) and to be appeared in",
+  "arxiv_id": "2012.07436",
+  "url": "https://arxiv.org/abs/2012.07436",
+  "local_file": "论文PDF/时序预测/2020_Informer__arXiv-2012.07436.pdf",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "Informer",
+   "Informer (AAAI 2021)",
+   "Informer"
+  ],
+  "abstract": "Many real-world applications require the prediction of long sequence time-series, such as electricity consumption planning. Long sequence time-series forecasting (LSTF) demands a high prediction capacity of the model, which is the ability to capture precise long-range dependency coupling between output and input efficiently. Recent studies have shown the potential of Transformer to increase the prediction capacity. However, there are several severe issues with Transformer that prevent it from being directly applicable to LSTF, including quadratic time complexity, high memory usage, and inheren",
+  "published": "2020-12-14",
+  "citations": 12770,
+  "cites_src": "openalex-title",
+  "matched_title": "Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2105.06643",
+  "direction": "时序预测",
+  "year": "2021",
+  "title": "Monash Time Series Forecasting Archive",
+  "authors": [
+   "Rakshitha Godahewa",
+   "Christoph Bergmeir",
+   "Geoffrey I. Webb",
+   "Rob J. Hyndman",
+   "Pablo Montero-Manso"
+  ],
+  "venue": "33 pages, 3 figures, 15 tables",
+  "arxiv_id": "2105.06643",
+  "url": "https://arxiv.org/abs/2105.06643",
+  "local_file": "论文PDF/时序预测/2021_Monash Time Series Forecasting Archive__arXiv-2105.06643.pdf",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "Monash Archive"
+  ],
+  "abstract": "Many businesses and industries nowadays rely on large quantities of time series data making time series forecasting an important research area. Global forecasting models that are trained across sets of time series have shown a huge potential in providing accurate forecasts compared with the traditional univariate forecasting models that work on isolated series. However, there are currently no comprehensive time series archives for forecasting that contain datasets of time series from similar sources available for the research community to evaluate the performance of new global forecasting algo",
+  "published": "2021-05-14",
+  "citations": 496,
+  "cites_src": "openalex-title",
+  "matched_title": "Monash Time Series Forecasting Archive",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2106.13008",
+  "direction": "时序预测",
+  "year": "2021",
+  "title": "Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting",
+  "authors": [
+   "Haixu Wu",
+   "Jiehui Xu",
+   "Jianmin Wang",
+   "Mingsheng Long"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2106.13008",
+  "url": "https://arxiv.org/abs/2106.13008",
+  "local_file": "论文PDF/时序预测/2021_Autoformer__arXiv-2106.13008.pdf",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "Autoformer (NeurIPS 2021)"
+  ],
+  "abstract": "Extending the forecasting time is a critical demand for real applications, such as extreme weather early warning and long-term energy consumption planning. This paper studies the long-term forecasting problem of time series. Prior Transformer-based models adopt various self-attention mechanisms to discover the long-range dependencies. However, intricate temporal patterns of the long-term future prohibit the model from finding reliable dependencies. Also, Transformers have to adopt the sparse versions of point-wise self-attentions for long series efficiency, resulting in the information utiliza",
+  "published": "2021-06-24",
+  "citations": 7128,
+  "cites_src": "openalex-title",
+  "matched_title": "Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2201.12886",
+  "direction": "时序预测",
+  "year": "2022",
+  "title": "N-HiTS: Neural Hierarchical Interpolation for Time Series Forecasting",
+  "authors": [
+   "Cristian Challu",
+   "Kin G. Olivares",
+   "Boris N. Oreshkin",
+   "Federico Garza",
+   "Max Mergenthaler-Canseco",
+   "Artur Dubrawski"
+  ],
+  "venue": "the Thirty-Seventh AAAI Conference on Artificial",
+  "arxiv_id": "2201.12886",
+  "url": "https://arxiv.org/abs/2201.12886",
+  "local_file": "论文PDF/时序预测/2022_N-HiTS__arXiv-2201.12886.pdf",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "N-HiTS (AAAI 2023)"
+  ],
+  "abstract": "Recent progress in neural forecasting accelerated improvements in the performance of large-scale forecasting systems. Yet, long-horizon forecasting remains a very difficult task. Two common challenges afflicting the task are the volatility of the predictions and their computational complexity. We introduce N-HiTS, a model which addresses both challenges by incorporating novel hierarchical interpolation and multi-rate data sampling techniques. These techniques enable the proposed method to assemble its predictions sequentially, emphasizing components with different frequencies and scales while ",
+  "published": "2022-01-30",
+  "citations": null,
+  "cites_src": "",
+  "matched_title": ""
+ },
+ {
+  "key": "arXiv:2203.06848",
+  "direction": "时序预测",
+  "year": "2022",
+  "title": "A Comparative Study on Forecasting of Retail Sales",
+  "authors": [
+   "Md Rashidul Hasan",
+   "Muntasir A Kabir",
+   "Rezoan A Shuvro",
+   "Pankaz Das"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2203.06848",
+  "url": "https://arxiv.org/abs/2203.06848",
+  "local_file": "论文PDF/时序预测/2022_A Comparative Study on Forecasting of Retail Sales__arXiv-2203.06848.pdf",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "LightGBM",
+   "LightGBM"
+  ],
+  "abstract": "Predicting product sales of large retail companies is a challenging task considering volatile nature of trends, seasonalities, events as well as unknown factors such as market competitions, change in customer's preferences, or unforeseen events, e.g., COVID-19 outbreak. In this paper, we benchmark forecasting models on historical sales data from Walmart to predict their future sales. We provide a comprehensive theoretical overview and analysis of the state-of-the-art timeseries forecasting models. Then, we apply these models on the forecasting challenge dataset (M5 forecasting by Kaggle). Spec",
+  "published": "2022-03-14",
+  "citations": 37,
+  "cites_src": "openalex-title",
+  "matched_title": "A Comparative Study on Forecasting of Retail Sales",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2205.13504",
+  "direction": "时序预测",
+  "year": "2022",
+  "title": "Are Transformers Effective for Time Series Forecasting?",
+  "authors": [
+   "Ailing Zeng",
+   "Muxi Chen",
+   "Lei Zhang",
+   "Qiang Xu"
+  ],
+  "venue": "Code is available at https://github.com/cure-lab/LTSF-Linear",
+  "arxiv_id": "2205.13504",
+  "url": "https://arxiv.org/abs/2205.13504",
+  "local_file": "论文PDF/时序预测/2022_Are Transformers Effective for Time Series Forecasting__arXiv-2205.13504.pdf",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "DLinear (AAAI 2023)",
+   "DLinear"
+  ],
+  "abstract": "Recently, there has been a surge of Transformer-based solutions for the long-term time series forecasting (LTSF) task. Despite the growing performance over the past few years, we question the validity of this line of research in this work. Specifically, Transformers is arguably the most successful solution to extract the semantic correlations among the elements in a long sequence. However, in time series modeling, we are to extract the temporal relations in an ordered set of continuous points. While employing positional encoding and using tokens to embed sub-series in Transformers facilitate p",
+  "published": "2022-05-26",
+  "citations": 6211,
+  "cites_src": "openalex-title",
+  "matched_title": "Are Transformers Effective for Time Series Forecasting?",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2211.14730",
+  "direction": "时序预测",
+  "year": "2022",
+  "title": "A Time Series is Worth 64 Words: Long-term Forecasting with Transformers",
+  "authors": [
+   "Yuqi Nie",
+   "Nam H. Nguyen",
+   "Phanwadee Sinthong",
+   "Jayant Kalagnanam"
+  ],
+  "venue": "ICLR 2023",
+  "arxiv_id": "2211.14730",
+  "url": "https://arxiv.org/abs/2211.14730",
+  "local_file": "论文PDF/时序预测/2022_A Time Series is Worth 64 Words__arXiv-2211.14730.pdf",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "PatchTST (ICLR 2023)",
+   "PatchTST"
+  ],
+  "abstract": "We propose an efficient design of Transformer-based models for multivariate time series forecasting and self-supervised representation learning. It is based on two key components: (i) segmentation of time series into subseries-level patches which are served as input tokens to Transformer; (ii) channel-independence where each channel contains a single univariate time series that shares the same embedding and Transformer weights across all the series. Patching design naturally has three-fold benefit: local semantic information is retained in the embedding; computation and memory usage of the att",
+  "published": "2022-11-27",
+  "citations": 6778,
+  "cites_src": "openalex-title",
+  "matched_title": "A Time Series is Worth 64 Words: Long-term Forecasting with Transformers",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2310.06625",
+  "direction": "时序预测",
+  "year": "2023",
+  "title": "iTransformer: Inverted Transformers Are Effective for Time Series Forecasting",
+  "authors": [
+   "Yong Liu",
+   "Tengge Hu",
+   "Haoran Zhang",
+   "Haixu Wu",
+   "Shiyu Wang",
+   "Lintao Ma",
+   "Mingsheng Long"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2310.06625",
+  "url": "https://arxiv.org/abs/2310.06625",
+  "local_file": "论文PDF/时序预测/2023_iTransformer__arXiv-2310.06625.pdf",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "iTransformer (ICLR 2024 Spotlight)",
+   "iTransformer",
+   "iTransformer"
+  ],
+  "abstract": "The recent boom of linear forecasting models questions the ongoing passion for architectural modifications of Transformer-based forecasters. These forecasters leverage Transformers to model the global dependencies over temporal tokens of time series, with each token formed by multiple variates of the same timestamp. However, Transformers are challenged in forecasting series with larger lookback windows due to performance degradation and computation explosion. Besides, the embedding for each temporal token fuses multiple variates that represent potential delayed events and distinct physical mea",
+  "published": "2023-10-10",
+  "citations": 3935,
+  "cites_src": "openalex-title",
+  "matched_title": "iTransformer: Inverted Transformers Are Effective for Time Series Forecasting",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2310.10688",
+  "direction": "时序预测",
+  "year": "2023",
+  "title": "A decoder-only foundation model for time-series forecasting",
+  "authors": [
+   "Abhimanyu Das",
+   "Weihao Kong",
+   "Rajat Sen",
+   "Yichen Zhou"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2310.10688",
+  "url": "https://arxiv.org/abs/2310.10688",
+  "local_file": "论文PDF/时序预测/2023_A decoder-only foundation model for time-series forecasting__arXiv-2310.10688.pdf",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "TimesFM",
+   "1.0 论文",
+   "TimesFM 1.0 (ICML 2024)"
+  ],
+  "abstract": "Motivated by recent advances in large language models for Natural Language Processing (NLP), we design a time-series foundation model for forecasting whose out-of-the-box zero-shot performance on a variety of public datasets comes close to the accuracy of state-of-the-art supervised forecasting models for each individual dataset. Our model is based on pretraining a patched-decoder style attention model on a large time-series corpus, and can work well across different forecasting history lengths, prediction lengths and temporal granularities.",
+  "published": "2023-10-14",
+  "citations": 1177,
+  "cites_src": "openalex-title",
+  "matched_title": "A decoder-only foundation model for time-series forecasting",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2401.03955",
+  "direction": "时序预测",
+  "year": "2024",
+  "title": "Tiny Time Mixers (TTMs): Fast Pre-trained Models for Enhanced Zero/Few-Shot Forecasting of Multivariate Time Series",
+  "authors": [
+   "Vijay Ekambaram",
+   "Arindam Jati",
+   "Pankaj Dayama",
+   "Sumanta Mukherjee",
+   "Nam H. Nguyen",
+   "Wesley M. Gifford",
+   "Chandra Reddy",
+   "Jayant Kalagnanam"
+  ],
+  "venue": "the 38th Conference on Neural Information Processing",
+  "arxiv_id": "2401.03955",
+  "url": "https://arxiv.org/abs/2401.03955",
+  "local_file": "论文PDF/时序预测/2024_Tiny Time Mixers (TTMs)__arXiv-2401.03955.pdf",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "TTM",
+   "arXiv:2401.03955",
+   "IBM TTM (NeurIPS 2024)",
+   "TTM"
+  ],
+  "abstract": "Large pre-trained models excel in zero/few-shot learning for language and vision tasks but face challenges in multivariate time series (TS) forecasting due to diverse data characteristics. Consequently, recent research efforts have focused on developing pre-trained TS forecasting models. These models, whether built from scratch or adapted from large language models (LLMs), excel in zero/few-shot forecasting tasks. However, they are limited by slow performance, high computational demands, and neglect of cross-channel and exogenous correlations. To address this, we introduce Tiny Time Mixers (TT",
+  "published": "2024-01-08",
+  "citations": 356,
+  "cites_src": "openalex-title",
+  "matched_title": "Tiny Time Mixers (TTMs): Fast Pre-trained Models for Enhanced Zero/Few-Shot Forecasting of Multivariate Time Series",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2402.02368",
+  "direction": "时序预测",
+  "year": "2024",
+  "title": "Timer: Generative Pre-trained Transformers Are Large Time Series Models",
+  "authors": [
+   "Yong Liu",
+   "Haoran Zhang",
+   "Chenyu Li",
+   "Xiangdong Huang",
+   "Jianmin Wang",
+   "Mingsheng Long"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2402.02368",
+  "url": "https://arxiv.org/abs/2402.02368",
+  "local_file": "论文PDF/时序预测/2024_Timer__arXiv-2402.02368.pdf",
+  "docs": [
+   "04"
+  ],
+  "labels": [
+   "Timer"
+  ],
+  "abstract": "Deep learning has contributed remarkably to the advancement of time series analysis. Still, deep models can encounter performance bottlenecks in real-world data-scarce scenarios, which can be concealed due to the performance saturation with small models on current benchmarks. Meanwhile, large models have demonstrated great powers in these scenarios through large-scale pre-training. Continuous progress has been achieved with the emergence of large language models, exhibiting unprecedented abilities such as few-shot generalization, scalability, and task generality, which are however absent in sm",
+  "published": "2024-02-04",
+  "citations": 483,
+  "cites_src": "openalex-title",
+  "matched_title": "Timer: Generative Pre-trained Transformers Are Large Time Series Models",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2402.02592",
+  "direction": "时序预测",
+  "year": "2024",
+  "title": "Unified Training of Universal Time Series Forecasting Transformers",
+  "authors": [
+   "Gerald Woo",
+   "Chenghao Liu",
+   "Akshat Kumar",
+   "Caiming Xiong",
+   "Silvio Savarese",
+   "Doyen Sahoo"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2402.02592",
+  "url": "https://arxiv.org/abs/2402.02592",
+  "local_file": "论文PDF/时序预测/2024_Unified Training of Universal Time Series Forecasting Transformers__arXiv-2402.02592.pdf",
+  "docs": [
+   "04"
+  ],
+  "labels": [
+   "1.0",
+   "Moirai 1.0 (ICML 2024 Oral)"
+  ],
+  "abstract": "Deep learning for time series forecasting has traditionally operated within a one-model-per-dataset framework, limiting its potential to leverage the game-changing impact of large pre-trained models. The concept of universal forecasting, emerging from pre-training on a vast collection of time series datasets, envisions a single Large Time Series Model capable of addressing diverse downstream forecasting tasks. However, constructing such a model poses unique challenges specific to time series data: i) cross-frequency learning, ii) accommodating an arbitrary number of variates for multivariate t",
+  "published": "2024-02-04",
+  "citations": 1123,
+  "cites_src": "openalex-title",
+  "matched_title": "Unified Training of Universal Time Series Forecasting Transformers",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2402.19072",
+  "direction": "时序预测",
+  "year": "2024",
+  "title": "TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables",
+  "authors": [
+   "Yuxuan Wang",
+   "Haixu Wu",
+   "Jiaxiang Dong",
+   "Guo Qin",
+   "Haoran Zhang",
+   "Yong Liu",
+   "Yunzhong Qiu",
+   "Jianmin Wang",
+   "Mingsheng Long"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2402.19072",
+  "url": "https://arxiv.org/abs/2402.19072",
+  "local_file": "论文PDF/时序预测/2024_TimeXer__arXiv-2402.19072.pdf",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "TimeXer",
+   "TimeXer (NeurIPS 2024)",
+   "TimeXer",
+   "arXiv:2402.19072"
+  ],
+  "abstract": "Deep models have demonstrated remarkable performance in time series forecasting. However, due to the partially-observed nature of real-world applications, solely focusing on the target of interest, so-called endogenous variables, is usually insufficient to guarantee accurate forecasting. Notably, a system is often recorded into multiple variables, where the exogenous variables can provide valuable external information for endogenous variables. Thus, unlike well-established multivariate or univariate forecasting paradigms that either treat all the variables equally or ignore exogenous informati",
+  "published": "2024-02-29",
+  "citations": 985,
+  "cites_src": "openalex-title",
+  "matched_title": "TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2403.07815",
+  "direction": "时序预测",
+  "year": "2024",
+  "title": "Chronos: Learning the Language of Time Series",
+  "authors": [
+   "Abdul Fatir Ansari",
+   "Lorenzo Stella",
+   "Caner Turkmen",
+   "Xiyuan Zhang",
+   "Pedro Mercado",
+   "Huibin Shen",
+   "Oleksandr Shchur",
+   "Syama Sundar Rangapuram",
+   "Sebastian Pineda Arango",
+   "Shubham Kapoor",
+   "Jasper Zschiegner",
+   "Danielle C. Maddix",
+   "Hao Wang",
+   "Michael W. Mahoney",
+   "Kari Torkkola",
+   "Andrew Gordon Wilson",
+   "Michael Bohlke-Schneider",
+   "Yuyang Wang"
+  ],
+  "venue": "Code and model checkpoints available at",
+  "arxiv_id": "2403.07815",
+  "url": "https://arxiv.org/abs/2403.07815",
+  "local_file": "论文PDF/时序预测/2024_Chronos__arXiv-2403.07815.pdf",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "Chronos",
+   "1.0",
+   "Chronos (TMLR 2024)"
+  ],
+  "abstract": "We introduce Chronos, a simple yet effective framework for pretrained probabilistic time series models. Chronos tokenizes time series values using scaling and quantization into a fixed vocabulary and trains existing transformer-based language model architectures on these tokenized time series via the cross-entropy loss. We pretrained Chronos models based on the T5 family (ranging from 20M to 710M parameters) on a large collection of publicly available datasets, complemented by a synthetic dataset that we generated via Gaussian processes to improve generalization. In a comprehensive benchmark c",
+  "published": "2024-03-12",
+  "citations": 2027,
+  "cites_src": "openalex-title",
+  "matched_title": "Chronos: Learning the Language of Time Series",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2403.11144",
+  "direction": "时序预测",
+  "year": "2024",
+  "title": "Is Mamba Effective for Time Series Forecasting?",
+  "authors": [
+   "Zihan Wang",
+   "Fanheng Kong",
+   "Shi Feng",
+   "Ming Wang",
+   "Xiaocui Yang",
+   "Han Zhao",
+   "Daling Wang",
+   "Yifei Zhang"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2403.11144",
+  "url": "https://arxiv.org/abs/2403.11144",
+  "local_file": "论文PDF/时序预测/2024_Is Mamba Effective for Time Series Forecasting__arXiv-2403.11144.pdf",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "S-Mamba (2024)"
+  ],
+  "abstract": "In the realm of time series forecasting (TSF), it is imperative for models to adeptly discern and distill hidden patterns within historical time series data to forecast future states. Transformer-based models exhibit formidable efficacy in TSF, primarily attributed to their advantage in apprehending these patterns. However, the quadratic complexity of the Transformer leads to low computational efficiency and high costs, which somewhat hinders the deployment of the TSF model in real-world scenarios. Recently, Mamba, a selective state space model, has gained traction due to its ability to proces",
+  "published": "2024-03-17",
+  "citations": 472,
+  "cites_src": "openalex-title",
+  "matched_title": "Is Mamba effective for time series forecasting?",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2405.14616",
+  "direction": "时序预测",
+  "year": "2024",
+  "title": "TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting",
+  "authors": [
+   "Shiyu Wang",
+   "Haixu Wu",
+   "Xiaoming Shi",
+   "Tengge Hu",
+   "Huakun Luo",
+   "Lintao Ma",
+   "James Y. Zhang",
+   "Jun Zhou"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2405.14616",
+  "url": "https://arxiv.org/abs/2405.14616",
+  "local_file": "论文PDF/时序预测/2024_TimeMixer__arXiv-2405.14616.pdf",
+  "docs": [
+   "03"
+  ],
+  "labels": [
+   "TimeMixer (ICLR 2024)"
+  ],
+  "abstract": "Time series forecasting is widely used in extensive applications, such as traffic planning and weather forecasting. However, real-world time series usually present intricate temporal variations, making forecasting extremely challenging. Going beyond the mainstream paradigms of plain decomposition and multiperiodicity analysis, we analyze temporal variations in a novel view of multiscale-mixing, which is based on an intuitive but important observation that time series present distinct patterns in different sampling scales. The microscopic and the macroscopic information are reflected in fine an",
+  "published": "2024-05-23",
+  "citations": 1834,
+  "cites_src": "openalex-title",
+  "matched_title": "TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2409.16040",
+  "direction": "时序预测",
+  "year": "2024",
+  "title": "Time-MoE: Billion-Scale Time Series Foundation Models with Mixture of Experts",
+  "authors": [
+   "Xiaoming Shi",
+   "Shiyu Wang",
+   "Yuqi Nie",
+   "Dianqi Li",
+   "Zhou Ye",
+   "Qingsong Wen",
+   "Ming Jin"
+  ],
+  "venue": "the 13th International Conference on Learning",
+  "arxiv_id": "2409.16040",
+  "url": "https://arxiv.org/abs/2409.16040",
+  "local_file": "论文PDF/时序预测/2024_Time-MoE__arXiv-2409.16040.pdf",
+  "docs": [
+   "04"
+  ],
+  "labels": [
+   "arXiv:2409.16040",
+   "Time-MoE (ICLR 2025 Spotlight)",
+   "Time-MoE"
+  ],
+  "abstract": "Deep learning for time series forecasting has seen significant advancements over the past decades. However, despite the success of large-scale pre-training in language and vision domains, pre-trained time series models remain limited in scale and operate at a high cost, hindering the development of larger capable forecasting models in real-world applications. In response, we introduce Time-MoE, a scalable and unified architecture designed to pre-train larger, more capable forecasting foundation models while reducing inference costs. By leveraging a sparse mixture-of-experts (MoE) design, Time-",
+  "published": "2024-09-24",
+  "citations": 315,
+  "cites_src": "openalex-title",
+  "matched_title": "Time-MoE: Billion-Scale Time Series Foundation Models with Mixture of Experts",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2410.04803",
+  "direction": "时序预测",
+  "year": "2024",
+  "title": "Timer-XL: Long-Context Transformers for Unified Time Series Forecasting",
+  "authors": [
+   "Yong Liu",
+   "Guo Qin",
+   "Xiangdong Huang",
+   "Jianmin Wang",
+   "Mingsheng Long"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2410.04803",
+  "url": "https://arxiv.org/abs/2410.04803",
+  "local_file": "论文PDF/时序预测/2024_Timer-XL__arXiv-2410.04803.pdf",
+  "docs": [
+   "04"
+  ],
+  "labels": [
+   "Timer-XL",
+   "Timer-XL (ICLR 2025)"
+  ],
+  "abstract": "We present Timer-XL, a causal Transformer for unified time series forecasting. To uniformly predict multidimensional time series, we generalize next token prediction, predominantly adopted for 1D token sequences, to multivariate next token prediction. The paradigm formulates various forecasting tasks as a long-context prediction problem. We opt for decoder-only Transformers that capture causal dependencies from varying-length contexts for unified forecasting, making predictions on non-stationary univariate time series, multivariate series with complicated dynamics and correlations, as well as ",
+  "published": "2024-10-07",
+  "citations": 176,
+  "cites_src": "openalex-title",
+  "matched_title": "Timer-XL: Long-Context Transformers for Unified Time Series Forecasting",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2410.10393",
+  "direction": "时序预测",
+  "year": "2024",
+  "title": "GIFT-Eval: A Benchmark For General Time Series Forecasting Model Evaluation",
+  "authors": [
+   "Taha Aksu",
+   "Gerald Woo",
+   "Juncheng Liu",
+   "Xu Liu",
+   "Chenghao Liu",
+   "Silvio Savarese",
+   "Caiming Xiong",
+   "Doyen Sahoo"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2410.10393",
+  "url": "https://arxiv.org/abs/2410.10393",
+  "local_file": "论文PDF/时序预测/2024_GIFT-Eval__arXiv-2410.10393.pdf",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "arXiv:2410.10393",
+   "GIFT-Eval",
+   "GIFT-Eval",
+   "GIFT-Eval"
+  ],
+  "abstract": "Time series foundation models excel in zero-shot forecasting, handling diverse tasks without explicit training. However, the advancement of these models has been hindered by the lack of comprehensive benchmarks. To address this gap, we introduce the General Time Series Forecasting Model Evaluation, GIFT-Eval, a pioneering benchmark aimed at promoting evaluation across diverse datasets. GIFT-Eval encompasses 23 datasets over 144,000 time series and 177 million data points, spanning seven domains, 10 frequencies, multivariate inputs, and prediction lengths ranging from short to long-term forecas",
+  "published": "2024-10-14",
+  "citations": 337,
+  "cites_src": "openalex-title",
+  "matched_title": "GIFT-Eval: A Benchmark For General Time Series Forecasting Model Evaluation",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2410.10469",
+  "direction": "时序预测",
+  "year": "2024",
+  "title": "Moirai-MoE: Empowering Time Series Foundation Models with Sparse Mixture of Experts",
+  "authors": [
+   "Xu Liu",
+   "Juncheng Liu",
+   "Gerald Woo",
+   "Taha Aksu",
+   "Yuxuan Liang",
+   "Roger Zimmermann",
+   "Chenghao Liu",
+   "Silvio Savarese",
+   "Caiming Xiong",
+   "Doyen Sahoo"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2410.10469",
+  "url": "https://arxiv.org/abs/2410.10469",
+  "local_file": "论文PDF/时序预测/2024_Moirai-MoE__arXiv-2410.10469.pdf",
+  "docs": [
+   "04"
+  ],
+  "labels": [
+   "MoE",
+   "Moirai-MoE (2024.10)"
+  ],
+  "abstract": "Time series foundation models have demonstrated impressive performance as zero-shot forecasters. However, achieving effectively unified training on time series remains an open challenge. Existing approaches introduce some level of model specialization to account for the highly heterogeneous nature of time series data. For instance, Moirai pursues unified training by employing multiple input/output projection layers, each tailored to handle time series at a specific frequency. Similarly, TimesFM maintains a frequency embedding dictionary for this purpose. We identify two major drawbacks to this",
+  "published": "2024-10-14",
+  "citations": 221,
+  "cites_src": "openalex-title",
+  "matched_title": "Moirai-MoE: Empowering Time Series Foundation Models with Sparse Mixture of Experts",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2410.16032",
+  "direction": "时序预测",
+  "year": "2024",
+  "title": "TimeMixer++: A General Time Series Pattern Machine for Universal Predictive Analysis",
+  "authors": [
+   "Shiyu Wang",
+   "Jiawei Li",
+   "Xiaoming Shi",
+   "Zhou Ye",
+   "Baichuan Mo",
+   "Wenze Lin",
+   "Shengtong Ju",
+   "Zhixuan Chu",
+   "Ming Jin"
+  ],
+  "venue": "the 13th International Conference on Learning",
+  "arxiv_id": "2410.16032",
+  "url": "https://arxiv.org/abs/2410.16032",
+  "local_file": "论文PDF/时序预测/2024_TimeMixer++__arXiv-2410.16032.pdf",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "TimeMixer++ (ICLR 2025 Oral)",
+   "TimeMixer++",
+   "arXiv:2410.16032",
+   "TimeMixer++ (ICLR 2025 Oral)"
+  ],
+  "abstract": "Time series analysis plays a critical role in numerous applications, supporting tasks such as forecasting, classification, anomaly detection, and imputation. In this work, we present the time series pattern machine (TSPM), a model designed to excel in a broad range of time series tasks through powerful representation and pattern extraction capabilities. Traditional time series models often struggle to capture universal patterns, limiting their effectiveness across diverse tasks. To address this, we define multiple scales in the time domain and various resolutions in the frequency domain, emplo",
+  "published": "2024-10-21",
+  "citations": 246,
+  "cites_src": "openalex-title",
+  "matched_title": "TimeMixer++: A General Time Series Pattern Machine for Universal Predictive Analysis",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2501.02945",
+  "direction": "时序预测",
+  "year": "2025",
+  "title": "From Tables to Time: Extending TabPFN-v2 to Time Series Forecasting",
+  "authors": [
+   "Shi Bin Hoo",
+   "Samuel Müller",
+   "David Salinas",
+   "Frank Hutter"
+  ],
+  "venue": "This revision extends the previous version by adding",
+  "arxiv_id": "2501.02945",
+  "url": "https://arxiv.org/abs/2501.02945",
+  "local_file": "论文PDF/时序预测/2025_From Tables to Time__arXiv-2501.02945.pdf",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "TabPFN-TS",
+   "arXiv:2501.02945",
+   "TabPFN-TS (2025–2026)",
+   "TabPFN-TS"
+  ],
+  "abstract": "Recent progress in foundation models has enabled strong zero-shot performance for time series forecasting. In this work, we show that such capabilities can also emerge from tabular foundation models. We introduce TabPFN-TS, a simple method that treats forecasting as a tabular regression problem by combining lightweight temporal featurization with the pretrained TabPFN-v2. This formulation requires no time-series-specific pretraining and naturally supports both univariate and covariate-informed forecasting. Despite its compact size (11M parameters), TabPFN-TS achieves state-of-the-art performan",
+  "published": "2025-01-06",
+  "citations": 156,
+  "cites_src": "openalex-title",
+  "matched_title": "From Tables to Time: Extending TabPFN-v2 to Time Series Forecasting",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2502.00816",
+  "direction": "时序预测",
+  "year": "2025",
+  "title": "Sundial: A Family of Highly Capable Time Series Foundation Models",
+  "authors": [
+   "Yong Liu",
+   "Guo Qin",
+   "Zhiyuan Shi",
+   "Zhi Chen",
+   "Caiyin Yang",
+   "Xiangdong Huang",
+   "Jianmin Wang",
+   "Mingsheng Long"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2502.00816",
+  "url": "https://arxiv.org/abs/2502.00816",
+  "local_file": "论文PDF/时序预测/2025_Sundial__arXiv-2502.00816.pdf",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "Sundial",
+   "Sundial",
+   "arXiv:2502.00816",
+   "Sundial (ICML 2025 Oral)"
+  ],
+  "abstract": "We introduce Sundial, a family of native, flexible, and scalable time series foundation models. To predict the next-patch's distribution, we propose a TimeFlow Loss based on flow-matching, which facilitates native pre-training of Transformers on continuous-valued time series without discrete tokenization. Conditioned on arbitrary-length time series, our models are pre-trained without specifying any prior distribution and can generate multiple probable predictions, achieving more flexibility in representation learning than using parametric densities. Towards time series foundation models, we le",
+  "published": "2025-02-02",
+  "citations": 264,
+  "cites_src": "openalex-title",
+  "matched_title": "Sundial: A Family of Highly Capable Time Series Foundation Models",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2505.14766",
+  "direction": "时序预测",
+  "year": "2025",
+  "title": "This Time is Different: An Observability Perspective on Time Series Foundation Models",
+  "authors": [
+   "Ben Cohen",
+   "Emaad Khwaja",
+   "Youssef Doubli",
+   "Salahidine Lemaachi",
+   "Chris Lettieri",
+   "Charles Masson",
+   "Hugo Miccinilli",
+   "Elise Ramé",
+   "Qiqi Ren",
+   "Afshin Rostamizadeh",
+   "Jean Ogier du Terrail",
+   "Anna-Monica Toon",
+   "Kan Wang",
+   "Stephan Xie",
+   "Zongzhe Xu",
+   "Viktoriya Zhukova",
+   "David Asker",
+   "Ameet Talwalkar",
+   "Othmane Abou-Amal"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2505.14766",
+  "url": "https://arxiv.org/abs/2505.14766",
+  "local_file": "论文PDF/时序预测/2025_This Time is Different__arXiv-2505.14766.pdf",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "arXiv:2505.14766",
+   "1.0",
+   "Toto 1.0 (NeurIPS 2025)"
+  ],
+  "abstract": "We introduce Toto, a time series forecasting foundation model with 151 million parameters. Toto uses a modern decoder-only architecture coupled with architectural innovations designed to account for specific challenges found in multivariate observability time series data. Toto's pre-training corpus is a mixture of observability data, open datasets, and synthetic data, and is 4-10$\\times$ larger than those of leading time series foundation models. Additionally, we introduce BOOM, a large-scale benchmark consisting of 350 million observations across 2,807 real-world time series. For both Toto an",
+  "published": "2025-05-20",
+  "citations": 112,
+  "cites_src": "openalex-title",
+  "matched_title": "This Time is Different: An Observability Perspective on Time Series Foundation Models",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2505.23719",
+  "direction": "时序预测",
+  "year": "2025",
+  "title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+  "authors": [
+   "Andreas Auer",
+   "Patrick Podest",
+   "Daniel Klotz",
+   "Sebastian Böck",
+   "Günter Klambauer",
+   "Sepp Hochreiter"
+  ],
+  "venue": "presented at NeurIPS 2025",
+  "arxiv_id": "2505.23719",
+  "url": "https://arxiv.org/abs/2505.23719",
+  "local_file": "论文PDF/时序预测/2025_TiRex__arXiv-2505.23719.pdf",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "TiRex (NeurIPS 2025)",
+   "TiRex",
+   "TiRex",
+   "arXiv:2505.23719"
+  ],
+  "abstract": "In-context learning, the ability of large language models to perform tasks using only examples provided in the prompt, has recently been adapted for time series forecasting. This paradigm enables zero-shot prediction, where past values serve as context for forecasting future values, making powerful forecasting tools accessible to non-experts and increasing the performance when training data are scarce. Most existing zero-shot forecasting approaches rely on transformer architectures, which, despite their success in language, often fall short of expectations in time series forecasting, where rec",
+  "published": "2025-05-29",
+  "citations": 188,
+  "cites_src": "openalex-title",
+  "matched_title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2509.22295",
+  "direction": "时序预测",
+  "year": "2025",
+  "title": "Aurora: Towards Universal Generative Multimodal Time Series Forecasting",
+  "authors": [
+   "Xingjian Wu",
+   "Jianxin Jin",
+   "Wanghui Qiu",
+   "Peng Chen",
+   "Yang Shu",
+   "Bin Yang",
+   "Chenjuan Guo"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2509.22295",
+  "url": "https://arxiv.org/abs/2509.22295",
+  "local_file": "论文PDF/时序预测/2025_Aurora__arXiv-2509.22295.pdf",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "Aurora",
+   "arXiv:2509.22295",
+   "Aurora (ICLR 2026)",
+   "Aurora"
+  ],
+  "abstract": "Cross-domain generalization is very important in Time Series Forecasting because similar historical information may lead to distinct future trends due to the domain-specific characteristics. Recent works focus on building unimodal time series foundation models and end-to-end multimodal supervised models. Since domain-specific knowledge is often contained in modalities like texts, the former lacks the explicit utilization of them, thus hindering the performance. The latter is tailored for end-to-end scenarios and does not support zero-shot inference for cross-domain scenarios. In this work, we ",
+  "published": "2025-09-26",
+  "citations": null,
+  "cites_src": "",
+  "matched_title": ""
+ },
+ {
+  "key": "arXiv:2509.26468",
+  "direction": "时序预测",
+  "year": "2025",
+  "title": "fev-bench: A Realistic Benchmark for Time Series Forecasting",
+  "authors": [
+   "Oleksandr Shchur",
+   "Abdul Fatir Ansari",
+   "Caner Turkmen",
+   "Lorenzo Stella",
+   "Nick Erickson",
+   "Pablo Guerron",
+   "Michael Bohlke-Schneider",
+   "Yuyang Wang"
+  ],
+  "venue": "Publushed at NeurIPS 2026, Evaluations & Datasets Track",
+  "arxiv_id": "2509.26468",
+  "url": "https://arxiv.org/abs/2509.26468",
+  "local_file": "论文PDF/时序预测/2025_fev-bench__arXiv-2509.26468.pdf",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "arXiv:2509.26468",
+   "fev-bench",
+   "fev-bench",
+   "fev-bench"
+  ],
+  "abstract": "Benchmark quality is critical for meaningful evaluation and sustained progress in time series forecasting, particularly with the rise of pretrained models. Existing benchmarks often have limited domain coverage or overlook real-world settings such as tasks with covariates. Their aggregation procedures frequently lack statistical rigor, making it unclear whether observed performance differences reflect true improvements or random variation. Many benchmarks lack consistent evaluation infrastructure or are too rigid for integration into existing pipelines. To address these gaps, we propose fev-be",
+  "published": "2025-09-30",
+  "citations": null,
+  "cites_src": "",
+  "matched_title": ""
+ },
+ {
+  "key": "arXiv:2510.15821",
+  "direction": "时序预测",
+  "year": "2025",
+  "title": "Chronos-2: From Univariate to Universal Forecasting",
+  "authors": [
+   "Abdul Fatir Ansari",
+   "Oleksandr Shchur",
+   "Jaris Küken",
+   "Andreas Auer",
+   "Boran Han",
+   "Pedro Mercado",
+   "Syama Sundar Rangapuram",
+   "Huibin Shen",
+   "Lorenzo Stella",
+   "Xiyuan Zhang",
+   "Mononito Goswami",
+   "Shubham Kapoor",
+   "Danielle C. Maddix",
+   "Pablo Guerron",
+   "Tony Hu",
+   "Junming Yin",
+   "Nick Erickson",
+   "Prateek Mutalik Desai",
+   "Hao Wang",
+   "Huzefa Rangwala",
+   "George Karypis",
+   "Yuyang Wang",
+   "Michael Bohlke-Schneider"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2510.15821",
+  "url": "https://arxiv.org/abs/2510.15821",
+  "local_file": "论文PDF/时序预测/2025_Chronos-2__arXiv-2510.15821.pdf",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "Chronos-2",
+   "Chronos-2",
+   "Chronos-2",
+   "Chronos-2"
+  ],
+  "abstract": "Pretrained time series models have enabled inference-only forecasting systems that produce accurate predictions without task-specific training. However, existing approaches largely focus on univariate forecasting, limiting their applicability in real-world scenarios where multivariate data and covariates play a crucial role. We present Chronos-2, a pretrained model capable of handling univariate, multivariate, and covariate-informed forecasting tasks in a zero-shot manner. Chronos-2 employs a group attention mechanism that facilitates in-context learning (ICL) through efficient information sha",
+  "published": "2025-10-17",
+  "citations": null,
+  "cites_src": "",
+  "matched_title": ""
+ },
+ {
+  "key": "arXiv:2510.25502",
+  "direction": "时序预测",
+  "year": "2025",
+  "title": "TempoPFN: Synthetic Pre-training of Linear RNNs for Zero-shot Time Series Forecasting",
+  "authors": [
+   "Vladyslav Moroshan",
+   "Julien Siems",
+   "Arber Zela",
+   "Timur Carstensen",
+   "Frank Hutter"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2510.25502",
+  "url": "https://arxiv.org/abs/2510.25502",
+  "local_file": "论文PDF/时序预测/2025_TempoPFN__arXiv-2510.25502.pdf",
+  "docs": [
+   "04"
+  ],
+  "labels": [
+   "TempoPFN"
+  ],
+  "abstract": "Foundation models for zero-shot time series forecasting face challenges in efficient long-horizon prediction and reproducibility, with existing synthetic-only approaches underperforming on challenging benchmarks. This paper presents TempoPFN, a univariate time series foundation model based on linear Recurrent Neural Networks (RNNs) pre-trained exclusively on synthetic data. The model uses a GatedDeltaProduct architecture with state-weaving for fully parallelizable training across sequence lengths, eliminating the need for windowing or summarization techniques while maintaining robust temporal ",
+  "published": "2025-10-29",
+  "citations": null,
+  "cites_src": "",
+  "matched_title": ""
+ },
+ {
+  "key": "arXiv:2511.11698",
+  "direction": "时序预测",
+  "year": "2025",
+  "title": "Moirai 2.0: When Less Is More for Time Series Forecasting",
+  "authors": [
+   "Chenghao Liu",
+   "Taha Aksu",
+   "Juncheng Liu",
+   "Xu Liu",
+   "Hanshu Yan",
+   "Quang Pham",
+   "Silvio Savarese",
+   "Doyen Sahoo",
+   "Caiming Xiong",
+   "Junnan Li"
+  ],
+  "venue": "16 pages, 13 figures, and 1 table",
+  "arxiv_id": "2511.11698",
+  "url": "https://arxiv.org/abs/2511.11698",
+  "local_file": "论文PDF/时序预测/2025_Moirai 2.0__arXiv-2511.11698.pdf",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "Moirai 2.0",
+   "Moirai 2.0",
+   "2.0",
+   "Moirai 2.0 (2025.11)"
+  ],
+  "abstract": "We introduce Moirai 2.0, a decoder-only time-series foundation model trained on a new corpus of 36M series. The model adopts quantile forecasting and multi-token prediction, improving both probabilistic accuracy and inference efficiency. On the Gift-Eval benchmark, it ranks among the top pretrained models while achieving a strong trade-off between accuracy, speed, and model size. Compared to Moirai 1.0, Moirai 2.0 replaces masked-encoder training, multi-patch inputs, and mixture-distribution outputs with a simpler decoder-only architecture, single patch, and quantile loss. Ablation studies iso",
+  "published": "2025-11-12",
+  "citations": null,
+  "cites_src": "",
+  "matched_title": ""
+ },
+ {
+  "key": "arXiv:2602.12147",
+  "direction": "时序预测",
+  "year": "2026",
+  "title": "It's TIME: Towards the Next Generation of Time Series Forecasting Benchmarks",
+  "authors": [
+   "Zhongzheng Qiao",
+   "Sheng Pan",
+   "Anni Wang",
+   "Viktoriya Zhukova",
+   "Yong Liu",
+   "Xudong Jiang",
+   "Qingsong Wen",
+   "Mingsheng Long",
+   "Ming Jin",
+   "Chenghao Liu"
+  ],
+  "venue": "ICML 2026. Camera-ready version",
+  "arxiv_id": "2602.12147",
+  "url": "https://arxiv.org/abs/2602.12147",
+  "local_file": "论文PDF/时序预测/2026_It's TIME__arXiv-2602.12147.pdf",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "arXiv:2602.12147",
+   "TIME",
+   "TIME (2026)"
+  ],
+  "abstract": "Time series foundation models (TSFMs) are revolutionizing the forecasting landscape from specific dataset modeling to generalizable task evaluation. However, we contend that existing benchmarks exhibit common limitations in four dimensions: constrained data composition dominated by reused legacy sources, compromised data integrity lacking rigorous quality assurance, misaligned task formulations detached from real-world contexts, and rigid analysis perspectives that obscure generalizable insights. To bridge these gaps, we introduce TIME, a next-generation task-centric benchmark comprising 50 fr",
+  "published": "2026-02-12",
+  "citations": null,
+  "cites_src": "",
+  "matched_title": ""
+ },
+ {
+  "key": "arXiv:2605.20119",
+  "direction": "时序预测",
+  "year": "2026",
+  "title": "Toto 2.0: Time Series Forecasting Enters the Scaling Era",
+  "authors": [
+   "Emaad Khwaja",
+   "Chris Lettieri",
+   "Gerald Woo",
+   "Eden Belouadah",
+   "Marc Cenac",
+   "Guillaume Jarry",
+   "Enguerrand Paquin",
+   "Xunyi Zhao",
+   "Viktoriya Zhukov",
+   "Othmane Abou-Amal",
+   "Chenghao Liu",
+   "Ameet Talwalkar",
+   "David Asker"
+  ],
+  "venue": "Code: https://github.com/DataDog/toto Weights:",
+  "arxiv_id": "2605.20119",
+  "url": "https://arxiv.org/abs/2605.20119",
+  "local_file": "论文PDF/时序预测/2026_Toto 2.0__arXiv-2605.20119.pdf",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "Toto 2.0",
+   "2.0",
+   "Toto 2.0 (2026)",
+   "Toto 2.0"
+  ],
+  "abstract": "We show that time series foundation models scale: a single training recipe produces reliable forecast-quality improvements from 4M to 2.5B parameters. We release Toto 2.0, a family of five open-weights forecasting models trained under this recipe. The Toto 2.0 family sets a new state of the art on three forecasting benchmarks: BOOM, our observability benchmark; GIFT-Eval, the standard general-purpose benchmark; and the recent contamination-resistant TIME benchmark. This report describes our experimental results and details the design decisions behind Toto 2.0: its architecture and training rec",
+  "published": "2026-05-19",
+  "citations": null,
+  "cites_src": "",
+  "matched_title": ""
+ },
+ {
+  "key": "arXiv:2610.17794",
+  "direction": "时序预测",
+  "year": "2026",
+  "title": "GIFT-Eval-CTX: A Benchmark For Contextual Forecasting Model Evaluation",
+  "authors": [
+   "Xu Liu",
+   "Hanshu Yan",
+   "Taha Aksu",
+   "Quang Pham",
+   "Zhongzheng Qiao",
+   "Jun Hao Liew",
+   "Silvio Savarese",
+   "Doyen Sahoo",
+   "Junnan Li"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2610.17794",
+  "url": "https://arxiv.org/abs/2610.17794",
+  "local_file": "论文PDF/时序预测/2026_GIFT-Eval-CTX__arXiv-2610.17794.pdf",
+  "docs": [
+   "03",
+   "04"
+  ],
+  "labels": [
+   "arXiv:2610.17794",
+   "GIFT-Eval-CTX (2026)"
+  ],
+  "abstract": "Contextual forecasting seeks to improve time series forecasting by incorporating forward-looking information, such as planned events, external conditions, and expert expectations. However, reliable evaluation remains difficult: existing benchmarks often have limited domain coverage, lack standardized history-future splits, or provide text that is not guaranteed to inform the future. We introduce GIFT-Eval-CTX, a benchmark that isolates whether forecasting methods can translate verified future information into accurate numerical trajectories. Built upon GIFT-Eval, GIFT-Eval-CTX contains 10,000 ",
+  "published": "2026-10-13",
+  "citations": 1,
+  "cites_src": "openalex-title",
+  "matched_title": "GIFT-Eval-CTX: A Benchmark For Contextual Forecasting Model Evaluation",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2610.41956",
+  "direction": "时序预测",
+  "year": "2026",
+  "title": "Chronos-2: A foundation model for multivariate time series forecasting",
+  "authors": [
+   "Abdul Fatir Ansari",
+   "Oleksandr Shchur",
+   "Jaris Küken",
+   "Andreas Auer",
+   "Boran Han",
+   "Pedro Mercado",
+   "Syama Sundar Rangapuram",
+   "Huibin Shen",
+   "Lorenzo Stella",
+   "Xiyuan Zhang",
+   "Mononito Goswami",
+   "Shubham Kapoor",
+   "Danielle C. Maddix",
+   "Pablo Guerron",
+   "Florian Saupe",
+   "Markus Reichstein",
+   "Tony Hu",
+   "Junming Yin",
+   "Nick Erickson",
+   "Prateek Mutalik Desai",
+   "Hao Wang",
+   "Huzefa Rangwala",
+   "George Karypis",
+   "Yuyang Wang",
+   "Michael Bohlke-Schneider"
+  ],
+  "venue": "41 pages, 9 figures. Extended version of the Chronos-2",
+  "arxiv_id": "2610.41956",
+  "url": "https://arxiv.org/abs/2610.41956",
+  "local_file": "论文PDF/时序预测/2026_Chronos-2__arXiv-2610.41956.pdf",
+  "docs": [
+   "04"
+  ],
+  "labels": [
+   "2026 扩展版",
+   "2026 扩展版",
+   "Chronos-2 论文",
+   "Chronos-2"
+  ],
+  "abstract": "Accurate forecasting with uncertainty quantification is critical in a variety of scientific applications ranging from epidemiology and economics to energy systems and earth sciences. Yet most forecasting models still need to be developed and trained separately for each domain-specific dataset. Time series foundation models (TSFMs) aim to remove this limitation and enable the application of the same model across domains through large-scale pretraining. However, most existing TSFMs treat each time series independently and therefore cannot model interactions among time series and external drivers",
+  "published": "2026-10-30",
+  "citations": null,
+  "cites_src": "",
+  "matched_title": ""
+ },
+ {
+  "key": "arXiv:2603.04791",
+  "direction": "时序预测",
+  "year": "2026",
+  "title": "Timer-S1: A Billion-Scale Time Series Foundation Model with Serial Scaling",
+  "authors": [
+   "Yong Liu",
+   "Xingjian Su",
+   "Shiyu Wang",
+   "Haoran Zhang",
+   "Haixuan Liu",
+   "Yuxuan Wang",
+   "Zhou Ye",
+   "Yang Xiang",
+   "Jianmin Wang",
+   "Mingsheng Long"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2603.04791",
+  "url": "https://arxiv.org/abs/2603.04791",
+  "local_file": "论文PDF/时序预测/2026_Timer-S1__arXiv-2603.04791.pdf",
+  "docs": [
+   "04"
+  ],
+  "labels": [],
+  "abstract": "",
+  "published": "",
+  "citations": 36,
+  "cites_src": "openalex-title",
+  "matched_title": "Timer-S1: A Billion-Scale Time Series Foundation Model with Serial Scaling",
+  "match_score": 1.0
+ }
+]

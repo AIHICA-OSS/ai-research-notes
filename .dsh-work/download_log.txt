@@ -1,0 +1,3 @@
+[  1/107] OK    论文PDF/时序预测/2017_DeepAR__arXiv-1704.04110.pdf (0.6 MB)
+[  2/107] OK    论文PDF/时序预测/2019_N-BEATS__arXiv-1905.10437.pdf (1.1 MB)
+[  3/107] OK    论文PDF/异常检测/2020_PaDiM__arXiv-2011.08785.pdf (1.2 MB)

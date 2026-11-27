@@ -1,0 +1,57 @@
+[  1/101] SKIP  论文PDF/时序预测/2017_DeepAR__arXiv-1704.04110.pdf
+[  1/101] SKIP  论文PDF/时序预测/2019_N-BEATS__arXiv-1905.10437.pdf
+[  1/101] SKIP  论文PDF/异常检测/2020_PaDiM__arXiv-2011.08785.pdf
+[  1/101] SKIP  论文PDF/时序预测/2020_Informer__arXiv-2012.07436.pdf
+[  1/101] SKIP  论文PDF/异常检测/2021_Student-Teacher Feature Pyramid Matching for Anomaly Detection__arXiv-2103.04257.pdf
+[  1/101] SKIP  论文PDF/时序预测/2021_Monash Time Series Forecasting Archive__arXiv-2105.06643.pdf
+[  1/101] SKIP  论文PDF/异常检测/2021_Towards Total Recall in Industrial Anomaly Detection__arXiv-2106.08265.pdf
+[  1/101] SKIP  论文PDF/时序预测/2021_Autoformer__arXiv-2106.13008.pdf
+[  1/101] SKIP  论文PDF/异常检测/2021_Towards a Rigorous Evaluation of Time-series Anomaly Detection__arXiv-2109.05257.pdf
+[  1/101] SKIP  论文PDF/异常检测/2021_Anomaly Transformer__arXiv-2110.02642.pdf
+[  1/101] SKIP  论文PDF/异常检测/2022_TranAD__arXiv-2201.07284.pdf
+[  1/101] SKIP  论文PDF/时序预测/2022_N-HiTS__arXiv-2201.12886.pdf
+[  1/101] SKIP  论文PDF/时序预测/2022_A Comparative Study on Forecasting of Retail Sales__arXiv-2203.06848.pdf
+[  1/101] SKIP  论文PDF/时序预测/2022_Are Transformers Effective for Time Series Forecasting__arXiv-2205.13504.pdf
+[  1/101] SKIP  论文PDF/异常检测/2022_Hyperparameter Sensitivity in Deep Outlier Detection_ Analysis and a Scalable__arXiv-2206.07647.pdf
+[  1/101] SKIP  论文PDF/异常检测/2022_ADBench__arXiv-2206.09426.pdf
+[  1/101] SKIP  论文PDF/异常检测/2022_SPot-the-Difference Self-Supervised Pre-training for Anomaly Detection and Segmentation__arXiv-2207.14315.pdf
+[  1/101] SKIP  论文PDF/时序预测/2022_A Time Series is Worth 64 Words__arXiv-2211.14730.pdf
+[  1/101] SKIP  论文PDF/异常检测/2023_WinCLIP__arXiv-2303.14814.pdf
+[  1/101] SKIP  论文PDF/异常检测/2023_SimpleNet__arXiv-2303.15140.pdf
+[  1/101] SKIP  论文PDF/语义路由/2023_FrugalGPT__arXiv-2305.05176.pdf
+[  1/101] SKIP  论文PDF/异常检测/2023_GADBench__arXiv-2306.12251.pdf
+[  1/101] SKIP  论文PDF/异常检测/2023_AnomalyGPT__arXiv-2308.15366.pdf
+[  1/101] SKIP  论文PDF/时序预测/2023_iTransformer__arXiv-2310.06625.pdf
+[  1/101] SKIP  论文PDF/时序预测/2023_A decoder-only foundation model for time-series forecasting__arXiv-2310.10688.pdf
+[  1/101] SKIP  论文PDF/异常检测/2023_AnomalyCLIP__arXiv-2310.18961.pdf
+[  1/101] SKIP  论文PDF/时序预测/2024_Tiny Time Mixers (TTMs)__arXiv-2401.03955.pdf
+[  1/101] SKIP  论文PDF/异常检测/2024_MuSc__arXiv-2401.16753.pdf
+[  1/101] SKIP  论文PDF/时序预测/2024_Timer__arXiv-2402.02368.pdf
+[  1/101] SKIP  论文PDF/时序预测/2024_Unified Training of Universal Time Series Forecasting Transformers__arXiv-2402.02592.pdf
+[  1/101] SKIP  论文PDF/异常检测/2024_MOMENT__arXiv-2402.03885.pdf
+[  1/101] SKIP  论文PDF/时序预测/2024_TimeXer__arXiv-2402.19072.pdf
+[  1/101] SKIP  论文PDF/时序预测/2024_Chronos__arXiv-2403.07815.pdf
+[  1/101] SKIP  论文PDF/异常检测/2024_Anomaly Detection Based on Isolation Mechanisms_ A Survey__arXiv-2403.10802.pdf
+[  1/101] SKIP  论文PDF/时序预测/2024_Is Mamba Effective for Time Series Forecasting__arXiv-2403.11144.pdf
+[  1/101] SKIP  论文PDF/语义路由/2024_RouterBench__arXiv-2403.12031.pdf
+[  1/101] SKIP  论文PDF/语义路由/2024_Hybrid LLM__arXiv-2404.14618.pdf
+[  1/101] SKIP  论文PDF/异常检测/2024_Dinomaly__arXiv-2405.14325.pdf
+[  1/101] OK    论文PDF/时序预测/2024_TimeMixer__arXiv-2405.14616.pdf (5.8 MB)
+[  2/101] SKIP  论文PDF/异常检测/2024_Towards a General Time Series Anomaly Detector with Adaptive Bottlenecks and Dual__arXiv-2405.15273.pdf
+[  2/101] SKIP  论文PDF/语义路由/2024_RouteLLM__arXiv-2406.18665.pdf
+[  2/101] SKIP  论文PDF/异常检测/2024_AdaCLIP__arXiv-2407.15795.pdf
+[  2/101] SKIP  论文PDF/异常检测/2024_FoMo-0D__arXiv-2409.05672.pdf
+[  2/101] SKIP  论文PDF/时序预测/2024_Time-MoE__arXiv-2409.16040.pdf
+[  2/101] SKIP  论文PDF/语义路由/2024_RouterDC__arXiv-2409.19886.pdf
+[  2/101] SKIP  论文PDF/语义路由/2024_EmbedLLM__arXiv-2410.02223.pdf
+[  2/101] SKIP  论文PDF/语义路由/2024_GraphRouter__arXiv-2410.03834.pdf
+[  2/101] OK    论文PDF/时序预测/2024_Timer-XL__arXiv-2410.04803.pdf (4.1 MB)
+[  3/101] SKIP  论文PDF/异常检测/2024_MMAD__arXiv-2410.09453.pdf
+[  3/101] OK    论文PDF/时序预测/2024_GIFT-Eval__arXiv-2410.10393.pdf (1.0 MB)
+[  4/101] OK    论文PDF/时序预测/2024_Moirai-MoE__arXiv-2410.10469.pdf (0.9 MB)
+[  5/101] SKIP  论文PDF/异常检测/2024_CATCH__arXiv-2410.12261.pdf
+[  5/101] OK    论文PDF/时序预测/2024_TimeMixer++__arXiv-2410.16032.pdf (12.3 MB)
+[  6/101] OK    论文PDF/异常检测/2024_PyOD 2__arXiv-2412.12154.pdf (0.9 MB)
+[  7/101] OK    论文PDF/时序预测/2025_From Tables to Time__arXiv-2501.02945.pdf (12.2 MB)
+[  8/101] OK    论文PDF/时序预测/2025_Sundial__arXiv-2502.00816.pdf (4.7 MB)
+[  9/101] OK    论文PDF/语义路由/2025_OmniRouter__arXiv-2502.20576.pdf (0.7 MB)

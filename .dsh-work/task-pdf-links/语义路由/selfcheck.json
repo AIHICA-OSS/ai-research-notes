@@ -1,0 +1,243 @@
+{
+ "status": "PASS",
+ "errors": [],
+ "warnings": [],
+ "stats": {
+  "nodes_total": 30,
+  "nodes_updated": 22,
+  "pdf_links_total": 32,
+  "distinct_pdfs_linked": 19
+ },
+ "baseline_prefix_equal_nodes": 22,
+ "unchanged_nodes_checked": 8,
+ "forbidden_files_checked": 197,
+ "forbidden_files_changed": [],
+ "unmatched_nodes": [
+  "Envoy AI Gateway",
+  "LiteLLM Router",
+  "Martian",
+  "Not Diamond",
+  "OpenRouter Auto Router",
+  "Unify AI",
+  "semantic-router",
+  "向量嵌入语义路由"
+ ],
+ "unmatched_pdfs": [
+  "2026_A Systematic Survey of LLM Routing__EMNLP-2026.pdf",
+  "2026_Task- and Session-Level Model Routing__arXiv-2608.14641.pdf"
+ ],
+ "mapping": {
+  "Agent 与去中心化路由": [
+   {
+    "file": "论文PDF/语义路由/2025_DiSRouter__arXiv-2510.19208.pdf",
+    "title": "DiSRouter: Distributed Self-Routing for LLM Selections",
+    "year": "2025"
+   },
+   {
+    "file": "论文PDF/语义路由/2026_DeepSieve__EACL-2026.pdf",
+    "title": "DeepSieve: Information Sieving via LLM-as-a-Knowledge-Router",
+    "year": "2026"
+   },
+   {
+    "file": "论文PDF/语义路由/2026_EvoRoute__arXiv-2601.02695.pdf",
+    "title": "EvoRoute: Experience-Driven Self-Routing LLM Agent Systems",
+    "year": "2026"
+   }
+  ],
+  "DiSRouter": [
+   {
+    "file": "论文PDF/语义路由/2025_DiSRouter__arXiv-2510.19208.pdf",
+    "title": "DiSRouter: Distributed Self-Routing for LLM Selections",
+    "year": "2025"
+   }
+  ],
+  "EmbedLLM": [
+   {
+    "file": "论文PDF/语义路由/2024_EmbedLLM__arXiv-2410.02223.pdf",
+    "title": "EmbedLLM: Learning Compact Representations of Large Language Models",
+    "year": "2024"
+   }
+  ],
+  "Envoy AI Gateway": [],
+  "EvoRoute": [
+   {
+    "file": "论文PDF/语义路由/2026_EvoRoute__arXiv-2601.02695.pdf",
+    "title": "EvoRoute: Experience-Driven Self-Routing LLM Agent Systems",
+    "year": "2026"
+   }
+  ],
+  "FrugalGPT": [
+   {
+    "file": "论文PDF/语义路由/2023_FrugalGPT__arXiv-2305.05176.pdf",
+    "title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+    "year": "2023"
+   }
+  ],
+  "GraphRouter": [
+   {
+    "file": "论文PDF/语义路由/2024_GraphRouter__arXiv-2410.03834.pdf",
+    "title": "GraphRouter: A Graph-based Router for LLM Selections",
+    "year": "2024"
+   }
+  ],
+  "Hybrid LLM": [
+   {
+    "file": "论文PDF/语义路由/2024_Hybrid LLM__arXiv-2404.14618.pdf",
+    "title": "Hybrid LLM: Cost-Efficient and Quality-Aware Query Routing",
+    "year": "2024"
+   }
+  ],
+  "LLMRouterBench": [
+   {
+    "file": "论文PDF/语义路由/2026_LLMRouterBench__arXiv-2601.07206.pdf",
+    "title": "LLMRouterBench: A Massive Benchmark and Unified Framework for LLM Routing",
+    "year": "2026"
+   }
+  ],
+  "LiteLLM Router": [],
+  "MMR-Bench": [
+   {
+    "file": "论文PDF/语义路由/2026_MMR-Bench__arXiv-2601.17814.pdf",
+    "title": "MMR-Bench: A Comprehensive Benchmark for Multimodal LLM Routing",
+    "year": "2026"
+   }
+  ],
+  "Martian": [],
+  "Not Diamond": [],
+  "OmniRouter": [
+   {
+    "file": "论文PDF/语义路由/2025_OmniRouter__arXiv-2502.20576.pdf",
+    "title": "OmniRouter: Budget and Performance Controllable Multi-LLM Routing",
+    "year": "2025"
+   }
+  ],
+  "OpenRouter Auto Router": [],
+  "R2-Bench": [
+   {
+    "file": "论文PDF/语义路由/2026_R2-Router__arXiv-2602.02823.pdf",
+    "title": "R2-Router: A New Paradigm for LLM Routing with Reasoning",
+    "year": "2026"
+   }
+  ],
+  "R2-Router": [
+   {
+    "file": "论文PDF/语义路由/2025_RouterArena__arXiv-2510.00202.pdf",
+    "title": "RouterArena: An Open Platform for Comprehensive Comparison of LLM Routers",
+    "year": "2025"
+   },
+   {
+    "file": "论文PDF/语义路由/2026_R2-Router__arXiv-2602.02823.pdf",
+    "title": "R2-Router: A New Paradigm for LLM Routing with Reasoning",
+    "year": "2026"
+   }
+  ],
+  "RouteLLM": [
+   {
+    "file": "论文PDF/语义路由/2024_RouteLLM__arXiv-2406.18665.pdf",
+    "title": "RouteLLM: Learning to Route LLMs with Preference Data",
+    "year": "2024"
+   }
+  ],
+  "Router-R1": [
+   {
+    "file": "论文PDF/语义路由/2025_Router-R1__arXiv-2506.09033.pdf",
+    "title": "Router-R1: Teaching LLMs Multi-Round Routing and Aggregation via Reinforcement Learning",
+    "year": "2025"
+   }
+  ],
+  "RouterArena": [
+   {
+    "file": "论文PDF/语义路由/2025_RouterArena__arXiv-2510.00202.pdf",
+    "title": "RouterArena: An Open Platform for Comprehensive Comparison of LLM Routers",
+    "year": "2025"
+   }
+  ],
+  "RouterBench": [
+   {
+    "file": "论文PDF/语义路由/2024_RouterBench__arXiv-2403.12031.pdf",
+    "title": "RouterBench: A Benchmark for Multi-LLM Routing System",
+    "year": "2024"
+   }
+  ],
+  "RouterDC": [
+   {
+    "file": "论文PDF/语义路由/2024_RouterDC__arXiv-2409.19886.pdf",
+    "title": "RouterDC: Query-Based Router by Dual Contrastive Learning for Assembling Large Language Models",
+    "year": "2024"
+   }
+  ],
+  "Unify AI": [],
+  "semantic-router": [],
+  "vLLM Semantic Router": [
+   {
+    "file": "论文PDF/语义路由/2025_When to Reason__arXiv-2510.08731.pdf",
+    "title": "When to Reason: Semantic Router for vLLM",
+    "year": "2025"
+   },
+   {
+    "file": "论文PDF/语义路由/2026_vLLM Semantic Router__arXiv-2603.04444.pdf",
+    "title": "vLLM Semantic Router: Signal Driven Decision Routing for Mixture-of-Modality Models",
+    "year": "2026"
+   }
+  ],
+  "信号驱动系统级路由": [
+   {
+    "file": "论文PDF/语义路由/2026_vLLM Semantic Router__arXiv-2603.04444.pdf",
+    "title": "vLLM Semantic Router: Signal Driven Decision Routing for Mixture-of-Modality Models",
+    "year": "2026"
+   }
+  ],
+  "向量嵌入语义路由": [],
+  "强化学习多轮路由": [
+   {
+    "file": "论文PDF/语义路由/2025_Router-R1__arXiv-2506.09033.pdf",
+    "title": "Router-R1: Teaching LLMs Multi-Round Routing and Aggregation via Reinforcement Learning",
+    "year": "2025"
+   }
+  ],
+  "级联路由": [
+   {
+    "file": "论文PDF/语义路由/2023_FrugalGPT__arXiv-2305.05176.pdf",
+    "title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+    "year": "2023"
+   },
+   {
+    "file": "论文PDF/语义路由/2026_Dynamic Model Routing and Cascading for Efficient LLM Inference_ A Survey__arXiv-2603.04445.pdf",
+    "title": "Dynamic Model Routing and Cascading for Efficient LLM Inference: A Survey",
+    "year": "2026"
+   }
+  ],
+  "预测式路由": [
+   {
+    "file": "论文PDF/语义路由/2024_EmbedLLM__arXiv-2410.02223.pdf",
+    "title": "EmbedLLM: Learning Compact Representations of Large Language Models",
+    "year": "2024"
+   },
+   {
+    "file": "论文PDF/语义路由/2024_GraphRouter__arXiv-2410.03834.pdf",
+    "title": "GraphRouter: A Graph-based Router for LLM Selections",
+    "year": "2024"
+   },
+   {
+    "file": "论文PDF/语义路由/2024_Hybrid LLM__arXiv-2404.14618.pdf",
+    "title": "Hybrid LLM: Cost-Efficient and Quality-Aware Query Routing",
+    "year": "2024"
+   },
+   {
+    "file": "论文PDF/语义路由/2024_RouteLLM__arXiv-2406.18665.pdf",
+    "title": "RouteLLM: Learning to Route LLMs with Preference Data",
+    "year": "2024"
+   },
+   {
+    "file": "论文PDF/语义路由/2024_RouterDC__arXiv-2409.19886.pdf",
+    "title": "RouterDC: Query-Based Router by Dual Contrastive Learning for Assembling Large Language Models",
+    "year": "2024"
+   },
+   {
+    "file": "论文PDF/语义路由/2025_OmniRouter__arXiv-2502.20576.pdf",
+    "title": "OmniRouter: Budget and Performance Controllable Multi-LLM Routing",
+    "year": "2025"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1959 @@
+{
+ "papers": [
+  {
+   "direction": "语义路由",
+   "year": "2023",
+   "title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+   "authors": "Lingjiao Chen; Matei Zaharia; James Zou",
+   "venue": "arXiv preprint",
+   "source": "arXiv-2305.05176",
+   "arxiv_id": "2305.05176",
+   "local_file": "论文PDF/语义路由/2023_FrugalGPT__arXiv-2305.05176.pdf",
+   "original_url": "https://arxiv.org/abs/2305.05176",
+   "status": "downloaded",
+   "bytes": "1171365",
+   "sha256": "035ae8b90333dad8b7817fc8f55e7c4cbca435368c5c1a4dbf7bba9e5db87473",
+   "note": "",
+   "pdf_name": "2023_FrugalGPT__arXiv-2305.05176.pdf",
+   "norm_url": "//arxiv.org/abs/2305.05176"
+  },
+  {
+   "direction": "语义路由",
+   "year": "2024",
+   "title": "EmbedLLM: Learning Compact Representations of Large Language Models",
+   "authors": "Richard Zhuang; Tianhao Wu; Zhaojin Wen; Andrew Li; Jiantao Jiao; Kannan Ramchandran",
+   "venue": "arXiv preprint",
+   "source": "arXiv-2410.02223",
+   "arxiv_id": "2410.02223",
+   "local_file": "论文PDF/语义路由/2024_EmbedLLM__arXiv-2410.02223.pdf",
+   "original_url": "https://arxiv.org/abs/2410.02223",
+   "status": "downloaded",
+   "bytes": "1762137",
+   "sha256": "d7c66d0953af60675ded179e3b6308547afed8579055bc7abe7ae8a4c04c69c8",
+   "note": "",
+   "pdf_name": "2024_EmbedLLM__arXiv-2410.02223.pdf",
+   "norm_url": "//arxiv.org/abs/2410.02223"
+  },
+  {
+   "direction": "语义路由",
+   "year": "2024",
+   "title": "GraphRouter: A Graph-based Router for LLM Selections",
+   "authors": "Tao Feng; Yanzhen Shen; Jiaxuan You",
+   "venue": "arXiv preprint",
+   "source": "arXiv-2410.03834",
+   "arxiv_id": "2410.03834",
+   "local_file": "论文PDF/语义路由/2024_GraphRouter__arXiv-2410.03834.pdf",
+   "original_url": "https://arxiv.org/abs/2410.03834",
+   "status": "downloaded",
+   "bytes": "778781",
+   "sha256": "99b4763fa3fa25a59c9de83a96144f1a77dab4a49e47e26abe23b13a88aeac20",
+   "note": "",
+   "pdf_name": "2024_GraphRouter__arXiv-2410.03834.pdf",
+   "norm_url": "//arxiv.org/abs/2410.03834"
+  },
+  {
+   "direction": "语义路由",
+   "year": "2024",
+   "title": "Hybrid LLM: Cost-Efficient and Quality-Aware Query Routing",
+   "authors": "Dujian Ding; Ankur Mallick; Chi Wang; Robert Sim; Subhabrata Mukherjee; Victor Ruhle",
+   "venue": "ICLR 2024 (main conference)",
+   "source": "arXiv-2404.14618",
+   "arxiv_id": "2404.14618",
+   "local_file": "论文PDF/语义路由/2024_Hybrid LLM__arXiv-2404.14618.pdf",
+   "original_url": "https://arxiv.org/abs/2404.14618",
+   "status": "downloaded",
+   "bytes": "4833670",
+   "sha256": "c0ebc21073112b8f8e51c7ea279eeac4d5b62be88c69a5cd2bccc2d58ec28cbb",
+   "note": "",
+   "pdf_name": "2024_Hybrid LLM__arXiv-2404.14618.pdf",
+   "norm_url": "//arxiv.org/abs/2404.14618"
+  },
+  {
+   "direction": "语义路由",
+   "year": "2024",
+   "title": "RouteLLM: Learning to Route LLMs with Preference Data",
+   "authors": "Isaac Ong; Amjad Almahairi; Vincent Wu; Wei-Lin Chiang; Tianhao Wu; Joseph E. Gonzalez",
+   "venue": "arXiv preprint",
+   "source": "arXiv-2406.18665",
+   "arxiv_id": "2406.18665",
+   "local_file": "论文PDF/语义路由/2024_RouteLLM__arXiv-2406.18665.pdf",
+   "original_url": "https://arxiv.org/abs/2406.18665",
+   "status": "downloaded",
+   "bytes": "809166",
+   "sha256": "c9bc9c8171cab95bb3832cde8767c6b5e0925cd62930e51ddbd60d7cb2616741",
+   "note": "",
+   "pdf_name": "2024_RouteLLM__arXiv-2406.18665.pdf",
+   "norm_url": "//arxiv.org/abs/2406.18665"
+  },
+  {
+   "direction": "语义路由",
+   "year": "2024",
+   "title": "RouterBench: A Benchmark for Multi-LLM Routing System",
+   "authors": "Qitian Jason Hu; Jacob Bieker; Xiuyu Li; Nan Jiang; Benjamin Keigwin; Gaurav Ranganath",
+   "venue": "arXiv preprint",
+   "source": "arXiv-2403.12031",
+   "arxiv_id": "2403.12031",
+   "local_file": "论文PDF/语义路由/2024_RouterBench__arXiv-2403.12031.pdf",
+   "original_url": "https://arxiv.org/abs/2403.12031",
+   "status": "downloaded",
+   "bytes": "1878517",
+   "sha256": "1df05ba3e75ad24c3f8e00039a4a35704eb0f8df44088616f8244936e0a9aa01",
+   "note": "",
+   "pdf_name": "2024_RouterBench__arXiv-2403.12031.pdf",
+   "norm_url": "//arxiv.org/abs/2403.12031"
+  },
+  {
+   "direction": "语义路由",
+   "year": "2024",
+   "title": "RouterDC: Query-Based Router by Dual Contrastive Learning for Assembling Large Language Models",
+   "authors": "Shuhao Chen; Weisen Jiang; Baijiong Lin; James T. Kwok; Yu Zhang",
+   "venue": "NeurIPS 2024",
+   "source": "arXiv-2409.19886",
+   "arxiv_id": "2409.19886",
+   "local_file": "论文PDF/语义路由/2024_RouterDC__arXiv-2409.19886.pdf",
+   "original_url": "https://arxiv.org/abs/2409.19886",
+   "status": "downloaded",
+   "bytes": "2121270",
+   "sha256": "8ec57607f04f95ac459f8d07f59ec9c5a5fc62517bbd45cf6524c9c2da4630b9",
+   "note": "",
+   "pdf_name": "2024_RouterDC__arXiv-2409.19886.pdf",
+   "norm_url": "//arxiv.org/abs/2409.19886"
+  },
+  {
+   "direction": "语义路由",
+   "year": "2025",
+   "title": "DiSRouter: Distributed Self-Routing for LLM Selections",
+   "authors": "Hang Zheng; Hongshen Xu; Yongkai Lin; Shuai Fan; Lu Chen; Kai Yu",
+   "venue": "arXiv preprint",
+   "source": "arXiv-2510.19208",
+   "arxiv_id": "2510.19208",
+   "local_file": "论文PDF/语义路由/2025_DiSRouter__arXiv-2510.19208.pdf",
+   "original_url": "https://arxiv.org/abs/2510.19208",
+   "status": "downloaded",
+   "bytes": "1461473",
+   "sha256": "4c9817fd092c6a1545a2c16dc2cc75f0e4f4f69bff6fde822625f7e546cb5266",
+   "note": "",
+   "pdf_name": "2025_DiSRouter__arXiv-2510.19208.pdf",
+   "norm_url": "//arxiv.org/abs/2510.19208"
+  },
+  {
+   "direction": "语义路由",
+   "year": "2025",
+   "title": "OmniRouter: Budget and Performance Controllable Multi-LLM Routing",
+   "authors": "Kai Mei; Wujiang Xu; Minghao Guo; Shuhang Lin; Yongfeng Zhang",
+   "venue": "arXiv preprint",
+   "source": "arXiv-2502.20576",
+   "arxiv_id": "2502.20576",
+   "local_file": "论文PDF/语义路由/2025_OmniRouter__arXiv-2502.20576.pdf",
+   "original_url": "https://arxiv.org/abs/2502.20576",
+   "status": "downloaded",
+   "bytes": "711115",
+   "sha256": "3720970b819be0e7a9d5fd66e99dbc98610430803565dc1c7e27d5d35d2d455e",
+   "note": "",
+   "pdf_name": "2025_OmniRouter__arXiv-2502.20576.pdf",
+   "norm_url": "//arxiv.org/abs/2502.20576"
+  },
+  {
+   "direction": "语义路由",
+   "year": "2025",
+   "title": "Router-R1: Teaching LLMs Multi-Round Routing and Aggregation via Reinforcement Learning",
+   "authors": "Haozhen Zhang; Tao Feng; Jiaxuan You",
+   "venue": "NeurIPS 2025. Code is available at",
+   "source": "arXiv-2506.09033",
+   "arxiv_id": "2506.09033",
+   "local_file": "论文PDF/语义路由/2025_Router-R1__arXiv-2506.09033.pdf",
+   "original_url": "https://arxiv.org/abs/2506.09033",
+   "status": "downloaded",
+   "bytes": "943614",
+   "sha256": "178736092d1b93396b3dc0e273e5c90e0ca42f02958516138f47fb3959cdfcc2",
+   "note": "",
+   "pdf_name": "2025_Router-R1__arXiv-2506.09033.pdf",
+   "norm_url": "//arxiv.org/abs/2506.09033"
+  },
+  {
+   "direction": "语义路由",
+   "year": "2025",
+   "title": "RouterArena: An Open Platform for Comprehensive Comparison of LLM Routers",
+   "authors": "Yifan Lu; Rixin Liu; Jiayi Yuan; Xingqi Cui; Shenrun Zhang; Hongyi Liu",
+   "venue": "22 pages, 13 figures, 9 tables",
+   "source": "arXiv-2510.00202",
+   "arxiv_id": "2510.00202",
+   "local_file": "论文PDF/语义路由/2025_RouterArena__arXiv-2510.00202.pdf",
+   "original_url": "https://arxiv.org/abs/2510.00202",
+   "status": "downloaded",
+   "bytes": "2777520",
+   "sha256": "be15ce7b4dc92ecfff8ec81a7dd1f47ab839859fff628499068c6ba7f824973e",
+   "note": "",
+   "pdf_name": "2025_RouterArena__arXiv-2510.00202.pdf",
+   "norm_url": "//arxiv.org/abs/2510.00202"
+  },
+  {
+   "direction": "语义路由",
+   "year": "2025",
+   "title": "When to Reason: Semantic Router for vLLM",
+   "authors": "Chen Wang; Xunzhuo Liu; Yuhan Liu; Yue Zhu; Xiangxi Mo; Junchen Jiang",
+   "venue": "5 pages, excluding references and appendix. To be appeared",
+   "source": "arXiv-2510.08731",
+   "arxiv_id": "2510.08731",
+   "local_file": "论文PDF/语义路由/2025_When to Reason__arXiv-2510.08731.pdf",
+   "original_url": "https://arxiv.org/abs/2510.08731",
+   "status": "downloaded",
+   "bytes": "663516",
+   "sha256": "8fe476aa1a8b98564b332d7b8fe8f5d2bcf2d90ec3f26a751874cabce240f30f",
+   "note": "",
+   "pdf_name": "2025_When to Reason__arXiv-2510.08731.pdf",
+   "norm_url": "//arxiv.org/abs/2510.08731"
+  },
+  {
+   "direction": "语义路由",
+   "year": "2026",
+   "title": "A Systematic Survey of Large Language Model Routing",
+   "authors": "",
+   "venue": "Findings of EMNLP 2026",
+   "source": "EMNLP-2026",
+   "arxiv_id": "",
+   "local_file": "论文PDF/语义路由/2026_A Systematic Survey of LLM Routing__EMNLP-2026.pdf",
+   "original_url": "https://aclanthology.org/2026.findings-emnlp.2072/",
+   "status": "downloaded",
+   "bytes": "1393815",
+   "sha256": "e52f458237ee17462555a1da765afb0e4b09709549ad279f3b8cba8d4b33017e",
+   "note": "",
+   "pdf_name": "2026_A Systematic Survey of LLM Routing__EMNLP-2026.pdf",
+   "norm_url": "//aclanthology.org/2026.findings-emnlp.2072"
+  },
+  {
+   "direction": "语义路由",
+   "year": "2026",
+   "title": "DeepSieve: Information Sieving via LLM-as-a-Knowledge-Router",
+   "authors": "",
+   "venue": "Findings of EACL 2026",
+   "source": "EACL-2026",
+   "arxiv_id": "",
+   "local_file": "论文PDF/语义路由/2026_DeepSieve__EACL-2026.pdf",
+   "original_url": "https://aclanthology.org/2026.findings-eacl.160/",
+   "status": "downloaded",
+   "bytes": "885369",
+   "sha256": "bd91b9215e6c2bc211653839591f241fa9d067e27c26082f607cd941ec3e8965",
+   "note": "",
+   "pdf_name": "2026_DeepSieve__EACL-2026.pdf",
+   "norm_url": "//aclanthology.org/2026.findings-eacl.160"
+  },
+  {
+   "direction": "语义路由",
+   "year": "2026",
+   "title": "Dynamic Model Routing and Cascading for Efficient LLM Inference: A Survey",
+   "authors": "Yasmin Moslem; John D. Kelleher",
+   "venue": "TMLR (2026). Work funded by ADAPT Centre, Trinity College",
+   "source": "arXiv-2603.04445",
+   "arxiv_id": "2603.04445",
+   "local_file": "论文PDF/语义路由/2026_Dynamic Model Routing and Cascading for Efficient LLM Inference_ A Survey__arXiv-2603.04445.pdf",
+   "original_url": "https://arxiv.org/abs/2603.04445",
+   "status": "downloaded",
+   "bytes": "4259746",
+   "sha256": "034b24ebf60d6dfe41a9e8f277fa129f45eaeff63e7acb38306d8d94d7c84831",
+   "note": "",
+   "pdf_name": "2026_Dynamic Model Routing and Cascading for Efficient LLM Inference_ A Survey__arXiv-2603.04445.pdf",
+   "norm_url": "//arxiv.org/abs/2603.04445"
+  },
+  {
+   "direction": "语义路由",
+   "year": "2026",
+   "title": "EvoRoute: Experience-Driven Self-Routing LLM Agent Systems",
+   "authors": "Guibin Zhang; Haiyang Yu; Kaiming Yang; Bingli Wu; Fei Huang; Yongbin Li",
+   "venue": "arXiv preprint",
+   "source": "arXiv-2601.02695",
+   "arxiv_id": "2601.02695",
+   "local_file": "论文PDF/语义路由/2026_EvoRoute__arXiv-2601.02695.pdf",
+   "original_url": "https://arxiv.org/abs/2601.02695",
+   "status": "downloaded",
+   "bytes": "2512700",
+   "sha256": "e2d15a2b14a85fd0c0360f5947610b74306b2c0ab78ab09ece2937f95ac33e9d",
+   "note": "",
+   "pdf_name": "2026_EvoRoute__arXiv-2601.02695.pdf",
+   "norm_url": "//arxiv.org/abs/2601.02695"
+  },
+  {
+   "direction": "语义路由",
+   "year": "2026",
+   "title": "LLMRouterBench: A Massive Benchmark and Unified Framework for LLM Routing",
+   "authors": "Hao Li; Yiqun Zhang; Zhaoyan Guo; Chenxu Wang; Shengji Tang; Qiaosheng Zhang",
+   "venue": "arXiv preprint",
+   "source": "arXiv-2601.07206",
+   "arxiv_id": "2601.07206",
+   "local_file": "论文PDF/语义路由/2026_LLMRouterBench__arXiv-2601.07206.pdf",
+   "original_url": "https://arxiv.org/abs/2601.07206",
+   "status": "downloaded",
+   "bytes": "4813878",
+   "sha256": "c18dd0d6289e9edce33aeafc9f45f9c38c72cc120ed47d4d89054a4e74cfcaff",
+   "note": "",
+   "pdf_name": "2026_LLMRouterBench__arXiv-2601.07206.pdf",
+   "norm_url": "//arxiv.org/abs/2601.07206"
+  },
+  {
+   "direction": "语义路由",
+   "year": "2026",
+   "title": "MMR-Bench: A Comprehensive Benchmark for Multimodal LLM Routing",
+   "authors": "Haoxuan Ma; Guannan Lai; Han-Jia Ye",
+   "venue": "arXiv preprint",
+   "source": "arXiv-2601.17814",
+   "arxiv_id": "2601.17814",
+   "local_file": "论文PDF/语义路由/2026_MMR-Bench__arXiv-2601.17814.pdf",
+   "original_url": "https://arxiv.org/abs/2601.17814",
+   "status": "downloaded",
+   "bytes": "1563043",
+   "sha256": "a46f7b70d5c37f3d3f05f967818389719caed4806d14f2ed472befb274aa0b9e",
+   "note": "",
+   "pdf_name": "2026_MMR-Bench__arXiv-2601.17814.pdf",
+   "norm_url": "//arxiv.org/abs/2601.17814"
+  },
+  {
+   "direction": "语义路由",
+   "year": "2026",
+   "title": "R2-Router: A New Paradigm for LLM Routing with Reasoning",
+   "authors": "Jiaqi Xue; Qian Lou; Jiarong Xing; Heng Huang",
+   "venue": "ICML 2026",
+   "source": "arXiv-2602.02823",
+   "arxiv_id": "2602.02823",
+   "local_file": "论文PDF/语义路由/2026_R2-Router__arXiv-2602.02823.pdf",
+   "original_url": "https://arxiv.org/abs/2602.02823",
+   "status": "downloaded",
+   "bytes": "1702748",
+   "sha256": "1b693b0dc5b19555c7fa6333aa22c943bfc94890fbf7118dab6c7481b723580f",
+   "note": "",
+   "pdf_name": "2026_R2-Router__arXiv-2602.02823.pdf",
+   "norm_url": "//arxiv.org/abs/2602.02823"
+  },
+  {
+   "direction": "语义路由",
+   "year": "2026",
+   "title": "Task- and Session-Level Model Routing: A Common-Interface Hybrid Evaluation of Four Open-Source Routers Across Four Benchmarks",
+   "authors": "Kiran N. Kumar; Santhosh K. Saminathan",
+   "venue": "34 pages, 25 tables",
+   "source": "arXiv-2608.14641",
+   "arxiv_id": "2608.14641",
+   "local_file": "论文PDF/语义路由/2026_Task- and Session-Level Model Routing__arXiv-2608.14641.pdf",
+   "original_url": "https://arxiv.org/abs/2608.14641",
+   "status": "downloaded",
+   "bytes": "299348",
+   "sha256": "f29ca7ac2ffa5d493d5e043ee92fea033c24e8a8befe4b436ae5fbdc29c89ba3",
+   "note": "",
+   "pdf_name": "2026_Task- and Session-Level Model Routing__arXiv-2608.14641.pdf",
+   "norm_url": "//arxiv.org/abs/2608.14641"
+  },
+  {
+   "direction": "语义路由",
+   "year": "2026",
+   "title": "vLLM Semantic Router: Signal Driven Decision Routing for Mixture-of-Modality Models",
+   "authors": "Xunzhuo Liu; Huamin Chen; Samzong Lu; Yossi Ovadia; Guohong Wen; Hao Wu",
+   "venue": "Technical Report",
+   "source": "arXiv-2603.04444",
+   "arxiv_id": "2603.04444",
+   "local_file": "论文PDF/语义路由/2026_vLLM Semantic Router__arXiv-2603.04444.pdf",
+   "original_url": "https://arxiv.org/abs/2603.04444",
+   "status": "downloaded",
+   "bytes": "28971129",
+   "sha256": "dd5e435440a28e8c7b8bd5a6e8c8065d6a528b3755e2652b79d06ced15ca398a",
+   "note": "",
+   "pdf_name": "2026_vLLM Semantic Router__arXiv-2603.04444.pdf",
+   "norm_url": "//arxiv.org/abs/2603.04444"
+  }
+ ],
+ "nodes": [
+  {
+   "node": "Agent 与去中心化路由",
+   "bytes": 1953,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 41,
+   "aliases": [
+    "路线五：Agent 步骤级路由、去中心化自路由与知识源路由"
+   ],
+   "arxiv_ids": [
+    "2510.19208",
+    "2601.02695"
+   ],
+   "urls": [
+    "//aclanthology.org/2026.findings-eacl.160.pdf",
+    "//arxiv.org/abs/2510.19208",
+    "//arxiv.org/abs/2601.02695"
+   ],
+   "id_sources": [
+    {
+     "id": "2601.02695",
+     "via": "arxiv.org",
+     "ctx": "格式整理等差异巨大的子步骤，[EvoRoute (2026)](https://arxiv.org/abs/2601.02695) 基于历史执行经验为每一步动态选择最匹配的骨干模型。\n- **去中心化自路由*"
+    },
+    {
+     "id": "2510.19208",
+     "via": "arxiv.org",
+     "ctx": "心化自路由**：[DiSRouter (ICLR 2026)](https://arxiv.org/abs/2510.19208) 取消中心化小型外部路由器，通过两阶段自我认知训练（Self-Awarenes"
+    },
+    {
+     "id": "2601.02695",
+     "via": "arxiv.org",
+     "ctx": "\n\n## 原文与代码\n\n- [EvoRoute (2026)](https://arxiv.org/abs/2601.02695)\n- [DiSRouter (ICLR 2026)](https://arxi"
+    },
+    {
+     "id": "2510.19208",
+     "via": "arxiv.org",
+     "ctx": "2695)\n- [DiSRouter (ICLR 2026)](https://arxiv.org/abs/2510.19208)\n- [DeepSieve (Findings of EACL 2026)]("
+    },
+    {
+     "id": "2601.02695",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2601.02695"
+    },
+    {
+     "id": "2510.19208",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2510.19208"
+    },
+    {
+     "id": "2601.02695",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2601.02695"
+    },
+    {
+     "id": "2510.19208",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2510.19208"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [],
+   "title_mentions": []
+  },
+  {
+   "node": "DiSRouter",
+   "bytes": 1892,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 46,
+   "aliases": [
+    "DiSRouter（ICLR 2026）"
+   ],
+   "arxiv_ids": [
+    "2510.19208"
+   ],
+   "urls": [
+    "//arxiv.org/abs/2510.19208"
+   ],
+   "id_sources": [
+    {
+     "id": "2510.19208",
+     "via": "arxiv.org",
+     "ctx": "系统横向扩展性上优势显著（[arXiv:2510.19208](https://arxiv.org/abs/2510.19208)）。\n\n## 原文与代码\n\n- [arXiv:2510.19208](http"
+    },
+    {
+     "id": "2510.19208",
+     "via": "arxiv.org",
+     "ctx": "\n## 原文与代码\n\n- [arXiv:2510.19208](https://arxiv.org/abs/2510.19208)\n\n## 相关术语\n\n- [[去中心化自路由]]：DiSRouter 的核心范"
+    },
+    {
+     "id": "2510.19208",
+     "via": "arXiv colon",
+     "ctx": "论**：多场景效用显著领先中心化路由，OOD 鲁棒性突出\n- **原始链接**：arXiv:2510.19208\n\n## 文档摘录\n\n- **英文原标题**：*DiSRouter: Distr"
+    },
+    {
+     "id": "2510.19208",
+     "via": "arXiv colon",
+     "ctx": "界，胜任则作答、否则转交其他节点，在 OOD 泛化与系统横向扩展性上优势显著（[arXiv:2510.19208](https://arxiv.org/abs/2510.19208)）。\n\n#"
+    },
+    {
+     "id": "2510.19208",
+     "via": "arXiv colon",
+     "ctx": "xiv.org/abs/2510.19208)）。\n\n## 原文与代码\n\n- [arXiv:2510.19208](https://arxiv.org/abs/2510.19208)\n\n## "
+    },
+    {
+     "id": "2510.19208",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2510.19208"
+    },
+    {
+     "id": "2510.19208",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2510.19208"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [
+    {
+     "name": "DiSRouter",
+     "name_source": "node name",
+     "title": "DiSRouter: Distributed Self-Routing for LLM Selections",
+     "pdf_name": "2025_DiSRouter__arXiv-2510.19208.pdf",
+     "year": "2025"
+    }
+   ],
+   "title_mentions": [
+    "2025_DiSRouter__arXiv-2510.19208.pdf"
+   ]
+  },
+  {
+   "node": "EmbedLLM",
+   "bytes": 1913,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 44,
+   "aliases": [
+    "EmbedLLM（ICLR 2025 Spotlight）"
+   ],
+   "arxiv_ids": [
+    "2410.02223"
+   ],
+   "urls": [
+    "//arxiv.org/abs/2410.02223",
+    "//github.com/richardzhuang0412/EmbedLLM"
+   ],
+   "id_sources": [
+    {
+     "id": "2410.02223",
+     "via": "arxiv.org",
+     "ctx": "了代码专长等模型能力维度（[arXiv:2410.02223](https://arxiv.org/abs/2410.02223)）。\n\n## 原文与代码\n\n- [arXiv:2410.02223](http"
+    },
+    {
+     "id": "2410.02223",
+     "via": "arxiv.org",
+     "ctx": "\n## 原文与代码\n\n- [arXiv:2410.02223](https://arxiv.org/abs/2410.02223)\n- [GitHub](https://github.com/richardz"
+    },
+    {
+     "id": "2410.02223",
+     "via": "arXiv colon",
+     "ctx": "实验结论**：线性层即胜既有路由，自动捕获代码等隐含专长\n- **原始链接**：arXiv:2410.02223 · GitHub\n\n## 文档摘录\n\n- **英文原标题**：*EmbedLL"
+    },
+    {
+     "id": "2410.02223",
+     "via": "arXiv colon",
+     "ctx": "迟上均优于既有基线，且无监督探针证实模型嵌入自动编码了代码专长等模型能力维度（[arXiv:2410.02223](https://arxiv.org/abs/2410.02223)）。\n\n#"
+    },
+    {
+     "id": "2410.02223",
+     "via": "arXiv colon",
+     "ctx": "xiv.org/abs/2410.02223)）。\n\n## 原文与代码\n\n- [arXiv:2410.02223](https://arxiv.org/abs/2410.02223)\n- [G"
+    },
+    {
+     "id": "2410.02223",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2410.02223"
+    },
+    {
+     "id": "2410.02223",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2410.02223"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [
+    {
+     "name": "EmbedLLM",
+     "name_source": "node name",
+     "title": "EmbedLLM: Learning Compact Representations of Large Language Models",
+     "pdf_name": "2024_EmbedLLM__arXiv-2410.02223.pdf",
+     "year": "2024"
+    }
+   ],
+   "title_mentions": [
+    "2024_EmbedLLM__arXiv-2410.02223.pdf"
+   ]
+  },
+  {
+   "node": "Envoy AI Gateway",
+   "bytes": 1218,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 30,
+   "aliases": [],
+   "arxiv_ids": [],
+   "urls": [
+    "//docs.vllm.ai/projects/production-stack/en/latest/use_cases/semantic-router-integration.html",
+    "//github.com/vllm-project/production-stack/blob/main/tutorials/24-semantic-router-integration.md"
+   ],
+   "id_sources": [],
+   "url_sources": [],
+   "prefix_candidates": [],
+   "title_mentions": [
+    "2026_vLLM Semantic Router__arXiv-2603.04444.pdf [short]"
+   ]
+  },
+  {
+   "node": "EvoRoute",
+   "bytes": 1158,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 35,
+   "aliases": [],
+   "arxiv_ids": [
+    "2601.02695"
+   ],
+   "urls": [
+    "//arxiv.org/abs/2601.02695"
+   ],
+   "id_sources": [
+    {
+     "id": "2601.02695",
+     "via": "arxiv.org",
+     "ctx": "\n## 原文与代码\n\n- [arXiv:2601.02695](https://arxiv.org/abs/2601.02695)\n"
+    },
+    {
+     "id": "2601.02695",
+     "via": "arXiv colon",
+     "ctx": "动态适配多步子任务复杂度，显著降低 Agent 轨迹成本\n- **原始链接**：arXiv:2601.02695\n\n## 原文与代码\n\n- [arXiv:2601.02695](https:/"
+    },
+    {
+     "id": "2601.02695",
+     "via": "arXiv colon",
+     "ctx": "**原始链接**：arXiv:2601.02695\n\n## 原文与代码\n\n- [arXiv:2601.02695](https://arxiv.org/abs/2601.02695)\n"
+    },
+    {
+     "id": "2601.02695",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2601.02695"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [
+    {
+     "name": "EvoRoute",
+     "name_source": "node name",
+     "title": "EvoRoute: Experience-Driven Self-Routing LLM Agent Systems",
+     "pdf_name": "2026_EvoRoute__arXiv-2601.02695.pdf",
+     "year": "2026"
+    }
+   ],
+   "title_mentions": []
+  },
+  {
+   "node": "FrugalGPT",
+   "bytes": 2325,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 49,
+   "aliases": [
+    "FrugalGPT（TMLR 2024）"
+   ],
+   "arxiv_ids": [
+    "2305.05176"
+   ],
+   "urls": [
+    "//arxiv.org/abs/2305.05176",
+    "//openreview.net/forum?id=cSimKw5p6R"
+   ],
+   "id_sources": [
+    {
+     "id": "2305.05176",
+     "via": "arxiv.org",
+     "ctx": "度依赖打分器自身的可靠性（[arXiv:2305.05176](https://arxiv.org/abs/2305.05176)）。\n\n## 原文与代码\n\n- [arXiv:2305.05176](http"
+    },
+    {
+     "id": "2305.05176",
+     "via": "arxiv.org",
+     "ctx": "\n## 原文与代码\n\n- [arXiv:2305.05176](https://arxiv.org/abs/2305.05176)\n- [OpenReview](https://openreview.net/"
+    },
+    {
+     "id": "2305.05176",
+     "via": "arXiv colon",
+     "ctx": " GPT-4 性能最高降本 98%；同成本准确率 +4%\n- **原始链接**：arXiv:2305.05176 · OpenReview\n\n## 文档摘录\n\n- **英文原标题**：*Fru"
+    },
+    {
+     "id": "2305.05176",
+     "via": "arXiv colon",
+     "ctx": "**4%**；局限在于级联升级会引入显著尾延迟，且高度依赖打分器自身的可靠性（[arXiv:2305.05176](https://arxiv.org/abs/2305.05176)）。\n\n#"
+    },
+    {
+     "id": "2305.05176",
+     "via": "arXiv colon",
+     "ctx": "xiv.org/abs/2305.05176)）。\n\n## 原文与代码\n\n- [arXiv:2305.05176](https://arxiv.org/abs/2305.05176)\n- [O"
+    },
+    {
+     "id": "2305.05176",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2305.05176"
+    },
+    {
+     "id": "2305.05176",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2305.05176"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [
+    {
+     "name": "FrugalGPT",
+     "name_source": "node name",
+     "title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+     "pdf_name": "2023_FrugalGPT__arXiv-2305.05176.pdf",
+     "year": "2023"
+    }
+   ],
+   "title_mentions": [
+    "2023_FrugalGPT__arXiv-2305.05176.pdf"
+   ]
+  },
+  {
+   "node": "GraphRouter",
+   "bytes": 1966,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 48,
+   "aliases": [
+    "GraphRouter（ICLR 2025）"
+   ],
+   "arxiv_ids": [
+    "2410.03834"
+   ],
+   "urls": [
+    "//arxiv.org/abs/2410.03834",
+    "//github.com/ulab-uiuc/GraphRouter"
+   ],
+   "id_sources": [
+    {
+     "id": "2410.03834",
+     "via": "arxiv.org",
+     "ctx": "少提升 **9.5%**（[arXiv:2410.03834](https://arxiv.org/abs/2410.03834)）。\n\n## 原文与代码\n\n- [arXiv:2410.03834](http"
+    },
+    {
+     "id": "2410.03834",
+     "via": "arxiv.org",
+     "ctx": "\n## 原文与代码\n\n- [arXiv:2410.03834](https://arxiv.org/abs/2410.03834)\n- [GitHub](https://github.com/ulab-uiu"
+    },
+    {
+     "id": "2410.03834",
+     "via": "arXiv colon",
+     "ctx": "较基线至少 +12.3%；未见新模型泛化至少 +9.5%\n- **原始链接**：arXiv:2410.03834 · GitHub\n\n## 文档摘录\n\n- **英文原标题**：*GraphRo"
+    },
+    {
+     "id": "2410.03834",
+     "via": "arXiv colon",
+     "ctx": "少领先基线 **12.3%**，在新模型泛化场景下至少提升 **9.5%**（[arXiv:2410.03834](https://arxiv.org/abs/2410.03834)）。\n\n#"
+    },
+    {
+     "id": "2410.03834",
+     "via": "arXiv colon",
+     "ctx": "xiv.org/abs/2410.03834)）。\n\n## 原文与代码\n\n- [arXiv:2410.03834](https://arxiv.org/abs/2410.03834)\n- [G"
+    },
+    {
+     "id": "2410.03834",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2410.03834"
+    },
+    {
+     "id": "2410.03834",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2410.03834"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [
+    {
+     "name": "GraphRouter",
+     "name_source": "node name",
+     "title": "GraphRouter: A Graph-based Router for LLM Selections",
+     "pdf_name": "2024_GraphRouter__arXiv-2410.03834.pdf",
+     "year": "2024"
+    }
+   ],
+   "title_mentions": [
+    "2024_GraphRouter__arXiv-2410.03834.pdf"
+   ]
+  },
+  {
+   "node": "Hybrid LLM",
+   "bytes": 2072,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 49,
+   "aliases": [
+    "Hybrid LLM（ICLR 2024）"
+   ],
+   "arxiv_ids": [
+    "2404.14618"
+   ],
+   "urls": [
+    "//arxiv.org/abs/2404.14618",
+    "//openreview.net/forum?id=02f3mUtqnM"
+   ],
+   "id_sources": [
+    {
+     "id": "2404.14618",
+     "via": "arxiv.org",
+     "ctx": "展至多模型池需重构输出头（[arXiv:2404.14618](https://arxiv.org/abs/2404.14618)）。\n\n## 原文与代码\n\n- [arXiv:2404.14618](http"
+    },
+    {
+     "id": "2404.14618",
+     "via": "arxiv.org",
+     "ctx": "\n## 原文与代码\n\n- [arXiv:2404.14618](https://arxiv.org/abs/2404.14618)\n- [OpenReview](https://openreview.net/"
+    },
+    {
+     "id": "2404.14618",
+     "via": "arXiv colon",
+     "ctx": "实验结论**：不损质量下减少最高 40% 云端大模型调用\n- **原始链接**：arXiv:2404.14618 · OpenReview\n\n## 文档摘录\n\n- **英文原标题**：*Hyb"
+    },
+    {
+     "id": "2404.14618",
+     "via": "arXiv colon",
+     "ctx": "云端大模型调用；局限在于主要面向二元强-弱模型对，扩展至多模型池需重构输出头（[arXiv:2404.14618](https://arxiv.org/abs/2404.14618)）。\n\n#"
+    },
+    {
+     "id": "2404.14618",
+     "via": "arXiv colon",
+     "ctx": "xiv.org/abs/2404.14618)）。\n\n## 原文与代码\n\n- [arXiv:2404.14618](https://arxiv.org/abs/2404.14618)\n- [O"
+    },
+    {
+     "id": "2404.14618",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2404.14618"
+    },
+    {
+     "id": "2404.14618",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2404.14618"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [
+    {
+     "name": "Hybrid LLM",
+     "name_source": "node name",
+     "title": "Hybrid LLM: Cost-Efficient and Quality-Aware Query Routing",
+     "pdf_name": "2024_Hybrid LLM__arXiv-2404.14618.pdf",
+     "year": "2024"
+    }
+   ],
+   "title_mentions": [
+    "2024_Hybrid LLM__arXiv-2404.14618.pdf"
+   ]
+  },
+  {
+   "node": "LLMRouterBench",
+   "bytes": 1024,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 32,
+   "aliases": [],
+   "arxiv_ids": [
+    "2601.07206"
+   ],
+   "urls": [
+    "//arxiv.org/abs/2601.07206"
+   ],
+   "id_sources": [
+    {
+     "id": "2601.07206",
+     "via": "arxiv.org",
+     "ctx": "\n## 原文与代码\n\n- [arXiv:2601.07206](https://arxiv.org/abs/2601.07206)\n"
+    },
+    {
+     "id": "2601.07206",
+     "via": "arXiv colon",
+     "ctx": "模式统一重测，揭示现有路由器与 Oracle 的召回差距\n- **原始链接**：arXiv:2601.07206\n\n## 原文与代码\n\n- [arXiv:2601.07206](https:/"
+    },
+    {
+     "id": "2601.07206",
+     "via": "arXiv colon",
+     "ctx": "**原始链接**：arXiv:2601.07206\n\n## 原文与代码\n\n- [arXiv:2601.07206](https://arxiv.org/abs/2601.07206)\n"
+    },
+    {
+     "id": "2601.07206",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2601.07206"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [
+    {
+     "name": "LLMRouterBench",
+     "name_source": "node name",
+     "title": "LLMRouterBench: A Massive Benchmark and Unified Framework for LLM Routing",
+     "pdf_name": "2026_LLMRouterBench__arXiv-2601.07206.pdf",
+     "year": "2026"
+    }
+   ],
+   "title_mentions": [
+    "2026_LLMRouterBench__arXiv-2601.07206.pdf [short]"
+   ]
+  },
+  {
+   "node": "LiteLLM Router",
+   "bytes": 1139,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 32,
+   "aliases": [
+    "LiteLLM Router / Auto Router"
+   ],
+   "arxiv_ids": [],
+   "urls": [
+    "//docs.litellm.ai/docs/proxy/auto_routing",
+    "//docs.litellm.ai/docs/routing"
+   ],
+   "id_sources": [],
+   "url_sources": [],
+   "prefix_candidates": [],
+   "title_mentions": []
+  },
+  {
+   "node": "MMR-Bench",
+   "bytes": 949,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 32,
+   "aliases": [],
+   "arxiv_ids": [
+    "2601.17814"
+   ],
+   "urls": [
+    "//arxiv.org/abs/2601.17814"
+   ],
+   "id_sources": [
+    {
+     "id": "2601.17814",
+     "via": "arxiv.org",
+     "ctx": "\n## 原文与代码\n\n- [arXiv:2601.17814](https://arxiv.org/abs/2601.17814)\n"
+    },
+    {
+     "id": "2601.17814",
+     "via": "arXiv colon",
+     "ctx": "位**：面向多模态路由（OCR、VQA、多模态数学推理）\n- **原始链接**：arXiv:2601.17814\n\n## 原文与代码\n\n- [arXiv:2601.17814](https:/"
+    },
+    {
+     "id": "2601.17814",
+     "via": "arXiv colon",
+     "ctx": "**原始链接**：arXiv:2601.17814\n\n## 原文与代码\n\n- [arXiv:2601.17814](https://arxiv.org/abs/2601.17814)\n"
+    },
+    {
+     "id": "2601.17814",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2601.17814"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [
+    {
+     "name": "MMR-Bench",
+     "name_source": "node name",
+     "title": "MMR-Bench: A Comprehensive Benchmark for Multimodal LLM Routing",
+     "pdf_name": "2026_MMR-Bench__arXiv-2601.17814.pdf",
+     "year": "2026"
+    }
+   ],
+   "title_mentions": []
+  },
+  {
+   "node": "Martian",
+   "bytes": 969,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 30,
+   "aliases": [],
+   "arxiv_ids": [],
+   "urls": [
+    "//docs.withmartian.com",
+    "//withmartian.com"
+   ],
+   "id_sources": [],
+   "url_sources": [],
+   "prefix_candidates": [],
+   "title_mentions": []
+  },
+  {
+   "node": "Not Diamond",
+   "bytes": 1061,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 31,
+   "aliases": [],
+   "arxiv_ids": [],
+   "urls": [
+    "//docs.notdiamond.ai/docs/router-training-quickstart",
+    "//github.com/Not-Diamond/RoRF",
+    "//github.com/Not-Diamond/awesome-ai-model-routing"
+   ],
+   "id_sources": [],
+   "url_sources": [],
+   "prefix_candidates": [],
+   "title_mentions": []
+  },
+  {
+   "node": "OmniRouter",
+   "bytes": 2117,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 49,
+   "aliases": [
+    "OmniRouter（2025）"
+   ],
+   "arxiv_ids": [
+    "2502.20576"
+   ],
+   "urls": [
+    "//arxiv.org/abs/2502.20576",
+    "//kdd.org/exploration_files/p107_Omnirouter_camera_ready.pdf"
+   ],
+   "id_sources": [
+    {
+     "id": "2502.20576",
+     "via": "arxiv.org",
+     "ctx": "0.15%** 计算成本（[arXiv:2502.20576](https://arxiv.org/abs/2502.20576)）。\n---\n\n## 原文与代码\n\n- [arXiv:2502.20576]("
+    },
+    {
+     "id": "2502.20576",
+     "via": "arxiv.org",
+     "ctx": "\n## 原文与代码\n\n- [arXiv:2502.20576](https://arxiv.org/abs/2502.20576)\n- [KDD PDF](https://kdd.org/exploratio"
+    },
+    {
+     "id": "2502.20576",
+     "via": "arXiv colon",
+     "ctx": "守全局约束下准确率 +6.30%、成本降 ≥10.15%\n- **原始链接**：arXiv:2502.20576 · KDD PDF\n\n## 文档摘录\n\n- **英文原标题**：*OmniRo"
+    },
+    {
+     "id": "2502.20576",
+     "via": "arXiv colon",
+     "ctx": "率最高提升 **6.30%**，同时至少降低 **10.15%** 计算成本（[arXiv:2502.20576](https://arxiv.org/abs/2502.20576)）。\n--"
+    },
+    {
+     "id": "2502.20576",
+     "via": "arXiv colon",
+     "ctx": "org/abs/2502.20576)）。\n---\n\n## 原文与代码\n\n- [arXiv:2502.20576](https://arxiv.org/abs/2502.20576)\n- [K"
+    },
+    {
+     "id": "2502.20576",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2502.20576"
+    },
+    {
+     "id": "2502.20576",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2502.20576"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [
+    {
+     "name": "OmniRouter",
+     "name_source": "node name",
+     "title": "OmniRouter: Budget and Performance Controllable Multi-LLM Routing",
+     "pdf_name": "2025_OmniRouter__arXiv-2502.20576.pdf",
+     "year": "2025"
+    }
+   ],
+   "title_mentions": [
+    "2025_OmniRouter__arXiv-2502.20576.pdf"
+   ]
+  },
+  {
+   "node": "OpenRouter Auto Router",
+   "bytes": 1133,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 32,
+   "aliases": [
+    "OpenRouter Auto"
+   ],
+   "arxiv_ids": [],
+   "urls": [
+    "//openrouter.ai/blog/announcements/introducing-the-new-auto-router",
+    "//openrouter.ai/docs/guides/routing/routers/auto-router"
+   ],
+   "id_sources": [],
+   "url_sources": [],
+   "prefix_candidates": [],
+   "title_mentions": []
+  },
+  {
+   "node": "R2-Bench",
+   "bytes": 993,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 32,
+   "aliases": [],
+   "arxiv_ids": [
+    "2602.02823"
+   ],
+   "urls": [
+    "//arxiv.org/abs/2602.02823"
+   ],
+   "id_sources": [
+    {
+     "id": "2602.02823",
+     "via": "arxiv.org",
+     "ctx": "\n## 原文与代码\n\n- [arXiv:2602.02823](https://arxiv.org/abs/2602.02823)\n"
+    },
+    {
+     "id": "2602.02823",
+     "via": "arXiv colon",
+     "ctx": "首个系统记录不同输出长度预算下模型质量-成本曲线的数据集\n- **原始链接**：arXiv:2602.02823\n\n## 原文与代码\n\n- [arXiv:2602.02823](https:/"
+    },
+    {
+     "id": "2602.02823",
+     "via": "arXiv colon",
+     "ctx": "**原始链接**：arXiv:2602.02823\n\n## 原文与代码\n\n- [arXiv:2602.02823](https://arxiv.org/abs/2602.02823)\n"
+    },
+    {
+     "id": "2602.02823",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2602.02823"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [],
+   "title_mentions": []
+  },
+  {
+   "node": "R2-Router",
+   "bytes": 2246,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 49,
+   "aliases": [
+    "R2-Router（ICML 2026）"
+   ],
+   "arxiv_ids": [
+    "2510.00202",
+    "2602.02823"
+   ],
+   "urls": [
+    "//arxiv.org/abs/2602.02823",
+    "//arxiv.org/html/2510.00202v1",
+    "//openreview.net/pdf?id=S3m1tSp8F4"
+   ],
+   "id_sources": [
+    {
+     "id": "2510.00202",
+     "via": "arxiv.org",
+     "ctx": "本 **4–5 倍**，录用时位居 [RouterArena](https://arxiv.org/html/2510.00202v1) 榜首；与动态池路由器结合后同质量成本可降 80%（[arXiv:2602.0"
+    },
+    {
+     "id": "2602.02823",
+     "via": "arxiv.org",
+     "ctx": "后同质量成本可降 80%（[arXiv:2602.02823](https://arxiv.org/abs/2602.02823)）。\n\n## 原文与代码\n\n- [arXiv:2602.02823](http"
+    },
+    {
+     "id": "2602.02823",
+     "via": "arxiv.org",
+     "ctx": "\n## 原文与代码\n\n- [arXiv:2602.02823](https://arxiv.org/abs/2602.02823)\n- [OpenReview](https://openreview.net/"
+    },
+    {
+     "id": "2510.00202",
+     "via": "arxiv.org",
+     "ctx": "?id=S3m1tSp8F4)\n- [RouterArena](https://arxiv.org/html/2510.00202v1)\n\n## 相关术语\n\n- [[Token 预算曲线]]：R2-Router 把"
+    },
+    {
+     "id": "2602.02823",
+     "via": "arXiv colon",
+     "ctx": "降本 4–5x，录用时登顶 RouterArena 榜首\n- **原始链接**：arXiv:2602.02823 · OpenReview\n\n## 文档摘录\n\n- **英文原标题**：*R2-"
+    },
+    {
+     "id": "2602.02823",
+     "via": "arXiv colon",
+     "ctx": "2510.00202v1) 榜首；与动态池路由器结合后同质量成本可降 80%（[arXiv:2602.02823](https://arxiv.org/abs/2602.02823)）。\n\n#"
+    },
+    {
+     "id": "2602.02823",
+     "via": "arXiv colon",
+     "ctx": "xiv.org/abs/2602.02823)）。\n\n## 原文与代码\n\n- [arXiv:2602.02823](https://arxiv.org/abs/2602.02823)\n- [O"
+    },
+    {
+     "id": "2510.00202",
+     "via": "url",
+     "ctx": "//arxiv.org/html/2510.00202v1"
+    },
+    {
+     "id": "2602.02823",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2602.02823"
+    },
+    {
+     "id": "2602.02823",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2602.02823"
+    },
+    {
+     "id": "2510.00202",
+     "via": "url",
+     "ctx": "//arxiv.org/html/2510.00202v1"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [
+    {
+     "name": "R2-Router",
+     "name_source": "node name",
+     "title": "R2-Router: A New Paradigm for LLM Routing with Reasoning",
+     "pdf_name": "2026_R2-Router__arXiv-2602.02823.pdf",
+     "year": "2026"
+    }
+   ],
+   "title_mentions": [
+    "2026_R2-Router__arXiv-2602.02823.pdf"
+   ]
+  },
+  {
+   "node": "RouteLLM",
+   "bytes": 2555,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 55,
+   "aliases": [
+    "RouteLLM（ICLR 2025）",
+    "LMSYS RouteLLM"
+   ],
+   "arxiv_ids": [
+    "2406.18665"
+   ],
+   "urls": [
+    "//arxiv.org/abs/2406.18665",
+    "//github.com/lm-sys/routellm",
+    "//www.lmsys.org/blog/2024-07-01-routellm"
+   ],
+   "id_sources": [
+    {
+     "id": "2406.18665",
+     "via": "arxiv.org",
+     "ctx": "训练未见过的强-弱模型对（[arXiv:2406.18665](https://arxiv.org/abs/2406.18665)）。\n\n## 原文与代码\n\n- [arXiv:2406.18665](http"
+    },
+    {
+     "id": "2406.18665",
+     "via": "arxiv.org",
+     "ctx": "\n## 原文与代码\n\n- [arXiv:2406.18665](https://arxiv.org/abs/2406.18665)\n- [GitHub](https://github.com/lm-sys/r"
+    },
+    {
+     "id": "2406.18665",
+     "via": "arXiv colon",
+     "ctx": "2x（MT-Bench 95% 质量下最高 3.66x）\n- **原始链接**：arXiv:2406.18665 · GitHub\n- **类型**：开源框架（Apache 2.0）\n- **"
+    },
+    {
+     "id": "2406.18665",
+     "via": "arXiv colon",
+     "ctx": "-4 性能时降本 **3.66 倍**），且可迁移至训练未见过的强-弱模型对（[arXiv:2406.18665](https://arxiv.org/abs/2406.18665)）。\n\n#"
+    },
+    {
+     "id": "2406.18665",
+     "via": "arXiv colon",
+     "ctx": "xiv.org/abs/2406.18665)）。\n\n## 原文与代码\n\n- [arXiv:2406.18665](https://arxiv.org/abs/2406.18665)\n- [G"
+    },
+    {
+     "id": "2406.18665",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2406.18665"
+    },
+    {
+     "id": "2406.18665",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2406.18665"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [
+    {
+     "name": "RouteLLM",
+     "name_source": "node name",
+     "title": "RouteLLM: Learning to Route LLMs with Preference Data",
+     "pdf_name": "2024_RouteLLM__arXiv-2406.18665.pdf",
+     "year": "2024"
+    }
+   ],
+   "title_mentions": [
+    "2024_RouteLLM__arXiv-2406.18665.pdf"
+   ]
+  },
+  {
+   "node": "Router-R1",
+   "bytes": 1918,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 43,
+   "aliases": [
+    "Router-R1（NeurIPS 2025）"
+   ],
+   "arxiv_ids": [
+    "2506.09033"
+   ],
+   "urls": [
+    "//arxiv.org/abs/2506.09033"
+   ],
+   "id_sources": [
+    {
+     "id": "2506.09033",
+     "via": "arxiv.org",
+     "ctx": "A 基准上全面超越强基线（[arXiv:2506.09033](https://arxiv.org/abs/2506.09033)）。\n\n## 原文与代码\n\n- [arXiv:2506.09033](http"
+    },
+    {
+     "id": "2506.09033",
+     "via": "arxiv.org",
+     "ctx": "\n## 原文与代码\n\n- [arXiv:2506.09033](https://arxiv.org/abs/2506.09033)\n"
+    },
+    {
+     "id": "2506.09033",
+     "via": "arXiv colon",
+     "ctx": "结论**：在 7 个通用与多跳 QA 基准全面超越强基线\n- **原始链接**：arXiv:2506.09033\n\n## 文档摘录\n\n- **英文原标题**：*Router-R1: Teach"
+    },
+    {
+     "id": "2506.09033",
+     "via": "arXiv colon",
+     "ctx": "型。\n- **关键结论**：在 7 个通用与多跳 QA 基准上全面超越强基线（[arXiv:2506.09033](https://arxiv.org/abs/2506.09033)）。\n\n#"
+    },
+    {
+     "id": "2506.09033",
+     "via": "arXiv colon",
+     "ctx": "xiv.org/abs/2506.09033)）。\n\n## 原文与代码\n\n- [arXiv:2506.09033](https://arxiv.org/abs/2506.09033)\n"
+    },
+    {
+     "id": "2506.09033",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2506.09033"
+    },
+    {
+     "id": "2506.09033",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2506.09033"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [
+    {
+     "name": "Router-R1",
+     "name_source": "node name",
+     "title": "Router-R1: Teaching LLMs Multi-Round Routing and Aggregation via Reinforcement Learning",
+     "pdf_name": "2025_Router-R1__arXiv-2506.09033.pdf",
+     "year": "2025"
+    }
+   ],
+   "title_mentions": [
+    "2025_Router-R1__arXiv-2506.09033.pdf"
+   ]
+  },
+  {
+   "node": "RouterArena",
+   "bytes": 1181,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 37,
+   "aliases": [],
+   "arxiv_ids": [
+    "2510.00202"
+   ],
+   "urls": [
+    "//arxiv.org/html/2510.00202v1"
+   ],
+   "id_sources": [
+    {
+     "id": "2510.00202",
+     "via": "arxiv.org",
+     "ctx": "\n## 原文与代码\n\n- [arXiv:2510.00202](https://arxiv.org/html/2510.00202v1)\n\n## 相关术语\n\n- [[路由最优性]]：以命中 Oracle 最优模型的"
+    },
+    {
+     "id": "2510.00202",
+     "via": "arXiv colon",
+     "ctx": "放式 LLM 路由器综合对比平台，强调最优性与扰动鲁棒性\n- **原始链接**：arXiv:2510.00202\n\n## 原文与代码\n\n- [arXiv:2510.00202](https:/"
+    },
+    {
+     "id": "2510.00202",
+     "via": "arXiv colon",
+     "ctx": "**原始链接**：arXiv:2510.00202\n\n## 原文与代码\n\n- [arXiv:2510.00202](https://arxiv.org/html/2510.00202v1)\n\n"
+    },
+    {
+     "id": "2510.00202",
+     "via": "url",
+     "ctx": "//arxiv.org/html/2510.00202v1"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [
+    {
+     "name": "RouterArena",
+     "name_source": "node name",
+     "title": "RouterArena: An Open Platform for Comprehensive Comparison of LLM Routers",
+     "pdf_name": "2025_RouterArena__arXiv-2510.00202.pdf",
+     "year": "2025"
+    }
+   ],
+   "title_mentions": []
+  },
+  {
+   "node": "RouterBench",
+   "bytes": 2134,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 51,
+   "aliases": [
+    "RouterBench（2024）"
+   ],
+   "arxiv_ids": [
+    "2403.12031"
+   ],
+   "urls": [
+    "//arxiv.org/abs/2403.12031",
+    "//github.com/withmartian/routerbench"
+   ],
+   "id_sources": [
+    {
+     "id": "2403.12031",
+     "via": "arxiv.org",
+     "ctx": "2–5 倍** 成本差异（[arXiv:2403.12031](https://arxiv.org/abs/2403.12031)）。\n\n## 原文与代码\n\n- [arXiv:2403.12031](http"
+    },
+    {
+     "id": "2403.12031",
+     "via": "arxiv.org",
+     "ctx": "\n## 原文与代码\n\n- [arXiv:2403.12031](https://arxiv.org/abs/2403.12031)\n- [GitHub](https://github.com/withmart"
+    },
+    {
+     "id": "2403.12031",
+     "via": "arXiv colon",
+     "ctx": "论**：量化同等性能下 LLM 成本常态相差 2–5 倍\n- **原始链接**：arXiv:2403.12031 · GitHub\n- **年份**：2024\n- **规模与覆盖范围**：40"
+    },
+    {
+     "id": "2403.12031",
+     "via": "arXiv colon",
+     "ctx": "LU、GSM8K、MBPP、MT-Bench 与 RAG\n- **原始链接**：arXiv:2403.12031 · GitHub\n\n## 文档摘录\n\n- **英文原标题**：*RouterB"
+    },
+    {
+     "id": "2403.12031",
+     "via": "arXiv colon",
+     "ctx": "，量化了同性能水平下不同 LLM 服务常态存在 **2–5 倍** 成本差异（[arXiv:2403.12031](https://arxiv.org/abs/2403.12031)）。\n\n#"
+    },
+    {
+     "id": "2403.12031",
+     "via": "arXiv colon",
+     "ctx": "xiv.org/abs/2403.12031)）。\n\n## 原文与代码\n\n- [arXiv:2403.12031](https://arxiv.org/abs/2403.12031)\n- [G"
+    },
+    {
+     "id": "2403.12031",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2403.12031"
+    },
+    {
+     "id": "2403.12031",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2403.12031"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [
+    {
+     "name": "RouterBench",
+     "name_source": "node name",
+     "title": "RouterBench: A Benchmark for Multi-LLM Routing System",
+     "pdf_name": "2024_RouterBench__arXiv-2403.12031.pdf",
+     "year": "2024"
+    }
+   ],
+   "title_mentions": [
+    "2024_RouterBench__arXiv-2403.12031.pdf"
+   ]
+  },
+  {
+   "node": "RouterDC",
+   "bytes": 2061,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 48,
+   "aliases": [
+    "RouterDC（NeurIPS 2024）"
+   ],
+   "arxiv_ids": [
+    "2409.19886"
+   ],
+   "urls": [
+    "//arxiv.org/abs/2409.19886",
+    "//github.com/shuhao02/RouterDC"
+   ],
+   "id_sources": [
+    {
+     "id": "2409.19886",
+     "via": "arxiv.org",
+     "ctx": "0%** 的显著性能提升（[arXiv:2409.19886](https://arxiv.org/abs/2409.19886)）。\n\n## 原文与代码\n\n- [arXiv:2409.19886](http"
+    },
+    {
+     "id": "2409.19886",
+     "via": "arxiv.org",
+     "ctx": "\n## 原文与代码\n\n- [arXiv:2409.19886](https://arxiv.org/abs/2409.19886)\n- [GitHub](https://github.com/shuhao02"
+    },
+    {
+     "id": "2409.19886",
+     "via": "arXiv colon",
+     "ctx": "单体/基线 +2.76%（ID）、+1.90%（OOD）\n- **原始链接**：arXiv:2409.19886 · GitHub\n\n## 文档摘录\n\n- **英文原标题**：*RouterD"
+    },
+    {
+     "id": "2409.19886",
+     "via": "arXiv colon",
+     "ctx": "务上分别取得 **+2.76%** 与 **+1.90%** 的显著性能提升（[arXiv:2409.19886](https://arxiv.org/abs/2409.19886)）。\n\n#"
+    },
+    {
+     "id": "2409.19886",
+     "via": "arXiv colon",
+     "ctx": "xiv.org/abs/2409.19886)）。\n\n## 原文与代码\n\n- [arXiv:2409.19886](https://arxiv.org/abs/2409.19886)\n- [G"
+    },
+    {
+     "id": "2409.19886",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2409.19886"
+    },
+    {
+     "id": "2409.19886",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2409.19886"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [
+    {
+     "name": "RouterDC",
+     "name_source": "node name",
+     "title": "RouterDC: Query-Based Router by Dual Contrastive Learning for Assembling Large Language Models",
+     "pdf_name": "2024_RouterDC__arXiv-2409.19886.pdf",
+     "year": "2024"
+    }
+   ],
+   "title_mentions": [
+    "2024_RouterDC__arXiv-2409.19886.pdf"
+   ]
+  },
+  {
+   "node": "Unify AI",
+   "bytes": 975,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 30,
+   "aliases": [],
+   "arxiv_ids": [],
+   "urls": [
+    "//github.com/unifyai",
+    "//unify.ai"
+   ],
+   "id_sources": [],
+   "url_sources": [],
+   "prefix_candidates": [],
+   "title_mentions": []
+  },
+  {
+   "node": "semantic-router",
+   "bytes": 1324,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 37,
+   "aliases": [
+    "Aurelio Labs semantic-router"
+   ],
+   "arxiv_ids": [],
+   "urls": [
+    "//github.com/aurelio-labs/semantic-router",
+    "//www.aurelio.ai/semantic-router"
+   ],
+   "id_sources": [],
+   "url_sources": [],
+   "prefix_candidates": [],
+   "title_mentions": []
+  },
+  {
+   "node": "vLLM Semantic Router",
+   "bytes": 3001,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 57,
+   "aliases": [
+    "vLLM Semantic Router（2025–2026）",
+    "vLLM SR"
+   ],
+   "arxiv_ids": [
+    "2510.08731",
+    "2603.04444"
+   ],
+   "urls": [
+    "//arxiv.org/abs/2510.08731",
+    "//arxiv.org/abs/2603.04444",
+    "//github.com/vllm-project/semantic-router",
+    "//vllm-sr.ai",
+    "//vllm.ai/blog/2025-09-11-semantic-router"
+   ],
+   "id_sources": [
+    {
+     "id": "2510.08731",
+     "via": "arxiv.org",
+     "ctx": "%** Token 消耗（[arXiv:2510.08731](https://arxiv.org/abs/2510.08731) · [arXiv:2603.…\n\n## 原文与代码\n\n- [arXiv:25"
+    },
+    {
+     "id": "2510.08731",
+     "via": "arxiv.org",
+     "ctx": "\n## 原文与代码\n\n- [arXiv:2510.08731](https://arxiv.org/abs/2510.08731)\n- [arXiv:2603.04444](https://arxiv.org"
+    },
+    {
+     "id": "2603.04444",
+     "via": "arxiv.org",
+     "ctx": "510.08731)\n- [arXiv:2603.04444](https://arxiv.org/abs/2603.04444)\n- [GitHub](https://github.com/vllm-pro"
+    },
+    {
+     "id": "2510.08731",
+     "via": "arXiv colon",
+     "ctx": ".2 pp、延迟 -47.1%、Token -48.5%\n- **原始链接**：arXiv:2510.08731 · arXiv:2603.04444\n- **类型**：开源系统级路由（Apa"
+    },
+    {
+     "id": "2603.04444",
+     "via": "arXiv colon",
+     "ctx": "en -48.5%\n- **原始链接**：arXiv:2510.08731 · arXiv:2603.04444\n- **类型**：开源系统级路由（Apache 2.0）\n- **核心技术机制"
+    },
+    {
+     "id": "2510.08731",
+     "via": "arXiv colon",
+     "ctx": "时降低 **47.1%** 响应延迟与 **48.5%** Token 消耗（[arXiv:2510.08731](https://arxiv.org/abs/2510.08731) · [a"
+    },
+    {
+     "id": "2510.08731",
+     "via": "arXiv colon",
+     "ctx": "10.08731) · [arXiv:2603.…\n\n## 原文与代码\n\n- [arXiv:2510.08731](https://arxiv.org/abs/2510.08731)\n- [a"
+    },
+    {
+     "id": "2603.04444",
+     "via": "arXiv colon",
+     "ctx": "1](https://arxiv.org/abs/2510.08731)\n- [arXiv:2603.04444](https://arxiv.org/abs/2603.04444)\n- [G"
+    },
+    {
+     "id": "2510.08731",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2510.08731"
+    },
+    {
+     "id": "2510.08731",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2510.08731"
+    },
+    {
+     "id": "2603.04444",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2603.04444"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [
+    {
+     "name": "vLLM Semantic Router",
+     "name_source": "node name",
+     "title": "vLLM Semantic Router: Signal Driven Decision Routing for Mixture-of-Modality Models",
+     "pdf_name": "2026_vLLM Semantic Router__arXiv-2603.04444.pdf",
+     "year": "2026"
+    }
+   ],
+   "title_mentions": [
+    "2025_When to Reason__arXiv-2510.08731.pdf",
+    "2026_vLLM Semantic Router__arXiv-2603.04444.pdf"
+   ]
+  },
+  {
+   "node": "信号驱动系统级路由",
+   "bytes": 1762,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 44,
+   "aliases": [
+    "路线六：信号驱动的神经-符号系统级策略路由"
+   ],
+   "arxiv_ids": [
+    "2603.04444"
+   ],
+   "urls": [
+    "//arxiv.org/abs/2603.04444",
+    "//docs.litellm.ai/docs/proxy/auto_routing"
+   ],
+   "id_sources": [
+    {
+     "id": "2603.04444",
+     "via": "arxiv.org",
+     "ctx": "以 [vLLM Semantic Router (2026)](https://arxiv.org/abs/2603.04444) 与 [LiteLLM Auto Router v2](https://doc"
+    },
+    {
+     "id": "2603.04444",
+     "via": "arxiv.org",
+     "ctx": "- [vLLM Semantic Router (2026)](https://arxiv.org/abs/2603.04444)\n- [LiteLLM Auto Router v2](https://doc"
+    },
+    {
+     "id": "2603.04444",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2603.04444"
+    },
+    {
+     "id": "2603.04444",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2603.04444"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [],
+   "title_mentions": [
+    "2026_vLLM Semantic Router__arXiv-2603.04444.pdf [short]"
+   ]
+  },
+  {
+   "node": "向量嵌入语义路由",
+   "bytes": 1709,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 37,
+   "aliases": [
+    "路线一：基于向量嵌入与相似度/聚类的语义路由"
+   ],
+   "arxiv_ids": [],
+   "urls": [
+    "//github.com/aurelio-labs/semantic-router"
+   ],
+   "id_sources": [],
+   "url_sources": [],
+   "prefix_candidates": [],
+   "title_mentions": []
+  },
+  {
+   "node": "强化学习多轮路由",
+   "bytes": 1690,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 40,
+   "aliases": [
+    "路线四：强化学习、在线 Bandit 与推理式多轮路由"
+   ],
+   "arxiv_ids": [
+    "2506.09033"
+   ],
+   "urls": [
+    "//arxiv.org/abs/2506.09033"
+   ],
+   "id_sources": [
+    {
+     "id": "2506.09033",
+     "via": "arxiv.org",
+     "ctx": "路由**：[Router-R1 (NeurIPS 2025)](https://arxiv.org/abs/2506.09033) 直接使用强化学习训练具备推理能力的 LLM 担任路由器，交替执行内部思考（`"
+    },
+    {
+     "id": "2506.09033",
+     "via": "arxiv.org",
+     "ctx": "码\n\n- [Router-R1 (NeurIPS 2025)](https://arxiv.org/abs/2506.09033)\n\n## 相关条目\n\n- [[Router-R1]]\n\n## 相关术语\n\n- "
+    },
+    {
+     "id": "2506.09033",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2506.09033"
+    },
+    {
+     "id": "2506.09033",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2506.09033"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [],
+   "title_mentions": []
+  },
+  {
+   "node": "级联路由",
+   "bytes": 1917,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 37,
+   "aliases": [
+    "路线三：级联路由（Cascading）与混合管线"
+   ],
+   "arxiv_ids": [
+    "2305.05176",
+    "2603.04445"
+   ],
+   "urls": [
+    "//arxiv.org/abs/2305.05176",
+    "//arxiv.org/abs/2603.04445"
+   ],
+   "id_sources": [
+    {
+     "id": "2305.05176",
+     "via": "arxiv.org",
+     "ctx": " \\dots \\prec m_K$（如 [FrugalGPT](https://arxiv.org/abs/2305.05176)）。先由低成本模型 $m_1$ 生成草稿响应 $y_1$，再交由外部轻量化打分"
+    },
+    {
+     "id": "2603.04445",
+     "via": "arxiv.org",
+     "ctx": "ken 的额外成本（参见 [arXiv:2603.04445](https://arxiv.org/abs/2603.04445)）。\n- **混合演进**：生产系统常采用“预测式初筛 + 后置低置信度/幻觉"
+    },
+    {
+     "id": "2305.05176",
+     "via": "arxiv.org",
+     "ctx": "与兜底质量。\n\n## 原文与代码\n\n- [FrugalGPT](https://arxiv.org/abs/2305.05176)\n- [arXiv:2603.04445](https://arxiv.org"
+    },
+    {
+     "id": "2603.04445",
+     "via": "arxiv.org",
+     "ctx": "305.05176)\n- [arXiv:2603.04445](https://arxiv.org/abs/2603.04445)\n\n## 相关术语\n\n- [[级联升级]]：级联路由中的逐级升级动作与判定阈值"
+    },
+    {
+     "id": "2603.04445",
+     "via": "arXiv colon",
+     "ctx": "触发升级，会产生**串行多跳延迟**与丢弃前序 Token 的额外成本（参见 [arXiv:2603.04445](https://arxiv.org/abs/2603.04445)）。\n- "
+    },
+    {
+     "id": "2603.04445",
+     "via": "arXiv colon",
+     "ctx": "T](https://arxiv.org/abs/2305.05176)\n- [arXiv:2603.04445](https://arxiv.org/abs/2603.04445)\n\n## "
+    },
+    {
+     "id": "2305.05176",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2305.05176"
+    },
+    {
+     "id": "2603.04445",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2603.04445"
+    },
+    {
+     "id": "2305.05176",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2305.05176"
+    },
+    {
+     "id": "2603.04445",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2603.04445"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [],
+   "title_mentions": []
+  },
+  {
+   "node": "预测式路由",
+   "bytes": 2528,
+   "ends_with_newline": true,
+   "trailing_newlines": 1,
+   "has_section": false,
+   "lines": 49,
+   "aliases": [
+    "路线二：预测式路由（Predictive Routing）"
+   ],
+   "arxiv_ids": [
+    "2404.14618",
+    "2406.18665",
+    "2409.19886",
+    "2410.02223",
+    "2410.03834",
+    "2502.20576"
+   ],
+   "urls": [
+    "//arxiv.org/abs/2404.14618",
+    "//arxiv.org/abs/2406.18665",
+    "//arxiv.org/abs/2409.19886",
+    "//arxiv.org/abs/2410.02223",
+    "//arxiv.org/abs/2410.03834",
+    "//arxiv.org/abs/2502.20576",
+    "//arx…"
+   ],
+   "id_sources": [
+    {
+     "id": "2404.14618",
+     "via": "arxiv.org",
+     "ctx": "分解**\n- [Hybrid LLM (ICLR 2024)](https://arxiv.org/abs/2404.14618) 训练轻量级编码器预测“小模型相对大模型的质量损失是否可接受”，测试时直接通过"
+    },
+    {
+     "id": "2406.18665",
+     "via": "arxiv.org",
+     "ctx": "，无需重训。\n- [RouteLLM (ICLR 2025)](https://arxiv.org/abs/2406.18665) 利用 Chatbot Arena 人类成对偏好数据，采用 **Bradley"
+    },
+    {
+     "id": "2404.14618",
+     "via": "arxiv.org",
+     "ctx": "与代码\n\n- [Hybrid LLM (ICLR 2024)](https://arxiv.org/abs/2404.14618)\n- [RouteLLM (ICLR 2025)](https://arxiv"
+    },
+    {
+     "id": "2406.18665",
+     "via": "arxiv.org",
+     "ctx": "14618)\n- [RouteLLM (ICLR 2025)](https://arxiv.org/abs/2406.18665)\n- [RouterDC (NeurIPS 2024)](https://ar"
+    },
+    {
+     "id": "2409.19886",
+     "via": "arxiv.org",
+     "ctx": "65)\n- [RouterDC (NeurIPS 2024)](https://arxiv.org/abs/2409.19886)\n- [EmbedLLM (ICLR 2025 Spotlight)](htt"
+    },
+    {
+     "id": "2410.02223",
+     "via": "arxiv.org",
+     "ctx": "EmbedLLM (ICLR 2025 Spotlight)](https://arxiv.org/abs/2410.02223)\n- [GraphRouter (ICLR 2025)](https://ar"
+    },
+    {
+     "id": "2410.03834",
+     "via": "arxiv.org",
+     "ctx": "23)\n- [GraphRouter (ICLR 2025)](https://arxiv.org/abs/2410.03834)\n- [OmniRouter (2025)](https://arxiv.or"
+    },
+    {
+     "id": "2502.20576",
+     "via": "arxiv.org",
+     "ctx": "10.03834)\n- [OmniRouter (2025)](https://arxiv.org/abs/2502.20576)\n\n## 相关条目\n\n- [[Hybrid LLM]]\n- [[RouterD"
+    },
+    {
+     "id": "2404.14618",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2404.14618"
+    },
+    {
+     "id": "2406.18665",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2406.18665"
+    },
+    {
+     "id": "2404.14618",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2404.14618"
+    },
+    {
+     "id": "2406.18665",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2406.18665"
+    },
+    {
+     "id": "2409.19886",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2409.19886"
+    },
+    {
+     "id": "2410.02223",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2410.02223"
+    },
+    {
+     "id": "2410.03834",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2410.03834"
+    },
+    {
+     "id": "2502.20576",
+     "via": "url",
+     "ctx": "//arxiv.org/abs/2502.20576"
+    }
+   ],
+   "url_sources": [],
+   "prefix_candidates": [],
+   "title_mentions": []
+  }
+ ]
+}

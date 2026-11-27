@@ -1,0 +1,2405 @@
+{
+  "rows": [
+    {
+      "node": "Aurora",
+      "ids_found": [
+        "2501.02945",
+        "2505.14766",
+        "2505.23719",
+        "2509.22295",
+        "2510.25502",
+        "2605.20119"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2501.02945",
+        "https://arxiv.org/abs/2505.14766",
+        "https://arxiv.org/abs/2505.23719",
+        "https://arxiv.org/abs/2509.22295",
+        "https://arxiv.org/html/2510.25502v1",
+        "https://arxiv.org/html/2605.20119v2",
+        "https://github.com/decisionintelligence/Aurora"
+      ],
+      "prefix_hits": [
+        "Aurora: Towards Universal Generative Multimodal Time Series Forecasting"
+      ],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2025",
+          "title": "Aurora: Towards Universal Generative Multimodal Time Series Forecasting",
+          "arxiv_id": "2509.22295",
+          "local_file": "论文PDF/时序预测/2025_Aurora__arXiv-2509.22295.pdf",
+          "file_name": "2025_Aurora__arXiv-2509.22295.pdf",
+          "short_title": "Aurora",
+          "reasons": [
+            "arxiv:2509.22295",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "From Tables to Time: Extending TabPFN-v2 to Time Series Forecasting",
+          "arxiv_id": "2501.02945",
+          "local_file": "论文PDF/时序预测/2025_From Tables to Time__arXiv-2501.02945.pdf",
+          "file_name": "2025_From Tables to Time__arXiv-2501.02945.pdf",
+          "short_title": "From Tables to Time",
+          "reasons": [
+            "arxiv:2501.02945",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TempoPFN: Synthetic Pre-training of Linear RNNs for Zero-shot Time Series Forecasting",
+          "arxiv_id": "2510.25502",
+          "local_file": "论文PDF/时序预测/2025_TempoPFN__arXiv-2510.25502.pdf",
+          "file_name": "2025_TempoPFN__arXiv-2510.25502.pdf",
+          "short_title": "TempoPFN",
+          "reasons": [
+            "arxiv:2510.25502"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "This Time is Different: An Observability Perspective on Time Series Foundation Models",
+          "arxiv_id": "2505.14766",
+          "local_file": "论文PDF/时序预测/2025_This Time is Different__arXiv-2505.14766.pdf",
+          "file_name": "2025_This Time is Different__arXiv-2505.14766.pdf",
+          "short_title": "This Time is Different",
+          "reasons": [
+            "arxiv:2505.14766",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+          "arxiv_id": "2505.23719",
+          "local_file": "论文PDF/时序预测/2025_TiRex__arXiv-2505.23719.pdf",
+          "file_name": "2025_TiRex__arXiv-2505.23719.pdf",
+          "short_title": "TiRex",
+          "reasons": [
+            "arxiv:2505.23719",
+            "url"
+          ]
+        },
+        {
+          "year": "2026",
+          "title": "Toto 2.0: Time Series Forecasting Enters the Scaling Era",
+          "arxiv_id": "2605.20119",
+          "local_file": "论文PDF/时序预测/2026_Toto 2.0__arXiv-2605.20119.pdf",
+          "file_name": "2026_Toto 2.0__arXiv-2605.20119.pdf",
+          "short_title": "Toto 2.0",
+          "reasons": [
+            "arxiv:2605.20119"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "BOOM",
+      "ids_found": [
+        "2505.14766"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2505.14766"
+      ],
+      "prefix_hits": [],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2025",
+          "title": "This Time is Different: An Observability Perspective on Time Series Foundation Models",
+          "arxiv_id": "2505.14766",
+          "local_file": "论文PDF/时序预测/2025_This Time is Different__arXiv-2505.14766.pdf",
+          "file_name": "2025_This Time is Different__arXiv-2505.14766.pdf",
+          "short_title": "This Time is Different",
+          "reasons": [
+            "arxiv:2505.14766",
+            "url"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "Chronos",
+      "ids_found": [
+        "2403.07815",
+        "2510.15821",
+        "2610.41956"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2403.07815",
+        "https://arxiv.org/abs/2510.15821",
+        "https://arxiv.org/html/2610.41956v1",
+        "https://github.com/amazon-science/chronos-forecasting"
+      ],
+      "prefix_hits": [
+        "Chronos: Learning the Language of Time Series"
+      ],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2024",
+          "title": "Chronos: Learning the Language of Time Series",
+          "arxiv_id": "2403.07815",
+          "local_file": "论文PDF/时序预测/2024_Chronos__arXiv-2403.07815.pdf",
+          "file_name": "2024_Chronos__arXiv-2403.07815.pdf",
+          "short_title": "Chronos",
+          "reasons": [
+            "arxiv:2403.07815",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "Chronos-2: From Univariate to Universal Forecasting",
+          "arxiv_id": "2510.15821",
+          "local_file": "论文PDF/时序预测/2025_Chronos-2__arXiv-2510.15821.pdf",
+          "file_name": "2025_Chronos-2__arXiv-2510.15821.pdf",
+          "short_title": "Chronos-2",
+          "reasons": [
+            "arxiv:2510.15821",
+            "url"
+          ]
+        },
+        {
+          "year": "2026",
+          "title": "Chronos-2: A foundation model for multivariate time series forecasting",
+          "arxiv_id": "2610.41956",
+          "local_file": "论文PDF/时序预测/2026_Chronos-2__arXiv-2610.41956.pdf",
+          "file_name": "2026_Chronos-2__arXiv-2610.41956.pdf",
+          "short_title": "Chronos-2",
+          "reasons": [
+            "arxiv:2610.41956"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "fev-bench",
+      "ids_found": [
+        "2509.26468"
+      ],
+      "urls": [
+        "https://arxiv.org/pdf/2509.26468",
+        "https://github.com/autogluon/fev"
+      ],
+      "prefix_hits": [
+        "fev-bench: A Realistic Benchmark for Time Series Forecasting"
+      ],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2025",
+          "title": "fev-bench: A Realistic Benchmark for Time Series Forecasting",
+          "arxiv_id": "2509.26468",
+          "local_file": "论文PDF/时序预测/2025_fev-bench__arXiv-2509.26468.pdf",
+          "file_name": "2025_fev-bench__arXiv-2509.26468.pdf",
+          "short_title": "fev-bench",
+          "reasons": [
+            "arxiv:2509.26468"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "GBDT 全局表格化",
+      "ids_found": [
+        "2024.0126",
+        "2203.06848"
+      ],
+      "urls": [
+        "https://arxiv.org/pdf/2203.06848",
+        "https://pubsonline.informs.org/doi/10.1287/inte.2024.0126"
+      ],
+      "prefix_hits": [],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2022",
+          "title": "A Comparative Study on Forecasting of Retail Sales",
+          "arxiv_id": "2203.06848",
+          "local_file": "论文PDF/时序预测/2022_A Comparative Study on Forecasting of Retail Sales__arXiv-2203.06848.pdf",
+          "file_name": "2022_A Comparative Study on Forecasting of Retail Sales__arXiv-2203.06848.pdf",
+          "short_title": "A Comparative Study on Forecasting of Retail Sales",
+          "reasons": [
+            "arxiv:2203.06848"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "GIFT-Eval-CTX",
+      "ids_found": [
+        "2610.17794"
+      ],
+      "urls": [
+        "https://arxiv.org/html/2610.17794v1",
+        "https://www.salesforce.com/blog/gift-eval-ctx/"
+      ],
+      "prefix_hits": [
+        "GIFT-Eval-CTX: A Benchmark For Contextual Forecasting Model Evaluation"
+      ],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2026",
+          "title": "GIFT-Eval-CTX: A Benchmark For Contextual Forecasting Model Evaluation",
+          "arxiv_id": "2610.17794",
+          "local_file": "论文PDF/时序预测/2026_GIFT-Eval-CTX__arXiv-2610.17794.pdf",
+          "file_name": "2026_GIFT-Eval-CTX__arXiv-2610.17794.pdf",
+          "short_title": "GIFT-Eval-CTX",
+          "reasons": [
+            "arxiv:2610.17794"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "GIFT-Eval",
+      "ids_found": [
+        "2410.10393"
+      ],
+      "urls": [
+        "https://arxiv.org/html/2410.10393v2",
+        "https://github.com/SalesforceAIResearch/gift-eval"
+      ],
+      "prefix_hits": [
+        "GIFT-Eval: A Benchmark For General Time Series Forecasting Model Evaluation"
+      ],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2024",
+          "title": "GIFT-Eval: A Benchmark For General Time Series Forecasting Model Evaluation",
+          "arxiv_id": "2410.10393",
+          "local_file": "论文PDF/时序预测/2024_GIFT-Eval__arXiv-2410.10393.pdf",
+          "file_name": "2024_GIFT-Eval__arXiv-2410.10393.pdf",
+          "short_title": "GIFT-Eval",
+          "reasons": [
+            "arxiv:2410.10393"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "LSTF 基准",
+      "ids_found": [
+        "2012.07436",
+        "2310.06625"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2012.07436",
+        "https://arxiv.org/html/2310.06625v4"
+      ],
+      "prefix_hits": [],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2020",
+          "title": "Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting",
+          "arxiv_id": "2012.07436",
+          "local_file": "论文PDF/时序预测/2020_Informer__arXiv-2012.07436.pdf",
+          "file_name": "2020_Informer__arXiv-2012.07436.pdf",
+          "short_title": "Informer",
+          "reasons": [
+            "arxiv:2012.07436",
+            "url"
+          ]
+        },
+        {
+          "year": "2023",
+          "title": "iTransformer: Inverted Transformers Are Effective for Time Series Forecasting",
+          "arxiv_id": "2310.06625",
+          "local_file": "论文PDF/时序预测/2023_iTransformer__arXiv-2310.06625.pdf",
+          "file_name": "2023_iTransformer__arXiv-2310.06625.pdf",
+          "short_title": "iTransformer",
+          "reasons": [
+            "arxiv:2310.06625"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "M4 与 Monash Archive",
+      "ids_found": [
+        "2105.06643"
+      ],
+      "urls": [
+        "https://arxiv.org/pdf/2105.06643"
+      ],
+      "prefix_hits": [],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2021",
+          "title": "Monash Time Series Forecasting Archive",
+          "arxiv_id": "2105.06643",
+          "local_file": "论文PDF/时序预测/2021_Monash Time Series Forecasting Archive__arXiv-2105.06643.pdf",
+          "file_name": "2021_Monash Time Series Forecasting Archive__arXiv-2105.06643.pdf",
+          "short_title": "Monash Time Series Forecasting Archive",
+          "reasons": [
+            "arxiv:2105.06643"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "Moirai",
+      "ids_found": [
+        "2402.02592",
+        "2410.10469",
+        "2511.11698"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2402.02592",
+        "https://arxiv.org/abs/2410.10469",
+        "https://arxiv.org/abs/2511.11698",
+        "https://github.com/SalesforceAIResearch/uni2ts"
+      ],
+      "prefix_hits": [
+        "Moirai 2.0: When Less Is More for Time Series Forecasting"
+      ],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2024",
+          "title": "Moirai-MoE: Empowering Time Series Foundation Models with Sparse Mixture of Experts",
+          "arxiv_id": "2410.10469",
+          "local_file": "论文PDF/时序预测/2024_Moirai-MoE__arXiv-2410.10469.pdf",
+          "file_name": "2024_Moirai-MoE__arXiv-2410.10469.pdf",
+          "short_title": "Moirai-MoE",
+          "reasons": [
+            "arxiv:2410.10469",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "Unified Training of Universal Time Series Forecasting Transformers",
+          "arxiv_id": "2402.02592",
+          "local_file": "论文PDF/时序预测/2024_Unified Training of Universal Time Series Forecasting Transformers__arXiv-2402.02592.pdf",
+          "file_name": "2024_Unified Training of Universal Time Series Forecasting Transformers__arXiv-2402.02592.pdf",
+          "short_title": "Unified Training of Universal Time Series Forecasting",
+          "reasons": [
+            "arxiv:2402.02592",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "Moirai 2.0: When Less Is More for Time Series Forecasting",
+          "arxiv_id": "2511.11698",
+          "local_file": "论文PDF/时序预测/2025_Moirai 2.0__arXiv-2511.11698.pdf",
+          "file_name": "2025_Moirai 2.0__arXiv-2511.11698.pdf",
+          "short_title": "Moirai 2.0",
+          "reasons": [
+            "arxiv:2511.11698",
+            "url"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "Sundial",
+      "ids_found": [
+        "2402.19072",
+        "2410.04803",
+        "2502.00816"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2402.19072",
+        "https://arxiv.org/abs/2410.04803",
+        "https://arxiv.org/abs/2502.00816",
+        "https://github.com/thuml/Sundial",
+        "https://www.researchgate.net/publication/401600997_Timer-S1_A_Billion-Scale_Time_Series_Foundation_Model_with_Serial_Scaling"
+      ],
+      "prefix_hits": [
+        "Sundial: A Family of Highly Capable Time Series Foundation Models"
+      ],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2024",
+          "title": "TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables",
+          "arxiv_id": "2402.19072",
+          "local_file": "论文PDF/时序预测/2024_TimeXer__arXiv-2402.19072.pdf",
+          "file_name": "2024_TimeXer__arXiv-2402.19072.pdf",
+          "short_title": "TimeXer",
+          "reasons": [
+            "arxiv:2402.19072",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "Timer-XL: Long-Context Transformers for Unified Time Series Forecasting",
+          "arxiv_id": "2410.04803",
+          "local_file": "论文PDF/时序预测/2024_Timer-XL__arXiv-2410.04803.pdf",
+          "file_name": "2024_Timer-XL__arXiv-2410.04803.pdf",
+          "short_title": "Timer-XL",
+          "reasons": [
+            "arxiv:2410.04803",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "Sundial: A Family of Highly Capable Time Series Foundation Models",
+          "arxiv_id": "2502.00816",
+          "local_file": "论文PDF/时序预测/2025_Sundial__arXiv-2502.00816.pdf",
+          "file_name": "2025_Sundial__arXiv-2502.00816.pdf",
+          "short_title": "Sundial",
+          "reasons": [
+            "arxiv:2502.00816",
+            "url"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "TabPFN-TS",
+      "ids_found": [
+        "2501.02945",
+        "2505.14766",
+        "2505.23719",
+        "2510.25502",
+        "2605.20119"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2501.02945",
+        "https://arxiv.org/abs/2505.14766",
+        "https://arxiv.org/abs/2505.23719",
+        "https://arxiv.org/html/2510.25502v1",
+        "https://arxiv.org/html/2605.20119v2",
+        "https://github.com/PriorLabs/tabpfn-time-series"
+      ],
+      "prefix_hits": [],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2025",
+          "title": "From Tables to Time: Extending TabPFN-v2 to Time Series Forecasting",
+          "arxiv_id": "2501.02945",
+          "local_file": "论文PDF/时序预测/2025_From Tables to Time__arXiv-2501.02945.pdf",
+          "file_name": "2025_From Tables to Time__arXiv-2501.02945.pdf",
+          "short_title": "From Tables to Time",
+          "reasons": [
+            "arxiv:2501.02945",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TempoPFN: Synthetic Pre-training of Linear RNNs for Zero-shot Time Series Forecasting",
+          "arxiv_id": "2510.25502",
+          "local_file": "论文PDF/时序预测/2025_TempoPFN__arXiv-2510.25502.pdf",
+          "file_name": "2025_TempoPFN__arXiv-2510.25502.pdf",
+          "short_title": "TempoPFN",
+          "reasons": [
+            "arxiv:2510.25502"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "This Time is Different: An Observability Perspective on Time Series Foundation Models",
+          "arxiv_id": "2505.14766",
+          "local_file": "论文PDF/时序预测/2025_This Time is Different__arXiv-2505.14766.pdf",
+          "file_name": "2025_This Time is Different__arXiv-2505.14766.pdf",
+          "short_title": "This Time is Different",
+          "reasons": [
+            "arxiv:2505.14766",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+          "arxiv_id": "2505.23719",
+          "local_file": "论文PDF/时序预测/2025_TiRex__arXiv-2505.23719.pdf",
+          "file_name": "2025_TiRex__arXiv-2505.23719.pdf",
+          "short_title": "TiRex",
+          "reasons": [
+            "arxiv:2505.23719",
+            "url"
+          ]
+        },
+        {
+          "year": "2026",
+          "title": "Toto 2.0: Time Series Forecasting Enters the Scaling Era",
+          "arxiv_id": "2605.20119",
+          "local_file": "论文PDF/时序预测/2026_Toto 2.0__arXiv-2605.20119.pdf",
+          "file_name": "2026_Toto 2.0__arXiv-2605.20119.pdf",
+          "short_title": "Toto 2.0",
+          "reasons": [
+            "arxiv:2605.20119"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "Time-MoE",
+      "ids_found": [
+        "2401.03955",
+        "2409.16040"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2401.03955",
+        "https://arxiv.org/abs/2409.16040",
+        "https://github.com/Time-MoE/Time-MoE",
+        "https://huggingface.co/ibm-research/ttm-research-r2"
+      ],
+      "prefix_hits": [
+        "Time-MoE: Billion-Scale Time Series Foundation Models with Mixture of Experts"
+      ],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2024",
+          "title": "Time-MoE: Billion-Scale Time Series Foundation Models with Mixture of Experts",
+          "arxiv_id": "2409.16040",
+          "local_file": "论文PDF/时序预测/2024_Time-MoE__arXiv-2409.16040.pdf",
+          "file_name": "2024_Time-MoE__arXiv-2409.16040.pdf",
+          "short_title": "Time-MoE",
+          "reasons": [
+            "arxiv:2409.16040",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "Tiny Time Mixers (TTMs): Fast Pre-trained Models for Enhanced Zero/Few-Shot Forecasting of Multivariate Time Series",
+          "arxiv_id": "2401.03955",
+          "local_file": "论文PDF/时序预测/2024_Tiny Time Mixers (TTMs)__arXiv-2401.03955.pdf",
+          "file_name": "2024_Tiny Time Mixers (TTMs)__arXiv-2401.03955.pdf",
+          "short_title": "Tiny Time Mixers (TTMs)",
+          "reasons": [
+            "arxiv:2401.03955",
+            "url"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "TIME",
+      "ids_found": [
+        "2602.12147"
+      ],
+      "urls": [
+        "https://arxiv.org/html/2602.12147v4"
+      ],
+      "prefix_hits": [],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2026",
+          "title": "It's TIME: Towards the Next Generation of Time Series Forecasting Benchmarks",
+          "arxiv_id": "2602.12147",
+          "local_file": "论文PDF/时序预测/2026_It's TIME__arXiv-2602.12147.pdf",
+          "file_name": "2026_It's TIME__arXiv-2602.12147.pdf",
+          "short_title": "It's TIME",
+          "reasons": [
+            "arxiv:2602.12147"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "TimeMixer++",
+      "ids_found": [
+        "2410.16032",
+        "2501.02945",
+        "2505.14766",
+        "2505.23719",
+        "2510.25502",
+        "2605.20119"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2410.16032",
+        "https://arxiv.org/abs/2501.02945",
+        "https://arxiv.org/abs/2505.14766",
+        "https://arxiv.org/abs/2505.23719",
+        "https://arxiv.org/html/2510.25502v1",
+        "https://arxiv.org/html/2605.20119v2",
+        "https://github.com/kwuking/TimeMixer"
+      ],
+      "prefix_hits": [
+        "TimeMixer++: A General Time Series Pattern Machine for Universal Predictive Analysis"
+      ],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2024",
+          "title": "TimeMixer++: A General Time Series Pattern Machine for Universal Predictive Analysis",
+          "arxiv_id": "2410.16032",
+          "local_file": "论文PDF/时序预测/2024_TimeMixer++__arXiv-2410.16032.pdf",
+          "file_name": "2024_TimeMixer++__arXiv-2410.16032.pdf",
+          "short_title": "TimeMixer++",
+          "reasons": [
+            "arxiv:2410.16032",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "From Tables to Time: Extending TabPFN-v2 to Time Series Forecasting",
+          "arxiv_id": "2501.02945",
+          "local_file": "论文PDF/时序预测/2025_From Tables to Time__arXiv-2501.02945.pdf",
+          "file_name": "2025_From Tables to Time__arXiv-2501.02945.pdf",
+          "short_title": "From Tables to Time",
+          "reasons": [
+            "arxiv:2501.02945",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TempoPFN: Synthetic Pre-training of Linear RNNs for Zero-shot Time Series Forecasting",
+          "arxiv_id": "2510.25502",
+          "local_file": "论文PDF/时序预测/2025_TempoPFN__arXiv-2510.25502.pdf",
+          "file_name": "2025_TempoPFN__arXiv-2510.25502.pdf",
+          "short_title": "TempoPFN",
+          "reasons": [
+            "arxiv:2510.25502"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "This Time is Different: An Observability Perspective on Time Series Foundation Models",
+          "arxiv_id": "2505.14766",
+          "local_file": "论文PDF/时序预测/2025_This Time is Different__arXiv-2505.14766.pdf",
+          "file_name": "2025_This Time is Different__arXiv-2505.14766.pdf",
+          "short_title": "This Time is Different",
+          "reasons": [
+            "arxiv:2505.14766",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+          "arxiv_id": "2505.23719",
+          "local_file": "论文PDF/时序预测/2025_TiRex__arXiv-2505.23719.pdf",
+          "file_name": "2025_TiRex__arXiv-2505.23719.pdf",
+          "short_title": "TiRex",
+          "reasons": [
+            "arxiv:2505.23719",
+            "url"
+          ]
+        },
+        {
+          "year": "2026",
+          "title": "Toto 2.0: Time Series Forecasting Enters the Scaling Era",
+          "arxiv_id": "2605.20119",
+          "local_file": "论文PDF/时序预测/2026_Toto 2.0__arXiv-2605.20119.pdf",
+          "file_name": "2026_Toto 2.0__arXiv-2605.20119.pdf",
+          "short_title": "Toto 2.0",
+          "reasons": [
+            "arxiv:2605.20119"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "Timer-XL",
+      "ids_found": [
+        "2402.02368",
+        "2402.19072",
+        "2410.04803",
+        "2502.00816"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2402.02368",
+        "https://arxiv.org/abs/2402.19072",
+        "https://arxiv.org/abs/2410.04803",
+        "https://arxiv.org/abs/2502.00816",
+        "https://github.com/thuml/Timer-XL",
+        "https://www.researchgate.net/publication/401600997_Timer-S1_A_Billion-Scale_Time_Series_Foundation_Model_with_Serial_Scaling"
+      ],
+      "prefix_hits": [
+        "Timer-XL: Long-Context Transformers for Unified Time Series Forecasting"
+      ],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2024",
+          "title": "TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables",
+          "arxiv_id": "2402.19072",
+          "local_file": "论文PDF/时序预测/2024_TimeXer__arXiv-2402.19072.pdf",
+          "file_name": "2024_TimeXer__arXiv-2402.19072.pdf",
+          "short_title": "TimeXer",
+          "reasons": [
+            "arxiv:2402.19072",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "Timer-XL: Long-Context Transformers for Unified Time Series Forecasting",
+          "arxiv_id": "2410.04803",
+          "local_file": "论文PDF/时序预测/2024_Timer-XL__arXiv-2410.04803.pdf",
+          "file_name": "2024_Timer-XL__arXiv-2410.04803.pdf",
+          "short_title": "Timer-XL",
+          "reasons": [
+            "arxiv:2410.04803",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "Timer: Generative Pre-trained Transformers Are Large Time Series Models",
+          "arxiv_id": "2402.02368",
+          "local_file": "论文PDF/时序预测/2024_Timer__arXiv-2402.02368.pdf",
+          "file_name": "2024_Timer__arXiv-2402.02368.pdf",
+          "short_title": "Timer",
+          "reasons": [
+            "arxiv:2402.02368",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "Sundial: A Family of Highly Capable Time Series Foundation Models",
+          "arxiv_id": "2502.00816",
+          "local_file": "论文PDF/时序预测/2025_Sundial__arXiv-2502.00816.pdf",
+          "file_name": "2025_Sundial__arXiv-2502.00816.pdf",
+          "short_title": "Sundial",
+          "reasons": [
+            "arxiv:2502.00816",
+            "url"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "TimesFM",
+      "ids_found": [
+        "2310.10688",
+        "2410.10393"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2310.10688",
+        "https://arxiv.org/html/2410.10393v2",
+        "https://github.com/google-research/timesfm",
+        "https://huggingface.co/google/timesfm-2.0-500m-pytorch",
+        "https://huggingface.co/google/timesfm-2.5-200m-pytorch",
+        "https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/"
+      ],
+      "prefix_hits": [],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2023",
+          "title": "A decoder-only foundation model for time-series forecasting",
+          "arxiv_id": "2310.10688",
+          "local_file": "论文PDF/时序预测/2023_A decoder-only foundation model for time-series forecasting__arXiv-2310.10688.pdf",
+          "file_name": "2023_A decoder-only foundation model for time-series forecasting__arXiv-2310.10688.pdf",
+          "short_title": "A decoder-only foundation model for time-series forecasting",
+          "reasons": [
+            "arxiv:2310.10688",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "GIFT-Eval: A Benchmark For General Time Series Forecasting Model Evaluation",
+          "arxiv_id": "2410.10393",
+          "local_file": "论文PDF/时序预测/2024_GIFT-Eval__arXiv-2410.10393.pdf",
+          "file_name": "2024_GIFT-Eval__arXiv-2410.10393.pdf",
+          "short_title": "GIFT-Eval",
+          "reasons": [
+            "arxiv:2410.10393"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "TimeXer",
+      "ids_found": [
+        "2402.19072",
+        "2410.04803",
+        "2502.00816"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2402.19072",
+        "https://arxiv.org/abs/2410.04803",
+        "https://arxiv.org/abs/2502.00816",
+        "https://openreview.net/forum?id=INAeUQ04lT",
+        "https://www.researchgate.net/publication/401600997_Timer-S1_A_Billion-Scale_Time_Series_Foundation_Model_with_Serial_Scaling"
+      ],
+      "prefix_hits": [
+        "TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables"
+      ],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2024",
+          "title": "TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables",
+          "arxiv_id": "2402.19072",
+          "local_file": "论文PDF/时序预测/2024_TimeXer__arXiv-2402.19072.pdf",
+          "file_name": "2024_TimeXer__arXiv-2402.19072.pdf",
+          "short_title": "TimeXer",
+          "reasons": [
+            "arxiv:2402.19072",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "Timer-XL: Long-Context Transformers for Unified Time Series Forecasting",
+          "arxiv_id": "2410.04803",
+          "local_file": "论文PDF/时序预测/2024_Timer-XL__arXiv-2410.04803.pdf",
+          "file_name": "2024_Timer-XL__arXiv-2410.04803.pdf",
+          "short_title": "Timer-XL",
+          "reasons": [
+            "arxiv:2410.04803",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "Sundial: A Family of Highly Capable Time Series Foundation Models",
+          "arxiv_id": "2502.00816",
+          "local_file": "论文PDF/时序预测/2025_Sundial__arXiv-2502.00816.pdf",
+          "file_name": "2025_Sundial__arXiv-2502.00816.pdf",
+          "short_title": "Sundial",
+          "reasons": [
+            "arxiv:2502.00816",
+            "url"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "TiRex",
+      "ids_found": [
+        "2501.02945",
+        "2505.14766",
+        "2505.23719",
+        "2510.25502",
+        "2605.20119"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2501.02945",
+        "https://arxiv.org/abs/2505.14766",
+        "https://arxiv.org/abs/2505.23719",
+        "https://arxiv.org/html/2510.25502v1",
+        "https://arxiv.org/html/2605.20119v2",
+        "https://github.com/NX-AI/tirex"
+      ],
+      "prefix_hits": [
+        "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning"
+      ],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2025",
+          "title": "From Tables to Time: Extending TabPFN-v2 to Time Series Forecasting",
+          "arxiv_id": "2501.02945",
+          "local_file": "论文PDF/时序预测/2025_From Tables to Time__arXiv-2501.02945.pdf",
+          "file_name": "2025_From Tables to Time__arXiv-2501.02945.pdf",
+          "short_title": "From Tables to Time",
+          "reasons": [
+            "arxiv:2501.02945",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TempoPFN: Synthetic Pre-training of Linear RNNs for Zero-shot Time Series Forecasting",
+          "arxiv_id": "2510.25502",
+          "local_file": "论文PDF/时序预测/2025_TempoPFN__arXiv-2510.25502.pdf",
+          "file_name": "2025_TempoPFN__arXiv-2510.25502.pdf",
+          "short_title": "TempoPFN",
+          "reasons": [
+            "arxiv:2510.25502"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "This Time is Different: An Observability Perspective on Time Series Foundation Models",
+          "arxiv_id": "2505.14766",
+          "local_file": "论文PDF/时序预测/2025_This Time is Different__arXiv-2505.14766.pdf",
+          "file_name": "2025_This Time is Different__arXiv-2505.14766.pdf",
+          "short_title": "This Time is Different",
+          "reasons": [
+            "arxiv:2505.14766",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+          "arxiv_id": "2505.23719",
+          "local_file": "论文PDF/时序预测/2025_TiRex__arXiv-2505.23719.pdf",
+          "file_name": "2025_TiRex__arXiv-2505.23719.pdf",
+          "short_title": "TiRex",
+          "reasons": [
+            "arxiv:2505.23719",
+            "url"
+          ]
+        },
+        {
+          "year": "2026",
+          "title": "Toto 2.0: Time Series Forecasting Enters the Scaling Era",
+          "arxiv_id": "2605.20119",
+          "local_file": "论文PDF/时序预测/2026_Toto 2.0__arXiv-2605.20119.pdf",
+          "file_name": "2026_Toto 2.0__arXiv-2605.20119.pdf",
+          "short_title": "Toto 2.0",
+          "reasons": [
+            "arxiv:2605.20119"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "Toto",
+      "ids_found": [
+        "2501.02945",
+        "2505.14766",
+        "2505.23719",
+        "2510.25502",
+        "2605.20119"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2501.02945",
+        "https://arxiv.org/abs/2505.14766",
+        "https://arxiv.org/abs/2505.23719",
+        "https://arxiv.org/html/2510.25502v1",
+        "https://arxiv.org/html/2605.20119v2",
+        "https://github.com/datadog/toto"
+      ],
+      "prefix_hits": [
+        "Toto 2.0: Time Series Forecasting Enters the Scaling Era"
+      ],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2025",
+          "title": "From Tables to Time: Extending TabPFN-v2 to Time Series Forecasting",
+          "arxiv_id": "2501.02945",
+          "local_file": "论文PDF/时序预测/2025_From Tables to Time__arXiv-2501.02945.pdf",
+          "file_name": "2025_From Tables to Time__arXiv-2501.02945.pdf",
+          "short_title": "From Tables to Time",
+          "reasons": [
+            "arxiv:2501.02945",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TempoPFN: Synthetic Pre-training of Linear RNNs for Zero-shot Time Series Forecasting",
+          "arxiv_id": "2510.25502",
+          "local_file": "论文PDF/时序预测/2025_TempoPFN__arXiv-2510.25502.pdf",
+          "file_name": "2025_TempoPFN__arXiv-2510.25502.pdf",
+          "short_title": "TempoPFN",
+          "reasons": [
+            "arxiv:2510.25502"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "This Time is Different: An Observability Perspective on Time Series Foundation Models",
+          "arxiv_id": "2505.14766",
+          "local_file": "论文PDF/时序预测/2025_This Time is Different__arXiv-2505.14766.pdf",
+          "file_name": "2025_This Time is Different__arXiv-2505.14766.pdf",
+          "short_title": "This Time is Different",
+          "reasons": [
+            "arxiv:2505.14766",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+          "arxiv_id": "2505.23719",
+          "local_file": "论文PDF/时序预测/2025_TiRex__arXiv-2505.23719.pdf",
+          "file_name": "2025_TiRex__arXiv-2505.23719.pdf",
+          "short_title": "TiRex",
+          "reasons": [
+            "arxiv:2505.23719",
+            "url"
+          ]
+        },
+        {
+          "year": "2026",
+          "title": "Toto 2.0: Time Series Forecasting Enters the Scaling Era",
+          "arxiv_id": "2605.20119",
+          "local_file": "论文PDF/时序预测/2026_Toto 2.0__arXiv-2605.20119.pdf",
+          "file_name": "2026_Toto 2.0__arXiv-2605.20119.pdf",
+          "short_title": "Toto 2.0",
+          "reasons": [
+            "arxiv:2605.20119"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "Transformer 时序模型",
+      "ids_found": [
+        "2012.07436",
+        "2106.13008",
+        "2211.14730",
+        "2310.06625",
+        "2402.19072"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2012.07436",
+        "https://arxiv.org/abs/2211.14730",
+        "https://arxiv.org/abs/2402.19072",
+        "https://arxiv.org/html/2106.13008v5",
+        "https://arxiv.org/html/2310.06625v4"
+      ],
+      "prefix_hits": [],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2020",
+          "title": "Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting",
+          "arxiv_id": "2012.07436",
+          "local_file": "论文PDF/时序预测/2020_Informer__arXiv-2012.07436.pdf",
+          "file_name": "2020_Informer__arXiv-2012.07436.pdf",
+          "short_title": "Informer",
+          "reasons": [
+            "arxiv:2012.07436",
+            "url"
+          ]
+        },
+        {
+          "year": "2021",
+          "title": "Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting",
+          "arxiv_id": "2106.13008",
+          "local_file": "论文PDF/时序预测/2021_Autoformer__arXiv-2106.13008.pdf",
+          "file_name": "2021_Autoformer__arXiv-2106.13008.pdf",
+          "short_title": "Autoformer",
+          "reasons": [
+            "arxiv:2106.13008"
+          ]
+        },
+        {
+          "year": "2022",
+          "title": "A Time Series is Worth 64 Words: Long-term Forecasting with Transformers",
+          "arxiv_id": "2211.14730",
+          "local_file": "论文PDF/时序预测/2022_A Time Series is Worth 64 Words__arXiv-2211.14730.pdf",
+          "file_name": "2022_A Time Series is Worth 64 Words__arXiv-2211.14730.pdf",
+          "short_title": "A Time Series is Worth 64 Words",
+          "reasons": [
+            "arxiv:2211.14730",
+            "url"
+          ]
+        },
+        {
+          "year": "2023",
+          "title": "iTransformer: Inverted Transformers Are Effective for Time Series Forecasting",
+          "arxiv_id": "2310.06625",
+          "local_file": "论文PDF/时序预测/2023_iTransformer__arXiv-2310.06625.pdf",
+          "file_name": "2023_iTransformer__arXiv-2310.06625.pdf",
+          "short_title": "iTransformer",
+          "reasons": [
+            "arxiv:2310.06625"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables",
+          "arxiv_id": "2402.19072",
+          "local_file": "论文PDF/时序预测/2024_TimeXer__arXiv-2402.19072.pdf",
+          "file_name": "2024_TimeXer__arXiv-2402.19072.pdf",
+          "short_title": "TimeXer",
+          "reasons": [
+            "arxiv:2402.19072",
+            "url"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "TTM",
+      "ids_found": [
+        "2401.03955",
+        "2409.16040"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2401.03955",
+        "https://arxiv.org/abs/2409.16040",
+        "https://huggingface.co/ibm-granite/granite-timeseries-ttm-r2",
+        "https://huggingface.co/ibm-research/ttm-research-r2"
+      ],
+      "prefix_hits": [],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2024",
+          "title": "Time-MoE: Billion-Scale Time Series Foundation Models with Mixture of Experts",
+          "arxiv_id": "2409.16040",
+          "local_file": "论文PDF/时序预测/2024_Time-MoE__arXiv-2409.16040.pdf",
+          "file_name": "2024_Time-MoE__arXiv-2409.16040.pdf",
+          "short_title": "Time-MoE",
+          "reasons": [
+            "arxiv:2409.16040",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "Tiny Time Mixers (TTMs): Fast Pre-trained Models for Enhanced Zero/Few-Shot Forecasting of Multivariate Time Series",
+          "arxiv_id": "2401.03955",
+          "local_file": "论文PDF/时序预测/2024_Tiny Time Mixers (TTMs)__arXiv-2401.03955.pdf",
+          "file_name": "2024_Tiny Time Mixers (TTMs)__arXiv-2401.03955.pdf",
+          "short_title": "Tiny Time Mixers (TTMs)",
+          "reasons": [
+            "arxiv:2401.03955",
+            "url"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "传统统计模型",
+      "ids_found": [],
+      "urls": [
+        "https://www.researchgate.net/publication/344989540_Forecasting_at_scale"
+      ],
+      "prefix_hits": [],
+      "prefix_used": [],
+      "matched": []
+    },
+    {
+      "node": "早期深度学习",
+      "ids_found": [
+        "1704.04110",
+        "1905.10437",
+        "2201.12886"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/1704.04110",
+        "https://arxiv.org/abs/1905.10437",
+        "https://arxiv.org/html/2201.12886v6"
+      ],
+      "prefix_hits": [],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2017",
+          "title": "DeepAR: Probabilistic Forecasting with Autoregressive Recurrent Networks",
+          "arxiv_id": "1704.04110",
+          "local_file": "论文PDF/时序预测/2017_DeepAR__arXiv-1704.04110.pdf",
+          "file_name": "2017_DeepAR__arXiv-1704.04110.pdf",
+          "short_title": "DeepAR",
+          "reasons": [
+            "arxiv:1704.04110",
+            "url"
+          ]
+        },
+        {
+          "year": "2019",
+          "title": "N-BEATS: Neural basis expansion analysis for interpretable time series forecasting",
+          "arxiv_id": "1905.10437",
+          "local_file": "论文PDF/时序预测/2019_N-BEATS__arXiv-1905.10437.pdf",
+          "file_name": "2019_N-BEATS__arXiv-1905.10437.pdf",
+          "short_title": "N-BEATS",
+          "reasons": [
+            "arxiv:1905.10437",
+            "url"
+          ]
+        },
+        {
+          "year": "2022",
+          "title": "N-HiTS: Neural Hierarchical Interpolation for Time Series Forecasting",
+          "arxiv_id": "2201.12886",
+          "local_file": "论文PDF/时序预测/2022_N-HiTS__arXiv-2201.12886.pdf",
+          "file_name": "2022_N-HiTS__arXiv-2201.12886.pdf",
+          "short_title": "N-HiTS",
+          "reasons": [
+            "arxiv:2201.12886"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "时序基础模型（TSFM）",
+      "ids_found": [
+        "2403.07815",
+        "2502.00816",
+        "2509.22295",
+        "2510.15821",
+        "2511.11698"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2403.07815",
+        "https://arxiv.org/abs/2502.00816",
+        "https://arxiv.org/abs/2509.22295",
+        "https://arxiv.org/abs/2510.15821",
+        "https://arxiv.org/abs/2511.11698",
+        "https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/"
+      ],
+      "prefix_hits": [],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2024",
+          "title": "Chronos: Learning the Language of Time Series",
+          "arxiv_id": "2403.07815",
+          "local_file": "论文PDF/时序预测/2024_Chronos__arXiv-2403.07815.pdf",
+          "file_name": "2024_Chronos__arXiv-2403.07815.pdf",
+          "short_title": "Chronos",
+          "reasons": [
+            "arxiv:2403.07815",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "Aurora: Towards Universal Generative Multimodal Time Series Forecasting",
+          "arxiv_id": "2509.22295",
+          "local_file": "论文PDF/时序预测/2025_Aurora__arXiv-2509.22295.pdf",
+          "file_name": "2025_Aurora__arXiv-2509.22295.pdf",
+          "short_title": "Aurora",
+          "reasons": [
+            "arxiv:2509.22295",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "Chronos-2: From Univariate to Universal Forecasting",
+          "arxiv_id": "2510.15821",
+          "local_file": "论文PDF/时序预测/2025_Chronos-2__arXiv-2510.15821.pdf",
+          "file_name": "2025_Chronos-2__arXiv-2510.15821.pdf",
+          "short_title": "Chronos-2",
+          "reasons": [
+            "arxiv:2510.15821",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "Moirai 2.0: When Less Is More for Time Series Forecasting",
+          "arxiv_id": "2511.11698",
+          "local_file": "论文PDF/时序预测/2025_Moirai 2.0__arXiv-2511.11698.pdf",
+          "file_name": "2025_Moirai 2.0__arXiv-2511.11698.pdf",
+          "short_title": "Moirai 2.0",
+          "reasons": [
+            "arxiv:2511.11698",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "Sundial: A Family of Highly Capable Time Series Foundation Models",
+          "arxiv_id": "2502.00816",
+          "local_file": "论文PDF/时序预测/2025_Sundial__arXiv-2502.00816.pdf",
+          "file_name": "2025_Sundial__arXiv-2502.00816.pdf",
+          "short_title": "Sundial",
+          "reasons": [
+            "arxiv:2502.00816",
+            "url"
+          ]
+        }
+      ]
+    },
+    {
+      "node": "线性与 SSM 模型",
+      "ids_found": [
+        "2205.13504",
+        "2403.11144",
+        "2405.14616",
+        "2410.16032",
+        "2505.23719"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2205.13504",
+        "https://arxiv.org/abs/2403.11144",
+        "https://arxiv.org/abs/2405.14616",
+        "https://arxiv.org/abs/2410.16032",
+        "https://arxiv.org/abs/2505.23719"
+      ],
+      "prefix_hits": [],
+      "prefix_used": [],
+      "matched": [
+        {
+          "year": "2022",
+          "title": "Are Transformers Effective for Time Series Forecasting?",
+          "arxiv_id": "2205.13504",
+          "local_file": "论文PDF/时序预测/2022_Are Transformers Effective for Time Series Forecasting__arXiv-2205.13504.pdf",
+          "file_name": "2022_Are Transformers Effective for Time Series Forecasting__arXiv-2205.13504.pdf",
+          "short_title": "Are Transformers Effective for Time Series Forecasting?",
+          "reasons": [
+            "arxiv:2205.13504",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "Is Mamba Effective for Time Series Forecasting?",
+          "arxiv_id": "2403.11144",
+          "local_file": "论文PDF/时序预测/2024_Is Mamba Effective for Time Series Forecasting__arXiv-2403.11144.pdf",
+          "file_name": "2024_Is Mamba Effective for Time Series Forecasting__arXiv-2403.11144.pdf",
+          "short_title": "Is Mamba Effective for Time Series Forecasting?",
+          "reasons": [
+            "arxiv:2403.11144",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "TimeMixer++: A General Time Series Pattern Machine for Universal Predictive Analysis",
+          "arxiv_id": "2410.16032",
+          "local_file": "论文PDF/时序预测/2024_TimeMixer++__arXiv-2410.16032.pdf",
+          "file_name": "2024_TimeMixer++__arXiv-2410.16032.pdf",
+          "short_title": "TimeMixer++",
+          "reasons": [
+            "arxiv:2410.16032",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting",
+          "arxiv_id": "2405.14616",
+          "local_file": "论文PDF/时序预测/2024_TimeMixer__arXiv-2405.14616.pdf",
+          "file_name": "2024_TimeMixer__arXiv-2405.14616.pdf",
+          "short_title": "TimeMixer",
+          "reasons": [
+            "arxiv:2405.14616",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+          "arxiv_id": "2505.23719",
+          "local_file": "论文PDF/时序预测/2025_TiRex__arXiv-2505.23719.pdf",
+          "file_name": "2025_TiRex__arXiv-2505.23719.pdf",
+          "short_title": "TiRex",
+          "reasons": [
+            "arxiv:2505.23719",
+            "url"
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "Aurora": {
+      "file": "图谱/时序预测/关键词/Aurora.md",
+      "matched": [
+        {
+          "year": "2025",
+          "title": "Aurora: Towards Universal Generative Multimodal Time Series Forecasting",
+          "arxiv_id": "2509.22295",
+          "local_file": "论文PDF/时序预测/2025_Aurora__arXiv-2509.22295.pdf",
+          "file_name": "2025_Aurora__arXiv-2509.22295.pdf",
+          "short_title": "Aurora",
+          "reasons": [
+            "arxiv:2509.22295",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "From Tables to Time: Extending TabPFN-v2 to Time Series Forecasting",
+          "arxiv_id": "2501.02945",
+          "local_file": "论文PDF/时序预测/2025_From Tables to Time__arXiv-2501.02945.pdf",
+          "file_name": "2025_From Tables to Time__arXiv-2501.02945.pdf",
+          "short_title": "From Tables to Time",
+          "reasons": [
+            "arxiv:2501.02945",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TempoPFN: Synthetic Pre-training of Linear RNNs for Zero-shot Time Series Forecasting",
+          "arxiv_id": "2510.25502",
+          "local_file": "论文PDF/时序预测/2025_TempoPFN__arXiv-2510.25502.pdf",
+          "file_name": "2025_TempoPFN__arXiv-2510.25502.pdf",
+          "short_title": "TempoPFN",
+          "reasons": [
+            "arxiv:2510.25502"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "This Time is Different: An Observability Perspective on Time Series Foundation Models",
+          "arxiv_id": "2505.14766",
+          "local_file": "论文PDF/时序预测/2025_This Time is Different__arXiv-2505.14766.pdf",
+          "file_name": "2025_This Time is Different__arXiv-2505.14766.pdf",
+          "short_title": "This Time is Different",
+          "reasons": [
+            "arxiv:2505.14766",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+          "arxiv_id": "2505.23719",
+          "local_file": "论文PDF/时序预测/2025_TiRex__arXiv-2505.23719.pdf",
+          "file_name": "2025_TiRex__arXiv-2505.23719.pdf",
+          "short_title": "TiRex",
+          "reasons": [
+            "arxiv:2505.23719",
+            "url"
+          ]
+        },
+        {
+          "year": "2026",
+          "title": "Toto 2.0: Time Series Forecasting Enters the Scaling Era",
+          "arxiv_id": "2605.20119",
+          "local_file": "论文PDF/时序预测/2026_Toto 2.0__arXiv-2605.20119.pdf",
+          "file_name": "2026_Toto 2.0__arXiv-2605.20119.pdf",
+          "short_title": "Toto 2.0",
+          "reasons": [
+            "arxiv:2605.20119"
+          ]
+        }
+      ]
+    },
+    "BOOM": {
+      "file": "图谱/时序预测/关键词/BOOM.md",
+      "matched": [
+        {
+          "year": "2025",
+          "title": "This Time is Different: An Observability Perspective on Time Series Foundation Models",
+          "arxiv_id": "2505.14766",
+          "local_file": "论文PDF/时序预测/2025_This Time is Different__arXiv-2505.14766.pdf",
+          "file_name": "2025_This Time is Different__arXiv-2505.14766.pdf",
+          "short_title": "This Time is Different",
+          "reasons": [
+            "arxiv:2505.14766",
+            "url"
+          ]
+        }
+      ]
+    },
+    "Chronos": {
+      "file": "图谱/时序预测/关键词/Chronos.md",
+      "matched": [
+        {
+          "year": "2024",
+          "title": "Chronos: Learning the Language of Time Series",
+          "arxiv_id": "2403.07815",
+          "local_file": "论文PDF/时序预测/2024_Chronos__arXiv-2403.07815.pdf",
+          "file_name": "2024_Chronos__arXiv-2403.07815.pdf",
+          "short_title": "Chronos",
+          "reasons": [
+            "arxiv:2403.07815",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "Chronos-2: From Univariate to Universal Forecasting",
+          "arxiv_id": "2510.15821",
+          "local_file": "论文PDF/时序预测/2025_Chronos-2__arXiv-2510.15821.pdf",
+          "file_name": "2025_Chronos-2__arXiv-2510.15821.pdf",
+          "short_title": "Chronos-2",
+          "reasons": [
+            "arxiv:2510.15821",
+            "url"
+          ]
+        },
+        {
+          "year": "2026",
+          "title": "Chronos-2: A foundation model for multivariate time series forecasting",
+          "arxiv_id": "2610.41956",
+          "local_file": "论文PDF/时序预测/2026_Chronos-2__arXiv-2610.41956.pdf",
+          "file_name": "2026_Chronos-2__arXiv-2610.41956.pdf",
+          "short_title": "Chronos-2",
+          "reasons": [
+            "arxiv:2610.41956"
+          ]
+        }
+      ]
+    },
+    "fev-bench": {
+      "file": "图谱/时序预测/关键词/fev-bench.md",
+      "matched": [
+        {
+          "year": "2025",
+          "title": "fev-bench: A Realistic Benchmark for Time Series Forecasting",
+          "arxiv_id": "2509.26468",
+          "local_file": "论文PDF/时序预测/2025_fev-bench__arXiv-2509.26468.pdf",
+          "file_name": "2025_fev-bench__arXiv-2509.26468.pdf",
+          "short_title": "fev-bench",
+          "reasons": [
+            "arxiv:2509.26468"
+          ]
+        }
+      ]
+    },
+    "GBDT 全局表格化": {
+      "file": "图谱/时序预测/关键词/GBDT 全局表格化.md",
+      "matched": [
+        {
+          "year": "2022",
+          "title": "A Comparative Study on Forecasting of Retail Sales",
+          "arxiv_id": "2203.06848",
+          "local_file": "论文PDF/时序预测/2022_A Comparative Study on Forecasting of Retail Sales__arXiv-2203.06848.pdf",
+          "file_name": "2022_A Comparative Study on Forecasting of Retail Sales__arXiv-2203.06848.pdf",
+          "short_title": "A Comparative Study on Forecasting of Retail Sales",
+          "reasons": [
+            "arxiv:2203.06848"
+          ]
+        }
+      ]
+    },
+    "GIFT-Eval-CTX": {
+      "file": "图谱/时序预测/关键词/GIFT-Eval-CTX.md",
+      "matched": [
+        {
+          "year": "2026",
+          "title": "GIFT-Eval-CTX: A Benchmark For Contextual Forecasting Model Evaluation",
+          "arxiv_id": "2610.17794",
+          "local_file": "论文PDF/时序预测/2026_GIFT-Eval-CTX__arXiv-2610.17794.pdf",
+          "file_name": "2026_GIFT-Eval-CTX__arXiv-2610.17794.pdf",
+          "short_title": "GIFT-Eval-CTX",
+          "reasons": [
+            "arxiv:2610.17794"
+          ]
+        }
+      ]
+    },
+    "GIFT-Eval": {
+      "file": "图谱/时序预测/关键词/GIFT-Eval.md",
+      "matched": [
+        {
+          "year": "2024",
+          "title": "GIFT-Eval: A Benchmark For General Time Series Forecasting Model Evaluation",
+          "arxiv_id": "2410.10393",
+          "local_file": "论文PDF/时序预测/2024_GIFT-Eval__arXiv-2410.10393.pdf",
+          "file_name": "2024_GIFT-Eval__arXiv-2410.10393.pdf",
+          "short_title": "GIFT-Eval",
+          "reasons": [
+            "arxiv:2410.10393"
+          ]
+        }
+      ]
+    },
+    "LSTF 基准": {
+      "file": "图谱/时序预测/关键词/LSTF 基准.md",
+      "matched": [
+        {
+          "year": "2020",
+          "title": "Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting",
+          "arxiv_id": "2012.07436",
+          "local_file": "论文PDF/时序预测/2020_Informer__arXiv-2012.07436.pdf",
+          "file_name": "2020_Informer__arXiv-2012.07436.pdf",
+          "short_title": "Informer",
+          "reasons": [
+            "arxiv:2012.07436",
+            "url"
+          ]
+        },
+        {
+          "year": "2023",
+          "title": "iTransformer: Inverted Transformers Are Effective for Time Series Forecasting",
+          "arxiv_id": "2310.06625",
+          "local_file": "论文PDF/时序预测/2023_iTransformer__arXiv-2310.06625.pdf",
+          "file_name": "2023_iTransformer__arXiv-2310.06625.pdf",
+          "short_title": "iTransformer",
+          "reasons": [
+            "arxiv:2310.06625"
+          ]
+        }
+      ]
+    },
+    "M4 与 Monash Archive": {
+      "file": "图谱/时序预测/关键词/M4 与 Monash Archive.md",
+      "matched": [
+        {
+          "year": "2021",
+          "title": "Monash Time Series Forecasting Archive",
+          "arxiv_id": "2105.06643",
+          "local_file": "论文PDF/时序预测/2021_Monash Time Series Forecasting Archive__arXiv-2105.06643.pdf",
+          "file_name": "2021_Monash Time Series Forecasting Archive__arXiv-2105.06643.pdf",
+          "short_title": "Monash Time Series Forecasting Archive",
+          "reasons": [
+            "arxiv:2105.06643"
+          ]
+        }
+      ]
+    },
+    "Moirai": {
+      "file": "图谱/时序预测/关键词/Moirai.md",
+      "matched": [
+        {
+          "year": "2024",
+          "title": "Moirai-MoE: Empowering Time Series Foundation Models with Sparse Mixture of Experts",
+          "arxiv_id": "2410.10469",
+          "local_file": "论文PDF/时序预测/2024_Moirai-MoE__arXiv-2410.10469.pdf",
+          "file_name": "2024_Moirai-MoE__arXiv-2410.10469.pdf",
+          "short_title": "Moirai-MoE",
+          "reasons": [
+            "arxiv:2410.10469",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "Unified Training of Universal Time Series Forecasting Transformers",
+          "arxiv_id": "2402.02592",
+          "local_file": "论文PDF/时序预测/2024_Unified Training of Universal Time Series Forecasting Transformers__arXiv-2402.02592.pdf",
+          "file_name": "2024_Unified Training of Universal Time Series Forecasting Transformers__arXiv-2402.02592.pdf",
+          "short_title": "Unified Training of Universal Time Series Forecasting",
+          "reasons": [
+            "arxiv:2402.02592",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "Moirai 2.0: When Less Is More for Time Series Forecasting",
+          "arxiv_id": "2511.11698",
+          "local_file": "论文PDF/时序预测/2025_Moirai 2.0__arXiv-2511.11698.pdf",
+          "file_name": "2025_Moirai 2.0__arXiv-2511.11698.pdf",
+          "short_title": "Moirai 2.0",
+          "reasons": [
+            "arxiv:2511.11698",
+            "url"
+          ]
+        }
+      ]
+    },
+    "Sundial": {
+      "file": "图谱/时序预测/关键词/Sundial.md",
+      "matched": [
+        {
+          "year": "2024",
+          "title": "TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables",
+          "arxiv_id": "2402.19072",
+          "local_file": "论文PDF/时序预测/2024_TimeXer__arXiv-2402.19072.pdf",
+          "file_name": "2024_TimeXer__arXiv-2402.19072.pdf",
+          "short_title": "TimeXer",
+          "reasons": [
+            "arxiv:2402.19072",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "Timer-XL: Long-Context Transformers for Unified Time Series Forecasting",
+          "arxiv_id": "2410.04803",
+          "local_file": "论文PDF/时序预测/2024_Timer-XL__arXiv-2410.04803.pdf",
+          "file_name": "2024_Timer-XL__arXiv-2410.04803.pdf",
+          "short_title": "Timer-XL",
+          "reasons": [
+            "arxiv:2410.04803",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "Sundial: A Family of Highly Capable Time Series Foundation Models",
+          "arxiv_id": "2502.00816",
+          "local_file": "论文PDF/时序预测/2025_Sundial__arXiv-2502.00816.pdf",
+          "file_name": "2025_Sundial__arXiv-2502.00816.pdf",
+          "short_title": "Sundial",
+          "reasons": [
+            "arxiv:2502.00816",
+            "url"
+          ]
+        }
+      ]
+    },
+    "TabPFN-TS": {
+      "file": "图谱/时序预测/关键词/TabPFN-TS.md",
+      "matched": [
+        {
+          "year": "2025",
+          "title": "From Tables to Time: Extending TabPFN-v2 to Time Series Forecasting",
+          "arxiv_id": "2501.02945",
+          "local_file": "论文PDF/时序预测/2025_From Tables to Time__arXiv-2501.02945.pdf",
+          "file_name": "2025_From Tables to Time__arXiv-2501.02945.pdf",
+          "short_title": "From Tables to Time",
+          "reasons": [
+            "arxiv:2501.02945",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TempoPFN: Synthetic Pre-training of Linear RNNs for Zero-shot Time Series Forecasting",
+          "arxiv_id": "2510.25502",
+          "local_file": "论文PDF/时序预测/2025_TempoPFN__arXiv-2510.25502.pdf",
+          "file_name": "2025_TempoPFN__arXiv-2510.25502.pdf",
+          "short_title": "TempoPFN",
+          "reasons": [
+            "arxiv:2510.25502"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "This Time is Different: An Observability Perspective on Time Series Foundation Models",
+          "arxiv_id": "2505.14766",
+          "local_file": "论文PDF/时序预测/2025_This Time is Different__arXiv-2505.14766.pdf",
+          "file_name": "2025_This Time is Different__arXiv-2505.14766.pdf",
+          "short_title": "This Time is Different",
+          "reasons": [
+            "arxiv:2505.14766",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+          "arxiv_id": "2505.23719",
+          "local_file": "论文PDF/时序预测/2025_TiRex__arXiv-2505.23719.pdf",
+          "file_name": "2025_TiRex__arXiv-2505.23719.pdf",
+          "short_title": "TiRex",
+          "reasons": [
+            "arxiv:2505.23719",
+            "url"
+          ]
+        },
+        {
+          "year": "2026",
+          "title": "Toto 2.0: Time Series Forecasting Enters the Scaling Era",
+          "arxiv_id": "2605.20119",
+          "local_file": "论文PDF/时序预测/2026_Toto 2.0__arXiv-2605.20119.pdf",
+          "file_name": "2026_Toto 2.0__arXiv-2605.20119.pdf",
+          "short_title": "Toto 2.0",
+          "reasons": [
+            "arxiv:2605.20119"
+          ]
+        }
+      ]
+    },
+    "Time-MoE": {
+      "file": "图谱/时序预测/关键词/Time-MoE.md",
+      "matched": [
+        {
+          "year": "2024",
+          "title": "Time-MoE: Billion-Scale Time Series Foundation Models with Mixture of Experts",
+          "arxiv_id": "2409.16040",
+          "local_file": "论文PDF/时序预测/2024_Time-MoE__arXiv-2409.16040.pdf",
+          "file_name": "2024_Time-MoE__arXiv-2409.16040.pdf",
+          "short_title": "Time-MoE",
+          "reasons": [
+            "arxiv:2409.16040",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "Tiny Time Mixers (TTMs): Fast Pre-trained Models for Enhanced Zero/Few-Shot Forecasting of Multivariate Time Series",
+          "arxiv_id": "2401.03955",
+          "local_file": "论文PDF/时序预测/2024_Tiny Time Mixers (TTMs)__arXiv-2401.03955.pdf",
+          "file_name": "2024_Tiny Time Mixers (TTMs)__arXiv-2401.03955.pdf",
+          "short_title": "Tiny Time Mixers (TTMs)",
+          "reasons": [
+            "arxiv:2401.03955",
+            "url"
+          ]
+        }
+      ]
+    },
+    "TIME": {
+      "file": "图谱/时序预测/关键词/TIME.md",
+      "matched": [
+        {
+          "year": "2026",
+          "title": "It's TIME: Towards the Next Generation of Time Series Forecasting Benchmarks",
+          "arxiv_id": "2602.12147",
+          "local_file": "论文PDF/时序预测/2026_It's TIME__arXiv-2602.12147.pdf",
+          "file_name": "2026_It's TIME__arXiv-2602.12147.pdf",
+          "short_title": "It's TIME",
+          "reasons": [
+            "arxiv:2602.12147"
+          ]
+        }
+      ]
+    },
+    "TimeMixer++": {
+      "file": "图谱/时序预测/关键词/TimeMixer++.md",
+      "matched": [
+        {
+          "year": "2024",
+          "title": "TimeMixer++: A General Time Series Pattern Machine for Universal Predictive Analysis",
+          "arxiv_id": "2410.16032",
+          "local_file": "论文PDF/时序预测/2024_TimeMixer++__arXiv-2410.16032.pdf",
+          "file_name": "2024_TimeMixer++__arXiv-2410.16032.pdf",
+          "short_title": "TimeMixer++",
+          "reasons": [
+            "arxiv:2410.16032",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "From Tables to Time: Extending TabPFN-v2 to Time Series Forecasting",
+          "arxiv_id": "2501.02945",
+          "local_file": "论文PDF/时序预测/2025_From Tables to Time__arXiv-2501.02945.pdf",
+          "file_name": "2025_From Tables to Time__arXiv-2501.02945.pdf",
+          "short_title": "From Tables to Time",
+          "reasons": [
+            "arxiv:2501.02945",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TempoPFN: Synthetic Pre-training of Linear RNNs for Zero-shot Time Series Forecasting",
+          "arxiv_id": "2510.25502",
+          "local_file": "论文PDF/时序预测/2025_TempoPFN__arXiv-2510.25502.pdf",
+          "file_name": "2025_TempoPFN__arXiv-2510.25502.pdf",
+          "short_title": "TempoPFN",
+          "reasons": [
+            "arxiv:2510.25502"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "This Time is Different: An Observability Perspective on Time Series Foundation Models",
+          "arxiv_id": "2505.14766",
+          "local_file": "论文PDF/时序预测/2025_This Time is Different__arXiv-2505.14766.pdf",
+          "file_name": "2025_This Time is Different__arXiv-2505.14766.pdf",
+          "short_title": "This Time is Different",
+          "reasons": [
+            "arxiv:2505.14766",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+          "arxiv_id": "2505.23719",
+          "local_file": "论文PDF/时序预测/2025_TiRex__arXiv-2505.23719.pdf",
+          "file_name": "2025_TiRex__arXiv-2505.23719.pdf",
+          "short_title": "TiRex",
+          "reasons": [
+            "arxiv:2505.23719",
+            "url"
+          ]
+        },
+        {
+          "year": "2026",
+          "title": "Toto 2.0: Time Series Forecasting Enters the Scaling Era",
+          "arxiv_id": "2605.20119",
+          "local_file": "论文PDF/时序预测/2026_Toto 2.0__arXiv-2605.20119.pdf",
+          "file_name": "2026_Toto 2.0__arXiv-2605.20119.pdf",
+          "short_title": "Toto 2.0",
+          "reasons": [
+            "arxiv:2605.20119"
+          ]
+        }
+      ]
+    },
+    "Timer-XL": {
+      "file": "图谱/时序预测/关键词/Timer-XL.md",
+      "matched": [
+        {
+          "year": "2024",
+          "title": "TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables",
+          "arxiv_id": "2402.19072",
+          "local_file": "论文PDF/时序预测/2024_TimeXer__arXiv-2402.19072.pdf",
+          "file_name": "2024_TimeXer__arXiv-2402.19072.pdf",
+          "short_title": "TimeXer",
+          "reasons": [
+            "arxiv:2402.19072",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "Timer-XL: Long-Context Transformers for Unified Time Series Forecasting",
+          "arxiv_id": "2410.04803",
+          "local_file": "论文PDF/时序预测/2024_Timer-XL__arXiv-2410.04803.pdf",
+          "file_name": "2024_Timer-XL__arXiv-2410.04803.pdf",
+          "short_title": "Timer-XL",
+          "reasons": [
+            "arxiv:2410.04803",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "Timer: Generative Pre-trained Transformers Are Large Time Series Models",
+          "arxiv_id": "2402.02368",
+          "local_file": "论文PDF/时序预测/2024_Timer__arXiv-2402.02368.pdf",
+          "file_name": "2024_Timer__arXiv-2402.02368.pdf",
+          "short_title": "Timer",
+          "reasons": [
+            "arxiv:2402.02368",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "Sundial: A Family of Highly Capable Time Series Foundation Models",
+          "arxiv_id": "2502.00816",
+          "local_file": "论文PDF/时序预测/2025_Sundial__arXiv-2502.00816.pdf",
+          "file_name": "2025_Sundial__arXiv-2502.00816.pdf",
+          "short_title": "Sundial",
+          "reasons": [
+            "arxiv:2502.00816",
+            "url"
+          ]
+        }
+      ]
+    },
+    "TimesFM": {
+      "file": "图谱/时序预测/关键词/TimesFM.md",
+      "matched": [
+        {
+          "year": "2023",
+          "title": "A decoder-only foundation model for time-series forecasting",
+          "arxiv_id": "2310.10688",
+          "local_file": "论文PDF/时序预测/2023_A decoder-only foundation model for time-series forecasting__arXiv-2310.10688.pdf",
+          "file_name": "2023_A decoder-only foundation model for time-series forecasting__arXiv-2310.10688.pdf",
+          "short_title": "A decoder-only foundation model for time-series forecasting",
+          "reasons": [
+            "arxiv:2310.10688",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "GIFT-Eval: A Benchmark For General Time Series Forecasting Model Evaluation",
+          "arxiv_id": "2410.10393",
+          "local_file": "论文PDF/时序预测/2024_GIFT-Eval__arXiv-2410.10393.pdf",
+          "file_name": "2024_GIFT-Eval__arXiv-2410.10393.pdf",
+          "short_title": "GIFT-Eval",
+          "reasons": [
+            "arxiv:2410.10393"
+          ]
+        }
+      ]
+    },
+    "TimeXer": {
+      "file": "图谱/时序预测/关键词/TimeXer.md",
+      "matched": [
+        {
+          "year": "2024",
+          "title": "TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables",
+          "arxiv_id": "2402.19072",
+          "local_file": "论文PDF/时序预测/2024_TimeXer__arXiv-2402.19072.pdf",
+          "file_name": "2024_TimeXer__arXiv-2402.19072.pdf",
+          "short_title": "TimeXer",
+          "reasons": [
+            "arxiv:2402.19072",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "Timer-XL: Long-Context Transformers for Unified Time Series Forecasting",
+          "arxiv_id": "2410.04803",
+          "local_file": "论文PDF/时序预测/2024_Timer-XL__arXiv-2410.04803.pdf",
+          "file_name": "2024_Timer-XL__arXiv-2410.04803.pdf",
+          "short_title": "Timer-XL",
+          "reasons": [
+            "arxiv:2410.04803",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "Sundial: A Family of Highly Capable Time Series Foundation Models",
+          "arxiv_id": "2502.00816",
+          "local_file": "论文PDF/时序预测/2025_Sundial__arXiv-2502.00816.pdf",
+          "file_name": "2025_Sundial__arXiv-2502.00816.pdf",
+          "short_title": "Sundial",
+          "reasons": [
+            "arxiv:2502.00816",
+            "url"
+          ]
+        }
+      ]
+    },
+    "TiRex": {
+      "file": "图谱/时序预测/关键词/TiRex.md",
+      "matched": [
+        {
+          "year": "2025",
+          "title": "From Tables to Time: Extending TabPFN-v2 to Time Series Forecasting",
+          "arxiv_id": "2501.02945",
+          "local_file": "论文PDF/时序预测/2025_From Tables to Time__arXiv-2501.02945.pdf",
+          "file_name": "2025_From Tables to Time__arXiv-2501.02945.pdf",
+          "short_title": "From Tables to Time",
+          "reasons": [
+            "arxiv:2501.02945",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TempoPFN: Synthetic Pre-training of Linear RNNs for Zero-shot Time Series Forecasting",
+          "arxiv_id": "2510.25502",
+          "local_file": "论文PDF/时序预测/2025_TempoPFN__arXiv-2510.25502.pdf",
+          "file_name": "2025_TempoPFN__arXiv-2510.25502.pdf",
+          "short_title": "TempoPFN",
+          "reasons": [
+            "arxiv:2510.25502"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "This Time is Different: An Observability Perspective on Time Series Foundation Models",
+          "arxiv_id": "2505.14766",
+          "local_file": "论文PDF/时序预测/2025_This Time is Different__arXiv-2505.14766.pdf",
+          "file_name": "2025_This Time is Different__arXiv-2505.14766.pdf",
+          "short_title": "This Time is Different",
+          "reasons": [
+            "arxiv:2505.14766",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+          "arxiv_id": "2505.23719",
+          "local_file": "论文PDF/时序预测/2025_TiRex__arXiv-2505.23719.pdf",
+          "file_name": "2025_TiRex__arXiv-2505.23719.pdf",
+          "short_title": "TiRex",
+          "reasons": [
+            "arxiv:2505.23719",
+            "url"
+          ]
+        },
+        {
+          "year": "2026",
+          "title": "Toto 2.0: Time Series Forecasting Enters the Scaling Era",
+          "arxiv_id": "2605.20119",
+          "local_file": "论文PDF/时序预测/2026_Toto 2.0__arXiv-2605.20119.pdf",
+          "file_name": "2026_Toto 2.0__arXiv-2605.20119.pdf",
+          "short_title": "Toto 2.0",
+          "reasons": [
+            "arxiv:2605.20119"
+          ]
+        }
+      ]
+    },
+    "Toto": {
+      "file": "图谱/时序预测/关键词/Toto.md",
+      "matched": [
+        {
+          "year": "2025",
+          "title": "From Tables to Time: Extending TabPFN-v2 to Time Series Forecasting",
+          "arxiv_id": "2501.02945",
+          "local_file": "论文PDF/时序预测/2025_From Tables to Time__arXiv-2501.02945.pdf",
+          "file_name": "2025_From Tables to Time__arXiv-2501.02945.pdf",
+          "short_title": "From Tables to Time",
+          "reasons": [
+            "arxiv:2501.02945",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TempoPFN: Synthetic Pre-training of Linear RNNs for Zero-shot Time Series Forecasting",
+          "arxiv_id": "2510.25502",
+          "local_file": "论文PDF/时序预测/2025_TempoPFN__arXiv-2510.25502.pdf",
+          "file_name": "2025_TempoPFN__arXiv-2510.25502.pdf",
+          "short_title": "TempoPFN",
+          "reasons": [
+            "arxiv:2510.25502"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "This Time is Different: An Observability Perspective on Time Series Foundation Models",
+          "arxiv_id": "2505.14766",
+          "local_file": "论文PDF/时序预测/2025_This Time is Different__arXiv-2505.14766.pdf",
+          "file_name": "2025_This Time is Different__arXiv-2505.14766.pdf",
+          "short_title": "This Time is Different",
+          "reasons": [
+            "arxiv:2505.14766",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+          "arxiv_id": "2505.23719",
+          "local_file": "论文PDF/时序预测/2025_TiRex__arXiv-2505.23719.pdf",
+          "file_name": "2025_TiRex__arXiv-2505.23719.pdf",
+          "short_title": "TiRex",
+          "reasons": [
+            "arxiv:2505.23719",
+            "url"
+          ]
+        },
+        {
+          "year": "2026",
+          "title": "Toto 2.0: Time Series Forecasting Enters the Scaling Era",
+          "arxiv_id": "2605.20119",
+          "local_file": "论文PDF/时序预测/2026_Toto 2.0__arXiv-2605.20119.pdf",
+          "file_name": "2026_Toto 2.0__arXiv-2605.20119.pdf",
+          "short_title": "Toto 2.0",
+          "reasons": [
+            "arxiv:2605.20119"
+          ]
+        }
+      ]
+    },
+    "Transformer 时序模型": {
+      "file": "图谱/时序预测/关键词/Transformer 时序模型.md",
+      "matched": [
+        {
+          "year": "2020",
+          "title": "Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting",
+          "arxiv_id": "2012.07436",
+          "local_file": "论文PDF/时序预测/2020_Informer__arXiv-2012.07436.pdf",
+          "file_name": "2020_Informer__arXiv-2012.07436.pdf",
+          "short_title": "Informer",
+          "reasons": [
+            "arxiv:2012.07436",
+            "url"
+          ]
+        },
+        {
+          "year": "2021",
+          "title": "Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting",
+          "arxiv_id": "2106.13008",
+          "local_file": "论文PDF/时序预测/2021_Autoformer__arXiv-2106.13008.pdf",
+          "file_name": "2021_Autoformer__arXiv-2106.13008.pdf",
+          "short_title": "Autoformer",
+          "reasons": [
+            "arxiv:2106.13008"
+          ]
+        },
+        {
+          "year": "2022",
+          "title": "A Time Series is Worth 64 Words: Long-term Forecasting with Transformers",
+          "arxiv_id": "2211.14730",
+          "local_file": "论文PDF/时序预测/2022_A Time Series is Worth 64 Words__arXiv-2211.14730.pdf",
+          "file_name": "2022_A Time Series is Worth 64 Words__arXiv-2211.14730.pdf",
+          "short_title": "A Time Series is Worth 64 Words",
+          "reasons": [
+            "arxiv:2211.14730",
+            "url"
+          ]
+        },
+        {
+          "year": "2023",
+          "title": "iTransformer: Inverted Transformers Are Effective for Time Series Forecasting",
+          "arxiv_id": "2310.06625",
+          "local_file": "论文PDF/时序预测/2023_iTransformer__arXiv-2310.06625.pdf",
+          "file_name": "2023_iTransformer__arXiv-2310.06625.pdf",
+          "short_title": "iTransformer",
+          "reasons": [
+            "arxiv:2310.06625"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables",
+          "arxiv_id": "2402.19072",
+          "local_file": "论文PDF/时序预测/2024_TimeXer__arXiv-2402.19072.pdf",
+          "file_name": "2024_TimeXer__arXiv-2402.19072.pdf",
+          "short_title": "TimeXer",
+          "reasons": [
+            "arxiv:2402.19072",
+            "url"
+          ]
+        }
+      ]
+    },
+    "TTM": {
+      "file": "图谱/时序预测/关键词/TTM.md",
+      "matched": [
+        {
+          "year": "2024",
+          "title": "Time-MoE: Billion-Scale Time Series Foundation Models with Mixture of Experts",
+          "arxiv_id": "2409.16040",
+          "local_file": "论文PDF/时序预测/2024_Time-MoE__arXiv-2409.16040.pdf",
+          "file_name": "2024_Time-MoE__arXiv-2409.16040.pdf",
+          "short_title": "Time-MoE",
+          "reasons": [
+            "arxiv:2409.16040",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "Tiny Time Mixers (TTMs): Fast Pre-trained Models for Enhanced Zero/Few-Shot Forecasting of Multivariate Time Series",
+          "arxiv_id": "2401.03955",
+          "local_file": "论文PDF/时序预测/2024_Tiny Time Mixers (TTMs)__arXiv-2401.03955.pdf",
+          "file_name": "2024_Tiny Time Mixers (TTMs)__arXiv-2401.03955.pdf",
+          "short_title": "Tiny Time Mixers (TTMs)",
+          "reasons": [
+            "arxiv:2401.03955",
+            "url"
+          ]
+        }
+      ]
+    },
+    "传统统计模型": {
+      "file": "图谱/时序预测/关键词/传统统计模型.md",
+      "matched": []
+    },
+    "早期深度学习": {
+      "file": "图谱/时序预测/关键词/早期深度学习.md",
+      "matched": [
+        {
+          "year": "2017",
+          "title": "DeepAR: Probabilistic Forecasting with Autoregressive Recurrent Networks",
+          "arxiv_id": "1704.04110",
+          "local_file": "论文PDF/时序预测/2017_DeepAR__arXiv-1704.04110.pdf",
+          "file_name": "2017_DeepAR__arXiv-1704.04110.pdf",
+          "short_title": "DeepAR",
+          "reasons": [
+            "arxiv:1704.04110",
+            "url"
+          ]
+        },
+        {
+          "year": "2019",
+          "title": "N-BEATS: Neural basis expansion analysis for interpretable time series forecasting",
+          "arxiv_id": "1905.10437",
+          "local_file": "论文PDF/时序预测/2019_N-BEATS__arXiv-1905.10437.pdf",
+          "file_name": "2019_N-BEATS__arXiv-1905.10437.pdf",
+          "short_title": "N-BEATS",
+          "reasons": [
+            "arxiv:1905.10437",
+            "url"
+          ]
+        },
+        {
+          "year": "2022",
+          "title": "N-HiTS: Neural Hierarchical Interpolation for Time Series Forecasting",
+          "arxiv_id": "2201.12886",
+          "local_file": "论文PDF/时序预测/2022_N-HiTS__arXiv-2201.12886.pdf",
+          "file_name": "2022_N-HiTS__arXiv-2201.12886.pdf",
+          "short_title": "N-HiTS",
+          "reasons": [
+            "arxiv:2201.12886"
+          ]
+        }
+      ]
+    },
+    "时序基础模型（TSFM）": {
+      "file": "图谱/时序预测/关键词/时序基础模型（TSFM）.md",
+      "matched": [
+        {
+          "year": "2024",
+          "title": "Chronos: Learning the Language of Time Series",
+          "arxiv_id": "2403.07815",
+          "local_file": "论文PDF/时序预测/2024_Chronos__arXiv-2403.07815.pdf",
+          "file_name": "2024_Chronos__arXiv-2403.07815.pdf",
+          "short_title": "Chronos",
+          "reasons": [
+            "arxiv:2403.07815",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "Aurora: Towards Universal Generative Multimodal Time Series Forecasting",
+          "arxiv_id": "2509.22295",
+          "local_file": "论文PDF/时序预测/2025_Aurora__arXiv-2509.22295.pdf",
+          "file_name": "2025_Aurora__arXiv-2509.22295.pdf",
+          "short_title": "Aurora",
+          "reasons": [
+            "arxiv:2509.22295",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "Chronos-2: From Univariate to Universal Forecasting",
+          "arxiv_id": "2510.15821",
+          "local_file": "论文PDF/时序预测/2025_Chronos-2__arXiv-2510.15821.pdf",
+          "file_name": "2025_Chronos-2__arXiv-2510.15821.pdf",
+          "short_title": "Chronos-2",
+          "reasons": [
+            "arxiv:2510.15821",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "Moirai 2.0: When Less Is More for Time Series Forecasting",
+          "arxiv_id": "2511.11698",
+          "local_file": "论文PDF/时序预测/2025_Moirai 2.0__arXiv-2511.11698.pdf",
+          "file_name": "2025_Moirai 2.0__arXiv-2511.11698.pdf",
+          "short_title": "Moirai 2.0",
+          "reasons": [
+            "arxiv:2511.11698",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "Sundial: A Family of Highly Capable Time Series Foundation Models",
+          "arxiv_id": "2502.00816",
+          "local_file": "论文PDF/时序预测/2025_Sundial__arXiv-2502.00816.pdf",
+          "file_name": "2025_Sundial__arXiv-2502.00816.pdf",
+          "short_title": "Sundial",
+          "reasons": [
+            "arxiv:2502.00816",
+            "url"
+          ]
+        }
+      ]
+    },
+    "线性与 SSM 模型": {
+      "file": "图谱/时序预测/关键词/线性与 SSM 模型.md",
+      "matched": [
+        {
+          "year": "2022",
+          "title": "Are Transformers Effective for Time Series Forecasting?",
+          "arxiv_id": "2205.13504",
+          "local_file": "论文PDF/时序预测/2022_Are Transformers Effective for Time Series Forecasting__arXiv-2205.13504.pdf",
+          "file_name": "2022_Are Transformers Effective for Time Series Forecasting__arXiv-2205.13504.pdf",
+          "short_title": "Are Transformers Effective for Time Series Forecasting?",
+          "reasons": [
+            "arxiv:2205.13504",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "Is Mamba Effective for Time Series Forecasting?",
+          "arxiv_id": "2403.11144",
+          "local_file": "论文PDF/时序预测/2024_Is Mamba Effective for Time Series Forecasting__arXiv-2403.11144.pdf",
+          "file_name": "2024_Is Mamba Effective for Time Series Forecasting__arXiv-2403.11144.pdf",
+          "short_title": "Is Mamba Effective for Time Series Forecasting?",
+          "reasons": [
+            "arxiv:2403.11144",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "TimeMixer++: A General Time Series Pattern Machine for Universal Predictive Analysis",
+          "arxiv_id": "2410.16032",
+          "local_file": "论文PDF/时序预测/2024_TimeMixer++__arXiv-2410.16032.pdf",
+          "file_name": "2024_TimeMixer++__arXiv-2410.16032.pdf",
+          "short_title": "TimeMixer++",
+          "reasons": [
+            "arxiv:2410.16032",
+            "url"
+          ]
+        },
+        {
+          "year": "2024",
+          "title": "TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting",
+          "arxiv_id": "2405.14616",
+          "local_file": "论文PDF/时序预测/2024_TimeMixer__arXiv-2405.14616.pdf",
+          "file_name": "2024_TimeMixer__arXiv-2405.14616.pdf",
+          "short_title": "TimeMixer",
+          "reasons": [
+            "arxiv:2405.14616",
+            "url"
+          ]
+        },
+        {
+          "year": "2025",
+          "title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+          "arxiv_id": "2505.23719",
+          "local_file": "论文PDF/时序预测/2025_TiRex__arXiv-2505.23719.pdf",
+          "file_name": "2025_TiRex__arXiv-2505.23719.pdf",
+          "short_title": "TiRex",
+          "reasons": [
+            "arxiv:2505.23719",
+            "url"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,326 @@
+[
+ {
+  "dataset": "CICIDS",
+  "metric": "Aff-F",
+  "catch": 0.787,
+  "best_baseline": 0.708,
+  "best_baseline_name": "iTrans",
+  "best_baseline_val": 0.708,
+  "delta_vs_best": 0.079
+ },
+ {
+  "dataset": "CICIDS",
+  "metric": "A-R",
+  "catch": 0.795,
+  "best_baseline": 0.787,
+  "best_baseline_name": "IF",
+  "best_baseline_val": 0.787,
+  "delta_vs_best": 0.008
+ },
+ {
+  "dataset": "CalIt2",
+  "metric": "Aff-F",
+  "catch": 0.835,
+  "best_baseline": 0.812,
+  "best_baseline_name": "iTrans",
+  "best_baseline_val": 0.812,
+  "delta_vs_best": 0.023
+ },
+ {
+  "dataset": "CalIt2",
+  "metric": "A-R",
+  "catch": 0.838,
+  "best_baseline": 0.808,
+  "best_baseline_name": "Patch",
+  "best_baseline_val": 0.808,
+  "delta_vs_best": 0.03
+ },
+ {
+  "dataset": "SWAT",
+  "metric": "Aff-F",
+  "catch": 0.755,
+  "best_baseline": 0.793,
+  "best_baseline_name": "TsNet",
+  "best_baseline_val": 0.793,
+  "delta_vs_best": -0.038
+ },
+ {
+  "dataset": "SWAT",
+  "metric": "A-R",
+  "catch": 0.345,
+  "best_baseline": 0.831,
+  "best_baseline_name": "HBOS",
+  "best_baseline_val": 0.831,
+  "delta_vs_best": -0.486
+ },
+ {
+  "dataset": "Credit",
+  "metric": "Aff-F",
+  "catch": 0.75,
+  "best_baseline": 0.746,
+  "best_baseline_name": "Patch",
+  "best_baseline_val": 0.746,
+  "delta_vs_best": 0.004
+ },
+ {
+  "dataset": "Credit",
+  "metric": "A-R",
+  "catch": 0.958,
+  "best_baseline": 0.957,
+  "best_baseline_name": "Modern",
+  "best_baseline_val": 0.957,
+  "delta_vs_best": 0.001
+ },
+ {
+  "dataset": "GECCO",
+  "metric": "Aff-F",
+  "catch": 0.908,
+  "best_baseline": 0.906,
+  "best_baseline_name": "Patch",
+  "best_baseline_val": 0.906,
+  "delta_vs_best": 0.002
+ },
+ {
+  "dataset": "GECCO",
+  "metric": "A-R",
+  "catch": 0.97,
+  "best_baseline": 0.954,
+  "best_baseline_name": "TsNet",
+  "best_baseline_val": 0.954,
+  "delta_vs_best": 0.016
+ },
+ {
+  "dataset": "Genesis",
+  "metric": "Aff-F",
+  "catch": 0.896,
+  "best_baseline": 0.891,
+  "best_baseline_name": "iTrans",
+  "best_baseline_val": 0.891,
+  "delta_vs_best": 0.005
+ },
+ {
+  "dataset": "Genesis",
+  "metric": "A-R",
+  "catch": 0.974,
+  "best_baseline": 0.947,
+  "best_baseline_name": "ATrans",
+  "best_baseline_val": 0.947,
+  "delta_vs_best": 0.027
+ },
+ {
+  "dataset": "MSL",
+  "metric": "Aff-F",
+  "catch": 0.74,
+  "best_baseline": 0.734,
+  "best_baseline_name": "TsNet",
+  "best_baseline_val": 0.734,
+  "delta_vs_best": 0.006
+ },
+ {
+  "dataset": "MSL",
+  "metric": "A-R",
+  "catch": 0.664,
+  "best_baseline": 0.637,
+  "best_baseline_name": "Patch",
+  "best_baseline_val": 0.637,
+  "delta_vs_best": 0.027
+ },
+ {
+  "dataset": "NYC",
+  "metric": "Aff-F",
+  "catch": 0.994,
+  "best_baseline": 0.862,
+  "best_baseline_name": "DC",
+  "best_baseline_val": 0.862,
+  "delta_vs_best": 0.132
+ },
+ {
+  "dataset": "NYC",
+  "metric": "A-R",
+  "catch": 0.816,
+  "best_baseline": 0.791,
+  "best_baseline_name": "TsNet",
+  "best_baseline_val": 0.791,
+  "delta_vs_best": 0.025
+ },
+ {
+  "dataset": "PSM",
+  "metric": "Aff-F",
+  "catch": 0.859,
+  "best_baseline": 0.854,
+  "best_baseline_name": "iTrans",
+  "best_baseline_val": 0.854,
+  "delta_vs_best": 0.005
+ },
+ {
+  "dataset": "PSM",
+  "metric": "A-R",
+  "catch": 0.652,
+  "best_baseline": 0.65,
+  "best_baseline_name": "AE",
+  "best_baseline_val": 0.65,
+  "delta_vs_best": 0.002
+ },
+ {
+  "dataset": "SMD",
+  "metric": "Aff-F",
+  "catch": 0.847,
+  "best_baseline": 0.845,
+  "best_baseline_name": "Patch",
+  "best_baseline_val": 0.845,
+  "delta_vs_best": 0.002
+ },
+ {
+  "dataset": "SMD",
+  "metric": "A-R",
+  "catch": 0.811,
+  "best_baseline": 0.774,
+  "best_baseline_name": "AE",
+  "best_baseline_val": 0.774,
+  "delta_vs_best": 0.037
+ },
+ {
+  "dataset": "SMAP",
+  "metric": "Aff-F",
+  "catch": 0.699,
+  "best_baseline": 0.703,
+  "best_baseline_name": "ATrans",
+  "best_baseline_val": 0.703,
+  "delta_vs_best": -0.004
+ },
+ {
+  "dataset": "SMAP",
+  "metric": "A-R",
+  "catch": 0.504,
+  "best_baseline": 0.585,
+  "best_baseline_name": "HBOS",
+  "best_baseline_val": 0.585,
+  "delta_vs_best": -0.081
+ },
+ {
+  "dataset": "ASD",
+  "metric": "Aff-F",
+  "catch": 0.804,
+  "best_baseline": 0.8,
+  "best_baseline_name": "TsNet",
+  "best_baseline_val": 0.8,
+  "delta_vs_best": 0.004
+ },
+ {
+  "dataset": "ASD",
+  "metric": "A-R",
+  "catch": 0.824,
+  "best_baseline": 0.805,
+  "best_baseline_name": "TsNet",
+  "best_baseline_val": 0.805,
+  "delta_vs_best": 0.019
+ },
+ {
+  "dataset": "Contextual",
+  "metric": "Aff-F",
+  "catch": 0.823,
+  "best_baseline": 0.802,
+  "best_baseline_name": "iTrans",
+  "best_baseline_val": 0.802,
+  "delta_vs_best": 0.021
+ },
+ {
+  "dataset": "Contextual",
+  "metric": "A-R",
+  "catch": 0.91,
+  "best_baseline": 0.908,
+  "best_baseline_name": "TsNet",
+  "best_baseline_val": 0.908,
+  "delta_vs_best": 0.002
+ },
+ {
+  "dataset": "Global",
+  "metric": "Aff-F",
+  "catch": 0.949,
+  "best_baseline": 0.94,
+  "best_baseline_name": "Patch",
+  "best_baseline_val": 0.94,
+  "delta_vs_best": 0.009
+ },
+ {
+  "dataset": "Global",
+  "metric": "A-R",
+  "catch": 0.997,
+  "best_baseline": 0.996,
+  "best_baseline_name": "AE",
+  "best_baseline_val": 0.996,
+  "delta_vs_best": 0.001
+ },
+ {
+  "dataset": "Seasonal",
+  "metric": "Aff-F",
+  "catch": 0.997,
+  "best_baseline": 0.993,
+  "best_baseline_name": "DLin",
+  "best_baseline_val": 0.993,
+  "delta_vs_best": 0.004
+ },
+ {
+  "dataset": "Seasonal",
+  "metric": "A-R",
+  "catch": 0.998,
+  "best_baseline": 0.958,
+  "best_baseline_name": "TsNet",
+  "best_baseline_val": 0.958,
+  "delta_vs_best": 0.04
+ },
+ {
+  "dataset": "Shapelet",
+  "metric": "Aff-F",
+  "catch": 0.985,
+  "best_baseline": 0.961,
+  "best_baseline_name": "iTrans",
+  "best_baseline_val": 0.961,
+  "delta_vs_best": 0.024
+ },
+ {
+  "dataset": "Shapelet",
+  "metric": "A-R",
+  "catch": 0.97,
+  "best_baseline": 0.877,
+  "best_baseline_name": "TsNet",
+  "best_baseline_val": 0.877,
+  "delta_vs_best": 0.093
+ },
+ {
+  "dataset": "Trend",
+  "metric": "Aff-F",
+  "catch": 0.916,
+  "best_baseline": 0.914,
+  "best_baseline_name": "IF",
+  "best_baseline_val": 0.914,
+  "delta_vs_best": 0.002
+ },
+ {
+  "dataset": "Trend",
+  "metric": "A-R",
+  "catch": 0.892,
+  "best_baseline": 0.878,
+  "best_baseline_name": "IF",
+  "best_baseline_val": 0.878,
+  "delta_vs_best": 0.014
+ },
+ {
+  "dataset": "Mixture",
+  "metric": "Aff-F",
+  "catch": 0.892,
+  "best_baseline": 0.881,
+  "best_baseline_name": "IF",
+  "best_baseline_val": 0.881,
+  "delta_vs_best": 0.011
+ },
+ {
+  "dataset": "Mixture",
+  "metric": "A-R",
+  "catch": 0.931,
+  "best_baseline": 0.911,
+  "best_baseline_name": "IF",
+  "best_baseline_val": 0.911,
+  "delta_vs_best": 0.02
+ }
+]

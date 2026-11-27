@@ -1,0 +1,101 @@
+时序预测|2017|DeepAR: Probabilistic Forecasting with Autoregressive Recurrent Ne|cites=4072|src=openalex-title|ms=1.0|mt=DeepAR: Probabilistic forecasting with autoregressive re
+时序预测|2019|N-BEATS: Neural basis expansion analysis for interpretable time se|cites=2421|src=openalex-title|ms=1.0|mt=N-BEATS: Neural basis expansion analysis for interpretab
+异常检测|2020|PaDiM: a Patch Distribution Modeling Framework for Anomaly Detecti|cites=2181|src=openalex-title|ms=1.0|mt=PaDiM: A Patch Distribution Modeling Framework for Anoma
+时序预测|2020|Informer: Beyond Efficient Transformer for Long Sequence Time-Seri|cites=12770|src=openalex-title|ms=1.0|mt=Informer: Beyond Efficient Transformer for Long Sequence
+异常检测|2021|Student-Teacher Feature Pyramid Matching for Anomaly Detection|cites=658|src=openalex-title|ms=1.0|mt=Student-Teacher Feature Pyramid Matching for Anomaly Det
+时序预测|2021|Monash Time Series Forecasting Archive|cites=496|src=openalex-title|ms=1.0|mt=Monash Time Series Forecasting Archive
+异常检测|2021|Towards Total Recall in Industrial Anomaly Detection|cites=2636|src=openalex-title|ms=1.0|mt=Towards Total Recall in Industrial Anomaly Detection
+时序预测|2021|Autoformer: Decomposition Transformers with Auto-Correlation for L|cites=7128|src=openalex-title|ms=1.0|mt=Autoformer: Decomposition Transformers with Auto-Correla
+异常检测|2021|Towards a Rigorous Evaluation of Time-series Anomaly Detection|cites=420|src=openalex-title|ms=1.0|mt=Towards a Rigorous Evaluation of Time-Series Anomaly Det
+异常检测|2021|Anomaly Transformer: Time Series Anomaly Detection with Associatio|cites=1526|src=openalex-title|ms=1.0|mt=Anomaly Transformer: Time Series Anomaly Detection with 
+异常检测|2022|TranAD: Deep Transformer Networks for Anomaly Detection in Multiva|cites=1793|src=openalex-title|ms=1.0|mt=TranAD: deep transformer networks for anomaly detection 
+时序预测|2022|N-HiTS: Neural Hierarchical Interpolation for Time Series Forecast|cites=None|src=|ms=|mt=
+时序预测|2022|A Comparative Study on Forecasting of Retail Sales|cites=37|src=openalex-title|ms=1.0|mt=A Comparative Study on Forecasting of Retail Sales
+时序预测|2022|Are Transformers Effective for Time Series Forecasting?|cites=6211|src=openalex-title|ms=1.0|mt=Are Transformers Effective for Time Series Forecasting?
+异常检测|2022|Hyperparameter Sensitivity in Deep Outlier Detection: Analysis and|cites=36|src=openalex-title|ms=1.0|mt=Hyperparameter Sensitivity in Deep Outlier Detection: An
+异常检测|2022|ADBench: Anomaly Detection Benchmark|cites=454|src=openalex-title|ms=1.0|mt=ADBench: Anomaly Detection Benchmark
+异常检测|2022|SPot-the-Difference Self-Supervised Pre-training for Anomaly Detec|cites=1295|src=openalex-title|ms=1.0|mt=SPot-the-Difference Self-supervised Pre-training for Ano
+时序预测|2022|A Time Series is Worth 64 Words: Long-term Forecasting with Transf|cites=6778|src=openalex-title|ms=1.0|mt=A Time Series is Worth 64 Words: Long-term Forecasting w
+异常检测|2023|WinCLIP: Zero-/Few-Shot Anomaly Classification and Segmentation|cites=1143|src=openalex-title|ms=1.0|mt=WinCLIP: Zero-/Few-Shot Anomaly Classification and Segme
+异常检测|2023|SimpleNet: A Simple Network for Image Anomaly Detection and Locali|cites=1116|src=openalex-title|ms=1.0|mt=SimpleNet: A Simple Network for Image Anomaly Detection 
+语义路由|2023|FrugalGPT: How to Use Large Language Models While Reducing Cost an|cites=1563|src=openalex-title|ms=1.0|mt=FrugalGPT: How to Use Large Language Models While Reduci
+异常检测|2023|GADBench: Revisiting and Benchmarking Supervised Graph Anomaly Det|cites=187|src=openalex-title|ms=1.0|mt=GADBench: Revisiting and Benchmarking Supervised Graph A
+异常检测|2023|AnomalyGPT: Detecting Industrial Anomalies Using Large Vision-Lang|cites=653|src=openalex-title|ms=1.0|mt=AnomalyGPT: Detecting Industrial Anomalies Using Large V
+时序预测|2023|iTransformer: Inverted Transformers Are Effective for Time Series |cites=3935|src=openalex-title|ms=1.0|mt=iTransformer: Inverted Transformers Are Effective for Ti
+时序预测|2023|A decoder-only foundation model for time-series forecasting|cites=1177|src=openalex-title|ms=1.0|mt=A decoder-only foundation model for time-series forecast
+异常检测|2023|AnomalyCLIP: Object-agnostic Prompt Learning for Zero-shot Anomaly|cites=682|src=openalex-title|ms=1.0|mt=AnomalyCLIP: Object-agnostic Prompt Learning for Zero-sh
+时序预测|2024|Tiny Time Mixers (TTMs): Fast Pre-trained Models for Enhanced Zero|cites=356|src=openalex-title|ms=1.0|mt=Tiny Time Mixers (TTMs): Fast Pre-trained Models for Enh
+异常检测|2024|MuSc: Zero-Shot Industrial Anomaly Classification and Segmentation|cites=130|src=openalex-title|ms=1.0|mt=MuSc: Zero-Shot Industrial Anomaly Classification and Se
+时序预测|2024|Timer: Generative Pre-trained Transformers Are Large Time Series M|cites=483|src=openalex-title|ms=1.0|mt=Timer: Generative Pre-trained Transformers Are Large Tim
+时序预测|2024|Unified Training of Universal Time Series Forecasting Transformers|cites=1123|src=openalex-title|ms=1.0|mt=Unified Training of Universal Time Series Forecasting Tr
+异常检测|2024|MOMENT: A Family of Open Time-series Foundation Models|cites=967|src=openalex-title|ms=1.0|mt=MOMENT: A Family of Open Time-series Foundation Models
+时序预测|2024|TimeXer: Empowering Transformers for Time Series Forecasting with |cites=985|src=openalex-title|ms=1.0|mt=TimeXer: Empowering Transformers for Time Series Forecas
+时序预测|2024|Chronos: Learning the Language of Time Series|cites=2027|src=openalex-title|ms=1.0|mt=Chronos: Learning the Language of Time Series
+异常检测|2024|Anomaly Detection Based on Isolation Mechanisms: A Survey|cites=71|src=openalex-title|ms=1.0|mt=Anomaly Detection Based on Isolation Mechanisms: A Surve
+时序预测|2024|Is Mamba Effective for Time Series Forecasting?|cites=472|src=openalex-title|ms=1.0|mt=Is Mamba effective for time series forecasting?
+语义路由|2024|RouterBench: A Benchmark for Multi-LLM Routing System|cites=426|src=openalex-title|ms=1.0|mt=RouterBench: A Benchmark for Multi-LLM Routing System
+语义路由|2024|Hybrid LLM: Cost-Efficient and Quality-Aware Query Routing|cites=678|src=openalex-title|ms=1.0|mt=Hybrid LLM: Cost-Efficient and Quality-Aware Query Routi
+异常检测|2024|Dinomaly: The Less Is More Philosophy in Multi-Class Unsupervised |cites=314|src=openalex-title|ms=1.0|mt=Dinomaly: The Less Is More Philosophy in Multi-Class Uns
+时序预测|2024|TimeMixer: Decomposable Multiscale Mixing for Time Series Forecast|cites=1834|src=openalex-title|ms=1.0|mt=TimeMixer: Decomposable Multiscale Mixing for Time Serie
+异常检测|2024|Towards a General Time Series Anomaly Detector with Adaptive Bottl|cites=65|src=openalex-title|ms=1.0|mt=Towards a General Time Series Anomaly Detector with Adap
+语义路由|2024|RouteLLM: Learning to Route LLMs with Preference Data|cites=882|src=openalex-title|ms=1.0|mt=RouteLLM: Learning to Route LLMs with Preference Data
+异常检测|2024|AdaCLIP: Adapting CLIP with Hybrid Learnable Prompts for Zero-Shot|cites=426|src=openalex-title|ms=1.0|mt=AdaCLIP: Adapting CLIP with Hybrid Learnable Prompts for
+异常检测|2024|FoMo-0D: A Foundation Model for Zero-shot Tabular Outlier Detectio|cites=15|src=openalex-title|ms=1.0|mt=FoMo-0D: A Foundation Model for Zero-shot Tabular Outlie
+时序预测|2024|Time-MoE: Billion-Scale Time Series Foundation Models with Mixture|cites=315|src=openalex-title|ms=1.0|mt=Time-MoE: Billion-Scale Time Series Foundation Models wi
+语义路由|2024|RouterDC: Query-Based Router by Dual Contrastive Learning for Asse|cites=222|src=openalex-title|ms=1.0|mt=RouterDC: Query-Based Router by Dual Contrastive Learnin
+语义路由|2024|EmbedLLM: Learning Compact Representations of Large Language Model|cites=98|src=openalex-title|ms=1.0|mt=EmbedLLM: Learning Compact Representations of Large Lang
+语义路由|2024|GraphRouter: A Graph-based Router for LLM Selections|cites=199|src=openalex-title|ms=1.0|mt=GraphRouter: A Graph-based Router for LLM Selections
+时序预测|2024|Timer-XL: Long-Context Transformers for Unified Time Series Foreca|cites=176|src=openalex-title|ms=1.0|mt=Timer-XL: Long-Context Transformers for Unified Time Ser
+异常检测|2024|MMAD: A Comprehensive Benchmark for Multimodal Large Language Mode|cites=110|src=openalex-title|ms=1.0|mt=MMAD: A Comprehensive Benchmark for Multimodal Large Lan
+时序预测|2024|GIFT-Eval: A Benchmark For General Time Series Forecasting Model E|cites=337|src=openalex-title|ms=1.0|mt=GIFT-Eval: A Benchmark For General Time Series Forecasti
+时序预测|2024|Moirai-MoE: Empowering Time Series Foundation Models with Sparse M|cites=221|src=openalex-title|ms=1.0|mt=Moirai-MoE: Empowering Time Series Foundation Models wit
+异常检测|2024|CATCH: Channel-Aware multivariate Time Series Anomaly Detection vi|cites=185|src=openalex-title|ms=1.0|mt=CATCH: Channel-Aware multivariate Time Series Anomaly De
+时序预测|2024|TimeMixer++: A General Time Series Pattern Machine for Universal P|cites=246|src=openalex-title|ms=1.0|mt=TimeMixer++: A General Time Series Pattern Machine for U
+异常检测|2024|PyOD 2: A Python Library for Outlier Detection with LLM-powered Mo|cites=47|src=openalex-title|ms=1.0|mt=PyOD 2: A Python Library for Outlier Detection with LLM-
+时序预测|2025|From Tables to Time: Extending TabPFN-v2 to Time Series Forecastin|cites=156|src=openalex-title|ms=1.0|mt=From Tables to Time: Extending TabPFN-v2 to Time Series 
+时序预测|2025|Sundial: A Family of Highly Capable Time Series Foundation Models|cites=264|src=openalex-title|ms=1.0|mt=Sundial: A Family of Highly Capable Time Series Foundati
+语义路由|2025|OmniRouter: Budget and Performance Controllable Multi-LLM Routing|cites=56|src=openalex-title|ms=1.0|mt=OmniRouter: Budget and Performance Controllable Multi-LL
+异常检测|2025|AA-CLIP: Enhancing Zero-shot Anomaly Detection via Anomaly-Aware C|cites=208|src=openalex-title|ms=1.0|mt=AA-CLIP: Enhancing Zero-Shot Anomaly Detection via Anoma
+异常检测|2025|The MVTec AD 2 Dataset: Advanced Scenarios for Unsupervised Anomal|cites=103|src=openalex-title|ms=1.0|mt=The MVTec AD 2 Dataset: Advanced Scenarios for Unsupervi
+异常检测|2025|AnomalyR1: A GRPO-based End-to-end MLLM for Industrial Anomaly Det|cites=48|src=openalex-title|ms=1.0|mt=AnomalyR1: A GRPO-based End-to-end MLLM for Industrial A
+时序预测|2025|This Time is Different: An Observability Perspective on Time Serie|cites=112|src=openalex-title|ms=1.0|mt=This Time is Different: An Observability Perspective on 
+时序预测|2025|TiRex: Zero-Shot Forecasting Across Long and Short Horizons with E|cites=188|src=openalex-title|ms=1.0|mt=TiRex: Zero-Shot Forecasting Across Long and Short Horiz
+语义路由|2025|Router-R1: Teaching LLMs Multi-Round Routing and Aggregation via R|cites=135|src=openalex-title|ms=1.0|mt=Router-R1: Teaching LLMs Multi-Round Routing and Aggrega
+异常检测|2025|TAB: Unified Benchmarking of Time Series Anomaly Detection Methods|cites=137|src=openalex-title|ms=1.0|mt=TAB: Unified Benchmarking of Time Series Anomaly Detecti
+时序预测|2025|Aurora: Towards Universal Generative Multimodal Time Series Foreca|cites=None|src=|ms=|mt=
+时序预测|2025|fev-bench: A Realistic Benchmark for Time Series Forecasting|cites=None|src=|ms=|mt=
+语义路由|2025|RouterArena: An Open Platform for Comprehensive Comparison of LLM |cites=34|src=openalex-title|ms=1.0|mt=RouterArena: An Open Platform for Comprehensive Comparis
+语义路由|2025|When to Reason: Semantic Router for vLLM|cites=22|src=openalex-title|ms=1.0|mt=When to Reason: Semantic Router for vLLM
+异常检测|2025|CrossAD: Time Series Anomaly Detection with Cross-scale Associatio|cites=46|src=openalex-title|ms=1.0|mt=CrossAD: Time Series Anomaly Detection with Cross-scale 
+时序预测|2025|Chronos-2: From Univariate to Universal Forecasting|cites=None|src=|ms=|mt=
+语义路由|2025|DiSRouter: Distributed Self-Routing for LLM Selections|cites=8|src=openalex-title|ms=1.0|mt=DiSRouter: Distributed Self-Routing for LLM Selections
+时序预测|2025|TempoPFN: Synthetic Pre-training of Linear RNNs for Zero-shot Time|cites=None|src=|ms=|mt=
+异常检测|2025|MuSc-V2: Zero-Shot Multimodal Industrial Anomaly Classification an|cites=12|src=openalex-title|ms=1.0|mt=MuSc-V2: Zero-Shot Multimodal Industrial Anomaly Classif
+时序预测|2025|Moirai 2.0: When Less Is More for Time Series Forecasting|cites=None|src=|ms=|mt=
+语义路由|2026|EvoRoute: Experience-Driven Self-Routing LLM Agent Systems|cites=22|src=openalex-title|ms=1.0|mt=EvoRoute: Experience-Driven Self-Routing LLM Agent Syste
+语义路由|2026|LLMRouterBench: A Massive Benchmark and Unified Framework for LLM |cites=44|src=openalex-title|ms=1.0|mt=LLMRouterBench: A Massive Benchmark and Unified Framewor
+异常检测|2026|Tabular Foundation Models are Strong Graph Anomaly Detectors|cites=18|src=openalex-title|ms=1.0|mt=Tabular Foundation Models are Strong Graph Anomaly Detec
+语义路由|2026|MMR-Bench: A Comprehensive Benchmark for Multimodal LLM Routing|cites=16|src=openalex-title|ms=1.0|mt=MMR-Bench: A Comprehensive Benchmark for Multimodal LLM 
+语义路由|2026|R2-Router: A New Paradigm for LLM Routing with Reasoning|cites=28|src=openalex-title|ms=1.0|mt=R2-Router: A New Paradigm for LLM Routing with Reasoning
+异常检测|2026|From Zero to Hero: Advancing Zero-Shot Foundation Models for Tabul|cites=12|src=openalex-title|ms=1.0|mt=From Zero to Hero: Advancing Zero-Shot Foundation Models
+时序预测|2026|It's TIME: Towards the Next Generation of Time Series Forecasting |cites=None|src=|ms=|mt=
+语义路由|2026|vLLM Semantic Router: Signal Driven Decision Routing for Mixture-o|cites=13|src=openalex-title|ms=1.0|mt=vLLM Semantic Router: Signal Driven Decision Routing for
+语义路由|2026|Dynamic Model Routing and Cascading for Efficient LLM Inference: A|cites=45|src=openalex-title|ms=1.0|mt=Dynamic Model Routing and Cascading for Efficient LLM In
+异常检测|2026|VisualAD: Language-Free Zero-Shot Anomaly Detection via Vision Tra|cites=26|src=openalex-title|ms=1.0|mt=VisualAD: Language-Free Zero-Shot Anomaly Detection via 
+异常检测|2026|FoMo X: Modular Explainability Signals for Outlier Detection Found|cites=2|src=openalex-title|ms=1.0|mt=FoMo-X: Modular Explainability Signals for Outlier Detec
+时序预测|2026|Toto 2.0: Time Series Forecasting Enters the Scaling Era|cites=None|src=|ms=|mt=
+异常检测|2026|Bridging Classification and Reconstruction: Cooperative Time Serie|cites=1|src=openalex-title|ms=1.0|mt=Bridging Classification and Reconstruction: Cooperative 
+语义路由|2026|Task- and Session-Level Model Routing: A Common-Interface Hybrid E|cites=2|src=openalex-title|ms=1.0|mt=Task- and Session-Level Model Routing: A Common-Interfac
+异常检测|2026|Normality Constraint Learning: Adapting Foundation Models for Time|cites=0|src=openalex-title|ms=1.0|mt=Normality Constraint Learning: Adapting Foundation Model
+异常检测|2026|Adapting prior-data fitted networks for tabular anomaly detection|cites=0|src=openalex-title|ms=1.0|mt=Adapting prior-data fitted networks for tabular anomaly 
+时序预测|2026|GIFT-Eval-CTX: A Benchmark For Contextual Forecasting Model Evalua|cites=1|src=openalex-title|ms=1.0|mt=GIFT-Eval-CTX: A Benchmark For Contextual Forecasting Mo
+时序预测|2026|Chronos-2: A foundation model for multivariate time series forecas|cites=None|src=|ms=|mt=
+异常检测|2025|AD-AGENT: A Multi-agent Framework for End-to-end Anomaly Detection|cites=11|src=openalex-title|ms=1.0|mt=AD-AGENT: A Multi-agent Framework for End-to-end Anomaly
+时序预测|2026|Timer-S1: A Billion-Scale Time Series Foundation Model with Serial|cites=36|src=openalex-title|ms=1.0|mt=Timer-S1: A Billion-Scale Time Series Foundation Model w
+语义路由|2026|A Systematic Survey of Large Language Model Routing|cites=0|src=openalex-title|ms=1.0|mt=A Systematic Survey of Large Language Model Routing
+语义路由|2026|DeepSieve: Information Sieving via LLM-as-a-Knowledge-Router|cites=13|src=openalex-title|ms=1.0|mt=DeepSieve: Information Sieving via LLM-as-a-Knowledge-Ro
+异常检测|2018|Deep One-Class Classification|cites=3650|src=openalex-title|ms=1.0|mt=Deep One-Class Classification
+异常检测|2019|PyOD: A Python Toolbox for Scalable Outlier Detection|cites=996|src=openalex-title|ms=1.0|mt=PyOD: A Python Toolbox for Scalable Outlier Detection
+异常检测|2017|DeepLog: Anomaly Detection and Diagnosis from System Logs through |cites=2786|src=openalex-title|ms=1.0|mt=DeepLog: Anomaly Detection and Diagnosis from System Log
+异常检测|2019|MVTec AD -- A Comprehensive Real-World Dataset for Unsupervised An|cites=None|src=|ms=|mt=
+异常检测|2026|Multi-modal Telemetry Fault Coverage (TU Delft technical report, 2|cites=None|src=|ms=|mt=

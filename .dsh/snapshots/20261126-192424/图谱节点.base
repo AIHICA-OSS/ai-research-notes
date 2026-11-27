@@ -1,0 +1,84 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.hasTag("图谱节点")
+properties:
+  file.name:
+    displayName: 节点
+  type:
+    displayName: 类型
+  category:
+    displayName: 方向
+  year:
+    displayName: 年份
+  venue:
+    displayName: 发表
+views:
+  - type: table
+    name: 全部节点
+    order:
+      - file.name
+      - type
+      - category
+      - year
+      - venue
+    sort:
+      - property: file.name
+        direction: ASC
+    rowHeight: medium
+  - type: table
+    name: 按类型分组
+    groupBy:
+      property: type
+      direction: ASC
+    groupOrder:
+      - 论文
+      - 模型
+      - 技术路线
+      - 基准
+      - 工具
+      - 术语
+    order:
+      - file.name
+      - category
+      - year
+      - venue
+  - type: table
+    name: 按方向分组
+    groupBy:
+      property: category
+      direction: ASC
+    groupOrder:
+      - 语义路由
+      - 时序预测
+      - 异常检测
+      - 通用
+    order:
+      - file.name
+      - type
+      - year
+  - type: table
+    name: 术语词典
+    filters:
+      and:
+        - type == "术语"
+    order:
+      - file.name
+      - category
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 子项目清单
+    filters:
+      and:
+        - type != "术语"
+    order:
+      - file.name
+      - type
+      - category
+      - year
+      - venue
+    sort:
+      - property: file.name
+        direction: ASC

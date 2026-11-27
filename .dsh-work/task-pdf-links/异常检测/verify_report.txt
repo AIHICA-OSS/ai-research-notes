@@ -1,0 +1,21 @@
+1) baseline strip check: files=23 changed=22 unchanged=1 link_total=46 -> PASS
+   changed (22): ADBench, Adapting PFNs for TAD, AnomalyCLIP, CATCH, CrossAD, DADA, Dinomaly, FoMo-0D, GADBench, MMAD, MOMENT, MVTec AD 2, MVTec AD, MuSc, TAB, TSB-AD, VisA, VisualAD, 图与日志异常检测, 时序异常检测, 表格与通用异常检测, 视觉与工业异常检测
+   unchanged (1): SMD、SMAP、MSL
+2) targets: total=46 exists=46 only-in-PDF_DIR=True unique_pdfs=35
+3) forbidden strings (00_论文清单 / manifest.csv) in changed nodes: NONE
+4) mapping JSON: nodes=23 links=46 matches_edit=True unmatched=['SMD、SMAP、MSL']
+5a) 7 篇文档/总览 baseline: checked=7 IMMUTABLE-OK
+5b) baseline.sha256 lines=87; 本任务外异常改动=NONE; 并行的他方向节点改动(预期)=47 (语义路由/时序预测，属其他任务)
+6) 图谱节点.base sha256=797341D2D2A0563F mtime=2026-11-26 19:21:49
+6) 研究笔记数据库.base sha256=089100AD22AA35D8 mtime=2026-11-25 21:32:11
+6) 图谱/00_图谱索引.md sha256=61FB7759EFC1A0F7 mtime=2026-11-25 23:19:28
+6) README.md sha256=457007E321D432D9 mtime=2026-11-25 23:13:47
+6) AGENTS.md sha256=400CC98807D6E527 mtime=2026-11-26 02:02:10
+6) 论文PDF/manifest.csv sha256=7787B1DA0CE3CABD mtime=2026-11-26 19:13:11
+6) 论文PDF/00_论文清单.md sha256=4B5B0C8AB413DB2A mtime=2026-11-26 19:13:11
+6b) 论文PDF/** 文件数=103；晚于本任务首个写入(19:26:09)的文件=NONE
+7) UTF-8 no-BOM + trailing newline: OK
+8) 本任务写入 22 个文件，最小/最大 mtime: 19:26:09 / 19:26:09
+
+ERRORS: NONE
+VERDICT: PASS

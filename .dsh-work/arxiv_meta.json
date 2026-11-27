@@ -1,0 +1,1842 @@
+{
+ "2110.02642": {
+  "id": "2110.02642",
+  "title": "Anomaly Transformer: Time Series Anomaly Detection with Association Discrepancy",
+  "summary": "Unsupervised detection of anomaly points in time series is a challenging problem, which requires the model to derive a distinguishable criterion. Previous methods tackle the problem mainly through learning pointwise representation or pairwise association, however, neither is sufficient to reason about the intricate dynamics. Recently, Transformers have shown great power in unified modeling of pointwise representation and pairwise association, and we find that the self-attention weight distribution of each time point can embody rich association with the whole series. Our key observation is that",
+  "authors": [
+   "Jiehui Xu",
+   "Haixu Wu",
+   "Jianmin Wang",
+   "Mingsheng Long"
+  ],
+  "published": "2021-10-06",
+  "updated": "2022-06-29",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2106.13008": {
+  "id": "2106.13008",
+  "title": "Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting",
+  "summary": "Extending the forecasting time is a critical demand for real applications, such as extreme weather early warning and long-term energy consumption planning. This paper studies the long-term forecasting problem of time series. Prior Transformer-based models adopt various self-attention mechanisms to discover the long-range dependencies. However, intricate temporal patterns of the long-term future prohibit the model from finding reliable dependencies. Also, Transformers have to adopt the sparse versions of point-wise self-attentions for long series efficiency, resulting in the information utiliza",
+  "authors": [
+   "Haixu Wu",
+   "Jiehui Xu",
+   "Jianmin Wang",
+   "Mingsheng Long"
+  ],
+  "published": "2021-06-24",
+  "updated": "2022-01-07",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "1905.10437": {
+  "id": "1905.10437",
+  "title": "N-BEATS: Neural basis expansion analysis for interpretable time series forecasting",
+  "summary": "We focus on solving the univariate times series point forecasting problem using deep learning. We propose a deep neural architecture based on backward and forward residual links and a very deep stack of fully-connected layers. The architecture has a number of desirable properties, being interpretable, applicable without modification to a wide array of target domains, and fast to train. We test the proposed architecture on several well-known datasets, including M3, M4 and TOURISM competition datasets containing time series from diverse domains. We demonstrate state-of-the-art performance for tw",
+  "authors": [
+   "Boris N. Oreshkin",
+   "Dmitri Carpov",
+   "Nicolas Chapados",
+   "Yoshua Bengio"
+  ],
+  "published": "2019-05-24",
+  "updated": "2020-02-20",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2011.08785": {
+  "id": "2011.08785",
+  "title": "PaDiM: a Patch Distribution Modeling Framework for Anomaly Detection and Localization",
+  "summary": "We present a new framework for Patch Distribution Modeling, PaDiM, to concurrently detect and localize anomalies in images in a one-class learning setting. PaDiM makes use of a pretrained convolutional neural network (CNN) for patch embedding, and of multivariate Gaussian distributions to get a probabilistic representation of the normal class. It also exploits correlations between the different semantic levels of CNN to better localize anomalies. PaDiM outperforms current state-of-the-art approaches for both anomaly detection and localization on the MVTec AD and STC datasets. To match real-wor",
+  "authors": [
+   "Thomas Defard",
+   "Aleksandr Setkov",
+   "Angelique Loesch",
+   "Romaric Audigier"
+  ],
+  "published": "2020-11-17",
+  "updated": "2020-11-17",
+  "category": "cs.CV",
+  "comment": "7 pages, 2 figures, 8 tables, accepted at the 1st International Workshop on Industrial Machine Learning, ICPR 2020",
+  "journal": "",
+  "doi": ""
+ },
+ "2105.06643": {
+  "id": "2105.06643",
+  "title": "Monash Time Series Forecasting Archive",
+  "summary": "Many businesses and industries nowadays rely on large quantities of time series data making time series forecasting an important research area. Global forecasting models that are trained across sets of time series have shown a huge potential in providing accurate forecasts compared with the traditional univariate forecasting models that work on isolated series. However, there are currently no comprehensive time series archives for forecasting that contain datasets of time series from similar sources available for the research community to evaluate the performance of new global forecasting algo",
+  "authors": [
+   "Rakshitha Godahewa",
+   "Christoph Bergmeir",
+   "Geoffrey I. Webb",
+   "Rob J. Hyndman",
+   "Pablo Montero-Manso"
+  ],
+  "published": "2021-05-14",
+  "updated": "2021-05-14",
+  "category": "cs.LG",
+  "comment": "33 pages, 3 figures, 15 tables",
+  "journal": "Neural Information Processing Systems Track on Datasets and Benchmarks (2021) - forthcoming",
+  "doi": ""
+ },
+ "2206.07647": {
+  "id": "2206.07647",
+  "title": "Hyperparameter Sensitivity in Deep Outlier Detection: Analysis and a Scalable Hyper-Ensemble Solution",
+  "summary": "Outlier detection (OD) literature exhibits numerous algorithms as it applies to diverse domains. However, given a new detection task, it is unclear how to choose an algorithm to use, nor how to set its hyperparameter(s) (HPs) in unsupervised settings. HP tuning is an ever-growing problem with the arrival of many new detectors based on deep learning, which usually come with a long list of HPs. Surprisingly, the issue of model selection in the outlier mining literature has been \"the elephant in the room\"; a significant factor in unlocking the utmost potential of deep methods, yet little said or ",
+  "authors": [
+   "Xueying Ding",
+   "Lingxiao Zhao",
+   "Leman Akoglu"
+  ],
+  "published": "2022-06-15",
+  "updated": "2022-10-19",
+  "category": "cs.LG",
+  "comment": "19 pages, The code is available at: https://github.com/xyvivian/ROBOD",
+  "journal": "",
+  "doi": ""
+ },
+ "1704.04110": {
+  "id": "1704.04110",
+  "title": "DeepAR: Probabilistic Forecasting with Autoregressive Recurrent Networks",
+  "summary": "Probabilistic forecasting, i.e. estimating the probability distribution of a time series' future given its past, is a key enabler for optimizing business processes. In retail businesses, for example, forecasting demand is crucial for having the right inventory available at the right time at the right place. In this paper we propose DeepAR, a methodology for producing accurate probabilistic forecasts, based on training an auto regressive recurrent network model on a large number of related time series. We demonstrate how by applying deep learning techniques to forecasting, one can overcome many",
+  "authors": [
+   "David Salinas",
+   "Valentin Flunkert",
+   "Jan Gasthaus"
+  ],
+  "published": "2017-04-13",
+  "updated": "2019-02-22",
+  "category": "cs.AI",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2109.05257": {
+  "id": "2109.05257",
+  "title": "Towards a Rigorous Evaluation of Time-series Anomaly Detection",
+  "summary": "In recent years, proposed studies on time-series anomaly detection (TAD) report high F1 scores on benchmark TAD datasets, giving the impression of clear improvements in TAD. However, most studies apply a peculiar evaluation protocol called point adjustment (PA) before scoring. In this paper, we theoretically and experimentally reveal that the PA protocol has a great possibility of overestimating the detection performance; that is, even a random anomaly score can easily turn into a state-of-the-art TAD method. Therefore, the comparison of TAD methods after applying the PA protocol can lead to m",
+  "authors": [
+   "Siwon Kim",
+   "Kukjin Choi",
+   "Hyun-Soo Choi",
+   "Byunghan Lee",
+   "Sungroh Yoon"
+  ],
+  "published": "2021-09-11",
+  "updated": "2022-01-04",
+  "category": "cs.LG",
+  "comment": "11 pages, 8 figures",
+  "journal": "",
+  "doi": ""
+ },
+ "2103.04257": {
+  "id": "2103.04257",
+  "title": "Student-Teacher Feature Pyramid Matching for Anomaly Detection",
+  "summary": "Anomaly detection is a challenging task and usually formulated as an one-class learning problem for the unexpectedness of anomalies. This paper proposes a simple yet powerful approach to this issue, which is implemented in the student-teacher framework for its advantages but substantially extends it in terms of both accuracy and efficiency. Given a strong model pre-trained on image classification as the teacher, we distill the knowledge into a single student network with the identical architecture to learn the distribution of anomaly-free images and this one-step transfer preserves the crucial",
+  "authors": [
+   "Guodong Wang",
+   "Shumin Han",
+   "Errui Ding",
+   "Di Huang"
+  ],
+  "published": "2021-03-07",
+  "updated": "2021-10-28",
+  "category": "cs.CV",
+  "comment": "Accepted by BMVC'2021",
+  "journal": "",
+  "doi": ""
+ },
+ "2205.13504": {
+  "id": "2205.13504",
+  "title": "Are Transformers Effective for Time Series Forecasting?",
+  "summary": "Recently, there has been a surge of Transformer-based solutions for the long-term time series forecasting (LTSF) task. Despite the growing performance over the past few years, we question the validity of this line of research in this work. Specifically, Transformers is arguably the most successful solution to extract the semantic correlations among the elements in a long sequence. However, in time series modeling, we are to extract the temporal relations in an ordered set of continuous points. While employing positional encoding and using tokens to embed sub-series in Transformers facilitate p",
+  "authors": [
+   "Ailing Zeng",
+   "Muxi Chen",
+   "Lei Zhang",
+   "Qiang Xu"
+  ],
+  "published": "2022-05-26",
+  "updated": "2022-08-17",
+  "category": "cs.AI",
+  "comment": "Code is available at https://github.com/cure-lab/LTSF-Linear",
+  "journal": "",
+  "doi": ""
+ },
+ "2203.06848": {
+  "id": "2203.06848",
+  "title": "A Comparative Study on Forecasting of Retail Sales",
+  "summary": "Predicting product sales of large retail companies is a challenging task considering volatile nature of trends, seasonalities, events as well as unknown factors such as market competitions, change in customer's preferences, or unforeseen events, e.g., COVID-19 outbreak. In this paper, we benchmark forecasting models on historical sales data from Walmart to predict their future sales. We provide a comprehensive theoretical overview and analysis of the state-of-the-art timeseries forecasting models. Then, we apply these models on the forecasting challenge dataset (M5 forecasting by Kaggle). Spec",
+  "authors": [
+   "Md Rashidul Hasan",
+   "Muntasir A Kabir",
+   "Rezoan A Shuvro",
+   "Pankaz Das"
+  ],
+  "published": "2022-03-14",
+  "updated": "2022-03-14",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2106.08265": {
+  "id": "2106.08265",
+  "title": "Towards Total Recall in Industrial Anomaly Detection",
+  "summary": "Being able to spot defective parts is a critical component in large-scale industrial manufacturing. A particular challenge that we address in this work is the cold-start problem: fit a model using nominal (non-defective) example images only. While handcrafted solutions per class are possible, the goal is to build systems that work well simultaneously on many different tasks automatically. The best performing approaches combine embeddings from ImageNet models with an outlier detection model. In this paper, we extend on this line of work and propose \\textbf{PatchCore}, which uses a maximally rep",
+  "authors": [
+   "Karsten Roth",
+   "Latha Pemula",
+   "Joaquin Zepeda",
+   "Bernhard Schölkopf",
+   "Thomas Brox",
+   "Peter Gehler"
+  ],
+  "published": "2021-06-15",
+  "updated": "2022-05-05",
+  "category": "cs.CV",
+  "comment": "Accepted to CVPR 2022",
+  "journal": "",
+  "doi": ""
+ },
+ "2012.07436": {
+  "id": "2012.07436",
+  "title": "Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting",
+  "summary": "Many real-world applications require the prediction of long sequence time-series, such as electricity consumption planning. Long sequence time-series forecasting (LSTF) demands a high prediction capacity of the model, which is the ability to capture precise long-range dependency coupling between output and input efficiently. Recent studies have shown the potential of Transformer to increase the prediction capacity. However, there are several severe issues with Transformer that prevent it from being directly applicable to LSTF, including quadratic time complexity, high memory usage, and inheren",
+  "authors": [
+   "Haoyi Zhou",
+   "Shanghang Zhang",
+   "Jieqi Peng",
+   "Shuai Zhang",
+   "Jianxin Li",
+   "Hui Xiong",
+   "Wancai Zhang"
+  ],
+  "published": "2020-12-14",
+  "updated": "2021-03-28",
+  "category": "cs.LG",
+  "comment": "8 pages (main), 5 pages (appendix) and to be appeared in AAAI2021",
+  "journal": "",
+  "doi": ""
+ },
+ "2201.12886": {
+  "id": "2201.12886",
+  "title": "N-HiTS: Neural Hierarchical Interpolation for Time Series Forecasting",
+  "summary": "Recent progress in neural forecasting accelerated improvements in the performance of large-scale forecasting systems. Yet, long-horizon forecasting remains a very difficult task. Two common challenges afflicting the task are the volatility of the predictions and their computational complexity. We introduce N-HiTS, a model which addresses both challenges by incorporating novel hierarchical interpolation and multi-rate data sampling techniques. These techniques enable the proposed method to assemble its predictions sequentially, emphasizing components with different frequencies and scales while ",
+  "authors": [
+   "Cristian Challu",
+   "Kin G. Olivares",
+   "Boris N. Oreshkin",
+   "Federico Garza",
+   "Max Mergenthaler-Canseco",
+   "Artur Dubrawski"
+  ],
+  "published": "2022-01-30",
+  "updated": "2022-11-29",
+  "category": "cs.LG",
+  "comment": "Accepted at the Thirty-Seventh AAAI Conference on Artificial Intelligence (AAAI-23)",
+  "journal": "",
+  "doi": ""
+ },
+ "2201.07284": {
+  "id": "2201.07284",
+  "title": "TranAD: Deep Transformer Networks for Anomaly Detection in Multivariate Time Series Data",
+  "summary": "Efficient anomaly detection and diagnosis in multivariate time-series data is of great importance for modern industrial applications. However, building a system that is able to quickly and accurately pinpoint anomalous observations is a challenging problem. This is due to the lack of anomaly labels, high data volatility and the demands of ultra-low inference times in modern applications. Despite the recent developments of deep learning approaches for anomaly detection, only a few of them can address all of these challenges. In this paper, we propose TranAD, a deep transformer network based ano",
+  "authors": [
+   "Shreshth Tuli",
+   "Giuliano Casale",
+   "Nicholas R. Jennings"
+  ],
+  "published": "2022-01-18",
+  "updated": "2022-05-14",
+  "category": "cs.LG",
+  "comment": "Accepted in VLDB 2022",
+  "journal": "",
+  "doi": ""
+ },
+ "2305.05176": {
+  "id": "2305.05176",
+  "title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+  "summary": "There is a rapidly growing number of large language models (LLMs) that users can query for a fee. We review the cost associated with querying popular LLM APIs, e.g. GPT-4, ChatGPT, J1-Jumbo, and find that these models have heterogeneous pricing structures, with fees that can differ by two orders of magnitude. In particular, using LLMs on large collections of queries and text can be expensive. Motivated by this, we outline and discuss three types of strategies that users can exploit to reduce the inference cost associated with using LLMs: 1) prompt adaptation, 2) LLM approximation, and 3) LLM c",
+  "authors": [
+   "Lingjiao Chen",
+   "Matei Zaharia",
+   "James Zou"
+  ],
+  "published": "2023-05-09",
+  "updated": "2023-05-09",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2401.03955": {
+  "id": "2401.03955",
+  "title": "Tiny Time Mixers (TTMs): Fast Pre-trained Models for Enhanced Zero/Few-Shot Forecasting of Multivariate Time Series",
+  "summary": "Large pre-trained models excel in zero/few-shot learning for language and vision tasks but face challenges in multivariate time series (TS) forecasting due to diverse data characteristics. Consequently, recent research efforts have focused on developing pre-trained TS forecasting models. These models, whether built from scratch or adapted from large language models (LLMs), excel in zero/few-shot forecasting tasks. However, they are limited by slow performance, high computational demands, and neglect of cross-channel and exogenous correlations. To address this, we introduce Tiny Time Mixers (TT",
+  "authors": [
+   "Vijay Ekambaram",
+   "Arindam Jati",
+   "Pankaj Dayama",
+   "Sumanta Mukherjee",
+   "Nam H. Nguyen",
+   "Wesley M. Gifford",
+   "Chandra Reddy",
+   "Jayant Kalagnanam"
+  ],
+  "published": "2024-01-08",
+  "updated": "2024-11-07",
+  "category": "cs.LG",
+  "comment": "Accepted at the 38th Conference on Neural Information Processing Systems (NeurIPS 2024)",
+  "journal": "",
+  "doi": ""
+ },
+ "2303.14814": {
+  "id": "2303.14814",
+  "title": "WinCLIP: Zero-/Few-Shot Anomaly Classification and Segmentation",
+  "summary": "Visual anomaly classification and segmentation are vital for automating industrial quality inspection. The focus of prior research in the field has been on training custom models for each quality inspection task, which requires task-specific images and annotation. In this paper we move away from this regime, addressing zero-shot and few-normal-shot anomaly classification and segmentation. Recently CLIP, a vision-language model, has shown revolutionary generality with competitive zero-/few-shot performance in comparison to full-supervision. But CLIP falls short on anomaly classification and seg",
+  "authors": [
+   "Jongheon Jeong",
+   "Yang Zou",
+   "Taewan Kim",
+   "Dongqing Zhang",
+   "Avinash Ravichandran",
+   "Onkar Dabeer"
+  ],
+  "published": "2023-03-26",
+  "updated": "2023-03-26",
+  "category": "cs.CV",
+  "comment": "Accepted to Conference on Computer Vision and Pattern Recognition (CVPR) 2023",
+  "journal": "",
+  "doi": ""
+ },
+ "2401.16753": {
+  "id": "2401.16753",
+  "title": "MuSc: Zero-Shot Industrial Anomaly Classification and Segmentation with Mutual Scoring of the Unlabeled Images",
+  "summary": "This paper studies zero-shot anomaly classification (AC) and segmentation (AS) in industrial vision. We reveal that the abundant normal and abnormal cues implicit in unlabeled test images can be exploited for anomaly determination, which is ignored by prior methods. Our key observation is that for the industrial product images, the normal image patches could find a relatively large number of similar patches in other unlabeled images, while the abnormal ones only have a few similar patches. We leverage such a discriminative characteristic to design a novel zero-shot AC/AS method by Mutual Scori",
+  "authors": [
+   "Xurui Li",
+   "Ziming Huang",
+   "Feng Xue",
+   "Yu Zhou"
+  ],
+  "published": "2024-01-30",
+  "updated": "2024-01-30",
+  "category": "cs.CV",
+  "comment": "Accepted at ICLR2024",
+  "journal": "",
+  "doi": ""
+ },
+ "2207.14315": {
+  "id": "2207.14315",
+  "title": "SPot-the-Difference Self-Supervised Pre-training for Anomaly Detection and Segmentation",
+  "summary": "Visual anomaly detection is commonly used in industrial quality inspection. In this paper, we present a new dataset as well as a new self-supervised learning method for ImageNet pre-training to improve anomaly detection and segmentation in 1-class and 2-class 5/10/high-shot training setups. We release the Visual Anomaly (VisA) Dataset consisting of 10,821 high-resolution color images (9,621 normal and 1,200 anomalous samples) covering 12 objects in 3 domains, making it the largest industrial anomaly detection dataset to date. Both image and pixel-level labels are provided. We also propose a ne",
+  "authors": [
+   "Yang Zou",
+   "Jongheon Jeong",
+   "Latha Pemula",
+   "Dongqing Zhang",
+   "Onkar Dabeer"
+  ],
+  "published": "2022-07-28",
+  "updated": "2022-07-28",
+  "category": "cs.CV",
+  "comment": "Accepted to European Conference on Computer Vision 2022",
+  "journal": "",
+  "doi": ""
+ },
+ "2306.12251": {
+  "id": "2306.12251",
+  "title": "GADBench: Revisiting and Benchmarking Supervised Graph Anomaly Detection",
+  "summary": "With a long history of traditional Graph Anomaly Detection (GAD) algorithms and recently popular Graph Neural Networks (GNNs), it is still not clear (1) how they perform under a standard comprehensive setting, (2) whether GNNs can outperform traditional algorithms such as tree ensembles, and (3) how about their efficiency on large-scale graphs. In response, we introduce GADBench -- a benchmark tool dedicated to supervised anomalous node detection in static graphs. GADBench facilitates a detailed comparison across 29 distinct models on ten real-world GAD datasets, encompassing thousands to mill",
+  "authors": [
+   "Jianheng Tang",
+   "Fengrui Hua",
+   "Ziqi Gao",
+   "Peilin Zhao",
+   "Jia Li"
+  ],
+  "published": "2023-06-21",
+  "updated": "2023-11-16",
+  "category": "cs.LG",
+  "comment": "NeurIPS 2023 Datasets and Benchmarks Track camera ready version",
+  "journal": "",
+  "doi": ""
+ },
+ "2402.02592": {
+  "id": "2402.02592",
+  "title": "Unified Training of Universal Time Series Forecasting Transformers",
+  "summary": "Deep learning for time series forecasting has traditionally operated within a one-model-per-dataset framework, limiting its potential to leverage the game-changing impact of large pre-trained models. The concept of universal forecasting, emerging from pre-training on a vast collection of time series datasets, envisions a single Large Time Series Model capable of addressing diverse downstream forecasting tasks. However, constructing such a model poses unique challenges specific to time series data: i) cross-frequency learning, ii) accommodating an arbitrary number of variates for multivariate t",
+  "authors": [
+   "Gerald Woo",
+   "Chenghao Liu",
+   "Akshat Kumar",
+   "Caiming Xiong",
+   "Silvio Savarese",
+   "Doyen Sahoo"
+  ],
+  "published": "2024-02-04",
+  "updated": "2024-05-22",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2402.02368": {
+  "id": "2402.02368",
+  "title": "Timer: Generative Pre-trained Transformers Are Large Time Series Models",
+  "summary": "Deep learning has contributed remarkably to the advancement of time series analysis. Still, deep models can encounter performance bottlenecks in real-world data-scarce scenarios, which can be concealed due to the performance saturation with small models on current benchmarks. Meanwhile, large models have demonstrated great powers in these scenarios through large-scale pre-training. Continuous progress has been achieved with the emergence of large language models, exhibiting unprecedented abilities such as few-shot generalization, scalability, and task generality, which are however absent in sm",
+  "authors": [
+   "Yong Liu",
+   "Haoran Zhang",
+   "Chenyu Li",
+   "Xiangdong Huang",
+   "Jianmin Wang",
+   "Mingsheng Long"
+  ],
+  "published": "2024-02-04",
+  "updated": "2024-10-18",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2310.18961": {
+  "id": "2310.18961",
+  "title": "AnomalyCLIP: Object-agnostic Prompt Learning for Zero-shot Anomaly Detection",
+  "summary": "Zero-shot anomaly detection (ZSAD) requires detection models trained using auxiliary data to detect anomalies without any training sample in a target dataset. It is a crucial task when training data is not accessible due to various concerns, eg, data privacy, yet it is challenging since the models need to generalize to anomalies across different domains where the appearance of foreground objects, abnormal regions, and background features, such as defects/tumors on different products/organs, can vary significantly. Recently large pre-trained vision-language models (VLMs), such as CLIP, have dem",
+  "authors": [
+   "Qihang Zhou",
+   "Guansong Pang",
+   "Yu Tian",
+   "Shibo He",
+   "Jiming Chen"
+  ],
+  "published": "2023-10-29",
+  "updated": "2026-01-01",
+  "category": "cs.CV",
+  "comment": "Accepted by ICLR 2024",
+  "journal": "",
+  "doi": ""
+ },
+ "2308.15366": {
+  "id": "2308.15366",
+  "title": "AnomalyGPT: Detecting Industrial Anomalies Using Large Vision-Language Models",
+  "summary": "Large Vision-Language Models (LVLMs) such as MiniGPT-4 and LLaVA have demonstrated the capability of understanding images and achieved remarkable performance in various visual tasks. Despite their strong abilities in recognizing common objects due to extensive training datasets, they lack specific domain knowledge and have a weaker understanding of localized details within objects, which hinders their effectiveness in the Industrial Anomaly Detection (IAD) task. On the other hand, most existing IAD methods only provide anomaly scores and necessitate the manual setting of thresholds to distingu",
+  "authors": [
+   "Zhaopeng Gu",
+   "Bingke Zhu",
+   "Guibo Zhu",
+   "Yingying Chen",
+   "Ming Tang",
+   "Jinqiao Wang"
+  ],
+  "published": "2023-08-29",
+  "updated": "2023-12-28",
+  "category": "cs.CV",
+  "comment": "Accepted by AAAI 2024; Project page: https://anomalygpt.github.io",
+  "journal": "",
+  "doi": ""
+ },
+ "2206.09426": {
+  "id": "2206.09426",
+  "title": "ADBench: Anomaly Detection Benchmark",
+  "summary": "Given a long list of anomaly detection algorithms developed in the last few decades, how do they perform with regard to (i) varying levels of supervision, (ii) different types of anomalies, and (iii) noisy and corrupted data? In this work, we answer these key questions by conducting (to our best knowledge) the most comprehensive anomaly detection benchmark with 30 algorithms on 57 benchmark datasets, named ADBench. Our extensive experiments (98,436 in total) identify meaningful insights into the role of supervision and anomaly types, and unlock future directions for researchers in algorithm se",
+  "authors": [
+   "Songqiao Han",
+   "Xiyang Hu",
+   "Hailiang Huang",
+   "Mingqi Jiang",
+   "Yue Zhao"
+  ],
+  "published": "2022-06-19",
+  "updated": "2022-09-17",
+  "category": "cs.LG",
+  "comment": "NeurIPS 2022. All authors contribute equally and are listed alphabetically. Code available at https://github.com/Minqi824/ADBench",
+  "journal": "",
+  "doi": ""
+ },
+ "2303.15140": {
+  "id": "2303.15140",
+  "title": "SimpleNet: A Simple Network for Image Anomaly Detection and Localization",
+  "summary": "We propose a simple and application-friendly network (called SimpleNet) for detecting and localizing anomalies. SimpleNet consists of four components: (1) a pre-trained Feature Extractor that generates local features, (2) a shallow Feature Adapter that transfers local features towards target domain, (3) a simple Anomaly Feature Generator that counterfeits anomaly features by adding Gaussian noise to normal features, and (4) a binary Anomaly Discriminator that distinguishes anomaly features from normal features. During inference, the Anomaly Feature Generator would be discarded. Our approach is",
+  "authors": [
+   "Zhikang Liu",
+   "Yiming Zhou",
+   "Yuansheng Xu",
+   "Zilei Wang"
+  ],
+  "published": "2023-03-27",
+  "updated": "2023-03-28",
+  "category": "cs.CV",
+  "comment": "Accepted to CVPR 2023",
+  "journal": "",
+  "doi": ""
+ },
+ "2310.10688": {
+  "id": "2310.10688",
+  "title": "A decoder-only foundation model for time-series forecasting",
+  "summary": "Motivated by recent advances in large language models for Natural Language Processing (NLP), we design a time-series foundation model for forecasting whose out-of-the-box zero-shot performance on a variety of public datasets comes close to the accuracy of state-of-the-art supervised forecasting models for each individual dataset. Our model is based on pretraining a patched-decoder style attention model on a large time-series corpus, and can work well across different forecasting history lengths, prediction lengths and temporal granularities.",
+  "authors": [
+   "Abhimanyu Das",
+   "Weihao Kong",
+   "Rajat Sen",
+   "Yichen Zhou"
+  ],
+  "published": "2023-10-14",
+  "updated": "2024-04-17",
+  "category": "cs.CL",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2310.06625": {
+  "id": "2310.06625",
+  "title": "iTransformer: Inverted Transformers Are Effective for Time Series Forecasting",
+  "summary": "The recent boom of linear forecasting models questions the ongoing passion for architectural modifications of Transformer-based forecasters. These forecasters leverage Transformers to model the global dependencies over temporal tokens of time series, with each token formed by multiple variates of the same timestamp. However, Transformers are challenged in forecasting series with larger lookback windows due to performance degradation and computation explosion. Besides, the embedding for each temporal token fuses multiple variates that represent potential delayed events and distinct physical mea",
+  "authors": [
+   "Yong Liu",
+   "Tengge Hu",
+   "Haoran Zhang",
+   "Haixu Wu",
+   "Shiyu Wang",
+   "Lintao Ma",
+   "Mingsheng Long"
+  ],
+  "published": "2023-10-10",
+  "updated": "2024-03-14",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2211.14730": {
+  "id": "2211.14730",
+  "title": "A Time Series is Worth 64 Words: Long-term Forecasting with Transformers",
+  "summary": "We propose an efficient design of Transformer-based models for multivariate time series forecasting and self-supervised representation learning. It is based on two key components: (i) segmentation of time series into subseries-level patches which are served as input tokens to Transformer; (ii) channel-independence where each channel contains a single univariate time series that shares the same embedding and Transformer weights across all the series. Patching design naturally has three-fold benefit: local semantic information is retained in the embedding; computation and memory usage of the att",
+  "authors": [
+   "Yuqi Nie",
+   "Nam H. Nguyen",
+   "Phanwadee Sinthong",
+   "Jayant Kalagnanam"
+  ],
+  "published": "2022-11-27",
+  "updated": "2023-03-05",
+  "category": "cs.LG",
+  "comment": "Accepted by ICLR 2023",
+  "journal": "",
+  "doi": ""
+ },
+ "2403.12031": {
+  "id": "2403.12031",
+  "title": "RouterBench: A Benchmark for Multi-LLM Routing System",
+  "summary": "As the range of applications for Large Language Models (LLMs) continues to grow, the demand for effective serving solutions becomes increasingly critical. Despite the versatility of LLMs, no single model can optimally address all tasks and applications, particularly when balancing performance with cost. This limitation has led to the development of LLM routing systems, which combine the strengths of various models to overcome the constraints of individual LLMs. Yet, the absence of a standardized benchmark for evaluating the performance of LLM routers hinders progress in this area. To bridge th",
+  "authors": [
+   "Qitian Jason Hu",
+   "Jacob Bieker",
+   "Xiuyu Li",
+   "Nan Jiang",
+   "Benjamin Keigwin",
+   "Gaurav Ranganath",
+   "Kurt Keutzer",
+   "Shriyash Kaustubh Upadhyay"
+  ],
+  "published": "2024-03-18",
+  "updated": "2024-03-28",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2403.10802": {
+  "id": "2403.10802",
+  "title": "Anomaly Detection Based on Isolation Mechanisms: A Survey",
+  "summary": "Anomaly detection is a longstanding and active research area that has many applications in domains such as finance, security, and manufacturing. However, the efficiency and performance of anomaly detection algorithms are challenged by the large-scale, high-dimensional, and heterogeneous data that are prevalent in the era of big data. Isolation-based unsupervised anomaly detection is a novel and effective approach for identifying anomalies in data. It relies on the idea that anomalies are few and different from normal instances, and thus can be easily isolated by random partitioning. Isolation-",
+  "authors": [
+   "Yang Cao",
+   "Haolong Xiang",
+   "Hang Zhang",
+   "Ye Zhu",
+   "Kai Ming Ting"
+  ],
+  "published": "2024-03-16",
+  "updated": "2024-03-16",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "Machine Intelligence Research (2025)",
+  "doi": "10.1007/s11633-025-1554-4"
+ },
+ "2405.14616": {
+  "id": "2405.14616",
+  "title": "TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting",
+  "summary": "Time series forecasting is widely used in extensive applications, such as traffic planning and weather forecasting. However, real-world time series usually present intricate temporal variations, making forecasting extremely challenging. Going beyond the mainstream paradigms of plain decomposition and multiperiodicity analysis, we analyze temporal variations in a novel view of multiscale-mixing, which is based on an intuitive but important observation that time series present distinct patterns in different sampling scales. The microscopic and the macroscopic information are reflected in fine an",
+  "authors": [
+   "Shiyu Wang",
+   "Haixu Wu",
+   "Xiaoming Shi",
+   "Tengge Hu",
+   "Huakun Luo",
+   "Lintao Ma",
+   "James Y. Zhang",
+   "Jun Zhou"
+  ],
+  "published": "2024-05-23",
+  "updated": "2024-05-23",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2402.03885": {
+  "id": "2402.03885",
+  "title": "MOMENT: A Family of Open Time-series Foundation Models",
+  "summary": "We introduce MOMENT, a family of open-source foundation models for general-purpose time series analysis. Pre-training large models on time series data is challenging due to (1) the absence of a large and cohesive public time series repository, and (2) diverse time series characteristics which make multi-dataset training onerous. Additionally, (3) experimental benchmarks to evaluate these models, especially in scenarios with limited resources, time, and supervision, are still in their nascent stages. To address these challenges, we compile a large and diverse collection of public time series, c",
+  "authors": [
+   "Mononito Goswami",
+   "Konrad Szafer",
+   "Arjun Choudhry",
+   "Yifu Cai",
+   "Shuo Li",
+   "Artur Dubrawski"
+  ],
+  "published": "2024-02-06",
+  "updated": "2024-10-10",
+  "category": "cs.LG",
+  "comment": "Accepted at ICML'24. This is a revision. See changelog in the Appendix",
+  "journal": "",
+  "doi": ""
+ },
+ "2409.19886": {
+  "id": "2409.19886",
+  "title": "RouterDC: Query-Based Router by Dual Contrastive Learning for Assembling Large Language Models",
+  "summary": "Recent works show that assembling multiple off-the-shelf large language models (LLMs) can harness their complementary abilities. To achieve this, routing is a promising method, which learns a router to select the most suitable LLM for each query. However, existing routing models are ineffective when multiple LLMs perform well for a query. To address this problem, in this paper, we propose a method called query-based Router by Dual Contrastive learning (RouterDC). The RouterDC model consists of an encoder and LLM embeddings, and we propose two contrastive learning losses to train the RouterDC m",
+  "authors": [
+   "Shuhao Chen",
+   "Weisen Jiang",
+   "Baijiong Lin",
+   "James T. Kwok",
+   "Yu Zhang"
+  ],
+  "published": "2024-09-30",
+  "updated": "2024-09-30",
+  "category": "cs.LG",
+  "comment": "Accepted by NeurIPS 2024",
+  "journal": "",
+  "doi": ""
+ },
+ "2409.16040": {
+  "id": "2409.16040",
+  "title": "Time-MoE: Billion-Scale Time Series Foundation Models with Mixture of Experts",
+  "summary": "Deep learning for time series forecasting has seen significant advancements over the past decades. However, despite the success of large-scale pre-training in language and vision domains, pre-trained time series models remain limited in scale and operate at a high cost, hindering the development of larger capable forecasting models in real-world applications. In response, we introduce Time-MoE, a scalable and unified architecture designed to pre-train larger, more capable forecasting foundation models while reducing inference costs. By leveraging a sparse mixture-of-experts (MoE) design, Time-",
+  "authors": [
+   "Xiaoming Shi",
+   "Shiyu Wang",
+   "Yuqi Nie",
+   "Dianqi Li",
+   "Zhou Ye",
+   "Qingsong Wen",
+   "Ming Jin"
+  ],
+  "published": "2024-09-24",
+  "updated": "2025-02-27",
+  "category": "cs.LG",
+  "comment": "Accepted by the 13th International Conference on Learning Representations (ICLR 2025)",
+  "journal": "",
+  "doi": ""
+ },
+ "2403.07815": {
+  "id": "2403.07815",
+  "title": "Chronos: Learning the Language of Time Series",
+  "summary": "We introduce Chronos, a simple yet effective framework for pretrained probabilistic time series models. Chronos tokenizes time series values using scaling and quantization into a fixed vocabulary and trains existing transformer-based language model architectures on these tokenized time series via the cross-entropy loss. We pretrained Chronos models based on the T5 family (ranging from 20M to 710M parameters) on a large collection of publicly available datasets, complemented by a synthetic dataset that we generated via Gaussian processes to improve generalization. In a comprehensive benchmark c",
+  "authors": [
+   "Abdul Fatir Ansari",
+   "Lorenzo Stella",
+   "Caner Turkmen",
+   "Xiyuan Zhang",
+   "Pedro Mercado",
+   "Huibin Shen",
+   "Oleksandr Shchur",
+   "Syama Sundar Rangapuram",
+   "Sebastian Pineda Arango",
+   "Shubham Kapoor",
+   "Jasper Zschiegner",
+   "Danielle C. Maddix",
+   "Hao Wang",
+   "Michael W. Mahoney",
+   "Kari Torkkola",
+   "Andrew Gordon Wilson",
+   "Michael Bohlke-Schneider",
+   "Yuyang Wang"
+  ],
+  "published": "2024-03-12",
+  "updated": "2024-11-04",
+  "category": "cs.LG",
+  "comment": "Code and model checkpoints available at https://github.com/amazon-science/chronos-forecasting",
+  "journal": "",
+  "doi": ""
+ },
+ "2405.15273": {
+  "id": "2405.15273",
+  "title": "Towards a General Time Series Anomaly Detector with Adaptive Bottlenecks and Dual Adversarial Decoders",
+  "summary": "Time series anomaly detection plays a vital role in a wide range of applications. Existing methods require training one specific model for each dataset, which exhibits limited generalization capability across different target datasets, hindering anomaly detection performance in various scenarios with scarce training data. Aiming at this problem, we propose constructing a general time series anomaly detection model, which is pre-trained on extensive multi-domain datasets and can subsequently apply to a multitude of downstream scenarios. The significant divergence of time series data across diff",
+  "authors": [
+   "Qichao Shentu",
+   "Beibu Li",
+   "Kai Zhao",
+   "Yang Shu",
+   "Zhongwen Rao",
+   "Lujia Pan",
+   "Bin Yang",
+   "Chenjuan Guo"
+  ],
+  "published": "2024-05-24",
+  "updated": "2025-03-03",
+  "category": "cs.LG",
+  "comment": "Accepted by the 13th International Conference on Learning Representations (ICLR 2025)",
+  "journal": "",
+  "doi": ""
+ },
+ "2407.15795": {
+  "id": "2407.15795",
+  "title": "AdaCLIP: Adapting CLIP with Hybrid Learnable Prompts for Zero-Shot Anomaly Detection",
+  "summary": "Zero-shot anomaly detection (ZSAD) targets the identification of anomalies within images from arbitrary novel categories. This study introduces AdaCLIP for the ZSAD task, leveraging a pre-trained vision-language model (VLM), CLIP. AdaCLIP incorporates learnable prompts into CLIP and optimizes them through training on auxiliary annotated anomaly detection data. Two types of learnable prompts are proposed: static and dynamic. Static prompts are shared across all images, serving to preliminarily adapt CLIP for ZSAD. In contrast, dynamic prompts are generated for each test image, providing CLIP wi",
+  "authors": [
+   "Yunkang Cao",
+   "Jiangning Zhang",
+   "Luca Frittoli",
+   "Yuqi Cheng",
+   "Weiming Shen",
+   "Giacomo Boracchi"
+  ],
+  "published": "2024-07-22",
+  "updated": "2024-07-22",
+  "category": "cs.CV",
+  "comment": "Accepted by ECCV 2024",
+  "journal": "European Conference on Computer Vision, 2024",
+  "doi": "10.1007/978-3-031-72761-0_4"
+ },
+ "2402.19072": {
+  "id": "2402.19072",
+  "title": "TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables",
+  "summary": "Deep models have demonstrated remarkable performance in time series forecasting. However, due to the partially-observed nature of real-world applications, solely focusing on the target of interest, so-called endogenous variables, is usually insufficient to guarantee accurate forecasting. Notably, a system is often recorded into multiple variables, where the exogenous variables can provide valuable external information for endogenous variables. Thus, unlike well-established multivariate or univariate forecasting paradigms that either treat all the variables equally or ignore exogenous informati",
+  "authors": [
+   "Yuxuan Wang",
+   "Haixu Wu",
+   "Jiaxiang Dong",
+   "Guo Qin",
+   "Haoran Zhang",
+   "Yong Liu",
+   "Yunzhong Qiu",
+   "Jianmin Wang",
+   "Mingsheng Long"
+  ],
+  "published": "2024-02-29",
+  "updated": "2024-11-11",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2405.14325": {
+  "id": "2405.14325",
+  "title": "Dinomaly: The Less Is More Philosophy in Multi-Class Unsupervised Anomaly Detection",
+  "summary": "Recent studies highlighted a practical setting of unsupervised anomaly detection (UAD) that builds a unified model for multi-class images. Despite various advancements addressing this challenging task, the detection performance under the multi-class setting still lags far behind state-of-the-art class-separated models. Our research aims to bridge this substantial performance gap. In this paper, we introduce a minimalistic reconstruction-based anomaly detection framework, namely Dinomaly, which leverages pure Transformer architectures without relying on complex designs, additional modules, or s",
+  "authors": [
+   "Jia Guo",
+   "Shuai Lu",
+   "Weihang Zhang",
+   "Fang Chen",
+   "Huiqi Li",
+   "Hongen Liao"
+  ],
+  "published": "2024-05-23",
+  "updated": "2025-04-02",
+  "category": "cs.CV",
+  "comment": "IEEE/CVF CVPR 2025",
+  "journal": "",
+  "doi": ""
+ },
+ "2403.11144": {
+  "id": "2403.11144",
+  "title": "Is Mamba Effective for Time Series Forecasting?",
+  "summary": "In the realm of time series forecasting (TSF), it is imperative for models to adeptly discern and distill hidden patterns within historical time series data to forecast future states. Transformer-based models exhibit formidable efficacy in TSF, primarily attributed to their advantage in apprehending these patterns. However, the quadratic complexity of the Transformer leads to low computational efficiency and high costs, which somewhat hinders the deployment of the TSF model in real-world scenarios. Recently, Mamba, a selective state space model, has gained traction due to its ability to proces",
+  "authors": [
+   "Zihan Wang",
+   "Fanheng Kong",
+   "Shi Feng",
+   "Ming Wang",
+   "Xiaocui Yang",
+   "Han Zhao",
+   "Daling Wang",
+   "Yifei Zhang"
+  ],
+  "published": "2024-03-17",
+  "updated": "2024-04-27",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2409.05672": {
+  "id": "2409.05672",
+  "title": "FoMo-0D: A Foundation Model for Zero-shot Tabular Outlier Detection",
+  "summary": "Outlier detection (OD) has a vast literature as it finds numerous real-world applications. Being an unsupervised task, model selection is a key bottleneck for OD without label supervision. Despite a long list of available OD algorithms with tunable hyperparameters, the lack of systematic approaches for unsupervised algorithm and hyperparameter selection limits their effective use in practice. In this paper, we present FoMo-0D, a pre-trained Foundation Model for zero/0-shot OD on tabular data, which bypasses the hurdle of model selection altogether. Having been pre-trained on synthetic data, Fo",
+  "authors": [
+   "Yuchen Shen",
+   "Haomin Wen",
+   "Leman Akoglu"
+  ],
+  "published": "2024-09-09",
+  "updated": "2025-09-24",
+  "category": "cs.LG",
+  "comment": "TMLR",
+  "journal": "",
+  "doi": ""
+ },
+ "2404.14618": {
+  "id": "2404.14618",
+  "title": "Hybrid LLM: Cost-Efficient and Quality-Aware Query Routing",
+  "summary": "Large language models (LLMs) excel in most NLP tasks but also require expensive cloud servers for deployment due to their size, while smaller models that can be deployed on lower cost (e.g., edge) devices, tend to lag behind in terms of response quality. Therefore in this work we propose a hybrid inference approach which combines their respective strengths to save cost and maintain quality. Our approach uses a router that assigns queries to the small or large model based on the predicted query difficulty and the desired quality level. The desired quality level can be tuned dynamically at test ",
+  "authors": [
+   "Dujian Ding",
+   "Ankur Mallick",
+   "Chi Wang",
+   "Robert Sim",
+   "Subhabrata Mukherjee",
+   "Victor Ruhle",
+   "Laks V. S. Lakshmanan",
+   "Ahmed Hassan Awadallah"
+  ],
+  "published": "2024-04-22",
+  "updated": "2024-04-22",
+  "category": "cs.LG",
+  "comment": "Accepted to ICLR 2024 (main conference)",
+  "journal": "",
+  "doi": ""
+ },
+ "2406.18665": {
+  "id": "2406.18665",
+  "title": "RouteLLM: Learning to Route LLMs with Preference Data",
+  "summary": "Large language models (LLMs) exhibit impressive capabilities across a wide range of tasks, yet the choice of which model to use often involves a trade-off between performance and cost. More powerful models, though effective, come with higher expenses, while less capable models are more cost-effective. To address this dilemma, we propose several efficient router models that dynamically select between a stronger and a weaker LLM during inference, aiming to optimize the balance between cost and response quality. We develop a training framework for these routers leveraging human preference data an",
+  "authors": [
+   "Isaac Ong",
+   "Amjad Almahairi",
+   "Vincent Wu",
+   "Wei-Lin Chiang",
+   "Tianhao Wu",
+   "Joseph E. Gonzalez",
+   "M Waleed Kadous",
+   "Ion Stoica"
+  ],
+  "published": "2024-06-26",
+  "updated": "2025-02-23",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2410.10469": {
+  "id": "2410.10469",
+  "title": "Moirai-MoE: Empowering Time Series Foundation Models with Sparse Mixture of Experts",
+  "summary": "Time series foundation models have demonstrated impressive performance as zero-shot forecasters. However, achieving effectively unified training on time series remains an open challenge. Existing approaches introduce some level of model specialization to account for the highly heterogeneous nature of time series data. For instance, Moirai pursues unified training by employing multiple input/output projection layers, each tailored to handle time series at a specific frequency. Similarly, TimesFM maintains a frequency embedding dictionary for this purpose. We identify two major drawbacks to this",
+  "authors": [
+   "Xu Liu",
+   "Juncheng Liu",
+   "Gerald Woo",
+   "Taha Aksu",
+   "Yuxuan Liang",
+   "Roger Zimmermann",
+   "Chenghao Liu",
+   "Silvio Savarese",
+   "Caiming Xiong",
+   "Doyen Sahoo"
+  ],
+  "published": "2024-10-14",
+  "updated": "2024-10-14",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2412.12154": {
+  "id": "2412.12154",
+  "title": "PyOD 2: A Python Library for Outlier Detection with LLM-powered Model Selection",
+  "summary": "Outlier detection (OD), also known as anomaly detection, is a critical machine learning (ML) task with applications in fraud detection, network intrusion detection, clickstream analysis, recommendation systems, and social network moderation. Among open-source libraries for outlier detection, the Python Outlier Detection (PyOD) library is the most widely adopted, with over 8,500 GitHub stars, 25 million downloads, and diverse industry usage. However, PyOD currently faces three limitations: (1) insufficient coverage of modern deep learning algorithms, (2) fragmented implementations across PyTorc",
+  "authors": [
+   "Sihan Chen",
+   "Zhuangzhuang Qian",
+   "Wingchun Siu",
+   "Xingcan Hu",
+   "Jiaqi Li",
+   "Shawn Li",
+   "Yuehan Qin",
+   "Tiankai Yang",
+   "Zhuo Xiao",
+   "Wanghao Ye",
+   "Yichi Zhang",
+   "Yushun Dong",
+   "Yue Zhao"
+  ],
+  "published": "2024-12-11",
+  "updated": "2024-12-11",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2410.04803": {
+  "id": "2410.04803",
+  "title": "Timer-XL: Long-Context Transformers for Unified Time Series Forecasting",
+  "summary": "We present Timer-XL, a causal Transformer for unified time series forecasting. To uniformly predict multidimensional time series, we generalize next token prediction, predominantly adopted for 1D token sequences, to multivariate next token prediction. The paradigm formulates various forecasting tasks as a long-context prediction problem. We opt for decoder-only Transformers that capture causal dependencies from varying-length contexts for unified forecasting, making predictions on non-stationary univariate time series, multivariate series with complicated dynamics and correlations, as well as ",
+  "authors": [
+   "Yong Liu",
+   "Guo Qin",
+   "Xiangdong Huang",
+   "Jianmin Wang",
+   "Mingsheng Long"
+  ],
+  "published": "2024-10-07",
+  "updated": "2025-03-02",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2410.10393": {
+  "id": "2410.10393",
+  "title": "GIFT-Eval: A Benchmark For General Time Series Forecasting Model Evaluation",
+  "summary": "Time series foundation models excel in zero-shot forecasting, handling diverse tasks without explicit training. However, the advancement of these models has been hindered by the lack of comprehensive benchmarks. To address this gap, we introduce the General Time Series Forecasting Model Evaluation, GIFT-Eval, a pioneering benchmark aimed at promoting evaluation across diverse datasets. GIFT-Eval encompasses 23 datasets over 144,000 time series and 177 million data points, spanning seven domains, 10 frequencies, multivariate inputs, and prediction lengths ranging from short to long-term forecas",
+  "authors": [
+   "Taha Aksu",
+   "Gerald Woo",
+   "Juncheng Liu",
+   "Xu Liu",
+   "Chenghao Liu",
+   "Silvio Savarese",
+   "Caiming Xiong",
+   "Doyen Sahoo"
+  ],
+  "published": "2024-10-14",
+  "updated": "2024-11-11",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2501.02945": {
+  "id": "2501.02945",
+  "title": "From Tables to Time: Extending TabPFN-v2 to Time Series Forecasting",
+  "summary": "Recent progress in foundation models has enabled strong zero-shot performance for time series forecasting. In this work, we show that such capabilities can also emerge from tabular foundation models. We introduce TabPFN-TS, a simple method that treats forecasting as a tabular regression problem by combining lightweight temporal featurization with the pretrained TabPFN-v2. This formulation requires no time-series-specific pretraining and naturally supports both univariate and covariate-informed forecasting. Despite its compact size (11M parameters), TabPFN-TS achieves state-of-the-art performan",
+  "authors": [
+   "Shi Bin Hoo",
+   "Samuel Müller",
+   "David Salinas",
+   "Frank Hutter"
+  ],
+  "published": "2025-01-06",
+  "updated": "2026-11-23",
+  "category": "cs.LG",
+  "comment": "This revision extends the previous version by adding evaluations on covariate-aware forecasting tasks, additional ablation studies, and a dedicated limitations section. It also substantially rewrites and reorganizes the manuscript to improve clarity and overall readability",
+  "journal": "",
+  "doi": ""
+ },
+ "2502.00816": {
+  "id": "2502.00816",
+  "title": "Sundial: A Family of Highly Capable Time Series Foundation Models",
+  "summary": "We introduce Sundial, a family of native, flexible, and scalable time series foundation models. To predict the next-patch's distribution, we propose a TimeFlow Loss based on flow-matching, which facilitates native pre-training of Transformers on continuous-valued time series without discrete tokenization. Conditioned on arbitrary-length time series, our models are pre-trained without specifying any prior distribution and can generate multiple probable predictions, achieving more flexibility in representation learning than using parametric densities. Towards time series foundation models, we le",
+  "authors": [
+   "Yong Liu",
+   "Guo Qin",
+   "Zhiyuan Shi",
+   "Zhi Chen",
+   "Caiyin Yang",
+   "Xiangdong Huang",
+   "Jianmin Wang",
+   "Mingsheng Long"
+  ],
+  "published": "2025-02-02",
+  "updated": "2026-05-09",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2503.06661": {
+  "id": "2503.06661",
+  "title": "AA-CLIP: Enhancing Zero-shot Anomaly Detection via Anomaly-Aware CLIP",
+  "summary": "Anomaly detection (AD) identifies outliers for applications like defect and lesion detection. While CLIP shows promise for zero-shot AD tasks due to its strong generalization capabilities, its inherent Anomaly-Unawareness leads to limited discrimination between normal and abnormal features. To address this problem, we propose Anomaly-Aware CLIP (AA-CLIP), which enhances CLIP's anomaly discrimination ability in both text and visual spaces while preserving its generalization capability. AA-CLIP is achieved through a straightforward yet effective two-stage approach: it first creates anomaly-aware",
+  "authors": [
+   "Wenxin Ma",
+   "Xu Zhang",
+   "Qingsong Yao",
+   "Fenghe Tang",
+   "Chenxu Wu",
+   "Yingtai Li",
+   "Rui Yan",
+   "Zihang Jiang",
+   "S. Kevin Zhou"
+  ],
+  "published": "2025-03-09",
+  "updated": "2025-03-09",
+  "category": "cs.CV",
+  "comment": "8 pages, 7 figures",
+  "journal": "CVPR 2025",
+  "doi": ""
+ },
+ "2410.09453": {
+  "id": "2410.09453",
+  "title": "MMAD: A Comprehensive Benchmark for Multimodal Large Language Models in Industrial Anomaly Detection",
+  "summary": "In the field of industrial inspection, Multimodal Large Language Models (MLLMs) have a high potential to renew the paradigms in practical applications due to their robust language capabilities and generalization abilities. However, despite their impressive problem-solving skills in many domains, MLLMs' ability in industrial anomaly detection has not been systematically studied. To bridge this gap, we present MMAD, the first-ever full-spectrum MLLMs benchmark in industrial Anomaly Detection. We defined seven key subtasks of MLLMs in industrial inspection and designed a novel pipeline to generat",
+  "authors": [
+   "Xi Jiang",
+   "Jian Li",
+   "Hanqiu Deng",
+   "Yong Liu",
+   "Bin-Bin Gao",
+   "Yifeng Zhou",
+   "Jialin Li",
+   "Chengjie Wang",
+   "Feng Zheng"
+  ],
+  "published": "2024-10-12",
+  "updated": "2025-02-21",
+  "category": "cs.AI",
+  "comment": "Accepted by ICLR 2025. The code and data are available at https://github.com/jam-cc/MMAD",
+  "journal": "",
+  "doi": ""
+ },
+ "2410.16032": {
+  "id": "2410.16032",
+  "title": "TimeMixer++: A General Time Series Pattern Machine for Universal Predictive Analysis",
+  "summary": "Time series analysis plays a critical role in numerous applications, supporting tasks such as forecasting, classification, anomaly detection, and imputation. In this work, we present the time series pattern machine (TSPM), a model designed to excel in a broad range of time series tasks through powerful representation and pattern extraction capabilities. Traditional time series models often struggle to capture universal patterns, limiting their effectiveness across diverse tasks. To address this, we define multiple scales in the time domain and various resolutions in the frequency domain, emplo",
+  "authors": [
+   "Shiyu Wang",
+   "Jiawei Li",
+   "Xiaoming Shi",
+   "Zhou Ye",
+   "Baichuan Mo",
+   "Wenze Lin",
+   "Shengtong Ju",
+   "Zhixuan Chu",
+   "Ming Jin"
+  ],
+  "published": "2024-10-21",
+  "updated": "2025-05-19",
+  "category": "cs.LG",
+  "comment": "Accepted by the 13th International Conference on Learning Representations (ICLR 2025)",
+  "journal": "",
+  "doi": ""
+ },
+ "2410.02223": {
+  "id": "2410.02223",
+  "title": "EmbedLLM: Learning Compact Representations of Large Language Models",
+  "summary": "With hundreds of thousands of language models available on Huggingface today, efficiently evaluating and utilizing these models across various downstream, tasks has become increasingly critical. Many existing methods repeatedly learn task-specific representations of Large Language Models (LLMs), which leads to inefficiencies in both time and computational resources. To address this, we propose EmbedLLM, a framework designed to learn compact vector representations, of LLMs that facilitate downstream applications involving many models, such as model routing. We introduce an encoder-decoder appro",
+  "authors": [
+   "Richard Zhuang",
+   "Tianhao Wu",
+   "Zhaojin Wen",
+   "Andrew Li",
+   "Jiantao Jiao",
+   "Kannan Ramchandran"
+  ],
+  "published": "2024-10-03",
+  "updated": "2024-10-16",
+  "category": "cs.CL",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2410.03834": {
+  "id": "2410.03834",
+  "title": "GraphRouter: A Graph-based Router for LLM Selections",
+  "summary": "The rapidly growing number and variety of Large Language Models (LLMs) present significant challenges in efficiently selecting the appropriate LLM for a given query, especially considering the trade-offs between performance and computational cost. Current LLM selection methods often struggle to generalize across new LLMs and different tasks because of their limited ability to leverage contextual interactions among tasks, queries, and LLMs, as well as their dependence on a transductive learning framework. To address these shortcomings, we introduce a novel inductive graph framework, named as Gr",
+  "authors": [
+   "Tao Feng",
+   "Yanzhen Shen",
+   "Jiaxuan You"
+  ],
+  "published": "2024-10-04",
+  "updated": "2025-03-17",
+  "category": "cs.AI",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2503.21622": {
+  "id": "2503.21622",
+  "title": "The MVTec AD 2 Dataset: Advanced Scenarios for Unsupervised Anomaly Detection",
+  "summary": "In recent years, performance on existing anomaly detection benchmarks like MVTec AD and VisA has started to saturate in terms of segmentation AU-PRO, with state-of-the-art models often competing in the range of less than one percentage point. This lack of discriminatory power prevents a meaningful comparison of models and thus hinders progress of the field, especially when considering the inherent stochastic nature of machine learning results. We present MVTec AD 2, a collection of eight anomaly detection scenarios with more than 8000 high-resolution images. It comprises challenging and highly",
+  "authors": [
+   "Lars Heckler-Kram",
+   "Jan-Hendrik Neudeck",
+   "Ulla Scheler",
+   "Rebecca König",
+   "Carsten Steger"
+  ],
+  "published": "2025-03-27",
+  "updated": "2025-03-27",
+  "category": "cs.CV",
+  "comment": "paper under review; dataset first released for the VAND3.0 challenge @ CVPR 2025 https://sites.google.com/view/vand30cvpr2025/challenge",
+  "journal": "",
+  "doi": "10.1007/s11263-026-02743-0"
+ },
+ "2410.12261": {
+  "id": "2410.12261",
+  "title": "CATCH: Channel-Aware multivariate Time Series Anomaly Detection via Frequency Patching",
+  "summary": "Anomaly detection in multivariate time series is challenging as heterogeneous subsequence anomalies may occur. Reconstruction-based methods, which focus on learning normal patterns in the frequency domain to detect diverse abnormal subsequences, achieve promising results, while still falling short on capturing fine-grained frequency characteristics and channel correlations. To contend with the limitations, we introduce CATCH, a framework based on frequency patching. We propose to patchify the frequency domain into frequency bands, which enhances its ability to capture fine-grained frequency ch",
+  "authors": [
+   "Xingjian Wu",
+   "Xiangfei Qiu",
+   "Zhengyu Li",
+   "Yihang Wang",
+   "Jilin Hu",
+   "Chenjuan Guo",
+   "Hui Xiong",
+   "Bin Yang"
+  ],
+  "published": "2024-10-16",
+  "updated": "2026-06-20",
+  "category": "cs.LG",
+  "comment": "Accepted by ICLR 2025",
+  "journal": "",
+  "doi": ""
+ },
+ "2502.20576": {
+  "id": "2502.20576",
+  "title": "OmniRouter: Budget and Performance Controllable Multi-LLM Routing",
+  "summary": "Large language models (LLMs) deliver superior performance but require substantial computational resources and operate with relatively low efficiency, while smaller models can efficiently handle simpler tasks with fewer resources. LLM routing is a crucial paradigm that dynamically selects the most suitable large language models from a pool of candidates to process diverse inputs, ensuring optimal resource utilization while maintaining response quality. Existing routing frameworks typically model this as a locally optimal decision-making problem, selecting the presumed best-fit LLM for each quer",
+  "authors": [
+   "Kai Mei",
+   "Wujiang Xu",
+   "Minghao Guo",
+   "Shuhang Lin",
+   "Yongfeng Zhang"
+  ],
+  "published": "2025-02-27",
+  "updated": "2025-11-28",
+  "category": "cs.DB",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2504.11914": {
+  "id": "2504.11914",
+  "title": "AnomalyR1: A GRPO-based End-to-end MLLM for Industrial Anomaly Detection",
+  "summary": "Industrial Anomaly Detection (IAD) poses a formidable challenge due to the scarcity of defective samples, making it imperative to deploy models capable of robust generalization to detect unseen anomalies effectively. Traditional approaches, often constrained by hand-crafted features or domain-specific expert models, struggle to address this limitation, underscoring the need for a paradigm shift. We introduce AnomalyR1, a pioneering framework that leverages VLM-R1, a Multimodal Large Language Model (MLLM) renowned for its exceptional generalization and interpretability, to revolutionize IAD. By",
+  "authors": [
+   "Yuhao Chao",
+   "Jie Liu",
+   "Jie Tang",
+   "Gangshan Wu"
+  ],
+  "published": "2025-04-16",
+  "updated": "2025-04-16",
+  "category": "cs.CV",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2510.00202": {
+  "id": "2510.00202",
+  "title": "RouterArena: An Open Platform for Comprehensive Comparison of LLM Routers",
+  "summary": "Today's LLM ecosystem comprises a wide spectrum of models that differ in size, capability, and cost. No single model is optimal for all scenarios; hence, LLM routers have become essential for selecting the most appropriate model under varying circumstances. However, the rapid emergence of various routers makes choosing the right one increasingly challenging. To address this problem, we need a comprehensive router comparison and a standardized leaderboard, similar to those available for models. In this work, we introduce RouterArena, the first open platform enabling comprehensive comparison of ",
+  "authors": [
+   "Yifan Lu",
+   "Rixin Liu",
+   "Jiayi Yuan",
+   "Xingqi Cui",
+   "Shenrun Zhang",
+   "Hongyi Liu",
+   "Jiarong Xing"
+  ],
+  "published": "2025-09-30",
+  "updated": "2025-11-27",
+  "category": "cs.LG",
+  "comment": "22 pages, 13 figures, 9 tables",
+  "journal": "",
+  "doi": ""
+ },
+ "2506.09033": {
+  "id": "2506.09033",
+  "title": "Router-R1: Teaching LLMs Multi-Round Routing and Aggregation via Reinforcement Learning",
+  "summary": "The rapid emergence of diverse large language models (LLMs) has spurred the development of LLM routers that assign user queries to the most suitable model. However, existing LLM routers typically perform a single-round, one-to-one mapping (\\textit{i.e.}, assigning each query to a single model in isolation), which limits their capability to tackle complex tasks that demand the complementary strengths of multiple LLMs. In this paper, we present \\textbf{Router-R1}, a reinforcement learning (RL)-based framework that formulates multi-LLM routing and aggregation as a sequential decision process. Rou",
+  "authors": [
+   "Haozhen Zhang",
+   "Tao Feng",
+   "Jiaxuan You"
+  ],
+  "published": "2025-06-10",
+  "updated": "2025-10-24",
+  "category": "cs.CL",
+  "comment": "Accepted by NeurIPS 2025. Code is available at https://github.com/ulab-uiuc/Router-R1. Models and Datasets are available at https://huggingface.co/collections/ulab-ai/router-r1-6851bbe099c7a56914b5db03",
+  "journal": "",
+  "doi": ""
+ },
+ "2509.22295": {
+  "id": "2509.22295",
+  "title": "Aurora: Towards Universal Generative Multimodal Time Series Forecasting",
+  "summary": "Cross-domain generalization is very important in Time Series Forecasting because similar historical information may lead to distinct future trends due to the domain-specific characteristics. Recent works focus on building unimodal time series foundation models and end-to-end multimodal supervised models. Since domain-specific knowledge is often contained in modalities like texts, the former lacks the explicit utilization of them, thus hindering the performance. The latter is tailored for end-to-end scenarios and does not support zero-shot inference for cross-domain scenarios. In this work, we ",
+  "authors": [
+   "Xingjian Wu",
+   "Jianxin Jin",
+   "Wanghui Qiu",
+   "Peng Chen",
+   "Yang Shu",
+   "Bin Yang",
+   "Chenjuan Guo"
+  ],
+  "published": "2025-09-26",
+  "updated": "2026-03-09",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2509.26468": {
+  "id": "2509.26468",
+  "title": "fev-bench: A Realistic Benchmark for Time Series Forecasting",
+  "summary": "Benchmark quality is critical for meaningful evaluation and sustained progress in time series forecasting, particularly with the rise of pretrained models. Existing benchmarks often have limited domain coverage or overlook real-world settings such as tasks with covariates. Their aggregation procedures frequently lack statistical rigor, making it unclear whether observed performance differences reflect true improvements or random variation. Many benchmarks lack consistent evaluation infrastructure or are too rigid for integration into existing pipelines. To address these gaps, we propose fev-be",
+  "authors": [
+   "Oleksandr Shchur",
+   "Abdul Fatir Ansari",
+   "Caner Turkmen",
+   "Lorenzo Stella",
+   "Nick Erickson",
+   "Pablo Guerron",
+   "Michael Bohlke-Schneider",
+   "Yuyang Wang"
+  ],
+  "published": "2025-09-30",
+  "updated": "2026-11-04",
+  "category": "cs.LG",
+  "comment": "Publushed at NeurIPS 2026, Evaluations & Datasets Track",
+  "journal": "",
+  "doi": ""
+ },
+ "2505.14766": {
+  "id": "2505.14766",
+  "title": "This Time is Different: An Observability Perspective on Time Series Foundation Models",
+  "summary": "We introduce Toto, a time series forecasting foundation model with 151 million parameters. Toto uses a modern decoder-only architecture coupled with architectural innovations designed to account for specific challenges found in multivariate observability time series data. Toto's pre-training corpus is a mixture of observability data, open datasets, and synthetic data, and is 4-10$\\times$ larger than those of leading time series foundation models. Additionally, we introduce BOOM, a large-scale benchmark consisting of 350 million observations across 2,807 real-world time series. For both Toto an",
+  "authors": [
+   "Ben Cohen",
+   "Emaad Khwaja",
+   "Youssef Doubli",
+   "Salahidine Lemaachi",
+   "Chris Lettieri",
+   "Charles Masson",
+   "Hugo Miccinilli",
+   "Elise Ramé",
+   "Qiqi Ren",
+   "Afshin Rostamizadeh",
+   "Jean Ogier du Terrail",
+   "Anna-Monica Toon",
+   "Kan Wang",
+   "Stephan Xie",
+   "Zongzhe Xu",
+   "Viktoriya Zhukova",
+   "David Asker",
+   "Ameet Talwalkar",
+   "Othmane Abou-Amal"
+  ],
+  "published": "2025-05-20",
+  "updated": "2025-11-04",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2510.08731": {
+  "id": "2510.08731",
+  "title": "When to Reason: Semantic Router for vLLM",
+  "summary": "Large Language Models (LLMs) demonstrate substantial accuracy gains when augmented with reasoning modes such as chain-of-thought and inference-time scaling. However, reasoning also incurs significant costs in inference latency and token usage, with environmental and financial impacts, which are unnecessary for many simple prompts. We present a semantic router that classifies queries based on their reasoning requirements and selectively applies reasoning only when beneficial. Our approach achieves a 10.2 percentage point improvement in accuracy on the MMLU-Pro benchmark while reducing response ",
+  "authors": [
+   "Chen Wang",
+   "Xunzhuo Liu",
+   "Yuhan Liu",
+   "Yue Zhu",
+   "Xiangxi Mo",
+   "Junchen Jiang",
+   "Huamin Chen"
+  ],
+  "published": "2025-10-09",
+  "updated": "2025-10-09",
+  "category": "cs.ET",
+  "comment": "5 pages, excluding references and appendix. To be appeared at Workshop on ML for Systems at NeurIPS 2025, December 6, 2025 https://mlforsystems.org/",
+  "journal": "",
+  "doi": ""
+ },
+ "2506.18046": {
+  "id": "2506.18046",
+  "title": "TAB: Unified Benchmarking of Time Series Anomaly Detection Methods",
+  "summary": "Time series anomaly detection (TSAD) plays an important role in many domains such as finance, transportation, and healthcare. With the ongoing instrumentation of reality, more time series data will be available, leading also to growing demands for TSAD. While many TSAD methods already exist, new and better methods are still desirable. However, effective progress hinges on the availability of reliable means of evaluating new methods and comparing them with existing methods. We address deficiencies in current evaluation procedures related to datasets and experimental settings and protocols. Spec",
+  "authors": [
+   "Xiangfei Qiu",
+   "Zhe Li",
+   "Wanghui Qiu",
+   "Shiyan Hu",
+   "Lekui Zhou",
+   "Xingjian Wu",
+   "Zhengyu Li",
+   "Chenjuan Guo",
+   "Aoying Zhou",
+   "Zhenli Sheng",
+   "Jilin Hu",
+   "Christian S. Jensen",
+   "Bin Yang"
+  ],
+  "published": "2025-06-22",
+  "updated": "2025-07-15",
+  "category": "cs.LG",
+  "comment": "Accepted by PVLDB2025",
+  "journal": "",
+  "doi": ""
+ },
+ "2511.10047": {
+  "id": "2511.10047",
+  "title": "MuSc-V2: Zero-Shot Multimodal Industrial Anomaly Classification and Segmentation with Mutual Scoring of Unlabeled Samples",
+  "summary": "Zero-shot anomaly classification (AC) and segmentation (AS) methods aim to identify and outline defects without using any labeled samples. In this paper, we reveal a key property that is overlooked by existing methods: normal image patches across industrial products typically find many other similar patches, not only in 2D appearance but also in 3D shapes, while anomalies remain diverse and isolated. To explicitly leverage this discriminative property, we propose a Mutual Scoring framework (MuSc-V2) for zero-shot AC/AS, which flexibly supports single 2D/3D or multimodality. Specifically, our m",
+  "authors": [
+   "Xurui Li",
+   "Feng Xue",
+   "Yu Zhou"
+  ],
+  "published": "2025-11-13",
+  "updated": "2026-04-25",
+  "category": "cs.CV",
+  "comment": "TPAMI2026",
+  "journal": "",
+  "doi": ""
+ },
+ "2505.23719": {
+  "id": "2505.23719",
+  "title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+  "summary": "In-context learning, the ability of large language models to perform tasks using only examples provided in the prompt, has recently been adapted for time series forecasting. This paradigm enables zero-shot prediction, where past values serve as context for forecasting future values, making powerful forecasting tools accessible to non-experts and increasing the performance when training data are scarce. Most existing zero-shot forecasting approaches rely on transformer architectures, which, despite their success in language, often fall short of expectations in time series forecasting, where rec",
+  "authors": [
+   "Andreas Auer",
+   "Patrick Podest",
+   "Daniel Klotz",
+   "Sebastian Böck",
+   "Günter Klambauer",
+   "Sepp Hochreiter"
+  ],
+  "published": "2025-05-29",
+  "updated": "2025-11-02",
+  "category": "cs.LG",
+  "comment": "presented at NeurIPS 2025",
+  "journal": "",
+  "doi": ""
+ },
+ "2510.19208": {
+  "id": "2510.19208",
+  "title": "DiSRouter: Distributed Self-Routing for LLM Selections",
+  "summary": "The proliferation of Large Language Models (LLMs) has created a diverse ecosystem of models with highly varying performance and costs, necessitating effective query routing to balance performance and expense. Current routing systems often rely on a centralized external router trained on a fixed set of LLMs, making them inflexible and prone to poor performance since the small router can not fully understand the knowledge boundaries of different LLMs. We introduce DiSRouter (Distributed Self-Router), a novel paradigm that shifts from centralized control to distributed routing. In DiSRouter, a qu",
+  "authors": [
+   "Hang Zheng",
+   "Hongshen Xu",
+   "Yongkai Lin",
+   "Shuai Fan",
+   "Lu Chen",
+   "Kai Yu"
+  ],
+  "published": "2025-10-22",
+  "updated": "2026-03-01",
+  "category": "cs.CL",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2510.25502": {
+  "id": "2510.25502",
+  "title": "TempoPFN: Synthetic Pre-training of Linear RNNs for Zero-shot Time Series Forecasting",
+  "summary": "Foundation models for zero-shot time series forecasting face challenges in efficient long-horizon prediction and reproducibility, with existing synthetic-only approaches underperforming on challenging benchmarks. This paper presents TempoPFN, a univariate time series foundation model based on linear Recurrent Neural Networks (RNNs) pre-trained exclusively on synthetic data. The model uses a GatedDeltaProduct architecture with state-weaving for fully parallelizable training across sequence lengths, eliminating the need for windowing or summarization techniques while maintaining robust temporal ",
+  "authors": [
+   "Vladyslav Moroshan",
+   "Julien Siems",
+   "Arber Zela",
+   "Timur Carstensen",
+   "Frank Hutter"
+  ],
+  "published": "2025-10-29",
+  "updated": "2026-11-02",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2510.12489": {
+  "id": "2510.12489",
+  "title": "CrossAD: Time Series Anomaly Detection with Cross-scale Associations and Cross-window Modeling",
+  "summary": "Time series anomaly detection plays a crucial role in a wide range of real-world applications. Given that time series data can exhibit different patterns at different sampling granularities, multi-scale modeling has proven beneficial for uncovering latent anomaly patterns that may not be apparent at a single scale. However, existing methods often model multi-scale information independently or rely on simple feature fusion strategies, neglecting the dynamic changes in cross-scale associations that occur during anomalies. Moreover, most approaches perform multi-scale modeling based on fixed slid",
+  "authors": [
+   "Beibu Li",
+   "Qichao Shentu",
+   "Yang Shu",
+   "Hui Zhang",
+   "Ming Li",
+   "Ning Jin",
+   "Bin Yang",
+   "Chenjuan Guo"
+  ],
+  "published": "2025-10-14",
+  "updated": "2025-10-14",
+  "category": "cs.LG",
+  "comment": "Accepted by the thirty-ninth annual conference on Neural Information Processing Systems",
+  "journal": "",
+  "doi": ""
+ },
+ "2601.02695": {
+  "id": "2601.02695",
+  "title": "EvoRoute: Experience-Driven Self-Routing LLM Agent Systems",
+  "summary": "Complex agentic AI systems, powered by a coordinated ensemble of Large Language Models (LLMs), tool and memory modules, have demonstrated remarkable capabilities on intricate, multi-turn tasks. However, this success is shadowed by prohibitive economic costs and severe latency, exposing a critical, yet underexplored, trade-off. We formalize this challenge as the \\textbf{Agent System Trilemma}: the inherent tension among achieving state-of-the-art performance, minimizing monetary cost, and ensuring rapid task completion. To dismantle this trilemma, we introduce EvoRoute, a self-evolving model ro",
+  "authors": [
+   "Guibin Zhang",
+   "Haiyang Yu",
+   "Kaiming Yang",
+   "Bingli Wu",
+   "Fei Huang",
+   "Yongbin Li",
+   "Shuicheng Yan"
+  ],
+  "published": "2026-01-06",
+  "updated": "2026-01-06",
+  "category": "cs.CL",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2511.11698": {
+  "id": "2511.11698",
+  "title": "Moirai 2.0: When Less Is More for Time Series Forecasting",
+  "summary": "We introduce Moirai 2.0, a decoder-only time-series foundation model trained on a new corpus of 36M series. The model adopts quantile forecasting and multi-token prediction, improving both probabilistic accuracy and inference efficiency. On the Gift-Eval benchmark, it ranks among the top pretrained models while achieving a strong trade-off between accuracy, speed, and model size. Compared to Moirai 1.0, Moirai 2.0 replaces masked-encoder training, multi-patch inputs, and mixture-distribution outputs with a simpler decoder-only architecture, single patch, and quantile loss. Ablation studies iso",
+  "authors": [
+   "Chenghao Liu",
+   "Taha Aksu",
+   "Juncheng Liu",
+   "Xu Liu",
+   "Hanshu Yan",
+   "Quang Pham",
+   "Silvio Savarese",
+   "Doyen Sahoo",
+   "Caiming Xiong",
+   "Junnan Li"
+  ],
+  "published": "2025-11-12",
+  "updated": "2026-02-03",
+  "category": "cs.LG",
+  "comment": "16 pages, 13 figures, and 1 table",
+  "journal": "",
+  "doi": ""
+ },
+ "2510.15821": {
+  "id": "2510.15821",
+  "title": "Chronos-2: From Univariate to Universal Forecasting",
+  "summary": "Pretrained time series models have enabled inference-only forecasting systems that produce accurate predictions without task-specific training. However, existing approaches largely focus on univariate forecasting, limiting their applicability in real-world scenarios where multivariate data and covariates play a crucial role. We present Chronos-2, a pretrained model capable of handling univariate, multivariate, and covariate-informed forecasting tasks in a zero-shot manner. Chronos-2 employs a group attention mechanism that facilitates in-context learning (ICL) through efficient information sha",
+  "authors": [
+   "Abdul Fatir Ansari",
+   "Oleksandr Shchur",
+   "Jaris Küken",
+   "Andreas Auer",
+   "Boran Han",
+   "Pedro Mercado",
+   "Syama Sundar Rangapuram",
+   "Huibin Shen",
+   "Lorenzo Stella",
+   "Xiyuan Zhang",
+   "Mononito Goswami",
+   "Shubham Kapoor",
+   "Danielle C. Maddix",
+   "Pablo Guerron",
+   "Tony Hu",
+   "Junming Yin",
+   "Nick Erickson",
+   "Prateek Mutalik Desai",
+   "Hao Wang",
+   "Huzefa Rangwala",
+   "George Karypis",
+   "Yuyang Wang",
+   "Michael Bohlke-Schneider"
+  ],
+  "published": "2025-10-17",
+  "updated": "2025-10-17",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2601.17814": {
+  "id": "2601.17814",
+  "title": "MMR-Bench: A Comprehensive Benchmark for Multimodal LLM Routing",
+  "summary": "Multimodal large language models (MLLMs) have advanced rapidly, yet heterogeneity in architecture, alignment strategies, and efficiency means that no single model is uniformly superior across tasks. In practical deployments, workloads span lightweight OCR to complex multimodal reasoning; using one MLLM for all queries either over-provisions compute on easy instances or sacrifices accuracy on hard ones. Query-level model selection (routing) addresses this tension, but extending routing from text-only LLMs to MLLMs is nontrivial due to modality fusion, wide variation in computational cost across",
+  "authors": [
+   "Haoxuan Ma",
+   "Guannan Lai",
+   "Han-Jia Ye"
+  ],
+  "published": "2026-01-25",
+  "updated": "2026-01-25",
+  "category": "cs.AI",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2605.26193": {
+  "id": "2605.26193",
+  "title": "Bridging Classification and Reconstruction: Cooperative Time Series Anomaly Detection",
+  "summary": "Time series anomaly detection (TSAD) has long been a hot research topic in data mining due to its various applications. Recent studies challenge the effectiveness of popular deep learning methods for TSAD, suggesting their failure in detecting subtle and prolonged anomalies. Outlier Exposure (OE) and Masked Autoencoder (MAE) emerge as two promising paradigms (classification and reconstruction) for solving the above problems. However, OE-based methods are constrained by poor generalization, while MAE-based methods are limited by masking misalignment issues. To address these limitations, this pa",
+  "authors": [
+   "Qideng Tang",
+   "Dai Chaofan",
+   "Wubin Ma",
+   "Yahui Wu",
+   "Haohao Zhou",
+   "Tao Zhang",
+   "Huan Li",
+   "Dalin Zhang"
+  ],
+  "published": "2026-05-25",
+  "updated": "2026-05-28",
+  "category": "cs.LG",
+  "comment": "15 pages, submitted to KDD 2026",
+  "journal": "",
+  "doi": ""
+ },
+ "2608.14641": {
+  "id": "2608.14641",
+  "title": "Task- and Session-Level Model Routing: A Common-Interface Hybrid Evaluation of Four Open-Source Routers Across Four Benchmarks",
+  "summary": "Agentic systems increasingly delegate model selection to a router, yet open-source routers are usually evaluated with different tasks, candidate pools, and execution protocols, limiting direct comparison. We present a common measurement protocol and hybrid evaluation of four router implementations across RouterBench, BFCL v4, tau2-bench, and WebArena. We evaluate 290 frozen tasks against a locked matrix of 2,610 candidate outcomes. Three routers emit constant or near-constant tier assignments; only vLLM Semantic Router varies materially with prompt content, and it has the highest observed succ",
+  "authors": [
+   "Kiran N. Kumar",
+   "Santhosh K. Saminathan"
+  ],
+  "published": "2026-07-28",
+  "updated": "2026-07-28",
+  "category": "cs.AI",
+  "comment": "34 pages, 25 tables",
+  "journal": "",
+  "doi": ""
+ },
+ "2610.06453": {
+  "id": "2610.06453",
+  "title": "Normality Constraint Learning: Adapting Foundation Models for Time Series Anomaly Detection",
+  "summary": "Time Series Foundation Models (TSFMs) achieve strong generalization by learning to reconstruct or forecast broad temporal patterns from large-scale time series during pre-training. Yet this strength can become a weakness for anomaly detection: TSFMs may model rare anomalous patterns as effectively as normal ones, allowing anomalies to be accurately reconstructed or forecasted and thus diminishing their reconstruction/forecasting error-based anomaly scores. This paper proposes $\\underline{\\textbf{N}}$$\\textbf{ormality}$ $\\underline{\\textbf{C}}$$\\textbf{onstraint}$ $\\underline{\\textbf{L}}$$\\text",
+  "authors": [
+   "Xiaohui Zhou",
+   "Yijie Wang",
+   "Hongzuo Xu",
+   "Weixuan Liang",
+   "Guansong Pang"
+  ],
+  "published": "2026-10-05",
+  "updated": "2026-10-05",
+  "category": "cs.AI",
+  "comment": "43 pages, 15 figures",
+  "journal": "",
+  "doi": ""
+ },
+ "2601.17301": {
+  "id": "2601.17301",
+  "title": "Tabular Foundation Models are Strong Graph Anomaly Detectors",
+  "summary": "Graph anomaly detection (GAD), which aims to identify abnormal nodes that deviate from the majority, has become increasingly important in high-stakes Web domains. However, existing GAD methods follow a \"one model per dataset\" paradigm, leading to high computational costs, substantial data demands, and poor generalization when transferred to new datasets. This calls for a foundation model that enables a \"one-for-all\" GAD solution capable of detecting anomalies across diverse graphs without retraining. Yet, achieving this is challenging due to the large structural and feature heterogeneity acros",
+  "authors": [
+   "Yunhui Liu",
+   "Tieke He",
+   "Yongchao Liu",
+   "Can Yi",
+   "Hong Jin",
+   "Chuntao Hong"
+  ],
+  "published": "2026-01-24",
+  "updated": "2026-01-24",
+  "category": "cs.LG",
+  "comment": "Accepted by WWW 2026 (Short Paper)",
+  "journal": "",
+  "doi": ""
+ },
+ "2602.03018": {
+  "id": "2602.03018",
+  "title": "From Zero to Hero: Advancing Zero-Shot Foundation Models for Tabular Outlier Detection",
+  "summary": "Outlier detection (OD) is widely used in practice; but its effective deployment on new tasks is hindered by lack of labeled outliers, which makes algorithm and hyperparameter selection notoriously hard. Foundation models (FMs) have transformed ML, and OD is no exception: Shen et. al. (2025) introduced FoMo-0D, the first FM for OD, achieving remarkable performance against numerous baselines. This work introduces OUTFORMER, which advances FoMo-0D with (1) a mixture of synthetic priors and (2) self-evolving curriculum training. OUTFORMER is pretrained solely on synthetic labeled datasets and infe",
+  "authors": [
+   "Xueying Ding",
+   "Haomin Wen",
+   "Simon Klüttermann",
+   "Leman Akoglu"
+  ],
+  "published": "2026-02-03",
+  "updated": "2026-05-29",
+  "category": "cs.LG",
+  "comment": "41 Pages, ICML 2026",
+  "journal": "",
+  "doi": ""
+ },
+ "2602.12147": {
+  "id": "2602.12147",
+  "title": "It's TIME: Towards the Next Generation of Time Series Forecasting Benchmarks",
+  "summary": "Time series foundation models (TSFMs) are revolutionizing the forecasting landscape from specific dataset modeling to generalizable task evaluation. However, we contend that existing benchmarks exhibit common limitations in four dimensions: constrained data composition dominated by reused legacy sources, compromised data integrity lacking rigorous quality assurance, misaligned task formulations detached from real-world contexts, and rigid analysis perspectives that obscure generalizable insights. To bridge these gaps, we introduce TIME, a next-generation task-centric benchmark comprising 50 fr",
+  "authors": [
+   "Zhongzheng Qiao",
+   "Sheng Pan",
+   "Anni Wang",
+   "Viktoriya Zhukova",
+   "Yong Liu",
+   "Xudong Jiang",
+   "Qingsong Wen",
+   "Mingsheng Long",
+   "Ming Jin",
+   "Chenghao Liu"
+  ],
+  "published": "2026-02-12",
+  "updated": "2026-06-03",
+  "category": "cs.LG",
+  "comment": "Accepted to ICML 2026. Camera-ready version",
+  "journal": "",
+  "doi": ""
+ },
+ "2605.20119": {
+  "id": "2605.20119",
+  "title": "Toto 2.0: Time Series Forecasting Enters the Scaling Era",
+  "summary": "We show that time series foundation models scale: a single training recipe produces reliable forecast-quality improvements from 4M to 2.5B parameters. We release Toto 2.0, a family of five open-weights forecasting models trained under this recipe. The Toto 2.0 family sets a new state of the art on three forecasting benchmarks: BOOM, our observability benchmark; GIFT-Eval, the standard general-purpose benchmark; and the recent contamination-resistant TIME benchmark. This report describes our experimental results and details the design decisions behind Toto 2.0: its architecture and training rec",
+  "authors": [
+   "Emaad Khwaja",
+   "Chris Lettieri",
+   "Gerald Woo",
+   "Eden Belouadah",
+   "Marc Cenac",
+   "Guillaume Jarry",
+   "Enguerrand Paquin",
+   "Xunyi Zhao",
+   "Viktoriya Zhukov",
+   "Othmane Abou-Amal",
+   "Chenghao Liu",
+   "Ameet Talwalkar",
+   "David Asker"
+  ],
+  "published": "2026-05-19",
+  "updated": "2026-06-04",
+  "category": "cs.LG",
+  "comment": "Code: https://github.com/DataDog/toto Weights: https://huggingface.co/collections/Datadog/toto-20",
+  "journal": "",
+  "doi": ""
+ },
+ "2610.06693": {
+  "id": "2610.06693",
+  "title": "Adapting prior-data fitted networks for tabular anomaly detection",
+  "summary": "While deep features have transformed anomaly detection in images and video, their impact on tabular data has been less substantial, partly due to the limited availability of strong deep representations. Recently, prior-data fitted networks (PFNs) have emerged as a promising source of such representations for tabular data. In this work, we investigate how PFN representations can be adapted and leveraged for anomaly detection. The question is harder than it looks. No anomalies are available before deploy- ment, so model parameters cannot be tuned with supervision, and the reference set that defi",
+  "authors": [
+   "Maximilian Bershtman",
+   "Niv Cohen"
+  ],
+  "published": "2026-10-05",
+  "updated": "2026-10-05",
+  "category": "cs.LG",
+  "comment": "Submitted for a review to ICLR 2027",
+  "journal": "",
+  "doi": ""
+ },
+ "2601.07206": {
+  "id": "2601.07206",
+  "title": "LLMRouterBench: A Massive Benchmark and Unified Framework for LLM Routing",
+  "summary": "Large language model (LLM) routing assigns each query to the most suitable model from an ensemble. We introduce LLMRouterBench, a large-scale benchmark and unified framework for LLM routing. It comprises over 400K instances from 21 datasets and 33 models. Moreover, it provides comprehensive metrics for both performance-oriented routing and performance-cost trade-off routing, and integrates 10 representative routing baselines. Using LLMRouterBench, we systematically re-evaluate the field. While confirming strong model complementarity-the central premise of LLM routing-we find that many routing ",
+  "authors": [
+   "Hao Li",
+   "Yiqun Zhang",
+   "Zhaoyan Guo",
+   "Chenxu Wang",
+   "Shengji Tang",
+   "Qiaosheng Zhang",
+   "Yang Chen",
+   "Biqing Qi",
+   "Peng Ye",
+   "Lei Bai",
+   "Zhen Wang",
+   "Shuyue Hu"
+  ],
+  "published": "2026-01-12",
+  "updated": "2026-01-12",
+  "category": "cs.AI",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ },
+ "2603.07952": {
+  "id": "2603.07952",
+  "title": "VisualAD: Language-Free Zero-Shot Anomaly Detection via Vision Transformer",
+  "summary": "Zero-shot anomaly detection (ZSAD) requires detecting and localizing anomalies without access to target-class anomaly samples. Mainstream methods rely on vision-language models (VLMs) such as CLIP: they build hand-crafted or learned prompt sets for normal and abnormal semantics, then compute image-text similarities for open-set discrimination. While effective, this paradigm depends on a text encoder and cross-modal alignment, which can lead to training instability and parameter redundancy. This work revisits the necessity of the text branch in ZSAD and presents VisualAD, a purely visual framew",
+  "authors": [
+   "Yanning Hou",
+   "Peiyuan Li",
+   "Zirui Liu",
+   "Yitong Wang",
+   "Yanran Ruan",
+   "Jianfeng Qiu",
+   "Ke Xu"
+  ],
+  "published": "2026-03-09",
+  "updated": "2026-03-09",
+  "category": "cs.CV",
+  "comment": "Accepted by CVPR 2026",
+  "journal": "",
+  "doi": ""
+ },
+ "2603.17570": {
+  "id": "2603.17570",
+  "title": "FoMo X: Modular Explainability Signals for Outlier Detection Foundation Models",
+  "summary": "Tabular foundation models, specifically Prior-Data Fitted Networks (PFNs), have revolutionized outlier detection (OD) by enabling unsupervised zero-shot adaptation to new datasets without training. However, despite their predictive power, these models typically function as opaque black boxes, outputting scalar outlier scores that lack the operational context required for safety-critical decision-making. Existing post-hoc explanation methods are often computationally prohibitive for real-time deployment or fail to capture the epistemic uncertainty inherent in zero-shot inference. In this work, ",
+  "authors": [
+   "Simon Klüttermann",
+   "Tim Katzke",
+   "Phuong Huong Nguyen",
+   "Emmanuel Müller"
+  ],
+  "published": "2026-03-18",
+  "updated": "2026-03-18",
+  "category": "cs.LG",
+  "comment": "24 pages, 9 figures",
+  "journal": "",
+  "doi": ""
+ },
+ "2602.02823": {
+  "id": "2602.02823",
+  "title": "R2-Router: A New Paradigm for LLM Routing with Reasoning",
+  "summary": "As LLMs proliferate with diverse capabilities and costs, LLM routing has emerged by learning to predict each LLM's quality and cost for a given query, then selecting the one with high quality and low cost. However, existing routers implicitly assume a single fixed quality and cost per LLM for each query, ignoring that the same LLM's quality varies with its output length. This causes routers to exclude powerful LLMs when their estimated cost exceeds the budget, missing the opportunity that these LLMs could still deliver high quality at reduced cost with shorter outputs. To address this, we intr",
+  "authors": [
+   "Jiaqi Xue",
+   "Qian Lou",
+   "Jiarong Xing",
+   "Heng Huang"
+  ],
+  "published": "2026-02-02",
+  "updated": "2026-05-29",
+  "category": "cs.CL",
+  "comment": "Accepted by ICML 2026",
+  "journal": "",
+  "doi": ""
+ },
+ "2603.04444": {
+  "id": "2603.04444",
+  "title": "vLLM Semantic Router: Signal Driven Decision Routing for Mixture-of-Modality Models",
+  "summary": "As large language models (LLMs) diversify across modalities, capabilities, and cost profiles, the problem of intelligent request routing: selecting the right model for each query at inference time, has become a critical systems challenge. We present vLLM Semantic Router, a signal-driven decision routing framework for Mixture-of-Modality (MoM) model deployments. The architecture follows two complementary Shannon-inspired views. In the information-theoretic regime, signal extraction reduces the entropy of \"which model?\" by distilling routing-relevant information from raw queries. In the Boolean-",
+  "authors": [
+   "Xunzhuo Liu",
+   "Huamin Chen",
+   "Samzong Lu",
+   "Yossi Ovadia",
+   "Guohong Wen",
+   "Hao Wu",
+   "Zhengda Tan",
+   "Jintao Zhang",
+   "Senan Zedan",
+   "Yehudit Kerido",
+   "Liav Weiss",
+   "Haichen Zhang",
+   "Bishen Yu",
+   "Asaad Balum",
+   "Noa Limoy",
+   "Abdallah Samara",
+   "Baofa Fan",
+   "Brent Salisbury",
+   "Ryan Cook",
+   "Zhijie Wang",
+   "Qiping Pan",
+   "Rehan Khan",
+   "Avishek Goswami",
+   "Houston H. Zhang",
+   "Shuyi Wang",
+   "Ziang Tang",
+   "Fang Han",
+   "Zohaib Hassan",
+   "Jianqiao Zheng",
+   "Avinash Changrani",
+   "Xue",
+   "Liu",
+   "Bowei He"
+  ],
+  "published": "2026-02-23",
+  "updated": "2026-06-03",
+  "category": "cs.NI",
+  "comment": "Technical Report",
+  "journal": "",
+  "doi": ""
+ },
+ "2603.04445": {
+  "id": "2603.04445",
+  "title": "Dynamic Model Routing and Cascading for Efficient LLM Inference: A Survey",
+  "summary": "The rapid growth of large language models (LLMs) with diverse capabilities, costs, and domains has created a critical need for intelligent model selection at inference time. While smaller models suffice for routine queries, complex tasks demand more capable models. However, static model deployment does not account for the complexity and domain of incoming queries, leading to suboptimal performance and increased costs. Dynamic routing systems that adaptively select models based on query characteristics have emerged as a solution to this challenge. This survey provides a systematic analysis of m",
+  "authors": [
+   "Yasmin Moslem",
+   "John D. Kelleher"
+  ],
+  "published": "2026-02-23",
+  "updated": "2026-08-30",
+  "category": "cs.NI",
+  "comment": "Accepted by TMLR (2026). Work funded by ADAPT Centre, Trinity College Dublin, and Huawei Ireland",
+  "journal": "Transactions on Machine Learning Research (TMLR). 2026",
+  "doi": ""
+ },
+ "2610.41956": {
+  "id": "2610.41956",
+  "title": "Chronos-2: A foundation model for multivariate time series forecasting",
+  "summary": "Accurate forecasting with uncertainty quantification is critical in a variety of scientific applications ranging from epidemiology and economics to energy systems and earth sciences. Yet most forecasting models still need to be developed and trained separately for each domain-specific dataset. Time series foundation models (TSFMs) aim to remove this limitation and enable the application of the same model across domains through large-scale pretraining. However, most existing TSFMs treat each time series independently and therefore cannot model interactions among time series and external drivers",
+  "authors": [
+   "Abdul Fatir Ansari",
+   "Oleksandr Shchur",
+   "Jaris Küken",
+   "Andreas Auer",
+   "Boran Han",
+   "Pedro Mercado",
+   "Syama Sundar Rangapuram",
+   "Huibin Shen",
+   "Lorenzo Stella",
+   "Xiyuan Zhang",
+   "Mononito Goswami",
+   "Shubham Kapoor",
+   "Danielle C. Maddix",
+   "Pablo Guerron",
+   "Florian Saupe",
+   "Markus Reichstein",
+   "Tony Hu",
+   "Junming Yin",
+   "Nick Erickson",
+   "Prateek Mutalik Desai",
+   "Hao Wang",
+   "Huzefa Rangwala",
+   "George Karypis",
+   "Yuyang Wang",
+   "Michael Bohlke-Schneider"
+  ],
+  "published": "2026-10-30",
+  "updated": "2026-10-30",
+  "category": "cs.LG",
+  "comment": "41 pages, 9 figures. Extended version of the Chronos-2 technical report (arXiv:2510.15821), adding scientific case studies (epidemiology, macroeconomics, carbon flux, hydrology, hierarchical forecasting), additional baselines, ablation studies, and calibration analysis. Code: https://github.com/amazon-science/chronos-forecasting",
+  "journal": "",
+  "doi": ""
+ },
+ "2610.17794": {
+  "id": "2610.17794",
+  "title": "GIFT-Eval-CTX: A Benchmark For Contextual Forecasting Model Evaluation",
+  "summary": "Contextual forecasting seeks to improve time series forecasting by incorporating forward-looking information, such as planned events, external conditions, and expert expectations. However, reliable evaluation remains difficult: existing benchmarks often have limited domain coverage, lack standardized history-future splits, or provide text that is not guaranteed to inform the future. We introduce GIFT-Eval-CTX, a benchmark that isolates whether forecasting methods can translate verified future information into accurate numerical trajectories. Built upon GIFT-Eval, GIFT-Eval-CTX contains 10,000 ",
+  "authors": [
+   "Xu Liu",
+   "Hanshu Yan",
+   "Taha Aksu",
+   "Quang Pham",
+   "Zhongzheng Qiao",
+   "Jun Hao Liew",
+   "Silvio Savarese",
+   "Doyen Sahoo",
+   "Junnan Li"
+  ],
+  "published": "2026-10-13",
+  "updated": "2026-10-13",
+  "category": "cs.LG",
+  "comment": "",
+  "journal": "",
+  "doi": ""
+ }
+}

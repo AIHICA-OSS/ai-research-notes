@@ -1,0 +1,694 @@
+[
+ {
+  "key": "arXiv:2305.05176",
+  "direction": "语义路由",
+  "year": "2023",
+  "title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+  "authors": [
+   "Lingjiao Chen",
+   "Matei Zaharia",
+   "James Zou"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2305.05176",
+  "url": "https://arxiv.org/abs/2305.05176",
+  "local_file": "论文PDF/语义路由/2023_FrugalGPT__arXiv-2305.05176.pdf",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "FrugalGPT",
+   "FrugalGPT",
+   "arXiv:2305.05176",
+   "arXiv:2305.05176"
+  ],
+  "abstract": "There is a rapidly growing number of large language models (LLMs) that users can query for a fee. We review the cost associated with querying popular LLM APIs, e.g. GPT-4, ChatGPT, J1-Jumbo, and find that these models have heterogeneous pricing structures, with fees that can differ by two orders of magnitude. In particular, using LLMs on large collections of queries and text can be expensive. Motivated by this, we outline and discuss three types of strategies that users can exploit to reduce the inference cost associated with using LLMs: 1) prompt adaptation, 2) LLM approximation, and 3) LLM c",
+  "published": "2023-05-09",
+  "citations": 1563,
+  "cites_src": "openalex-title",
+  "matched_title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2403.12031",
+  "direction": "语义路由",
+  "year": "2024",
+  "title": "RouterBench: A Benchmark for Multi-LLM Routing System",
+  "authors": [
+   "Qitian Jason Hu",
+   "Jacob Bieker",
+   "Xiuyu Li",
+   "Nan Jiang",
+   "Benjamin Keigwin",
+   "Gaurav Ranganath",
+   "Kurt Keutzer",
+   "Shriyash Kaustubh Upadhyay"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2403.12031",
+  "url": "https://arxiv.org/abs/2403.12031",
+  "local_file": "论文PDF/语义路由/2024_RouterBench__arXiv-2403.12031.pdf",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "arXiv:2403.12031",
+   "arXiv:2403.12031",
+   "arXiv:2403.12031"
+  ],
+  "abstract": "As the range of applications for Large Language Models (LLMs) continues to grow, the demand for effective serving solutions becomes increasingly critical. Despite the versatility of LLMs, no single model can optimally address all tasks and applications, particularly when balancing performance with cost. This limitation has led to the development of LLM routing systems, which combine the strengths of various models to overcome the constraints of individual LLMs. Yet, the absence of a standardized benchmark for evaluating the performance of LLM routers hinders progress in this area. To bridge th",
+  "published": "2024-03-18",
+  "citations": 426,
+  "cites_src": "openalex-title",
+  "matched_title": "RouterBench: A Benchmark for Multi-LLM Routing System",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2404.14618",
+  "direction": "语义路由",
+  "year": "2024",
+  "title": "Hybrid LLM: Cost-Efficient and Quality-Aware Query Routing",
+  "authors": [
+   "Dujian Ding",
+   "Ankur Mallick",
+   "Chi Wang",
+   "Robert Sim",
+   "Subhabrata Mukherjee",
+   "Victor Ruhle",
+   "Laks V. S. Lakshmanan",
+   "Ahmed Hassan Awadallah"
+  ],
+  "venue": "ICLR 2024 (main conference)",
+  "arxiv_id": "2404.14618",
+  "url": "https://arxiv.org/abs/2404.14618",
+  "local_file": "论文PDF/语义路由/2024_Hybrid LLM__arXiv-2404.14618.pdf",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "Hybrid LLM (ICLR 2024)",
+   "Hybrid LLM",
+   "arXiv:2404.14618",
+   "arXiv:2404.14618"
+  ],
+  "abstract": "Large language models (LLMs) excel in most NLP tasks but also require expensive cloud servers for deployment due to their size, while smaller models that can be deployed on lower cost (e.g., edge) devices, tend to lag behind in terms of response quality. Therefore in this work we propose a hybrid inference approach which combines their respective strengths to save cost and maintain quality. Our approach uses a router that assigns queries to the small or large model based on the predicted query difficulty and the desired quality level. The desired quality level can be tuned dynamically at test ",
+  "published": "2024-04-22",
+  "citations": 678,
+  "cites_src": "openalex-title",
+  "matched_title": "Hybrid LLM: Cost-Efficient and Quality-Aware Query Routing",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2406.18665",
+  "direction": "语义路由",
+  "year": "2024",
+  "title": "RouteLLM: Learning to Route LLMs with Preference Data",
+  "authors": [
+   "Isaac Ong",
+   "Amjad Almahairi",
+   "Vincent Wu",
+   "Wei-Lin Chiang",
+   "Tianhao Wu",
+   "Joseph E. Gonzalez",
+   "M Waleed Kadous",
+   "Ion Stoica"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2406.18665",
+  "url": "https://arxiv.org/abs/2406.18665",
+  "local_file": "论文PDF/语义路由/2024_RouteLLM__arXiv-2406.18665.pdf",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "RouteLLM",
+   "RouteLLM (ICLR 2025)",
+   "RouteLLM",
+   "RouteLLM"
+  ],
+  "abstract": "Large language models (LLMs) exhibit impressive capabilities across a wide range of tasks, yet the choice of which model to use often involves a trade-off between performance and cost. More powerful models, though effective, come with higher expenses, while less capable models are more cost-effective. To address this dilemma, we propose several efficient router models that dynamically select between a stronger and a weaker LLM during inference, aiming to optimize the balance between cost and response quality. We develop a training framework for these routers leveraging human preference data an",
+  "published": "2024-06-26",
+  "citations": 882,
+  "cites_src": "openalex-title",
+  "matched_title": "RouteLLM: Learning to Route LLMs with Preference Data",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2409.19886",
+  "direction": "语义路由",
+  "year": "2024",
+  "title": "RouterDC: Query-Based Router by Dual Contrastive Learning for Assembling Large Language Models",
+  "authors": [
+   "Shuhao Chen",
+   "Weisen Jiang",
+   "Baijiong Lin",
+   "James T. Kwok",
+   "Yu Zhang"
+  ],
+  "venue": "NeurIPS 2024",
+  "arxiv_id": "2409.19886",
+  "url": "https://arxiv.org/abs/2409.19886",
+  "local_file": "论文PDF/语义路由/2024_RouterDC__arXiv-2409.19886.pdf",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "RouterDC (NeurIPS 2024)",
+   "arXiv:2409.19886",
+   "arXiv:2409.19886"
+  ],
+  "abstract": "Recent works show that assembling multiple off-the-shelf large language models (LLMs) can harness their complementary abilities. To achieve this, routing is a promising method, which learns a router to select the most suitable LLM for each query. However, existing routing models are ineffective when multiple LLMs perform well for a query. To address this problem, in this paper, we propose a method called query-based Router by Dual Contrastive learning (RouterDC). The RouterDC model consists of an encoder and LLM embeddings, and we propose two contrastive learning losses to train the RouterDC m",
+  "published": "2024-09-30",
+  "citations": 222,
+  "cites_src": "openalex-title",
+  "matched_title": "RouterDC: Query-Based Router by Dual Contrastive Learning for Assembling Large Language Models",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2410.02223",
+  "direction": "语义路由",
+  "year": "2024",
+  "title": "EmbedLLM: Learning Compact Representations of Large Language Models",
+  "authors": [
+   "Richard Zhuang",
+   "Tianhao Wu",
+   "Zhaojin Wen",
+   "Andrew Li",
+   "Jiantao Jiao",
+   "Kannan Ramchandran"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2410.02223",
+  "url": "https://arxiv.org/abs/2410.02223",
+  "local_file": "论文PDF/语义路由/2024_EmbedLLM__arXiv-2410.02223.pdf",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "EmbedLLM (ICLR 2025 Spotlight)",
+   "EmbedLLM",
+   "arXiv:2410.02223",
+   "arXiv:2410.02223"
+  ],
+  "abstract": "With hundreds of thousands of language models available on Huggingface today, efficiently evaluating and utilizing these models across various downstream, tasks has become increasingly critical. Many existing methods repeatedly learn task-specific representations of Large Language Models (LLMs), which leads to inefficiencies in both time and computational resources. To address this, we propose EmbedLLM, a framework designed to learn compact vector representations, of LLMs that facilitate downstream applications involving many models, such as model routing. We introduce an encoder-decoder appro",
+  "published": "2024-10-03",
+  "citations": 98,
+  "cites_src": "openalex-title",
+  "matched_title": "EmbedLLM: Learning Compact Representations of Large Language Models",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2410.03834",
+  "direction": "语义路由",
+  "year": "2024",
+  "title": "GraphRouter: A Graph-based Router for LLM Selections",
+  "authors": [
+   "Tao Feng",
+   "Yanzhen Shen",
+   "Jiaxuan You"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2410.03834",
+  "url": "https://arxiv.org/abs/2410.03834",
+  "local_file": "论文PDF/语义路由/2024_GraphRouter__arXiv-2410.03834.pdf",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "GraphRouter (ICLR 2025)",
+   "GraphRouter",
+   "arXiv:2410.03834",
+   "arXiv:2410.03834"
+  ],
+  "abstract": "The rapidly growing number and variety of Large Language Models (LLMs) present significant challenges in efficiently selecting the appropriate LLM for a given query, especially considering the trade-offs between performance and computational cost. Current LLM selection methods often struggle to generalize across new LLMs and different tasks because of their limited ability to leverage contextual interactions among tasks, queries, and LLMs, as well as their dependence on a transductive learning framework. To address these shortcomings, we introduce a novel inductive graph framework, named as Gr",
+  "published": "2024-10-04",
+  "citations": 199,
+  "cites_src": "openalex-title",
+  "matched_title": "GraphRouter: A Graph-based Router for LLM Selections",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2502.20576",
+  "direction": "语义路由",
+  "year": "2025",
+  "title": "OmniRouter: Budget and Performance Controllable Multi-LLM Routing",
+  "authors": [
+   "Kai Mei",
+   "Wujiang Xu",
+   "Minghao Guo",
+   "Shuhang Lin",
+   "Yongfeng Zhang"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2502.20576",
+  "url": "https://arxiv.org/abs/2502.20576",
+  "local_file": "论文PDF/语义路由/2025_OmniRouter__arXiv-2502.20576.pdf",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "OmniRouter (2025)",
+   "OmniRouter",
+   "arXiv:2502.20576",
+   "arXiv:2502.20576"
+  ],
+  "abstract": "Large language models (LLMs) deliver superior performance but require substantial computational resources and operate with relatively low efficiency, while smaller models can efficiently handle simpler tasks with fewer resources. LLM routing is a crucial paradigm that dynamically selects the most suitable large language models from a pool of candidates to process diverse inputs, ensuring optimal resource utilization while maintaining response quality. Existing routing frameworks typically model this as a locally optimal decision-making problem, selecting the presumed best-fit LLM for each quer",
+  "published": "2025-02-27",
+  "citations": 56,
+  "cites_src": "openalex-title",
+  "matched_title": "OmniRouter: Budget and Performance Controllable Multi-LLM Routing",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2506.09033",
+  "direction": "语义路由",
+  "year": "2025",
+  "title": "Router-R1: Teaching LLMs Multi-Round Routing and Aggregation via Reinforcement Learning",
+  "authors": [
+   "Haozhen Zhang",
+   "Tao Feng",
+   "Jiaxuan You"
+  ],
+  "venue": "NeurIPS 2025. Code is available at",
+  "arxiv_id": "2506.09033",
+  "url": "https://arxiv.org/abs/2506.09033",
+  "local_file": "论文PDF/语义路由/2025_Router-R1__arXiv-2506.09033.pdf",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "Router-R1 (NeurIPS 2025)",
+   "Router-R1",
+   "arXiv:2506.09033",
+   "arXiv:2506.09033"
+  ],
+  "abstract": "The rapid emergence of diverse large language models (LLMs) has spurred the development of LLM routers that assign user queries to the most suitable model. However, existing LLM routers typically perform a single-round, one-to-one mapping (\\textit{i.e.}, assigning each query to a single model in isolation), which limits their capability to tackle complex tasks that demand the complementary strengths of multiple LLMs. In this paper, we present \\textbf{Router-R1}, a reinforcement learning (RL)-based framework that formulates multi-LLM routing and aggregation as a sequential decision process. Rou",
+  "published": "2025-06-10",
+  "citations": 135,
+  "cites_src": "openalex-title",
+  "matched_title": "Router-R1: Teaching LLMs Multi-Round Routing and Aggregation via Reinforcement Learning",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2510.00202",
+  "direction": "语义路由",
+  "year": "2025",
+  "title": "RouterArena: An Open Platform for Comprehensive Comparison of LLM Routers",
+  "authors": [
+   "Yifan Lu",
+   "Rixin Liu",
+   "Jiayi Yuan",
+   "Xingqi Cui",
+   "Shenrun Zhang",
+   "Hongyi Liu",
+   "Jiarong Xing"
+  ],
+  "venue": "22 pages, 13 figures, 9 tables",
+  "arxiv_id": "2510.00202",
+  "url": "https://arxiv.org/abs/2510.00202",
+  "local_file": "论文PDF/语义路由/2025_RouterArena__arXiv-2510.00202.pdf",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "RouterArena",
+   "arXiv:2510.00202",
+   "RouterArena"
+  ],
+  "abstract": "Today's LLM ecosystem comprises a wide spectrum of models that differ in size, capability, and cost. No single model is optimal for all scenarios; hence, LLM routers have become essential for selecting the most appropriate model under varying circumstances. However, the rapid emergence of various routers makes choosing the right one increasingly challenging. To address this problem, we need a comprehensive router comparison and a standardized leaderboard, similar to those available for models. In this work, we introduce RouterArena, the first open platform enabling comprehensive comparison of ",
+  "published": "2025-09-30",
+  "citations": 34,
+  "cites_src": "openalex-title",
+  "matched_title": "RouterArena: An Open Platform for Comprehensive Comparison of LLM Routers",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2510.08731",
+  "direction": "语义路由",
+  "year": "2025",
+  "title": "When to Reason: Semantic Router for vLLM",
+  "authors": [
+   "Chen Wang",
+   "Xunzhuo Liu",
+   "Yuhan Liu",
+   "Yue Zhu",
+   "Xiangxi Mo",
+   "Junchen Jiang",
+   "Huamin Chen"
+  ],
+  "venue": "5 pages, excluding references and appendix. To be appeared",
+  "arxiv_id": "2510.08731",
+  "url": "https://arxiv.org/abs/2510.08731",
+  "local_file": "论文PDF/语义路由/2025_When to Reason__arXiv-2510.08731.pdf",
+  "docs": [
+   "02"
+  ],
+  "labels": [
+   "arXiv:2510.08731",
+   "arXiv:2510.08731",
+   "vLLM Semantic Router"
+  ],
+  "abstract": "Large Language Models (LLMs) demonstrate substantial accuracy gains when augmented with reasoning modes such as chain-of-thought and inference-time scaling. However, reasoning also incurs significant costs in inference latency and token usage, with environmental and financial impacts, which are unnecessary for many simple prompts. We present a semantic router that classifies queries based on their reasoning requirements and selectively applies reasoning only when beneficial. Our approach achieves a 10.2 percentage point improvement in accuracy on the MMLU-Pro benchmark while reducing response ",
+  "published": "2025-10-09",
+  "citations": 22,
+  "cites_src": "openalex-title",
+  "matched_title": "When to Reason: Semantic Router for vLLM",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2510.19208",
+  "direction": "语义路由",
+  "year": "2025",
+  "title": "DiSRouter: Distributed Self-Routing for LLM Selections",
+  "authors": [
+   "Hang Zheng",
+   "Hongshen Xu",
+   "Yongkai Lin",
+   "Shuai Fan",
+   "Lu Chen",
+   "Kai Yu"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2510.19208",
+  "url": "https://arxiv.org/abs/2510.19208",
+  "local_file": "论文PDF/语义路由/2025_DiSRouter__arXiv-2510.19208.pdf",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "DiSRouter (ICLR 2026)",
+   "DiSRouter",
+   "arXiv:2510.19208",
+   "arXiv:2510.19208"
+  ],
+  "abstract": "The proliferation of Large Language Models (LLMs) has created a diverse ecosystem of models with highly varying performance and costs, necessitating effective query routing to balance performance and expense. Current routing systems often rely on a centralized external router trained on a fixed set of LLMs, making them inflexible and prone to poor performance since the small router can not fully understand the knowledge boundaries of different LLMs. We introduce DiSRouter (Distributed Self-Router), a novel paradigm that shifts from centralized control to distributed routing. In DiSRouter, a qu",
+  "published": "2025-10-22",
+  "citations": 8,
+  "cites_src": "openalex-title",
+  "matched_title": "DiSRouter: Distributed Self-Routing for LLM Selections",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2601.02695",
+  "direction": "语义路由",
+  "year": "2026",
+  "title": "EvoRoute: Experience-Driven Self-Routing LLM Agent Systems",
+  "authors": [
+   "Guibin Zhang",
+   "Haiyang Yu",
+   "Kaiming Yang",
+   "Bingli Wu",
+   "Fei Huang",
+   "Yongbin Li",
+   "Shuicheng Yan"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2601.02695",
+  "url": "https://arxiv.org/abs/2601.02695",
+  "local_file": "论文PDF/语义路由/2026_EvoRoute__arXiv-2601.02695.pdf",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "EvoRoute (2026)",
+   "arXiv:2601.02695",
+   "EvoRoute"
+  ],
+  "abstract": "Complex agentic AI systems, powered by a coordinated ensemble of Large Language Models (LLMs), tool and memory modules, have demonstrated remarkable capabilities on intricate, multi-turn tasks. However, this success is shadowed by prohibitive economic costs and severe latency, exposing a critical, yet underexplored, trade-off. We formalize this challenge as the \\textbf{Agent System Trilemma}: the inherent tension among achieving state-of-the-art performance, minimizing monetary cost, and ensuring rapid task completion. To dismantle this trilemma, we introduce EvoRoute, a self-evolving model ro",
+  "published": "2026-01-06",
+  "citations": 22,
+  "cites_src": "openalex-title",
+  "matched_title": "EvoRoute: Experience-Driven Self-Routing LLM Agent Systems",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2601.07206",
+  "direction": "语义路由",
+  "year": "2026",
+  "title": "LLMRouterBench: A Massive Benchmark and Unified Framework for LLM Routing",
+  "authors": [
+   "Hao Li",
+   "Yiqun Zhang",
+   "Zhaoyan Guo",
+   "Chenxu Wang",
+   "Shengji Tang",
+   "Qiaosheng Zhang",
+   "Yang Chen",
+   "Biqing Qi",
+   "Peng Ye",
+   "Lei Bai",
+   "Zhen Wang",
+   "Shuyue Hu"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2601.07206",
+  "url": "https://arxiv.org/abs/2601.07206",
+  "local_file": "论文PDF/语义路由/2026_LLMRouterBench__arXiv-2601.07206.pdf",
+  "docs": [
+   "01"
+  ],
+  "labels": [
+   "arXiv:2601.07206",
+   "LLMRouterBench (2026)"
+  ],
+  "abstract": "Large language model (LLM) routing assigns each query to the most suitable model from an ensemble. We introduce LLMRouterBench, a large-scale benchmark and unified framework for LLM routing. It comprises over 400K instances from 21 datasets and 33 models. Moreover, it provides comprehensive metrics for both performance-oriented routing and performance-cost trade-off routing, and integrates 10 representative routing baselines. Using LLMRouterBench, we systematically re-evaluate the field. While confirming strong model complementarity-the central premise of LLM routing-we find that many routing ",
+  "published": "2026-01-12",
+  "citations": 44,
+  "cites_src": "openalex-title",
+  "matched_title": "LLMRouterBench: A Massive Benchmark and Unified Framework for LLM Routing",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2601.17814",
+  "direction": "语义路由",
+  "year": "2026",
+  "title": "MMR-Bench: A Comprehensive Benchmark for Multimodal LLM Routing",
+  "authors": [
+   "Haoxuan Ma",
+   "Guannan Lai",
+   "Han-Jia Ye"
+  ],
+  "venue": "arXiv preprint",
+  "arxiv_id": "2601.17814",
+  "url": "https://arxiv.org/abs/2601.17814",
+  "local_file": "论文PDF/语义路由/2026_MMR-Bench__arXiv-2601.17814.pdf",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "MMR-Bench",
+   "arXiv:2601.17814",
+   "MMR-Bench (2026)"
+  ],
+  "abstract": "Multimodal large language models (MLLMs) have advanced rapidly, yet heterogeneity in architecture, alignment strategies, and efficiency means that no single model is uniformly superior across tasks. In practical deployments, workloads span lightweight OCR to complex multimodal reasoning; using one MLLM for all queries either over-provisions compute on easy instances or sacrifices accuracy on hard ones. Query-level model selection (routing) addresses this tension, but extending routing from text-only LLMs to MLLMs is nontrivial due to modality fusion, wide variation in computational cost across",
+  "published": "2026-01-25",
+  "citations": 16,
+  "cites_src": "openalex-title",
+  "matched_title": "MMR-Bench: A Comprehensive Benchmark for Multimodal LLM Routing",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2602.02823",
+  "direction": "语义路由",
+  "year": "2026",
+  "title": "R2-Router: A New Paradigm for LLM Routing with Reasoning",
+  "authors": [
+   "Jiaqi Xue",
+   "Qian Lou",
+   "Jiarong Xing",
+   "Heng Huang"
+  ],
+  "venue": "ICML 2026",
+  "arxiv_id": "2602.02823",
+  "url": "https://arxiv.org/abs/2602.02823",
+  "local_file": "论文PDF/语义路由/2026_R2-Router__arXiv-2602.02823.pdf",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "R2-Router",
+   "R2-Router (ICML 2026)",
+   "R2-Router",
+   "R2-Router"
+  ],
+  "abstract": "As LLMs proliferate with diverse capabilities and costs, LLM routing has emerged by learning to predict each LLM's quality and cost for a given query, then selecting the one with high quality and low cost. However, existing routers implicitly assume a single fixed quality and cost per LLM for each query, ignoring that the same LLM's quality varies with its output length. This causes routers to exclude powerful LLMs when their estimated cost exceeds the budget, missing the opportunity that these LLMs could still deliver high quality at reduced cost with shorter outputs. To address this, we intr",
+  "published": "2026-02-02",
+  "citations": 28,
+  "cites_src": "openalex-title",
+  "matched_title": "R2-Router: A New Paradigm for LLM Routing with Reasoning",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2603.04444",
+  "direction": "语义路由",
+  "year": "2026",
+  "title": "vLLM Semantic Router: Signal Driven Decision Routing for Mixture-of-Modality Models",
+  "authors": [
+   "Xunzhuo Liu",
+   "Huamin Chen",
+   "Samzong Lu",
+   "Yossi Ovadia",
+   "Guohong Wen",
+   "Hao Wu",
+   "Zhengda Tan",
+   "Jintao Zhang",
+   "Senan Zedan",
+   "Yehudit Kerido",
+   "Liav Weiss",
+   "Haichen Zhang",
+   "Bishen Yu",
+   "Asaad Balum",
+   "Noa Limoy",
+   "Abdallah Samara",
+   "Baofa Fan",
+   "Brent Salisbury",
+   "Ryan Cook",
+   "Zhijie Wang",
+   "Qiping Pan",
+   "Rehan Khan",
+   "Avishek Goswami",
+   "Houston H. Zhang",
+   "Shuyi Wang",
+   "Ziang Tang",
+   "Fang Han",
+   "Zohaib Hassan",
+   "Jianqiao Zheng",
+   "Avinash Changrani",
+   "Xue",
+   "Liu",
+   "Bowei He"
+  ],
+  "venue": "Technical Report",
+  "arxiv_id": "2603.04444",
+  "url": "https://arxiv.org/abs/2603.04444",
+  "local_file": "论文PDF/语义路由/2026_vLLM Semantic Router__arXiv-2603.04444.pdf",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "vLLM Semantic Router",
+   "vLLM Semantic Router (2026)",
+   "vLLM SR",
+   "arXiv:2603.04444"
+  ],
+  "abstract": "As large language models (LLMs) diversify across modalities, capabilities, and cost profiles, the problem of intelligent request routing: selecting the right model for each query at inference time, has become a critical systems challenge. We present vLLM Semantic Router, a signal-driven decision routing framework for Mixture-of-Modality (MoM) model deployments. The architecture follows two complementary Shannon-inspired views. In the information-theoretic regime, signal extraction reduces the entropy of \"which model?\" by distilling routing-relevant information from raw queries. In the Boolean-",
+  "published": "2026-02-23",
+  "citations": 13,
+  "cites_src": "openalex-title",
+  "matched_title": "vLLM Semantic Router: Signal Driven Decision Routing for Mixture-of-Modality Models",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2603.04445",
+  "direction": "语义路由",
+  "year": "2026",
+  "title": "Dynamic Model Routing and Cascading for Efficient LLM Inference: A Survey",
+  "authors": [
+   "Yasmin Moslem",
+   "John D. Kelleher"
+  ],
+  "venue": "TMLR (2026). Work funded by ADAPT Centre, Trinity College",
+  "arxiv_id": "2603.04445",
+  "url": "https://arxiv.org/abs/2603.04445",
+  "local_file": "论文PDF/语义路由/2026_Dynamic Model Routing and Cascading for Efficient LLM Inference_ A Survey__arXiv-2603.04445.pdf",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [
+   "Dynamic Model Routing and Cascading for Efficient LLM Inference (arXiv:2603.04445)",
+   "arXiv:2603.04445",
+   "Dynamic Model Routing and Cascading for Efficient LLM Inference (arXiv:2603.04445)"
+  ],
+  "abstract": "The rapid growth of large language models (LLMs) with diverse capabilities, costs, and domains has created a critical need for intelligent model selection at inference time. While smaller models suffice for routine queries, complex tasks demand more capable models. However, static model deployment does not account for the complexity and domain of incoming queries, leading to suboptimal performance and increased costs. Dynamic routing systems that adaptively select models based on query characteristics have emerged as a solution to this challenge. This survey provides a systematic analysis of m",
+  "published": "2026-02-23",
+  "citations": 45,
+  "cites_src": "openalex-title",
+  "matched_title": "Dynamic Model Routing and Cascading for Efficient LLM Inference: A Survey",
+  "match_score": 1.0
+ },
+ {
+  "key": "arXiv:2608.14641",
+  "direction": "语义路由",
+  "year": "2026",
+  "title": "Task- and Session-Level Model Routing: A Common-Interface Hybrid Evaluation of Four Open-Source Routers Across Four Benchmarks",
+  "authors": [
+   "Kiran N. Kumar",
+   "Santhosh K. Saminathan"
+  ],
+  "venue": "34 pages, 25 tables",
+  "arxiv_id": "2608.14641",
+  "url": "https://arxiv.org/abs/2608.14641",
+  "local_file": "论文PDF/语义路由/2026_Task- and Session-Level Model Routing__arXiv-2608.14641.pdf",
+  "docs": [
+   "01"
+  ],
+  "labels": [
+   "arXiv:2608.14641"
+  ],
+  "abstract": "Agentic systems increasingly delegate model selection to a router, yet open-source routers are usually evaluated with different tasks, candidate pools, and execution protocols, limiting direct comparison. We present a common measurement protocol and hybrid evaluation of four router implementations across RouterBench, BFCL v4, tau2-bench, and WebArena. We evaluate 290 frozen tasks against a locked matrix of 2,610 candidate outcomes. Three routers emit constant or near-constant tier assignments; only vLLM Semantic Router varies materially with prompt content, and it has the highest observed succ",
+  "published": "2026-07-28",
+  "citations": 2,
+  "cites_src": "openalex-title",
+  "matched_title": "Task- and Session-Level Model Routing: A Common-Interface Hybrid Evaluation of Four Open-Source Routers Across Four Benchmarks",
+  "match_score": 1.0
+ },
+ {
+  "key": "ACL:2026.findings-emnlp.2072",
+  "direction": "语义路由",
+  "year": "2026",
+  "title": "A Systematic Survey of Large Language Model Routing",
+  "authors": [],
+  "venue": "Findings of EMNLP 2026",
+  "arxiv_id": "",
+  "url": "https://aclanthology.org/2026.findings-emnlp.2072/",
+  "local_file": "论文PDF/语义路由/2026_A Systematic Survey of LLM Routing__EMNLP-2026.pdf",
+  "docs": [
+   "01",
+   "02"
+  ],
+  "labels": [],
+  "abstract": "",
+  "published": "",
+  "citations": 0,
+  "cites_src": "openalex-title",
+  "matched_title": "A Systematic Survey of Large Language Model Routing",
+  "match_score": 1.0
+ },
+ {
+  "key": "ACL:2026.findings-eacl.160",
+  "direction": "语义路由",
+  "year": "2026",
+  "title": "DeepSieve: Information Sieving via LLM-as-a-Knowledge-Router",
+  "authors": [],
+  "venue": "Findings of EACL 2026",
+  "arxiv_id": "",
+  "url": "https://aclanthology.org/2026.findings-eacl.160/",
+  "local_file": "论文PDF/语义路由/2026_DeepSieve__EACL-2026.pdf",
+  "docs": [
+   "01"
+  ],
+  "labels": [],
+  "abstract": "",
+  "published": "",
+  "citations": 13,
+  "cites_src": "openalex-title",
+  "matched_title": "DeepSieve: Information Sieving via LLM-as-a-Knowledge-Router",
+  "match_score": 1.0
+ }
+]

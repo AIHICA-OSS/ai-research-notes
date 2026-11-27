@@ -1,0 +1,2753 @@
+[
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "Aurelio Labs `semantic-router`",
+  "url": "https://github.com/aurelio-labs/semantic-router",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "RouteLLM",
+  "url": "https://arxiv.org/abs/2406.18665",
+  "kind": "arxiv",
+  "arxiv": "2406.18665"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "vLLM Semantic Router",
+  "url": "https://arxiv.org/abs/2603.04444",
+  "kind": "arxiv",
+  "arxiv": "2603.04444"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "R2-Router",
+  "url": "https://arxiv.org/abs/2602.02823",
+  "kind": "arxiv",
+  "arxiv": "2602.02823"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "Dynamic Model Routing and Cascading for Efficient LLM Inference (arXiv:2603.04445)",
+  "url": "https://arxiv.org/abs/2603.04445",
+  "kind": "arxiv",
+  "arxiv": "2603.04445"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "A Systematic Survey of Large Language Model Routing (Findings of EMNLP 2026)",
+  "url": "https://aclanthology.org/2026.findings-emnlp.2072.pdf",
+  "kind": "acl",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "Aurelio Labs `semantic-router`",
+  "url": "https://github.com/aurelio-labs/semantic-router",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "Hybrid LLM (ICLR 2024)",
+  "url": "https://arxiv.org/abs/2404.14618",
+  "kind": "arxiv",
+  "arxiv": "2404.14618"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "RouteLLM (ICLR 2025)",
+  "url": "https://arxiv.org/abs/2406.18665",
+  "kind": "arxiv",
+  "arxiv": "2406.18665"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "RouterDC (NeurIPS 2024)",
+  "url": "https://arxiv.org/abs/2409.19886",
+  "kind": "arxiv",
+  "arxiv": "2409.19886"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "EmbedLLM (ICLR 2025 Spotlight)",
+  "url": "https://arxiv.org/abs/2410.02223",
+  "kind": "arxiv",
+  "arxiv": "2410.02223"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "GraphRouter (ICLR 2025)",
+  "url": "https://arxiv.org/abs/2410.03834",
+  "kind": "arxiv",
+  "arxiv": "2410.03834"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "OmniRouter (2025)",
+  "url": "https://arxiv.org/abs/2502.20576",
+  "kind": "arxiv",
+  "arxiv": "2502.20576"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "R2-Router (ICML 2026)",
+  "url": "https://arxiv.org/abs/2602.02823",
+  "kind": "arxiv",
+  "arxiv": "2602.02823"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "FrugalGPT",
+  "url": "https://arxiv.org/abs/2305.05176",
+  "kind": "arxiv",
+  "arxiv": "2305.05176"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "arXiv:2603.04445",
+  "url": "https://arxiv.org/abs/2603.04445",
+  "kind": "arxiv",
+  "arxiv": "2603.04445"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "Router-R1 (NeurIPS 2025)",
+  "url": "https://arxiv.org/abs/2506.09033",
+  "kind": "arxiv",
+  "arxiv": "2506.09033"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "EvoRoute (2026)",
+  "url": "https://arxiv.org/abs/2601.02695",
+  "kind": "arxiv",
+  "arxiv": "2601.02695"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "DiSRouter (ICLR 2026)",
+  "url": "https://arxiv.org/abs/2510.19208",
+  "kind": "arxiv",
+  "arxiv": "2510.19208"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "DeepSieve (Findings of EACL 2026)",
+  "url": "https://aclanthology.org/2026.findings-eacl.160.pdf",
+  "kind": "acl",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "vLLM Semantic Router (2026)",
+  "url": "https://arxiv.org/abs/2603.04444",
+  "kind": "arxiv",
+  "arxiv": "2603.04444"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "LiteLLM Auto Router v2",
+  "url": "https://docs.litellm.ai/docs/proxy/auto_routing",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "semantic-router",
+  "url": "https://github.com/aurelio-labs/semantic-router",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "Hybrid LLM",
+  "url": "https://arxiv.org/abs/2404.14618",
+  "kind": "arxiv",
+  "arxiv": "2404.14618"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "RouteLLM",
+  "url": "https://arxiv.org/abs/2406.18665",
+  "kind": "arxiv",
+  "arxiv": "2406.18665"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "EmbedLLM",
+  "url": "https://arxiv.org/abs/2410.02223",
+  "kind": "arxiv",
+  "arxiv": "2410.02223"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "GraphRouter",
+  "url": "https://arxiv.org/abs/2410.03834",
+  "kind": "arxiv",
+  "arxiv": "2410.03834"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "FrugalGPT",
+  "url": "https://arxiv.org/abs/2305.05176",
+  "kind": "arxiv",
+  "arxiv": "2305.05176"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "OmniRouter",
+  "url": "https://arxiv.org/abs/2502.20576",
+  "kind": "arxiv",
+  "arxiv": "2502.20576"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "R2-Router",
+  "url": "https://arxiv.org/abs/2602.02823",
+  "kind": "arxiv",
+  "arxiv": "2602.02823"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "Router-R1",
+  "url": "https://arxiv.org/abs/2506.09033",
+  "kind": "arxiv",
+  "arxiv": "2506.09033"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "DiSRouter",
+  "url": "https://arxiv.org/abs/2510.19208",
+  "kind": "arxiv",
+  "arxiv": "2510.19208"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "vLLM SR",
+  "url": "https://arxiv.org/abs/2603.04444",
+  "kind": "arxiv",
+  "arxiv": "2603.04444"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "RouteLLM",
+  "url": "https://arxiv.org/abs/2406.18665",
+  "kind": "arxiv",
+  "arxiv": "2406.18665"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "RouteLLM",
+  "url": "https://arxiv.org/abs/2406.18665",
+  "kind": "arxiv",
+  "arxiv": "2406.18665"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "MMR-Bench",
+  "url": "https://arxiv.org/abs/2601.17814",
+  "kind": "arxiv",
+  "arxiv": "2601.17814"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "R2-Router",
+  "url": "https://arxiv.org/abs/2602.02823",
+  "kind": "arxiv",
+  "arxiv": "2602.02823"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "RouterArena",
+  "url": "https://arxiv.org/html/2510.00202v1",
+  "kind": "arxiv",
+  "arxiv": "2510.00202"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "arXiv:2403.12031",
+  "url": "https://arxiv.org/abs/2403.12031",
+  "kind": "arxiv",
+  "arxiv": "2403.12031"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "GitHub",
+  "url": "https://github.com/withmartian/routerbench",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "arXiv:2510.00202",
+  "url": "https://arxiv.org/html/2510.00202v1",
+  "kind": "arxiv",
+  "arxiv": "2510.00202"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "arXiv:2601.07206",
+  "url": "https://arxiv.org/abs/2601.07206",
+  "kind": "arxiv",
+  "arxiv": "2601.07206"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "arXiv:2601.17814",
+  "url": "https://arxiv.org/abs/2601.17814",
+  "kind": "arxiv",
+  "arxiv": "2601.17814"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "arXiv:2602.02823",
+  "url": "https://arxiv.org/abs/2602.02823",
+  "kind": "arxiv",
+  "arxiv": "2602.02823"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "EMNLP 2026 综述",
+  "url": "https://aclanthology.org/2026.findings-emnlp.2072.pdf",
+  "kind": "acl",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "LLMRouterBench (2026)",
+  "url": "https://arxiv.org/abs/2601.07206",
+  "kind": "arxiv",
+  "arxiv": "2601.07206"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "arXiv:2608.14641",
+  "url": "https://arxiv.org/html/2608.14641v1",
+  "kind": "arxiv",
+  "arxiv": "2608.14641"
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "ARES",
+  "url": "https://openreview.net/pdf?id=VbY7iyZuyN",
+  "kind": "openreview",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "EMNLP 2026 综述",
+  "url": "https://aclanthology.org/2026.findings-emnlp.2072.pdf",
+  "kind": "acl",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "GitHub",
+  "url": "https://github.com/aurelio-labs/semantic-router",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "官网",
+  "url": "https://www.aurelio.ai/semantic-router",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "GitHub",
+  "url": "https://github.com/lm-sys/routellm",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "博客",
+  "url": "https://www.lmsys.org/blog/2024-07-01-routellm/",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "GitHub",
+  "url": "https://github.com/vllm-project/semantic-router",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "官网",
+  "url": "https://vllm-sr.ai/",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "vLLM 博客",
+  "url": "https://vllm.ai/blog/2025-09-11-semantic-router",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "vLLM 集成文档",
+  "url": "https://docs.vllm.ai/projects/production-stack/en/latest/use_cases/semantic-router-integration.html",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "教程",
+  "url": "https://github.com/vllm-project/production-stack/blob/main/tutorials/24-semantic-router-integration.md",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "Routing 文档",
+  "url": "https://docs.litellm.ai/docs/routing",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "Auto Router",
+  "url": "https://docs.litellm.ai/docs/proxy/auto_routing",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "官网",
+  "url": "https://withmartian.com/",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "文档",
+  "url": "https://docs.withmartian.com/",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "RoRF",
+  "url": "https://github.com/Not-Diamond/RoRF",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "文档",
+  "url": "https://docs.notdiamond.ai/docs/router-training-quickstart",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "Awesome 列表",
+  "url": "https://github.com/Not-Diamond/awesome-ai-model-routing",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "文档",
+  "url": "https://openrouter.ai/docs/guides/routing/routers/auto-router",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "2026 公告",
+  "url": "https://openrouter.ai/blog/announcements/introducing-the-new-auto-router/",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "官网",
+  "url": "https://unify.ai/",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "GitHub",
+  "url": "https://github.com/unifyai",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "01_语义路由_技术概括介绍.md",
+  "label": "R2-Router 综述",
+  "url": "https://arxiv.org/abs/2602.02823",
+  "kind": "arxiv",
+  "arxiv": "2602.02823"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2305.05176",
+  "url": "https://arxiv.org/abs/2305.05176",
+  "kind": "arxiv",
+  "arxiv": "2305.05176"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "OpenReview",
+  "url": "https://openreview.net/forum?id=cSimKw5p6R",
+  "kind": "openreview",
+  "arxiv": null
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2404.14618",
+  "url": "https://arxiv.org/abs/2404.14618",
+  "kind": "arxiv",
+  "arxiv": "2404.14618"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "OpenReview",
+  "url": "https://openreview.net/forum?id=02f3mUtqnM",
+  "kind": "openreview",
+  "arxiv": null
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2403.12031",
+  "url": "https://arxiv.org/abs/2403.12031",
+  "kind": "arxiv",
+  "arxiv": "2403.12031"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/withmartian/routerbench",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2409.19886",
+  "url": "https://arxiv.org/abs/2409.19886",
+  "kind": "arxiv",
+  "arxiv": "2409.19886"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/shuhao02/RouterDC",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2406.18665",
+  "url": "https://arxiv.org/abs/2406.18665",
+  "kind": "arxiv",
+  "arxiv": "2406.18665"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/lm-sys/routellm",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2410.02223",
+  "url": "https://arxiv.org/abs/2410.02223",
+  "kind": "arxiv",
+  "arxiv": "2410.02223"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/richardzhuang0412/EmbedLLM",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2410.03834",
+  "url": "https://arxiv.org/abs/2410.03834",
+  "kind": "arxiv",
+  "arxiv": "2410.03834"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/ulab-uiuc/GraphRouter",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2502.20576",
+  "url": "https://arxiv.org/abs/2502.20576",
+  "kind": "arxiv",
+  "arxiv": "2502.20576"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "KDD PDF",
+  "url": "https://kdd.org/exploration_files/p107_Omnirouter_camera_ready.pdf",
+  "kind": "kdd",
+  "arxiv": null
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2506.09033",
+  "url": "https://arxiv.org/abs/2506.09033",
+  "kind": "arxiv",
+  "arxiv": "2506.09033"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2510.08731",
+  "url": "https://arxiv.org/abs/2510.08731",
+  "kind": "arxiv",
+  "arxiv": "2510.08731"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2603.04444",
+  "url": "https://arxiv.org/abs/2603.04444",
+  "kind": "arxiv",
+  "arxiv": "2603.04444"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2510.19208",
+  "url": "https://arxiv.org/abs/2510.19208",
+  "kind": "arxiv",
+  "arxiv": "2510.19208"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2602.02823",
+  "url": "https://arxiv.org/abs/2602.02823",
+  "kind": "arxiv",
+  "arxiv": "2602.02823"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "OpenReview",
+  "url": "https://openreview.net/pdf?id=S3m1tSp8F4",
+  "kind": "openreview",
+  "arxiv": null
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2601.02695",
+  "url": "https://arxiv.org/abs/2601.02695",
+  "kind": "arxiv",
+  "arxiv": "2601.02695"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2305.05176",
+  "url": "https://arxiv.org/abs/2305.05176",
+  "kind": "arxiv",
+  "arxiv": "2305.05176"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2404.14618",
+  "url": "https://arxiv.org/abs/2404.14618",
+  "kind": "arxiv",
+  "arxiv": "2404.14618"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2403.12031",
+  "url": "https://arxiv.org/abs/2403.12031",
+  "kind": "arxiv",
+  "arxiv": "2403.12031"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2409.19886",
+  "url": "https://arxiv.org/abs/2409.19886",
+  "kind": "arxiv",
+  "arxiv": "2409.19886"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2406.18665",
+  "url": "https://arxiv.org/abs/2406.18665",
+  "kind": "arxiv",
+  "arxiv": "2406.18665"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2410.02223",
+  "url": "https://arxiv.org/abs/2410.02223",
+  "kind": "arxiv",
+  "arxiv": "2410.02223"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2410.03834",
+  "url": "https://arxiv.org/abs/2410.03834",
+  "kind": "arxiv",
+  "arxiv": "2410.03834"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2502.20576",
+  "url": "https://arxiv.org/abs/2502.20576",
+  "kind": "arxiv",
+  "arxiv": "2502.20576"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2506.09033",
+  "url": "https://arxiv.org/abs/2506.09033",
+  "kind": "arxiv",
+  "arxiv": "2506.09033"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2510.08731",
+  "url": "https://arxiv.org/abs/2510.08731",
+  "kind": "arxiv",
+  "arxiv": "2510.08731"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2603.04444",
+  "url": "https://arxiv.org/abs/2603.04444",
+  "kind": "arxiv",
+  "arxiv": "2603.04444"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2510.19208",
+  "url": "https://arxiv.org/abs/2510.19208",
+  "kind": "arxiv",
+  "arxiv": "2510.19208"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "RouterArena",
+  "url": "https://arxiv.org/html/2510.00202v1",
+  "kind": "arxiv",
+  "arxiv": "2510.00202"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "arXiv:2602.02823",
+  "url": "https://arxiv.org/abs/2602.02823",
+  "kind": "arxiv",
+  "arxiv": "2602.02823"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "Dynamic Model Routing and Cascading for Efficient LLM Inference (arXiv:2603.04445)",
+  "url": "https://arxiv.org/abs/2603.04445",
+  "kind": "arxiv",
+  "arxiv": "2603.04445"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "A Systematic Survey of Large Language Model Routing (Findings of EMNLP 2026)",
+  "url": "https://aclanthology.org/2026.findings-emnlp.2072.pdf",
+  "kind": "acl",
+  "arxiv": null
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "R2-Router",
+  "url": "https://arxiv.org/abs/2602.02823",
+  "kind": "arxiv",
+  "arxiv": "2602.02823"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "vLLM Semantic Router",
+  "url": "https://arxiv.org/abs/2510.08731",
+  "kind": "arxiv",
+  "arxiv": "2510.08731"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "OpenRouter Auto Router",
+  "url": "https://openrouter.ai/docs/guides/routing/routers/auto-router",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "MMR-Bench (2026)",
+  "url": "https://arxiv.org/abs/2601.17814",
+  "kind": "arxiv",
+  "arxiv": "2601.17814"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "vLLM Semantic Router MoM",
+  "url": "https://arxiv.org/abs/2603.04444",
+  "kind": "arxiv",
+  "arxiv": "2603.04444"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "Router-R1",
+  "url": "https://arxiv.org/abs/2506.09033",
+  "kind": "arxiv",
+  "arxiv": "2506.09033"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "EvoRoute",
+  "url": "https://arxiv.org/abs/2601.02695",
+  "kind": "arxiv",
+  "arxiv": "2601.02695"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "DiSRouter",
+  "url": "https://arxiv.org/abs/2510.19208",
+  "kind": "arxiv",
+  "arxiv": "2510.19208"
+ },
+ {
+  "doc": "02_语义路由_前沿论文与技术.md",
+  "label": "ARES",
+  "url": "https://openreview.net/pdf?id=VbY7iyZuyN",
+  "kind": "openreview",
+  "arxiv": null
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "DeepAR",
+  "url": "https://arxiv.org/abs/1704.04110",
+  "kind": "arxiv",
+  "arxiv": "1704.04110"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "Informer",
+  "url": "https://arxiv.org/abs/2012.07436",
+  "kind": "arxiv",
+  "arxiv": "2012.07436"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "TimeXer",
+  "url": "https://arxiv.org/abs/2402.19072",
+  "kind": "arxiv",
+  "arxiv": "2402.19072"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "TimesFM-3",
+  "url": "https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/",
+  "kind": "blog",
+  "arxiv": null
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "TimesFM",
+  "url": "https://arxiv.org/abs/2310.10688",
+  "kind": "arxiv",
+  "arxiv": "2310.10688"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "TTM",
+  "url": "https://arxiv.org/abs/2401.03955",
+  "kind": "arxiv",
+  "arxiv": "2401.03955"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "Prophet (Taylor & Letham, 2017/2018)",
+  "url": "https://www.researchgate.net/publication/344989540_Forecasting_at_scale",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "LightGBM",
+  "url": "https://arxiv.org/pdf/2203.06848",
+  "kind": "arxiv",
+  "arxiv": "2203.06848"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "INFORMS Demand Forecasting Study",
+  "url": "https://pubsonline.informs.org/doi/10.1287/inte.2024.0126",
+  "kind": "informs",
+  "arxiv": null
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "DeepAR (Salinas et al., 2017/2020)",
+  "url": "https://arxiv.org/abs/1704.04110",
+  "kind": "arxiv",
+  "arxiv": "1704.04110"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "N-BEATS (ICLR 2020)",
+  "url": "https://arxiv.org/abs/1905.10437",
+  "kind": "arxiv",
+  "arxiv": "1905.10437"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "N-HiTS (AAAI 2023)",
+  "url": "https://arxiv.org/html/2201.12886v6",
+  "kind": "arxiv",
+  "arxiv": "2201.12886"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "Informer (AAAI 2021)",
+  "url": "https://arxiv.org/abs/2012.07436",
+  "kind": "arxiv",
+  "arxiv": "2012.07436"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "Autoformer (NeurIPS 2021)",
+  "url": "https://arxiv.org/html/2106.13008v5",
+  "kind": "arxiv",
+  "arxiv": "2106.13008"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "PatchTST (ICLR 2023)",
+  "url": "https://arxiv.org/abs/2211.14730",
+  "kind": "arxiv",
+  "arxiv": "2211.14730"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "iTransformer (ICLR 2024 Spotlight)",
+  "url": "https://arxiv.org/html/2310.06625v4",
+  "kind": "arxiv",
+  "arxiv": "2310.06625"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "TimeXer (NeurIPS 2024)",
+  "url": "https://arxiv.org/abs/2402.19072",
+  "kind": "arxiv",
+  "arxiv": "2402.19072"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "DLinear (AAAI 2023)",
+  "url": "https://arxiv.org/abs/2205.13504",
+  "kind": "arxiv",
+  "arxiv": "2205.13504"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "TimeMixer (ICLR 2024)",
+  "url": "https://arxiv.org/abs/2405.14616",
+  "kind": "arxiv",
+  "arxiv": "2405.14616"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "TimeMixer++ (ICLR 2025 Oral)",
+  "url": "https://arxiv.org/abs/2410.16032",
+  "kind": "arxiv",
+  "arxiv": "2410.16032"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "S-Mamba (2024)",
+  "url": "https://arxiv.org/abs/2403.11144",
+  "kind": "arxiv",
+  "arxiv": "2403.11144"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "TiRex (NeurIPS 2025)",
+  "url": "https://arxiv.org/abs/2505.23719",
+  "kind": "arxiv",
+  "arxiv": "2505.23719"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "Chronos",
+  "url": "https://arxiv.org/abs/2403.07815",
+  "kind": "arxiv",
+  "arxiv": "2403.07815"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "TimesFM-3",
+  "url": "https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/",
+  "kind": "blog",
+  "arxiv": null
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "Chronos-2",
+  "url": "https://arxiv.org/abs/2510.15821",
+  "kind": "arxiv",
+  "arxiv": "2510.15821"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "Moirai 2.0",
+  "url": "https://arxiv.org/abs/2511.11698",
+  "kind": "arxiv",
+  "arxiv": "2511.11698"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "Sundial",
+  "url": "https://arxiv.org/abs/2502.00816",
+  "kind": "arxiv",
+  "arxiv": "2502.00816"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "Aurora",
+  "url": "https://arxiv.org/abs/2509.22295",
+  "kind": "arxiv",
+  "arxiv": "2509.22295"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "TabPFN-TS",
+  "url": "https://arxiv.org/abs/2501.02945",
+  "kind": "arxiv",
+  "arxiv": "2501.02945"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "Toto 2.0",
+  "url": "https://arxiv.org/html/2605.20119v2",
+  "kind": "arxiv",
+  "arxiv": "2605.20119"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "RevIN (ICLR 2022)",
+  "url": "https://openreview.net/forum?id=cGDAkQo1C0p",
+  "kind": "openreview",
+  "arxiv": null
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "TimesFM-3",
+  "url": "https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/",
+  "kind": "blog",
+  "arxiv": null
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "Chronos-2",
+  "url": "https://arxiv.org/abs/2510.15821",
+  "kind": "arxiv",
+  "arxiv": "2510.15821"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "TimesFM-3",
+  "url": "https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/",
+  "kind": "blog",
+  "arxiv": null
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "TiRex",
+  "url": "https://arxiv.org/abs/2505.23719",
+  "kind": "arxiv",
+  "arxiv": "2505.23719"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "Prophet",
+  "url": "https://www.researchgate.net/publication/344989540_Forecasting_at_scale",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "LightGBM",
+  "url": "https://arxiv.org/pdf/2203.06848",
+  "kind": "arxiv",
+  "arxiv": "2203.06848"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "PatchTST",
+  "url": "https://arxiv.org/abs/2211.14730",
+  "kind": "arxiv",
+  "arxiv": "2211.14730"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "iTransformer",
+  "url": "https://arxiv.org/html/2310.06625v4",
+  "kind": "arxiv",
+  "arxiv": "2310.06625"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "TimeXer",
+  "url": "https://arxiv.org/abs/2402.19072",
+  "kind": "arxiv",
+  "arxiv": "2402.19072"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "DLinear",
+  "url": "https://arxiv.org/abs/2205.13504",
+  "kind": "arxiv",
+  "arxiv": "2205.13504"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "TimeMixer++",
+  "url": "https://arxiv.org/abs/2410.16032",
+  "kind": "arxiv",
+  "arxiv": "2410.16032"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "TiRex",
+  "url": "https://arxiv.org/abs/2505.23719",
+  "kind": "arxiv",
+  "arxiv": "2505.23719"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "TimesFM-3",
+  "url": "https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/",
+  "kind": "blog",
+  "arxiv": null
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "Chronos-2",
+  "url": "https://arxiv.org/abs/2510.15821",
+  "kind": "arxiv",
+  "arxiv": "2510.15821"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "Moirai 2.0",
+  "url": "https://arxiv.org/abs/2511.11698",
+  "kind": "arxiv",
+  "arxiv": "2511.11698"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "Sundial",
+  "url": "https://arxiv.org/abs/2502.00816",
+  "kind": "arxiv",
+  "arxiv": "2502.00816"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "Informer",
+  "url": "https://arxiv.org/abs/2012.07436",
+  "kind": "arxiv",
+  "arxiv": "2012.07436"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "iTransformer",
+  "url": "https://arxiv.org/html/2310.06625v4",
+  "kind": "arxiv",
+  "arxiv": "2310.06625"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "Monash Archive",
+  "url": "https://arxiv.org/pdf/2105.06643",
+  "kind": "arxiv",
+  "arxiv": "2105.06643"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "arXiv:2410.10393",
+  "url": "https://arxiv.org/html/2410.10393v2",
+  "kind": "arxiv",
+  "arxiv": "2410.10393"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "GitHub",
+  "url": "https://github.com/SalesforceAIResearch/gift-eval",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "arXiv:2509.26468",
+  "url": "https://arxiv.org/pdf/2509.26468",
+  "kind": "arxiv",
+  "arxiv": "2509.26468"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "GitHub",
+  "url": "https://github.com/autogluon/fev",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "arXiv:2505.14766",
+  "url": "https://arxiv.org/abs/2505.14766",
+  "kind": "arxiv",
+  "arxiv": "2505.14766"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "arXiv:2602.12147",
+  "url": "https://arxiv.org/html/2602.12147v4",
+  "kind": "arxiv",
+  "arxiv": "2602.12147"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "arXiv:2610.17794",
+  "url": "https://arxiv.org/html/2610.17794v1",
+  "kind": "arxiv",
+  "arxiv": "2610.17794"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "博客",
+  "url": "https://www.salesforce.com/blog/gift-eval-ctx/",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "GIFT-Eval",
+  "url": "https://arxiv.org/html/2410.10393v2",
+  "kind": "arxiv",
+  "arxiv": "2410.10393"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "fev-bench",
+  "url": "https://arxiv.org/pdf/2509.26468",
+  "kind": "arxiv",
+  "arxiv": "2509.26468"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "fev-bench",
+  "url": "https://arxiv.org/pdf/2509.26468",
+  "kind": "arxiv",
+  "arxiv": "2509.26468"
+ },
+ {
+  "doc": "03_时序预测_技术概括介绍.md",
+  "label": "GIFT-Eval",
+  "url": "https://arxiv.org/html/2410.10393v2",
+  "kind": "arxiv",
+  "arxiv": "2410.10393"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "1.0 论文",
+  "url": "https://arxiv.org/abs/2310.10688",
+  "kind": "arxiv",
+  "arxiv": "2310.10688"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "3.0 博客",
+  "url": "https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/",
+  "kind": "blog",
+  "arxiv": null
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/google-research/timesfm",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "1.0",
+  "url": "https://arxiv.org/abs/2403.07815",
+  "kind": "arxiv",
+  "arxiv": "2403.07815"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Chronos-2",
+  "url": "https://arxiv.org/abs/2510.15821",
+  "kind": "arxiv",
+  "arxiv": "2510.15821"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "2026 扩展版",
+  "url": "https://arxiv.org/html/2610.41956v1",
+  "kind": "arxiv",
+  "arxiv": "2610.41956"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/amazon-science/chronos-forecasting",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "1.0",
+  "url": "https://arxiv.org/abs/2402.02592",
+  "kind": "arxiv",
+  "arxiv": "2402.02592"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "MoE",
+  "url": "https://arxiv.org/abs/2410.10469",
+  "kind": "arxiv",
+  "arxiv": "2410.10469"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "2.0",
+  "url": "https://arxiv.org/abs/2511.11698",
+  "kind": "arxiv",
+  "arxiv": "2511.11698"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/SalesforceAIResearch/uni2ts",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "arXiv:2401.03955",
+  "url": "https://arxiv.org/abs/2401.03955",
+  "kind": "arxiv",
+  "arxiv": "2401.03955"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Hugging Face",
+  "url": "https://huggingface.co/ibm-granite/granite-timeseries-ttm-r2",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "arXiv:2409.16040",
+  "url": "https://arxiv.org/abs/2409.16040",
+  "kind": "arxiv",
+  "arxiv": "2409.16040"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/Time-MoE/Time-MoE",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Timer",
+  "url": "https://arxiv.org/abs/2402.02368",
+  "kind": "arxiv",
+  "arxiv": "2402.02368"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Timer-XL",
+  "url": "https://arxiv.org/abs/2410.04803",
+  "kind": "arxiv",
+  "arxiv": "2410.04803"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/thuml/Timer-XL",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "arXiv:2502.00816",
+  "url": "https://arxiv.org/abs/2502.00816",
+  "kind": "arxiv",
+  "arxiv": "2502.00816"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/thuml/Sundial",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "arXiv:2501.02945",
+  "url": "https://arxiv.org/abs/2501.02945",
+  "kind": "arxiv",
+  "arxiv": "2501.02945"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/PriorLabs/tabpfn-time-series",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "arXiv:2402.19072",
+  "url": "https://arxiv.org/abs/2402.19072",
+  "kind": "arxiv",
+  "arxiv": "2402.19072"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "OpenReview",
+  "url": "https://openreview.net/forum?id=INAeUQ04lT",
+  "kind": "openreview",
+  "arxiv": null
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "arXiv:2410.16032",
+  "url": "https://arxiv.org/abs/2410.16032",
+  "kind": "arxiv",
+  "arxiv": "2410.16032"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/kwuking/TimeMixer",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "1.0",
+  "url": "https://arxiv.org/abs/2505.14766",
+  "kind": "arxiv",
+  "arxiv": "2505.14766"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "2.0",
+  "url": "https://arxiv.org/html/2605.20119v2",
+  "kind": "arxiv",
+  "arxiv": "2605.20119"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/datadog/toto",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "arXiv:2505.23719",
+  "url": "https://arxiv.org/abs/2505.23719",
+  "kind": "arxiv",
+  "arxiv": "2505.23719"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/NX-AI/tirex",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "arXiv:2509.22295",
+  "url": "https://arxiv.org/abs/2509.22295",
+  "kind": "arxiv",
+  "arxiv": "2509.22295"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/decisionintelligence/Aurora",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "TimesFM 1.0 (ICML 2024)",
+  "url": "https://arxiv.org/abs/2310.10688",
+  "kind": "arxiv",
+  "arxiv": "2310.10688"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "TimesFM 2.0",
+  "url": "https://huggingface.co/google/timesfm-2.0-500m-pytorch",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "TimesFM 2.5",
+  "url": "https://huggingface.co/google/timesfm-2.5-200m-pytorch",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "TimesFM-3",
+  "url": "https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/",
+  "kind": "blog",
+  "arxiv": null
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "GIFT-Eval",
+  "url": "https://arxiv.org/html/2410.10393v2",
+  "kind": "arxiv",
+  "arxiv": "2410.10393"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "fev-bench",
+  "url": "https://arxiv.org/pdf/2509.26468",
+  "kind": "arxiv",
+  "arxiv": "2509.26468"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "TIME",
+  "url": "https://arxiv.org/html/2602.12147v4",
+  "kind": "arxiv",
+  "arxiv": "2602.12147"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "BigQuery TimesFM 3.0 公告",
+  "url": "https://cloud.google.com/blog/products/data-analytics/bigquery-timesfm-3-0-with-multivariate-time-series-forecasting",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Chronos (TMLR 2024)",
+  "url": "https://arxiv.org/abs/2403.07815",
+  "kind": "arxiv",
+  "arxiv": "2403.07815"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Chronos-2 (arXiv:2510.15821)",
+  "url": "https://arxiv.org/abs/2510.15821",
+  "kind": "arxiv",
+  "arxiv": "2510.15821"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "2026 扩展版",
+  "url": "https://arxiv.org/html/2610.41956v1",
+  "kind": "arxiv",
+  "arxiv": "2610.41956"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Chronos-2 论文",
+  "url": "https://arxiv.org/html/2610.41956v1",
+  "kind": "arxiv",
+  "arxiv": "2610.41956"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Moirai 1.0 (ICML 2024 Oral)",
+  "url": "https://arxiv.org/abs/2402.02592",
+  "kind": "arxiv",
+  "arxiv": "2402.02592"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Moirai-MoE (2024.10)",
+  "url": "https://arxiv.org/abs/2410.10469",
+  "kind": "arxiv",
+  "arxiv": "2410.10469"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Moirai 2.0 (2025.11)",
+  "url": "https://arxiv.org/abs/2511.11698",
+  "kind": "arxiv",
+  "arxiv": "2511.11698"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "IBM TTM (NeurIPS 2024)",
+  "url": "https://arxiv.org/abs/2401.03955",
+  "kind": "arxiv",
+  "arxiv": "2401.03955"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Hugging Face",
+  "url": "https://huggingface.co/ibm-research/ttm-research-r2",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Time-MoE (ICLR 2025 Spotlight)",
+  "url": "https://arxiv.org/abs/2409.16040",
+  "kind": "arxiv",
+  "arxiv": "2409.16040"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Timer-XL (ICLR 2025)",
+  "url": "https://arxiv.org/abs/2410.04803",
+  "kind": "arxiv",
+  "arxiv": "2410.04803"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Sundial (ICML 2025 Oral)",
+  "url": "https://arxiv.org/abs/2502.00816",
+  "kind": "arxiv",
+  "arxiv": "2502.00816"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Timer-S1",
+  "url": "https://www.researchgate.net/publication/401600997_Timer-S1_A_Billion-Scale_Time_Series_Foundation_Model_with_Serial_Scaling",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "TimeXer (NeurIPS 2024)",
+  "url": "https://arxiv.org/abs/2402.19072",
+  "kind": "arxiv",
+  "arxiv": "2402.19072"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Toto 1.0 (NeurIPS 2025)",
+  "url": "https://arxiv.org/abs/2505.14766",
+  "kind": "arxiv",
+  "arxiv": "2505.14766"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Toto 2.0 (2026)",
+  "url": "https://arxiv.org/html/2605.20119v2",
+  "kind": "arxiv",
+  "arxiv": "2605.20119"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "TempoPFN",
+  "url": "https://arxiv.org/html/2510.25502v1",
+  "kind": "arxiv",
+  "arxiv": "2510.25502"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "TiRex (NeurIPS 2025)",
+  "url": "https://arxiv.org/abs/2505.23719",
+  "kind": "arxiv",
+  "arxiv": "2505.23719"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "TabPFN-TS (2025–2026)",
+  "url": "https://arxiv.org/abs/2501.02945",
+  "kind": "arxiv",
+  "arxiv": "2501.02945"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "TimeMixer++ (ICLR 2025 Oral)",
+  "url": "https://arxiv.org/abs/2410.16032",
+  "kind": "arxiv",
+  "arxiv": "2410.16032"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Aurora (ICLR 2026)",
+  "url": "https://arxiv.org/abs/2509.22295",
+  "kind": "arxiv",
+  "arxiv": "2509.22295"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "TimesFM-3",
+  "url": "https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/",
+  "kind": "blog",
+  "arxiv": null
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Chronos-2",
+  "url": "https://arxiv.org/abs/2510.15821",
+  "kind": "arxiv",
+  "arxiv": "2510.15821"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Moirai 2.0",
+  "url": "https://arxiv.org/abs/2511.11698",
+  "kind": "arxiv",
+  "arxiv": "2511.11698"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Sundial",
+  "url": "https://arxiv.org/abs/2502.00816",
+  "kind": "arxiv",
+  "arxiv": "2502.00816"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Aurora",
+  "url": "https://arxiv.org/abs/2509.22295",
+  "kind": "arxiv",
+  "arxiv": "2509.22295"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "TabPFN-TS",
+  "url": "https://arxiv.org/abs/2501.02945",
+  "kind": "arxiv",
+  "arxiv": "2501.02945"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Chronos-2",
+  "url": "https://arxiv.org/html/2610.41956v1",
+  "kind": "arxiv",
+  "arxiv": "2610.41956"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Toto 2.0",
+  "url": "https://arxiv.org/html/2605.20119v2",
+  "kind": "arxiv",
+  "arxiv": "2605.20119"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "TiRex",
+  "url": "https://arxiv.org/abs/2505.23719",
+  "kind": "arxiv",
+  "arxiv": "2505.23719"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "Time-MoE",
+  "url": "https://arxiv.org/abs/2409.16040",
+  "kind": "arxiv",
+  "arxiv": "2409.16040"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "TTM",
+  "url": "https://arxiv.org/abs/2401.03955",
+  "kind": "arxiv",
+  "arxiv": "2401.03955"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "fev-bench",
+  "url": "https://arxiv.org/pdf/2509.26468",
+  "kind": "arxiv",
+  "arxiv": "2509.26468"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "TIME (2026)",
+  "url": "https://arxiv.org/html/2602.12147v4",
+  "kind": "arxiv",
+  "arxiv": "2602.12147"
+ },
+ {
+  "doc": "04_时序预测_前沿论文与技术.md",
+  "label": "GIFT-Eval-CTX (2026)",
+  "url": "https://arxiv.org/html/2610.17794v1",
+  "kind": "arxiv",
+  "arxiv": "2610.17794"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "Chandola et al., ACM Computing Surveys 2009",
+  "url": "https://scispace.com/papers/anomaly-detection-a-survey-1x33g9m0a3",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "Isolation-Based AD Survey, 2024",
+  "url": "https://arxiv.org/html/2403.10802v1",
+  "kind": "arxiv",
+  "arxiv": "2403.10802"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "TAB Survey, VLDB 2025",
+  "url": "https://arxiv.org/html/2506.18046v1",
+  "kind": "arxiv",
+  "arxiv": "2506.18046"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "ADBench",
+  "url": "https://arxiv.org/html/2206.09426v2",
+  "kind": "arxiv",
+  "arxiv": "2206.09426"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "FoMo-0D",
+  "url": "https://arxiv.org/abs/2409.05672",
+  "kind": "arxiv",
+  "arxiv": "2409.05672"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "Dinomaly",
+  "url": "https://arxiv.org/abs/2405.14325",
+  "kind": "arxiv",
+  "arxiv": "2405.14325"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "WinCLIP",
+  "url": "https://arxiv.org/abs/2303.14814",
+  "kind": "arxiv",
+  "arxiv": "2303.14814"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "AnomalyCLIP",
+  "url": "https://arxiv.org/abs/2310.18961",
+  "kind": "arxiv",
+  "arxiv": "2310.18961"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "MuSc",
+  "url": "https://arxiv.org/abs/2401.16753",
+  "kind": "arxiv",
+  "arxiv": "2401.16753"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "VisualAD",
+  "url": "https://arxiv.org/abs/2603.07952",
+  "kind": "arxiv",
+  "arxiv": "2603.07952"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "Isolation Forest (ICDM 2008)",
+  "url": "https://www.semanticscholar.org/paper/Isolation-Based-Anomaly-Detection-Liu-Ting/dcd9f5d61bc9a70c40be84a8d78fbee822ffcd9e",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "Adapting PFNs for TAD, 2026",
+  "url": "https://arxiv.org/html/2610.06693v1",
+  "kind": "arxiv",
+  "arxiv": "2610.06693"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "Deep SVDD (ICML 2018)",
+  "url": "https://proceedings.mlr.press/v80/ruff18a.html",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "DAGMM (ICLR 2018)",
+  "url": "https://openreview.net/forum?id=BJJLHbb0-",
+  "kind": "openreview",
+  "arxiv": null
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "FoMo-0D (2024/2025)",
+  "url": "https://arxiv.org/abs/2409.05672",
+  "kind": "arxiv",
+  "arxiv": "2409.05672"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "PyOD (JMLR 2019)",
+  "url": "https://www.jmlr.org/papers/volume20/19-011/19-011.pdf",
+  "kind": "jmlr",
+  "arxiv": null
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "GitHub",
+  "url": "https://github.com/yzhao062/pyod",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "PyOD 2 (2024)",
+  "url": "https://arxiv.org/abs/2412.12154",
+  "kind": "arxiv",
+  "arxiv": "2412.12154"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "AD-AGENT",
+  "url": "https://usc-fortis.github.io/AD-AGENT/",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "OmniAnomaly (KDD 2019)",
+  "url": "https://www.kdd.org/kdd2019/accepted-papers/view/robust-anomaly-detection-for-multivariate-time-series-through-stochastic-re",
+  "kind": "kdd",
+  "arxiv": null
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "TranAD (VLDB 2022)",
+  "url": "https://arxiv.org/abs/2201.07284",
+  "kind": "arxiv",
+  "arxiv": "2201.07284"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "Anomaly Transformer (ICLR 2022)",
+  "url": "https://arxiv.org/abs/2110.02642",
+  "kind": "arxiv",
+  "arxiv": "2110.02642"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "CATCH (ICLR 2025)",
+  "url": "https://arxiv.org/abs/2410.12261",
+  "kind": "arxiv",
+  "arxiv": "2410.12261"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "CrossAD (NeurIPS 2025)",
+  "url": "https://arxiv.org/abs/2510.12489",
+  "kind": "arxiv",
+  "arxiv": "2510.12489"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "MOMENT (ICML 2024)",
+  "url": "https://arxiv.org/abs/2402.03885",
+  "kind": "arxiv",
+  "arxiv": "2402.03885"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "DADA (2025)",
+  "url": "https://arxiv.org/html/2405.15273v4",
+  "kind": "arxiv",
+  "arxiv": "2405.15273"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "Adapting FMs for TSAD, 2026",
+  "url": "https://arxiv.org/html/2610.06453v1",
+  "kind": "arxiv",
+  "arxiv": "2610.06453"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "PaDiM (ICPR 2021)",
+  "url": "https://arxiv.org/abs/2011.08785",
+  "kind": "arxiv",
+  "arxiv": "2011.08785"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "PatchCore (CVPR 2022)",
+  "url": "https://arxiv.org/abs/2106.08265",
+  "kind": "arxiv",
+  "arxiv": "2106.08265"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "STFPM (BMVC 2021)",
+  "url": "https://arxiv.org/abs/2103.04257",
+  "kind": "arxiv",
+  "arxiv": "2103.04257"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "SimpleNet (CVPR 2023)",
+  "url": "https://arxiv.org/abs/2303.15140",
+  "kind": "arxiv",
+  "arxiv": "2303.15140"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "Dinomaly (CVPR 2025)",
+  "url": "https://arxiv.org/abs/2405.14325",
+  "kind": "arxiv",
+  "arxiv": "2405.14325"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "WinCLIP",
+  "url": "https://arxiv.org/abs/2303.14814",
+  "kind": "arxiv",
+  "arxiv": "2303.14814"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "AnomalyCLIP",
+  "url": "https://arxiv.org/abs/2310.18961",
+  "kind": "arxiv",
+  "arxiv": "2310.18961"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "MuSc",
+  "url": "https://arxiv.org/abs/2401.16753",
+  "kind": "arxiv",
+  "arxiv": "2401.16753"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "VisualAD",
+  "url": "https://arxiv.org/abs/2603.07952",
+  "kind": "arxiv",
+  "arxiv": "2603.07952"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "Anomalib",
+  "url": "https://www.codemajin.net/anomalib-image-anomaly-detection/",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "GADBench (NeurIPS 2023)",
+  "url": "https://arxiv.org/abs/2306.12251",
+  "kind": "arxiv",
+  "arxiv": "2306.12251"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "arXiv:2601.17301",
+  "url": "https://arxiv.org/pdf/2601.17301",
+  "kind": "arxiv",
+  "arxiv": "2601.17301"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "DeepLog (ACM CCS 2017)",
+  "url": "https://users.cs.utah.edu/~lifeifei/papers/deeplog.pdf",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "TU Delft 2026",
+  "url": "https://repository.tudelft.nl/file/File_368e65a3-682c-489a-9040-d1dbd32018bb",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "Isolation Forest",
+  "url": "https://www.semanticscholar.org/paper/Isolation-Based-Anomaly-Detection-Liu-Ting/dcd9f5d61bc9a70c40be84a8d78fbee822ffcd9e",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "FoMo-0D",
+  "url": "https://arxiv.org/abs/2409.05672",
+  "kind": "arxiv",
+  "arxiv": "2409.05672"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "FoMo-X",
+  "url": "https://arxiv.org/html/2603.17570v1",
+  "kind": "arxiv",
+  "arxiv": "2603.17570"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "OmniAnomaly",
+  "url": "https://www.kdd.org/kdd2019/accepted-papers/view/robust-anomaly-detection-for-multivariate-time-series-through-stochastic-re",
+  "kind": "kdd",
+  "arxiv": null
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "CATCH",
+  "url": "https://arxiv.org/abs/2410.12261",
+  "kind": "arxiv",
+  "arxiv": "2410.12261"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "CrossAD",
+  "url": "https://arxiv.org/abs/2510.12489",
+  "kind": "arxiv",
+  "arxiv": "2510.12489"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "MOMENT",
+  "url": "https://arxiv.org/abs/2402.03885",
+  "kind": "arxiv",
+  "arxiv": "2402.03885"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "DADA",
+  "url": "https://arxiv.org/html/2405.15273v4",
+  "kind": "arxiv",
+  "arxiv": "2405.15273"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "PatchCore",
+  "url": "https://arxiv.org/abs/2106.08265",
+  "kind": "arxiv",
+  "arxiv": "2106.08265"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "SimpleNet",
+  "url": "https://arxiv.org/abs/2303.15140",
+  "kind": "arxiv",
+  "arxiv": "2303.15140"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "Dinomaly",
+  "url": "https://arxiv.org/abs/2405.14325",
+  "kind": "arxiv",
+  "arxiv": "2405.14325"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "AnomalyCLIP",
+  "url": "https://arxiv.org/abs/2310.18961",
+  "kind": "arxiv",
+  "arxiv": "2310.18961"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "VisualAD",
+  "url": "https://arxiv.org/abs/2603.07952",
+  "kind": "arxiv",
+  "arxiv": "2603.07952"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "VisA (ECCV 2022)",
+  "url": "https://arxiv.org/abs/2207.14315",
+  "kind": "arxiv",
+  "arxiv": "2207.14315"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "Kim et al. (AAAI 2022)",
+  "url": "https://ojs.aaai.org/index.php/AAAI/article/view/20680",
+  "kind": "aaai",
+  "arxiv": null
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "arXiv:2109.05257",
+  "url": "https://arxiv.org/abs/2109.05257",
+  "kind": "arxiv",
+  "arxiv": "2109.05257"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "TSB-AD (NeurIPS 2024)",
+  "url": "https://openreview.net/forum?id=R6kJtWsTGy",
+  "kind": "openreview",
+  "arxiv": null
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "Adapting PFNs for TAD, 2026",
+  "url": "https://arxiv.org/html/2610.06693v1",
+  "kind": "arxiv",
+  "arxiv": "2610.06693"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "Hyperparameter Sensitivity in Deep OD",
+  "url": "https://arxiv.org/html/2206.07647",
+  "kind": "arxiv",
+  "arxiv": "2206.07647"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "AnomalyGPT",
+  "url": "https://arxiv.org/abs/2308.15366",
+  "kind": "arxiv",
+  "arxiv": "2308.15366"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "MMAD",
+  "url": "https://arxiv.org/abs/2410.09453",
+  "kind": "arxiv",
+  "arxiv": "2410.09453"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "FoMo-X",
+  "url": "https://arxiv.org/html/2603.17570v1",
+  "kind": "arxiv",
+  "arxiv": "2603.17570"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "NeurIPS 2022 / arXiv:2206.09426",
+  "url": "https://arxiv.org/abs/2206.09426",
+  "kind": "arxiv",
+  "arxiv": "2206.09426"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "GitHub",
+  "url": "https://github.com/Minqi824/ADBench",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "CVPR 2019 Open Access",
+  "url": "https://openaccess.thecvf.com/content_CVPR_2019/html/Bergmann_MVTec_AD_--_A_Comprehensive_Real-World_Dataset_for_Unsupervised_Anomaly_CVPR_2019_paper.html",
+  "kind": "cvf",
+  "arxiv": null
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "ECCV 2022 / arXiv:2207.14315",
+  "url": "https://arxiv.org/abs/2207.14315",
+  "kind": "arxiv",
+  "arxiv": "2207.14315"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "MVTec AD 2",
+  "url": "https://arxiv.org/pdf/2503.21622",
+  "kind": "arxiv",
+  "arxiv": "2503.21622"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "MMAD (ICLR 2025)",
+  "url": "https://arxiv.org/abs/2410.09453",
+  "kind": "arxiv",
+  "arxiv": "2410.09453"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "NeurIPS 2024",
+  "url": "https://openreview.net/forum?id=R6kJtWsTGy",
+  "kind": "openreview",
+  "arxiv": null
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "GitHub",
+  "url": "https://github.com/thedatumorg/TSB-AD",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "VLDB 2025 / arXiv:2506.18046",
+  "url": "https://arxiv.org/html/2506.18046v1",
+  "kind": "arxiv",
+  "arxiv": "2506.18046"
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "OmniAnomaly / SMD",
+  "url": "https://github.com/NetManAIOps/OmniAnomaly",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "05_异常检测_技术概括介绍.md",
+  "label": "NeurIPS 2023 / arXiv:2306.12251",
+  "url": "https://arxiv.org/abs/2306.12251",
+  "kind": "arxiv",
+  "arxiv": "2306.12251"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2310.18961",
+  "url": "https://arxiv.org/abs/2310.18961",
+  "kind": "arxiv",
+  "arxiv": "2310.18961"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/zqhang/AnomalyCLIP",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2401.16753",
+  "url": "https://arxiv.org/abs/2401.16753",
+  "kind": "arxiv",
+  "arxiv": "2401.16753"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "MuSc-V2",
+  "url": "https://arxiv.org/html/2511.10047v2",
+  "kind": "arxiv",
+  "arxiv": "2511.10047"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2405.14325",
+  "url": "https://arxiv.org/abs/2405.14325",
+  "kind": "arxiv",
+  "arxiv": "2405.14325"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "CVPR 2025",
+  "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Guo_Dinomaly_The_Less_Is_More_Philosophy_in_Multi-Class_Unsupervised_Anomaly_CVPR_2025_paper.html",
+  "kind": "cvf",
+  "arxiv": null
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "AnomalyR1",
+  "url": "https://arxiv.org/abs/2504.11914",
+  "kind": "arxiv",
+  "arxiv": "2504.11914"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2410.09453",
+  "url": "https://arxiv.org/abs/2410.09453",
+  "kind": "arxiv",
+  "arxiv": "2410.09453"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/jam-cc/mmad",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "CVPR 2026",
+  "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Hou_VisualAD_Language-Free_Zero-Shot_Anomaly_Detection_via_Vision_Transformer_CVPR_2026_paper.html",
+  "kind": "cvf",
+  "arxiv": null
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2603.07952",
+  "url": "https://arxiv.org/abs/2603.07952",
+  "kind": "arxiv",
+  "arxiv": "2603.07952"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "OpenReview",
+  "url": "https://openreview.net/forum?id=R6kJtWsTGy",
+  "kind": "openreview",
+  "arxiv": null
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/thedatumorg/TSB-AD",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2402.03885",
+  "url": "https://arxiv.org/abs/2402.03885",
+  "kind": "arxiv",
+  "arxiv": "2402.03885"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/moment-timeseries-foundation-model/moment",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2410.12261",
+  "url": "https://arxiv.org/abs/2410.12261",
+  "kind": "arxiv",
+  "arxiv": "2410.12261"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/decisionintelligence/CATCH",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2405.15273",
+  "url": "https://arxiv.org/html/2405.15273v4",
+  "kind": "arxiv",
+  "arxiv": "2405.15273"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2510.12489",
+  "url": "https://arxiv.org/abs/2510.12489",
+  "kind": "arxiv",
+  "arxiv": "2510.12489"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "NeurIPS 2025",
+  "url": "https://neurips.cc/virtual/2025/poster/116814",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2409.05672",
+  "url": "https://arxiv.org/abs/2409.05672",
+  "kind": "arxiv",
+  "arxiv": "2409.05672"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "FoMo-X",
+  "url": "https://arxiv.org/html/2603.17570v1",
+  "kind": "arxiv",
+  "arxiv": "2603.17570"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "GitHub",
+  "url": "https://github.com/A-Chicharito-S/FoMo-0D",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2610.06693",
+  "url": "https://arxiv.org/html/2610.06693v1",
+  "kind": "arxiv",
+  "arxiv": "2610.06693"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "From Zero to Hero",
+  "url": "https://arxiv.org/abs/2602.03018",
+  "kind": "arxiv",
+  "arxiv": "2602.03018"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2310.18961",
+  "url": "https://arxiv.org/abs/2310.18961",
+  "kind": "arxiv",
+  "arxiv": "2310.18961"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2401.16753",
+  "url": "https://arxiv.org/abs/2401.16753",
+  "kind": "arxiv",
+  "arxiv": "2401.16753"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "MuSc-V2",
+  "url": "https://arxiv.org/html/2511.10047v2",
+  "kind": "arxiv",
+  "arxiv": "2511.10047"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2405.14325",
+  "url": "https://arxiv.org/abs/2405.14325",
+  "kind": "arxiv",
+  "arxiv": "2405.14325"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "AnomalyGPT (AAAI 2024 Oral)",
+  "url": "https://arxiv.org/abs/2308.15366",
+  "kind": "arxiv",
+  "arxiv": "2308.15366"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "AnomalyR1 (arXiv:2504.11914)",
+  "url": "https://arxiv.org/abs/2504.11914",
+  "kind": "arxiv",
+  "arxiv": "2504.11914"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2410.09453",
+  "url": "https://arxiv.org/abs/2410.09453",
+  "kind": "arxiv",
+  "arxiv": "2410.09453"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "AdaCLIP (ECCV 2024)",
+  "url": "https://arxiv.org/abs/2407.15795",
+  "kind": "arxiv",
+  "arxiv": "2407.15795"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "AA-CLIP (CVPR 2025)",
+  "url": "https://arxiv.org/abs/2503.06661",
+  "kind": "arxiv",
+  "arxiv": "2503.06661"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2603.07952",
+  "url": "https://arxiv.org/abs/2603.07952",
+  "kind": "arxiv",
+  "arxiv": "2603.07952"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "TSB-AD",
+  "url": "https://openreview.net/forum?id=R6kJtWsTGy",
+  "kind": "openreview",
+  "arxiv": null
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "TAB",
+  "url": "https://arxiv.org/html/2506.18046v1",
+  "kind": "arxiv",
+  "arxiv": "2506.18046"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2402.03885",
+  "url": "https://arxiv.org/abs/2402.03885",
+  "kind": "arxiv",
+  "arxiv": "2402.03885"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2410.12261",
+  "url": "https://arxiv.org/abs/2410.12261",
+  "kind": "arxiv",
+  "arxiv": "2410.12261"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2405.15273",
+  "url": "https://arxiv.org/html/2405.15273v4",
+  "kind": "arxiv",
+  "arxiv": "2405.15273"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2510.12489",
+  "url": "https://arxiv.org/abs/2510.12489",
+  "kind": "arxiv",
+  "arxiv": "2510.12489"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2409.05672",
+  "url": "https://arxiv.org/abs/2409.05672",
+  "kind": "arxiv",
+  "arxiv": "2409.05672"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "FoMo-X (arXiv:2603.17570)",
+  "url": "https://arxiv.org/html/2603.17570v1",
+  "kind": "arxiv",
+  "arxiv": "2603.17570"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "Advancing Zero-Shot Foundation Models for Tabular Outlier Detection (arXiv:2602.03018)",
+  "url": "https://arxiv.org/abs/2602.03018",
+  "kind": "arxiv",
+  "arxiv": "2602.03018"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "Adapting PFNs for Tabular Anomaly Detection (arXiv:2610.06693)",
+  "url": "https://arxiv.org/html/2610.06693v1",
+  "kind": "arxiv",
+  "arxiv": "2610.06693"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "arXiv:2601.17301",
+  "url": "https://arxiv.org/pdf/2601.17301",
+  "kind": "arxiv",
+  "arxiv": "2601.17301"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "Dinomaly",
+  "url": "https://arxiv.org/abs/2405.14325",
+  "kind": "arxiv",
+  "arxiv": "2405.14325"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "VisualAD",
+  "url": "https://arxiv.org/abs/2603.07952",
+  "kind": "arxiv",
+  "arxiv": "2603.07952"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "DADA",
+  "url": "https://arxiv.org/html/2405.15273v4",
+  "kind": "arxiv",
+  "arxiv": "2405.15273"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "MOMENT",
+  "url": "https://arxiv.org/abs/2402.03885",
+  "kind": "arxiv",
+  "arxiv": "2402.03885"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "FoMo-0D",
+  "url": "https://arxiv.org/abs/2409.05672",
+  "kind": "arxiv",
+  "arxiv": "2409.05672"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "Adapting FMs for TSAD, 2026",
+  "url": "https://arxiv.org/html/2610.06453v1",
+  "kind": "arxiv",
+  "arxiv": "2610.06453"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "MMAD",
+  "url": "https://arxiv.org/abs/2410.09453",
+  "kind": "arxiv",
+  "arxiv": "2410.09453"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "AnomalyR1",
+  "url": "https://arxiv.org/abs/2504.11914",
+  "kind": "arxiv",
+  "arxiv": "2504.11914"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "FoMo-X",
+  "url": "https://arxiv.org/html/2603.17570v1",
+  "kind": "arxiv",
+  "arxiv": "2603.17570"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "AD-AGENT",
+  "url": "https://usc-fortis.github.io/AD-AGENT/",
+  "kind": "other",
+  "arxiv": null
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "Dinomaly",
+  "url": "https://arxiv.org/abs/2405.14325",
+  "kind": "arxiv",
+  "arxiv": "2405.14325"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "VisualAD",
+  "url": "https://arxiv.org/abs/2603.07952",
+  "kind": "arxiv",
+  "arxiv": "2603.07952"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "CoAD (2026)",
+  "url": "https://arxiv.org/html/2605.26193v2",
+  "kind": "arxiv",
+  "arxiv": "2605.26193"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "CATCH",
+  "url": "https://arxiv.org/abs/2410.12261",
+  "kind": "arxiv",
+  "arxiv": "2410.12261"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "TSB-AD",
+  "url": "https://openreview.net/forum?id=R6kJtWsTGy",
+  "kind": "openreview",
+  "arxiv": null
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "TAB",
+  "url": "https://arxiv.org/html/2506.18046v1",
+  "kind": "arxiv",
+  "arxiv": "2506.18046"
+ },
+ {
+  "doc": "06_异常检测_前沿论文与技术.md",
+  "label": "MVTec AD 2",
+  "url": "https://arxiv.org/pdf/2503.21622",
+  "kind": "arxiv",
+  "arxiv": "2503.21622"
+ }
+]

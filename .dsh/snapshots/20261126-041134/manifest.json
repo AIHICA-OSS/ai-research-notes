@@ -1,0 +1,699 @@
+{
+ "vault": "C:\\Users\\BTPA\\Documents\\Obsidian Vault\\inline review",
+ "created": "20261126-041134",
+ "note": "baseline: knowledge base final state + memory/skill",
+ "files": {
+  "00_研究笔记总览.md": {
+   "size": 3542,
+   "sha256": "71c1908d85a835bce5c89427ba433021764a6910367d135b6f577e0c1a0ca6b4"
+  },
+  "01_语义路由_技术概括介绍.md": {
+   "size": 23499,
+   "sha256": "38f1829155ea5484dc42a2254741795999525d05db2a9fad3ad0f71a7deeba5e"
+  },
+  "02_语义路由_前沿论文与技术.md": {
+   "size": 19226,
+   "sha256": "402a42d29f623f57faaafd0af26fe47ba84b26be69ac765f89f1f90b5567bb34"
+  },
+  "03_时序预测_技术概括介绍.md": {
+   "size": 18484,
+   "sha256": "d82f94f1b8532bee8237f8f8bdd8b16713f98035f7c1cb009ef395a31c80e988"
+  },
+  "04_时序预测_前沿论文与技术.md": {
+   "size": 15339,
+   "sha256": "5e331e0be4e85a132f44e9b9371d26e26fef6e8c3dcb63b6921aca92f33b6188"
+  },
+  "05_异常检测_技术概括介绍.md": {
+   "size": 19140,
+   "sha256": "0d90a3a1c217c1db6cb6cd9cef856442ff38bd560105a0e495e114b38ff10c0b"
+  },
+  "06_异常检测_前沿论文与技术.md": {
+   "size": 21596,
+   "sha256": "0624bac5c59e8200b3a168de68a2f10935dedc4327ce5e7c0e4b5d0b90048ef8"
+  },
+  "AGENTS.md": {
+   "size": 4018,
+   "sha256": "f685a2cd8392873c4c51fcd44c768e77c5ee041955dcb524e957604a4d0af4ae"
+  },
+  "README.md": {
+   "size": 3191,
+   "sha256": "457007e321d432d9611e7bc7983f3baf91b318a3d2f9252a2c9a7281c019c613"
+  },
+  "图谱/00_图谱索引.md": {
+   "size": 20389,
+   "sha256": "61fb7759efc1a0f7ffa5177fafb41a6a7082b316329a54c7101acfc58080e46e"
+  },
+  "图谱/异常检测/关键词/ADBench.md": {
+   "size": 1214,
+   "sha256": "cc75a3c33e50263207e55db2b28e479ea780ef6af8794606bb27e8b08551a921"
+  },
+  "图谱/异常检测/关键词/Adapting PFNs for TAD.md": {
+   "size": 1956,
+   "sha256": "93d2ec72ba1199438b493874d15eec6c73cfa40e1acb8259877fdffc21b24148"
+  },
+  "图谱/异常检测/关键词/AnomalyCLIP.md": {
+   "size": 2211,
+   "sha256": "b91d451400e766fe4acde22a60fdf79de84922e9a1f7db5a46eeabf0ca583ef4"
+  },
+  "图谱/异常检测/关键词/CATCH.md": {
+   "size": 1895,
+   "sha256": "d692af1f239289f31e2920cbf286f48f29a3b1ecfae19f2fad566ec254751e89"
+  },
+  "图谱/异常检测/关键词/CrossAD.md": {
+   "size": 2020,
+   "sha256": "afdfae4947e5895204e3c46d36daa91f6428e1cc3d39edb5473f4d974e0380c0"
+  },
+  "图谱/异常检测/关键词/DADA.md": {
+   "size": 1912,
+   "sha256": "ad915677fd14643912fe4b0e75f0383f61639e2641c82f62194b0190c2bd89c3"
+  },
+  "图谱/异常检测/关键词/Dinomaly.md": {
+   "size": 2449,
+   "sha256": "baa9ea2cdb46bc2bc0b02768da4f3f50186a2e5336874be4c69884b97e9a6ee8"
+  },
+  "图谱/异常检测/关键词/FoMo-0D.md": {
+   "size": 2451,
+   "sha256": "9e8df8a0d4686e55c5dbf98380dfa452f913178ff7d4e47cf242652bb7308d2d"
+  },
+  "图谱/异常检测/关键词/GADBench.md": {
+   "size": 986,
+   "sha256": "8ad57b7eb85650570037ffbb050788f33661ae6b8c1ae2e4dabc515a39982f9f"
+  },
+  "图谱/异常检测/关键词/MMAD.md": {
+   "size": 2326,
+   "sha256": "71a0a8695ab8818eb3dcf346657a164c1595f1d36ad2c3921b14a6420170f956"
+  },
+  "图谱/异常检测/关键词/MOMENT.md": {
+   "size": 1710,
+   "sha256": "b9427a010dcf20d29179301c014f3186ea3bd3407d7f1292eec3a783db92b46a"
+  },
+  "图谱/异常检测/关键词/MVTec AD 2.md": {
+   "size": 1028,
+   "sha256": "cd44b12f022f4d818b06b38a3af12615acee708c1027ae613663a43a73638aae"
+  },
+  "图谱/异常检测/关键词/MVTec AD.md": {
+   "size": 1280,
+   "sha256": "cdf6c95ba2ea1f62075a83792d410097d6e6f03beff9f4b9a1226966b7daf095"
+  },
+  "图谱/异常检测/关键词/MuSc.md": {
+   "size": 2231,
+   "sha256": "9cc8d3294299750da0ab0b532efbe799c66028f27fb4dc08d88612c7a82d5cf0"
+  },
+  "图谱/异常检测/关键词/SMD、SMAP、MSL.md": {
+   "size": 1001,
+   "sha256": "7aa9d1fbfeaf697257c87f0dcb616460700b2c2dc5ebef641095ccbddf797beb"
+  },
+  "图谱/异常检测/关键词/TAB.md": {
+   "size": 917,
+   "sha256": "606798468b8c93a4e06076329bdebe9f7ec05d5c16a70d7ccf7f2f0ebf256149"
+  },
+  "图谱/异常检测/关键词/TSB-AD.md": {
+   "size": 2403,
+   "sha256": "c2df3d490f05c83ce0d8da67a13fc17b58c603f475309c31068c2cb5d4c98b6f"
+  },
+  "图谱/异常检测/关键词/VisA.md": {
+   "size": 908,
+   "sha256": "a31813b73ffcccfbe59b27550c195fa765944b0feeec800ddfaae8cee52cc141"
+  },
+  "图谱/异常检测/关键词/VisualAD.md": {
+   "size": 2710,
+   "sha256": "4b384ab6c3932c06f59d759b796402bc0e235f0d11c0827c03c7586c65fe059b"
+  },
+  "图谱/异常检测/关键词/图与日志异常检测.md": {
+   "size": 2259,
+   "sha256": "911c116833840d0a9430153f721f032957df2f24e779d38d52897b6ca90ba4d1"
+  },
+  "图谱/异常检测/关键词/时序异常检测.md": {
+   "size": 2719,
+   "sha256": "47dc39aded4d12057f2bca78c746b75b3eafd872150b5c6363080cb134dd0c10"
+  },
+  "图谱/异常检测/关键词/表格与通用异常检测.md": {
+   "size": 2733,
+   "sha256": "9ea616c09490596c68455d1098e0a04b0e85cce262c5855debcb7da1b24d7434"
+  },
+  "图谱/异常检测/关键词/视觉与工业异常检测.md": {
+   "size": 2714,
+   "sha256": "95e1ffcfdaa5afbb77f79d6b9335a7c57913aa3173d588fb907eb5dfecb31734"
+  },
+  "图谱/异常检测/术语/AUC-PR.md": {
+   "size": 2003,
+   "sha256": "dc98ed7b9c17f99da7f7593cae1045dd243355a4b983eb23bc395f21502599db"
+  },
+  "图谱/异常检测/术语/AUROC.md": {
+   "size": 2120,
+   "sha256": "da685a47de8e5c305190c10752d0ff5d67566b6ba6276fce06d1fdc3aa603275"
+  },
+  "图谱/异常检测/术语/PA 指标.md": {
+   "size": 1953,
+   "sha256": "194a287df5aebe0500e5581834c4e3f6847decb574502f994ff8422b4ff5406b"
+  },
+  "图谱/异常检测/术语/VUS-PR.md": {
+   "size": 2134,
+   "sha256": "64d8f2a384e18857f40e267257c9df5e33a996aee56e921f2efdff245d35d383"
+  },
+  "图谱/异常检测/术语/上下文异常.md": {
+   "size": 2107,
+   "sha256": "8e154dd8dc499bd8834c1a141ee2b6228cbf2081b1b1f8e17989e1124bf0197e"
+  },
+  "图谱/异常检测/术语/像素级指标.md": {
+   "size": 2049,
+   "sha256": "0eeb765e5842a71dfbf1db0362e47a5505dc83c4881f9dc000cb1e1634747e14"
+  },
+  "图谱/异常检测/术语/单类分类.md": {
+   "size": 2331,
+   "sha256": "6db1c3533c746606718df23df9d05f09a52b414bb47fe618d4a44d1142c92c61"
+  },
+  "图谱/异常检测/术语/图像级指标.md": {
+   "size": 1912,
+   "sha256": "82268df184f3f88fc27ed4c92676e28a39cd8ea26b044e981d96b9d906d9b1e9"
+  },
+  "图谱/异常检测/术语/图异常检测.md": {
+   "size": 1991,
+   "sha256": "6c5eb49c5c9ad257c211d85afdfc73b0bbb27e9cc78bff1bc49b478a28268897"
+  },
+  "图谱/异常检测/术语/多类统一异常检测.md": {
+   "size": 2193,
+   "sha256": "ae61b0062e93a16795043add475ed20cd870bc3a20e2f8984fe79fb73e01c22b"
+  },
+  "图谱/异常检测/术语/开放集异常检测.md": {
+   "size": 2074,
+   "sha256": "9e64ea6996a68e9eefa2ef5d9fd246499801cba530e29545ec0824e7055b6b5b"
+  },
+  "图谱/异常检测/术语/异常分数.md": {
+   "size": 2092,
+   "sha256": "385805ae1418f2810f839229f6b2340b87c1ec43b9fd586d979d8c9371e92aa7"
+  },
+  "图谱/异常检测/术语/污染率.md": {
+   "size": 2130,
+   "sha256": "e16d9c12ffc154b8601ca020e876b81807d428557f7308053e0c5e4c2049f696"
+  },
+  "图谱/异常检测/术语/点异常.md": {
+   "size": 2194,
+   "sha256": "adfe6f6b125334b48895f7734dc170401f0f1b296fd9f5418c07ea50308aa9ac"
+  },
+  "图谱/异常检测/术语/特征合成异常.md": {
+   "size": 2168,
+   "sha256": "b1c949098bea8e54c46a9cf7b9f3fda70eea7baaf300e1f9ffd22c0bf25482a4"
+  },
+  "图谱/异常检测/术语/特征记忆库.md": {
+   "size": 2279,
+   "sha256": "8d6f8519004a1322eda099e5e34f08c227456184d5b9ef671634d6d9da459faf"
+  },
+  "图谱/异常检测/术语/群体异常.md": {
+   "size": 2268,
+   "sha256": "7b51fdeac5ac9164dead9aa6f8541732b4e40bdaa75bfce0202c1dd0124dfa50"
+  },
+  "图谱/异常检测/术语/能量分数.md": {
+   "size": 2067,
+   "sha256": "4af30323ac4740651e32ce5d321e3e791c3fe07596021f4e506466f4a37180ec"
+  },
+  "图谱/异常检测/术语/视觉-语言对齐.md": {
+   "size": 2198,
+   "sha256": "19d0f790f0b2c7f28ece0958d7fcc0b89e83c046203e6346e572c7b70c2324f5"
+  },
+  "图谱/异常检测/术语/重构式异常检测.md": {
+   "size": 2243,
+   "sha256": "9ad48066ba94147feb8612fd053c4e9f3d6fbc0b2f7401e44aec1cd6c2b2d465"
+  },
+  "图谱/异常检测/术语/零样本异常检测.md": {
+   "size": 2194,
+   "sha256": "4d2cb7e7eb17bdbb65ec8ffa06e01ef0cca24d5b46c253418d55aec167243acf"
+  },
+  "图谱/异常检测/术语/频域异常检测.md": {
+   "size": 2171,
+   "sha256": "0d418f3fc381a9600b255633a6d07abcc6b218ea3794be828453bfef9b23885f"
+  },
+  "图谱/时序预测/关键词/Aurora.md": {
+   "size": 2286,
+   "sha256": "e18aa7954c95523c834d25583742809557470690d1808ccd7fa269b378e1274e"
+  },
+  "图谱/时序预测/关键词/BOOM.md": {
+   "size": 1016,
+   "sha256": "1c394d60db908ce0960a3c87e56d90ceda8fa086b6a1ceccfd4946d9c74e5880"
+  },
+  "图谱/时序预测/关键词/Chronos.md": {
+   "size": 2729,
+   "sha256": "a49e57f5e8d1978ec43d0f07358cc46bc36eb5ca70b8821f904369605a2602a5"
+  },
+  "图谱/时序预测/关键词/GBDT 全局表格化.md": {
+   "size": 1756,
+   "sha256": "33c1c69eedcfc59b4e75ddc40c5196398fa6426ba4ae20d2ee747bef5a7b1f02"
+  },
+  "图谱/时序预测/关键词/GIFT-Eval-CTX.md": {
+   "size": 1093,
+   "sha256": "9fc86426bac62be7bc9c06ba93491b4844f7436b5f94c56929a5414b4ca5ace1"
+  },
+  "图谱/时序预测/关键词/GIFT-Eval.md": {
+   "size": 1320,
+   "sha256": "08726b2894c6cc5f81f22e92ee872148ab46cc2e307b80ae92c8fe7728295e18"
+  },
+  "图谱/时序预测/关键词/LSTF 基准.md": {
+   "size": 1304,
+   "sha256": "91b4e2e8091df4520c92e4ee1731842c3bb269b655d093e37dfc5680241de8bf"
+  },
+  "图谱/时序预测/关键词/M4 与 Monash Archive.md": {
+   "size": 1234,
+   "sha256": "8fb1a191466b9024b3a59510e8d642043550182b039344a20396e62d3625311f"
+  },
+  "图谱/时序预测/关键词/Moirai.md": {
+   "size": 2166,
+   "sha256": "9f604eb47efab8b17b1c5775fe8bfa2a82283109cf603e6d7b69f799da13714f"
+  },
+  "图谱/时序预测/关键词/Sundial.md": {
+   "size": 2465,
+   "sha256": "4350fe0a14d11d6bf342718b31b70f2c208b696012306daf5cd82a9dedae1dd1"
+  },
+  "图谱/时序预测/关键词/TIME.md": {
+   "size": 964,
+   "sha256": "1d2001b27d326dc877bfd0b5084ea938e505216bd62166b443f0aaf5e31cea1c"
+  },
+  "图谱/时序预测/关键词/TTM.md": {
+   "size": 2062,
+   "sha256": "239434e2094bb2c2fa8bb8e01ba2b91d41d98cb937a623ec4ea00b4327b205dc"
+  },
+  "图谱/时序预测/关键词/TabPFN-TS.md": {
+   "size": 2362,
+   "sha256": "3ca5d520d8523defac72f606ffba10a313a8a035a2855e74efe67b441cb036f6"
+  },
+  "图谱/时序预测/关键词/TiRex.md": {
+   "size": 2469,
+   "sha256": "cb9928b8b1819d0a69522f59f8b1a01e4a910aa6c78efb56a7d34477a9b66107"
+  },
+  "图谱/时序预测/关键词/Time-MoE.md": {
+   "size": 2089,
+   "sha256": "c59dd8d3a52634edb4fc43496ea26f801e720a347d0697ac02625ea53bee446a"
+  },
+  "图谱/时序预测/关键词/TimeMixer++.md": {
+   "size": 2486,
+   "sha256": "82116422d887fcf32c76276417140b3f96cdd5a5e99b2ea9c90203931d585659"
+  },
+  "图谱/时序预测/关键词/TimeXer.md": {
+   "size": 2497,
+   "sha256": "69c680b048849a905afa137ea62cd673a1b19cdd01d12276197585c646d3940b"
+  },
+  "图谱/时序预测/关键词/Timer-XL.md": {
+   "size": 2346,
+   "sha256": "02677388bca4053123b86a3d8a52c1a03a3d833e79cb56bde1dd4269b6977ef9"
+  },
+  "图谱/时序预测/关键词/TimesFM.md": {
+   "size": 2853,
+   "sha256": "10c5a5e37f1ed7f46a8ff47a07c3d530714d1520109b376960807347b195dd2e"
+  },
+  "图谱/时序预测/关键词/Toto.md": {
+   "size": 2326,
+   "sha256": "33376a18207d4ce5f3224586537d6f147b9ca985e444300f5b6215e810ef7783"
+  },
+  "图谱/时序预测/关键词/Transformer 时序模型.md": {
+   "size": 2733,
+   "sha256": "cf5a502ad82528ff0a7c9abe1977d148a44b27b08887cd00619981586050912b"
+  },
+  "图谱/时序预测/关键词/fev-bench.md": {
+   "size": 1312,
+   "sha256": "fa8cc180bfb8a416b79c4c2e3333fa8704de4dda992576e86eefe9c8e8d0d8ab"
+  },
+  "图谱/时序预测/关键词/传统统计模型.md": {
+   "size": 1949,
+   "sha256": "e4b8100dd280f81346b00d49835f51c895a259a81df227f5a23c902a7943ff7a"
+  },
+  "图谱/时序预测/关键词/早期深度学习.md": {
+   "size": 1746,
+   "sha256": "d5efb12b306b82ad9372fcd1b2ada04af6d7ced5054072a03a53550106a1d669"
+  },
+  "图谱/时序预测/关键词/时序基础模型（TSFM）.md": {
+   "size": 2862,
+   "sha256": "c653d370a4f5d3d5728a4389404307d85b414c5e96f80e08198409eafb39dd45"
+  },
+  "图谱/时序预测/关键词/线性与 SSM 模型.md": {
+   "size": 2399,
+   "sha256": "83ec829628d529cbc659ff89c86bbf4e5e3c3c7148d7753b0a2b0ff7261527af"
+  },
+  "图谱/时序预测/术语/CRPS.md": {
+   "size": 2210,
+   "sha256": "bb53c6a5de1233941fd2504e3c825fab941fb48a1430d50db13d12e78bee23e9"
+  },
+  "图谱/时序预测/术语/MASE.md": {
+   "size": 2268,
+   "sha256": "61ca10190126e54d65b7d537c1dfa84b728e7fd27312f15f3e36caa1c27f32af"
+  },
+  "图谱/时序预测/术语/Patch 分块.md": {
+   "size": 2324,
+   "sha256": "1baa35648f72ed9a46e00c6d4af1484d3c106afefbb1292c73d4d999c7744e05"
+  },
+  "图谱/时序预测/术语/WQL.md": {
+   "size": 2160,
+   "sha256": "e1899867f08d9f0533fe5ac8b5c0d2e8dcceb8ebec42254474c4cd05966ab33a"
+  },
+  "图谱/时序预测/术语/sMAPE.md": {
+   "size": 2134,
+   "sha256": "5f0eac072ca85b58b9b9928544c404ce48f09a8bc1faf6ecf06705ad045c5691"
+  },
+  "图谱/时序预测/术语/xLSTM.md": {
+   "size": 2199,
+   "sha256": "e04f759a8337edfbe90d6597bdb69198e175d08c2b75b1847f2da9dd85d504df"
+  },
+  "图谱/时序预测/术语/倒置注意力.md": {
+   "size": 2397,
+   "sha256": "e9acc5022828eab8f16e1e17917584ad49c30eda6d53e475c904bf7527e109af"
+  },
+  "图谱/时序预测/术语/分位数损失.md": {
+   "size": 2255,
+   "sha256": "1d634e11b6ca9fc428df169f80045e23e26dc8e0441f883341d6c1f1a7559b72"
+  },
+  "图谱/时序预测/术语/外生协变量.md": {
+   "size": 2325,
+   "sha256": "2441ce5675475e3e6a40b5476d0bcc140d5be51179ea1d169284458bf7b1c17b"
+  },
+  "图谱/时序预测/术语/多速率采样.md": {
+   "size": 2240,
+   "sha256": "62048948265dbfe00fb5bbbd12e88ebc966faedc44f0ce656dbd44b2a98c282e"
+  },
+  "图谱/时序预测/术语/时序分解.md": {
+   "size": 2311,
+   "sha256": "5b150589f0a4f002f9b90fddc1996a9058be38fd4b713fbcfe4730047c4435e7"
+  },
+  "图谱/时序预测/术语/概率预测.md": {
+   "size": 2205,
+   "sha256": "9cf11ceee8ce35d736bb56573a1655683c59005cfa8eebda4ef50fe26e7e84c9"
+  },
+  "图谱/时序预测/术语/流匹配.md": {
+   "size": 2300,
+   "sha256": "9601b556997149dfd57cdab23e19c2fa02634b87b816dbc5eb8819ee50a85ca4"
+  },
+  "图谱/时序预测/术语/状态空间模型（SSM）.md": {
+   "size": 2300,
+   "sha256": "3ac6c8f1c5f405a08a7c577680083ff79d2dbd9962fd1726f10e885ba1e67c3a"
+  },
+  "图谱/时序预测/术语/跨频率泛化.md": {
+   "size": 2274,
+   "sha256": "c6c23be18f482fbc45fdbf99a0f95c47b49246d7a35eef9b365e3926294bfad9"
+  },
+  "图谱/时序预测/术语/连续 Patch 掩码.md": {
+   "size": 2203,
+   "sha256": "12a2c288087a6443b5b1d1c510eddb5e798c536594d5ceed887571cf2c7e8886"
+  },
+  "图谱/时序预测/术语/通道独立.md": {
+   "size": 2334,
+   "sha256": "4068331fb92b9a14ed6a66f1fcba772c942fc0f907d1c87eb8268218d122c43a"
+  },
+  "图谱/时序预测/术语/通道相关（CD）.md": {
+   "size": 2204,
+   "sha256": "4cbd88a6c08bef2027303ad8f2e9ae6fc20d75cc6cb52b90ed706a467387055b"
+  },
+  "图谱/时序预测/术语/长程时序预测（LTSF）.md": {
+   "size": 2166,
+   "sha256": "5bc052dd0309c68c1c27ba38c24e83015851208dabb91beed85e7db80927b10a"
+  },
+  "图谱/时序预测/术语/零样本时序预测.md": {
+   "size": 2313,
+   "sha256": "81d583e2bc8e3af428943bc153c4a7a22623d2dc791449949f6b06ee6244d12d"
+  },
+  "图谱/时序预测/术语/非平稳归一化（RevIN）.md": {
+   "size": 2511,
+   "sha256": "14338e1b9a365b9673cb638383ba19cf68ca74638bea45c82e6840ef87c8657b"
+  },
+  "图谱/时序预测/术语/预测窗口（Horizon）.md": {
+   "size": 2149,
+   "sha256": "b4f7c628490175f883a217afceffb82a173b691e7f580a08a5b112ddee53f49e"
+  },
+  "图谱/语义路由/关键词/Agent 与去中心化路由.md": {
+   "size": 1953,
+   "sha256": "85aeb4c2d2bb74b46eb7ae97bb00e5f693f05f63558854c39a760cc36703d8ea"
+  },
+  "图谱/语义路由/关键词/DiSRouter.md": {
+   "size": 1892,
+   "sha256": "4b8a557ece552f7a17a38278ef78362be048fa4efef21de07954a87eeb731921"
+  },
+  "图谱/语义路由/关键词/EmbedLLM.md": {
+   "size": 1913,
+   "sha256": "3cfc153875ca398784f4ffeb588fa2da07d6ffa0e1af4c188fb20368ac83c019"
+  },
+  "图谱/语义路由/关键词/Envoy AI Gateway.md": {
+   "size": 1218,
+   "sha256": "b0926035d305243fc3535a219a92a8f3c164108096ceac86c4ab5fea7435f5b3"
+  },
+  "图谱/语义路由/关键词/EvoRoute.md": {
+   "size": 1158,
+   "sha256": "5a09e33772cafc177b27054c4762ec032878911c361af8356ba65286e0850a35"
+  },
+  "图谱/语义路由/关键词/FrugalGPT.md": {
+   "size": 2325,
+   "sha256": "a71978738559fa22ba82d5f385faf352e730ce0afdd38ff1f032b808b0b2ac3a"
+  },
+  "图谱/语义路由/关键词/GraphRouter.md": {
+   "size": 1966,
+   "sha256": "98b00850b7ae3639cffd526eb58403654be22cfb8af202c1166b49c9d0e9571b"
+  },
+  "图谱/语义路由/关键词/Hybrid LLM.md": {
+   "size": 2072,
+   "sha256": "4682aca839a10b824f5bd82514c38ddc9f3230753dd75ab8338bf504a690940b"
+  },
+  "图谱/语义路由/关键词/LLMRouterBench.md": {
+   "size": 1024,
+   "sha256": "d89095dd3b9607498ddafddd67fe0ab1f33310a3a68a1f4daffe3de9d80eff5d"
+  },
+  "图谱/语义路由/关键词/LiteLLM Router.md": {
+   "size": 1139,
+   "sha256": "46ed9a6904f76b1d7c6974014f16eb85edfe1fe012073f552e1642946d8ac8cf"
+  },
+  "图谱/语义路由/关键词/MMR-Bench.md": {
+   "size": 949,
+   "sha256": "08bd2553f007165a4d66e70e17a6101202316c888177cb9b030c76cf5b56011d"
+  },
+  "图谱/语义路由/关键词/Martian.md": {
+   "size": 969,
+   "sha256": "7dd24bee9d2b770662d9e139d90e19ac87afc94dbaf997779a7064cd879093ee"
+  },
+  "图谱/语义路由/关键词/Not Diamond.md": {
+   "size": 1061,
+   "sha256": "261a6d54a123ab884c3508dc8a489b72d2c5f7b6b7e273d289cb8d8a91123b73"
+  },
+  "图谱/语义路由/关键词/OmniRouter.md": {
+   "size": 2117,
+   "sha256": "21f474aa5fcb90279faaeb1506ebac7710633ab57795a66c285bf3a5323a2dc6"
+  },
+  "图谱/语义路由/关键词/OpenRouter Auto Router.md": {
+   "size": 1133,
+   "sha256": "c5719377df7bae70e76dd4064bf1958a312ce0448cecec7ae1aa4d494c8f8dab"
+  },
+  "图谱/语义路由/关键词/R2-Bench.md": {
+   "size": 993,
+   "sha256": "e04cc5bb080da50ab50033f42c78bc8ae862d8df4552124b0b83179b0f292beb"
+  },
+  "图谱/语义路由/关键词/R2-Router.md": {
+   "size": 2246,
+   "sha256": "7cd984acc302b3e92d3ae3018c43aab343772d4cb2da03ae4798b63458d40add"
+  },
+  "图谱/语义路由/关键词/RouteLLM.md": {
+   "size": 2555,
+   "sha256": "8beac522c85a79a217e4c40da94e367fed35296641584cde1272f7aa0895e192"
+  },
+  "图谱/语义路由/关键词/Router-R1.md": {
+   "size": 1918,
+   "sha256": "ffc240f170b866ced81070bc7975b3c8ce4aec183471e17d9e1c2a41c54b271c"
+  },
+  "图谱/语义路由/关键词/RouterArena.md": {
+   "size": 1181,
+   "sha256": "915684866634d4cd03a8b85ca3046dada1fe126956779f4e89ddb854474e5959"
+  },
+  "图谱/语义路由/关键词/RouterBench.md": {
+   "size": 2134,
+   "sha256": "1a8db404fceae0ff8be1ecde610c9d1694a8e1ecd487d06295057acdc33b017a"
+  },
+  "图谱/语义路由/关键词/RouterDC.md": {
+   "size": 2061,
+   "sha256": "ebc487fdbb281076fa4c9a807f39ff9a2ff7cd7bc524d301172d5c20da7bd358"
+  },
+  "图谱/语义路由/关键词/Unify AI.md": {
+   "size": 975,
+   "sha256": "ca7e18a1f09d85ae964bde2ed0e69127a6974f94b3acaba500aae055e08e9d29"
+  },
+  "图谱/语义路由/关键词/semantic-router.md": {
+   "size": 1324,
+   "sha256": "553eba6397899ecc884172d795b28575911f31c062f518a4916a82d8be2f70c2"
+  },
+  "图谱/语义路由/关键词/vLLM Semantic Router.md": {
+   "size": 3001,
+   "sha256": "228df3d19ed5249de27fc3f98196e39bfc9ab7c489df4ab06f2fe83c59f4e623"
+  },
+  "图谱/语义路由/关键词/信号驱动系统级路由.md": {
+   "size": 1762,
+   "sha256": "a493e6de6a016c0142d63b47d534103a011d8266d8a451b7c1d62a18076d85e5"
+  },
+  "图谱/语义路由/关键词/向量嵌入语义路由.md": {
+   "size": 1709,
+   "sha256": "4cb355b3b19f601e843498e361499c68b066f49218e66929d59cc7d54b3a3dc0"
+  },
+  "图谱/语义路由/关键词/强化学习多轮路由.md": {
+   "size": 1690,
+   "sha256": "caf6cd7eb48997d81eaedb154e91c535c14aa0122e09e185b4c3ea715ba298e3"
+  },
+  "图谱/语义路由/关键词/级联路由.md": {
+   "size": 1917,
+   "sha256": "eec7c6bd0a78a3dfc7dfaaebd3117b22af3924a3399c6b4e00c970342f7a3a12"
+  },
+  "图谱/语义路由/关键词/预测式路由.md": {
+   "size": 2528,
+   "sha256": "710e322f0472bce381b872c484516c18270893f191e5847aa62f19f4f52c86cf"
+  },
+  "图谱/语义路由/术语/CPT 指标.md": {
+   "size": 1724,
+   "sha256": "afba912544e30ac3f8eacc4838eabe60e89093d69615847f63025c31c150c3da"
+  },
+  "图谱/语义路由/术语/PGR 与 APGR 指标.md": {
+   "size": 1805,
+   "sha256": "bb3c01b1c1653983616ed98f84d43ed6341acbcaeaba22d614a29f7ba9e578b4"
+  },
+  "图谱/语义路由/术语/PII 脱敏.md": {
+   "size": 2008,
+   "sha256": "80acad0c07707ec943133b28aa44d2b2184cf017c85a91e972f6c9e03ac0bfbe"
+  },
+  "图谱/语义路由/术语/Token 预算曲线.md": {
+   "size": 2053,
+   "sha256": "62b8a43c631d4d70978a4f4530df796cfcf004e663ef5ab5f535dfbe1a40bd3a"
+  },
+  "图谱/语义路由/术语/nAUC 与 AUDC.md": {
+   "size": 2022,
+   "sha256": "de3c59630ab45aed24d9e7f79e2929e4aecb3d3f5e201865cfe6dc43dbd9e274"
+  },
+  "图谱/语义路由/术语/上下文多臂老虎机.md": {
+   "size": 1969,
+   "sha256": "1d9e8f147ce8b39e29adfcb165b655a1b085837a275e73307a0e87fe402871ed"
+  },
+  "图谱/语义路由/术语/偏好矩阵分解.md": {
+   "size": 2018,
+   "sha256": "b11685592916afcb7a5b98c67dffa8f0a6b69cffb0291257bdb30fc2e1421195"
+  },
+  "图谱/语义路由/术语/去中心化自路由.md": {
+   "size": 2000,
+   "sha256": "366d8baccd5146b941c3984cc8254fdd5080ff8d7a26dad22fdad66c2b1fc271"
+  },
+  "图谱/语义路由/术语/双对比学习.md": {
+   "size": 2111,
+   "sha256": "b46a75c8b37effe31c2f9d41cb7af341ef7e6fbe06e1b43ce5baa698569210ac"
+  },
+  "图谱/语义路由/术语/布尔 DSL 路由.md": {
+   "size": 1930,
+   "sha256": "6e2360a80331f48f2c07c94e6270991db9caaf802f22e3f5a743917b9ff9331b"
+  },
+  "图谱/语义路由/术语/幻觉拦截.md": {
+   "size": 1975,
+   "sha256": "8484f5c5872043163ea8b03aa3b1e98dbf89d2c98cfc4b9635141f0938f2ce72"
+  },
+  "图谱/语义路由/术语/异构图路由.md": {
+   "size": 2069,
+   "sha256": "07b609cfc569a6cdafcfb22d3443046cf1afd127c794c6eda6702d7ad24b06b1"
+  },
+  "图谱/语义路由/术语/成本-质量帕累托前沿.md": {
+   "size": 2123,
+   "sha256": "83c934d1d745a88001ddb5d569f6e7d5749348804bdaaff72597e7dab24e3abe"
+  },
+  "图谱/语义路由/术语/拉格朗日对偶.md": {
+   "size": 1989,
+   "sha256": "da5b859b35fa1488964c85542ea4f3e76dc5074ebaa7de06c7bdcf8df5a4bee1"
+  },
+  "图谱/语义路由/术语/模型互补性.md": {
+   "size": 2092,
+   "sha256": "b691944d9495b1a3d4fe0238a18d0ded095ccd57fb8507c7530b4109d8bfccef"
+  },
+  "图谱/语义路由/术语/级联升级.md": {
+   "size": 1864,
+   "sha256": "a28d0f4e9fffa085f5514d7fe58a7e21089b0e16d258cbe6e85c1d297ce2bd81"
+  },
+  "图谱/语义路由/术语/语义缓存.md": {
+   "size": 1990,
+   "sha256": "1258d4ce56a8285f1d33b7b5fbd108244f34ddd4413cb32cfb964b14b8c463eb"
+  },
+  "图谱/语义路由/术语/语义路由.md": {
+   "size": 2321,
+   "sha256": "7b2a91898a8b9b19c52137c5bfde5001259f8846703324ee6d93e316b6fe46d5"
+  },
+  "图谱/语义路由/术语/越狱护栏.md": {
+   "size": 2004,
+   "sha256": "a93b6da4707b8cd7846c37e17693a278650db9ce3ddc860fee784ac8240529e4"
+  },
+  "图谱/语义路由/术语/路由最优性.md": {
+   "size": 1967,
+   "sha256": "9c6c63aa3cf86606e0d0fe358e0ac6e1c8f03411747559d20815e0512a199312"
+  },
+  "图谱/语义路由/术语/路由鲁棒性.md": {
+   "size": 1817,
+   "sha256": "db3361f604149615311cd9646cbd69f9510b17f7834bb3717d4ab6efca18cdd9"
+  },
+  "图谱/语义路由/术语/阈值校准.md": {
+   "size": 2067,
+   "sha256": "367ee8860fc61acf9a47454f2c9f5d1e1513b1b4d968b7c34422590547b245f6"
+  },
+  "图谱/通用/术语/Agent（智能体）.md": {
+   "size": 2598,
+   "sha256": "e701402d139b7326938799b02ef08cd1922147c28b91119b4b6af1eb279a1e9e"
+  },
+  "图谱/通用/术语/Benchmark（基准数据集）.md": {
+   "size": 2756,
+   "sha256": "97fbed8375dbb711fdf0337df2f1bb695c91d92993448f656c7461c083b0eb56"
+  },
+  "图谱/通用/术语/Embedding（向量嵌入）.md": {
+   "size": 2305,
+   "sha256": "d4f1d39bdd0758e5a88ce24c2b37451d58afdf445b7032c4c1ba509ed1eb76c1"
+  },
+  "图谱/通用/术语/Fine-tuning（微调）.md": {
+   "size": 2530,
+   "sha256": "88ad693c8ba715d359099078a4417eb47046f4b043fb35a79dcfaa7bbc2e21aa"
+  },
+  "图谱/通用/术语/Foundation Model（基础模型）.md": {
+   "size": 2670,
+   "sha256": "2475d086273c86a93268499eaf06ae9918f09ff677cfbc2e0fd3d22948efcc50"
+  },
+  "图谱/通用/术语/Inference（推理）.md": {
+   "size": 2512,
+   "sha256": "5b4071668b30eb8971fefb9c581005c3c43847593cfb251b5a1ce7b1185bc93f"
+  },
+  "图谱/通用/术语/KV Cache.md": {
+   "size": 2042,
+   "sha256": "60aed0e667835d004753b7722c83a9ebb5b56ef0ad0d41ecc5d280d2724cebc6"
+  },
+  "图谱/通用/术语/LLM（大语言模型）.md": {
+   "size": 2633,
+   "sha256": "474efd2276dbd01bfccfd28bce319a70059f342c38529a35fe2ad51324e443ea"
+  },
+  "图谱/通用/术语/MoE（混合专家）.md": {
+   "size": 2329,
+   "sha256": "39277067571ed8f1aad9a119312d022a36820513151122a886bb9676b0d0162f"
+  },
+  "图谱/通用/术语/Multimodal（多模态）.md": {
+   "size": 2554,
+   "sha256": "f4db86a3093d95f6bee7c1acb2fb8d9ff3f9a12ac9d903fbf14de1590a96ac1f"
+  },
+  "图谱/通用/术语/Pretraining（预训练）.md": {
+   "size": 2735,
+   "sha256": "62bb80fc2f22ca3bc5b7fdcc85cbaa045d84f89389031611955eb0f6275c1e99"
+  },
+  "图谱/通用/术语/RAG（检索增强生成）.md": {
+   "size": 2402,
+   "sha256": "867cb9df3355b8a3696604523617f6ca9108fe2cdd637fcb036ba319fe0d08cf"
+  },
+  "图谱/通用/术语/Token.md": {
+   "size": 2690,
+   "sha256": "752ccbbd61eb611e94e14acf5ed5786166a9074582c42c513382219173776666"
+  },
+  "图谱/通用/术语/Transformer.md": {
+   "size": 2772,
+   "sha256": "08663f59cc9adc310694b412ad1f1ef3d0b769312d92b2befee8fc7e15069f94"
+  },
+  "图谱/通用/术语/Zero-shot 与 Few-shot（零样本与少样本）.md": {
+   "size": 2662,
+   "sha256": "9420012ef5881d38b6009d7ec79be4c53a80d266752e82a56c01199aa753556a"
+  },
+  "图谱/通用/术语/自注意力机制.md": {
+   "size": 2716,
+   "sha256": "6d16e7db5ab6d80a1b41fed3968768f78d11c9ba412da83ae2668ca23e516065"
+  },
+  "图谱节点.base": {
+   "size": 1447,
+   "sha256": "08063066b92f963636233c239181718dc29a217006e3e3484b50622e07117c7f"
+  },
+  "研究笔记数据库.base": {
+   "size": 1484,
+   "sha256": "089100ad22aa35d824e6605a61092af1688f0575dde9de191d530af88f0de902"
+  }
+ }
+}

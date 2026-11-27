@@ -1,0 +1,83 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.hasTag("AI研究")
+properties:
+  file.name:
+    displayName: 笔记
+  category:
+    displayName: 方向
+  kind:
+    displayName: 类型
+  period:
+    displayName: 覆盖年份
+  paper_count:
+    displayName: 论文数
+  summary:
+    displayName: 内容摘要
+  related:
+    displayName: 关联笔记
+  cover:
+    displayName: 封面图
+  updated:
+    displayName: 更新时间
+views:
+  - type: table
+    name: 全部笔记
+    order:
+      - file.name
+      - category
+      - kind
+      - period
+      - paper_count
+      - related
+      - updated
+      - summary
+    sort:
+      - property: file.name
+        direction: ASC
+    limit: 100
+    rowHeight: medium
+  - type: table
+    name: 按方向分组
+    groupBy:
+      property: category
+      direction: ASC
+    groupOrder:
+      - 语义路由
+      - 时序预测
+      - 异常检测
+    order:
+      - file.name
+      - kind
+      - period
+      - paper_count
+      - related
+  - type: table
+    name: 前沿论文速览
+    filters:
+      and:
+        - kind == "前沿论文"
+    order:
+      - file.name
+      - period
+      - paper_count
+      - summary
+    sort:
+      - property: paper_count
+        direction: DESC
+    limit: 50
+  - type: cards
+    name: 时间线画廊
+    order:
+      - category
+      - kind
+    image: cover
+    imageAspectRatio: 1.6
+    cardSize: 240
+  - type: list
+    name: 阅读清单
+    order:
+      - category
+      - kind
+      - period
