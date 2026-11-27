@@ -315,8 +315,10 @@
       "new-3d-graph:Open 3d graph": false
     }
   },
-  "active": "cc2f34fbce097b39",
+  "active": "473f9a7e6579c91c",
   "lastOpenFiles": [
+    "论文PDF/异常检测/2023_AnomalyCLIP__arXiv-2310.18961.pdf.part2",
+    "论文PDF/异常检测/2023_AnomalyCLIP__arXiv-2310.18961.pdf.part1",
     "AGENTS.md",
     "图谱/语义路由/术语/路由最优性.md",
     "图谱/语义路由/术语/拉格朗日对偶.md",
@@ -348,11 +350,9 @@
     "图谱/异常检测/关键词/GADBench.md",
     "图谱/异常检测/关键词/表格与通用异常检测.md",
     "图谱/通用/术语/Fine-tuning（微调）.md",
-    "图谱/时序预测/关键词/传统统计模型.md",
     "论文PDF/时序预测/2024_Chronos__arXiv-2403.07815.pdf",
     "论文PDF/异常检测/2026_Normality Constraint Learning__arXiv-2610.06453.pdf",
     "论文PDF/异常检测/2024_Towards a General Time Series Anomaly Detector with Adaptive Bottlenecks and Dual__arXiv-2405.15273.pdf",
-    "论文PDF/异常检测/2025_AnomalyR1__arXiv-2504.11914.pdf",
     "images/01_semantic_routing_timeline.png",
     "images/03_anomaly_detection_timeline.png",
     "images/02_time_series_timeline.png"
