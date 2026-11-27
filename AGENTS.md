@@ -18,8 +18,8 @@
 - 入口：`00_研究笔记总览.md`、`图谱/00_图谱索引.md`、两个 `.base`
 - 记忆库页：`C:\Users\BTPA\.memory\projects\inline-review-obsidian-kb.md`
 - 校验/快照/链接脚本：`.dsh/skills/obsidian-kb/scripts/`
-- 远端：https://github.com/AIHICA-OSS/ai-research-notes（无本地 git，走 gh api）
-- 论文库：`论文PDF/`（101 篇 PDF，不入 Git）+ `00_论文清单.md` + `manifest.csv`
+- 远端：https://github.com/AIHICA-OSS/ai-research-notes（无本地 git，走 gh api；2026-11-27 起**全量**推送）
+- 论文库：`论文PDF/`（101 篇 PDF，**已入 Git**）+ `00_论文清单.md` + `manifest.csv`
 
 ## 汇报
 
