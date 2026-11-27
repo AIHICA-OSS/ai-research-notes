@@ -41,3 +41,7 @@ tags:
 
 - [arXiv:2402.03885](https://arxiv.org/abs/2402.03885)
 - [GitHub](https://github.com/moment-timeseries-foundation-model/moment)
+
+## 本地论文 PDF
+
+- [[论文PDF/异常检测/2024_MOMENT__arXiv-2402.03885.pdf|2024 · MOMENT]]

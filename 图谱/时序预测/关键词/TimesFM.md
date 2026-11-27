@@ -53,3 +53,8 @@ Google 的 Decoder-only Patch 系列：1.0 奠定范式，3.0 以 2D 交替注�
 - [[Patch 分块]]：Decoder-only Patch 预测范式的基本建模单元。
 - [[连续 Patch 掩码]]：TimesFM-3 单次非自回归解码的关键机制。
 - [[非平稳归一化（RevIN）]]：2.5 代际优化归一化，抑制分布漂移。
+
+## 本地论文 PDF
+
+- [[论文PDF/时序预测/2023_A decoder-only foundation model for time-series forecasting__arXiv-2310.10688.pdf|2023 · A decoder-only foundation model for time-series forecasting]]
+- [[论文PDF/时序预测/2024_GIFT-Eval__arXiv-2410.10393.pdf|2024 · GIFT-Eval]]

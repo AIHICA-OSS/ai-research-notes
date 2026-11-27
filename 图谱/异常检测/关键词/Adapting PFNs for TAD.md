@@ -42,3 +42,9 @@ tags:
 - [arXiv:2610.06693](https://arxiv.org/html/2610.06693v1)
 - [From Zero to Hero](https://arxiv.org/abs/2602.03018)
 - [arXiv:2601.17301](https://arxiv.org/pdf/2601.17301)
+
+## 本地论文 PDF
+
+- [[论文PDF/异常检测/2026_Adapting prior-data fitted networks for tabular anomaly detection__arXiv-2610.06693.pdf|2026 · Adapting prior-data fitted networks for tabular anomaly dete]]
+- [[论文PDF/异常检测/2026_From Zero to Hero__arXiv-2602.03018.pdf|2026 · From Zero to Hero]]
+- [[论文PDF/异常检测/2026_Tabular Foundation Models are Strong Graph Anomaly Detectors__arXiv-2601.17301.pdf|2026 · Tabular Foundation Models are Strong Graph Anomaly Detectors]]

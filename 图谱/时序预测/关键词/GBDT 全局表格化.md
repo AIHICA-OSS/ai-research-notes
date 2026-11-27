@@ -30,3 +30,7 @@ tags:
 
 - [LightGBM](https://arxiv.org/pdf/2203.06848)
 - [INFORMS Demand Forecasting Study](https://pubsonline.informs.org/doi/10.1287/inte.2024.0126)
+
+## 本地论文 PDF
+
+- [[论文PDF/时序预测/2022_A Comparative Study on Forecasting of Retail Sales__arXiv-2203.06848.pdf|2022 · A Comparative Study on Forecasting of Retail Sales]]

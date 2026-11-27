@@ -43,3 +43,9 @@ Salesforce 系列：1.0 以 Any-variate Attention 支持任意变量数，MoE �
 - [MoE](https://arxiv.org/abs/2410.10469)
 - [2.0](https://arxiv.org/abs/2511.11698)
 - [GitHub](https://github.com/SalesforceAIResearch/uni2ts)
+
+## 本地论文 PDF
+
+- [[论文PDF/时序预测/2024_Moirai-MoE__arXiv-2410.10469.pdf|2024 · Moirai-MoE]]
+- [[论文PDF/时序预测/2024_Unified Training of Universal Time Series Forecasting Transformers__arXiv-2402.02592.pdf|2024 · Unified Training of Universal Time Series Forecasting]]
+- [[论文PDF/时序预测/2025_Moirai 2.0__arXiv-2511.11698.pdf|2025 · Moirai 2.0]]

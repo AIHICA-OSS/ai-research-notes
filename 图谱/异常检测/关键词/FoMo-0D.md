@@ -49,3 +49,9 @@ tags:
 
 - [[污染率]]：参考集污染的鲁棒性是零样本表格离群检测的重点。
 - [[异常分数]]：单次上下文前向直接输出离群分数。
+
+## 本地论文 PDF
+
+- [[论文PDF/异常检测/2024_FoMo-0D__arXiv-2409.05672.pdf|2024 · FoMo-0D]]
+- [[论文PDF/异常检测/2026_FoMo X__arXiv-2603.17570.pdf|2026 · FoMo X]]
+- [[论文PDF/异常检测/2026_From Zero to Hero__arXiv-2602.03018.pdf|2026 · From Zero to Hero]]

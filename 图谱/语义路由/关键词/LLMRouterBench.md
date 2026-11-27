@@ -30,3 +30,7 @@ tags:
 ## 原文与代码
 
 - [arXiv:2601.07206](https://arxiv.org/abs/2601.07206)
+
+## 本地论文 PDF
+
+- [[论文PDF/语义路由/2026_LLMRouterBench__arXiv-2601.07206.pdf|2026 · LLMRouterBench]]

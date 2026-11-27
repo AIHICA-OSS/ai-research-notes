@@ -48,3 +48,11 @@ tags:
 
 - [[状态空间模型（SSM）]]：S-Mamba 的选择性状态空间实现线性复杂度长程建模。
 - [[时序分解]]：DLinear 用移动平均分解加线性投影反超 Transformer。
+
+## 本地论文 PDF
+
+- [[论文PDF/时序预测/2022_Are Transformers Effective for Time Series Forecasting__arXiv-2205.13504.pdf|2022 · Are Transformers Effective for Time Series Forecasting?]]
+- [[论文PDF/时序预测/2024_Is Mamba Effective for Time Series Forecasting__arXiv-2403.11144.pdf|2024 · Is Mamba Effective for Time Series Forecasting?]]
+- [[论文PDF/时序预测/2024_TimeMixer++__arXiv-2410.16032.pdf|2024 · TimeMixer++]]
+- [[论文PDF/时序预测/2024_TimeMixer__arXiv-2405.14616.pdf|2024 · TimeMixer]]
+- [[论文PDF/时序预测/2025_TiRex__arXiv-2505.23719.pdf|2025 · TiRex]]

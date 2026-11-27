@@ -44,3 +44,8 @@ IBM 轻量路线：以 MLP-Mixer 与自适应分块仅用 1M 级参数，在零�
 - [Hugging Face](https://huggingface.co/ibm-granite/granite-timeseries-ttm-r2)
 - [Hugging Face](https://huggingface.co/ibm-research/ttm-research-r2)
 - [Time-MoE (ICLR 2025 Spotlight)](https://arxiv.org/abs/2409.16040)
+
+## 本地论文 PDF
+
+- [[论文PDF/时序预测/2024_Time-MoE__arXiv-2409.16040.pdf|2024 · Time-MoE]]
+- [[论文PDF/时序预测/2024_Tiny Time Mixers (TTMs)__arXiv-2401.03955.pdf|2024 · Tiny Time Mixers (TTMs)]]

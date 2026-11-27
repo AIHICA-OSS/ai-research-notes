@@ -46,3 +46,11 @@ tags:
 - [Toto 2.0 (2026)](https://arxiv.org/html/2605.20119v2)
 - [TempoPFN](https://arxiv.org/html/2510.25502v1)
 - [TiRex (NeurIPS 2025)](https://arxiv.org/abs/2505.23719)
+
+## 本地论文 PDF
+
+- [[论文PDF/时序预测/2025_From Tables to Time__arXiv-2501.02945.pdf|2025 · From Tables to Time]]
+- [[论文PDF/时序预测/2025_TempoPFN__arXiv-2510.25502.pdf|2025 · TempoPFN]]
+- [[论文PDF/时序预测/2025_This Time is Different__arXiv-2505.14766.pdf|2025 · This Time is Different]]
+- [[论文PDF/时序预测/2025_TiRex__arXiv-2505.23719.pdf|2025 · TiRex]]
+- [[论文PDF/时序预测/2026_Toto 2.0__arXiv-2605.20119.pdf|2026 · Toto 2.0]]

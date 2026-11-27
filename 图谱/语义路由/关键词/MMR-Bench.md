@@ -30,3 +30,7 @@ tags:
 ## 原文与代码
 
 - [arXiv:2601.17814](https://arxiv.org/abs/2601.17814)
+
+## 本地论文 PDF
+
+- [[论文PDF/语义路由/2026_MMR-Bench__arXiv-2601.17814.pdf|2026 · MMR-Bench]]

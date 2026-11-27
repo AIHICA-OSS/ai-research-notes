@@ -42,3 +42,7 @@ tags:
 
 - [arXiv:2410.02223](https://arxiv.org/abs/2410.02223)
 - [GitHub](https://github.com/richardzhuang0412/EmbedLLM)
+
+## 本地论文 PDF
+
+- [[论文PDF/语义路由/2024_EmbedLLM__arXiv-2410.02223.pdf|2024 · EmbedLLM]]

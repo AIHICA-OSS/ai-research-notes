@@ -1,0 +1,65 @@
+{
+  "searchQuery": "",
+  "showNeighboringNodes": true,
+  "performanceMode": false,
+  "filters": [
+    {
+      "type": "tag",
+      "value": "AI研究",
+      "enabled": true
+    }
+  ],
+  "showAttachments": true,
+  "hideOrphans": false,
+  "showTags": true,
+  "groups": [
+    {
+      "query": "语义路由",
+      "color": "#ab3636"
+    },
+    {
+      "query": "时序预测",
+      "color": "#382aa2"
+    },
+    {
+      "query": "异常检测",
+      "color": "#2a9b22"
+    }
+  ],
+  "useThemeColors": true,
+  "colorNode": "#2080F0",
+  "colorTag": "#9A49E8",
+  "colorAttachment": "#75B63A",
+  "colorLink": "#666666",
+  "colorHighlight": "#FFB800",
+  "backgroundColor": "#0E0E10",
+  "nodeSize": 1.3,
+  "tagNodeSize": 0.7,
+  "attachmentNodeSize": 0.3,
+  "linkThickness": 5,
+  "nodeShape": "Pyramid",
+  "tagShape": "Tetrahedron",
+  "attachmentShape": "Tetrahedron",
+  "showNodeLabels": true,
+  "showLabelsOnHoverOnly": false,
+  "labelDistance": 500,
+  "labelFadeThreshold": 0.8,
+  "labelTextSize": 2.5,
+  "labelTextColorLight": "#000000",
+  "labelTextColorDark": "#ffffff",
+  "labelBackgroundColor": "#ffffff",
+  "labelBackgroundOpacity": 0.3,
+  "labelOcclusion": false,
+  "useKeyboardControls": true,
+  "keyboardMoveSpeed": 0.9,
+  "zoomOnClick": true,
+  "rotateSpeed": 0.5,
+  "panSpeed": 1.5,
+  "zoomSpeed": 1.2,
+  "idleRotate": true,
+  "idleRotateSpeed": 1,
+  "centerForce": 0.02,
+  "repelForce": 10,
+  "linkForce": 0.01,
+  "useWasmPhysics": true
+}

@@ -30,3 +30,7 @@ tags:
 ## 原文与代码
 
 - [arXiv:2602.02823](https://arxiv.org/abs/2602.02823)
+
+## 本地论文 PDF
+
+- [[论文PDF/语义路由/2026_R2-Router__arXiv-2602.02823.pdf|2026 · R2-Router]]

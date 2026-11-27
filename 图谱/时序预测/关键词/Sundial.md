@@ -50,3 +50,10 @@ THUML 的生成式模型：在万亿点 TimeBench 上预训练，以 TimeFlow Lo
 
 - [[流匹配]]：TimeFlow Loss 以连续空间流匹配替代离散量化。
 - [[概率预测]]：毫秒级多峰概率轨迹采样的目标。
+
+## 本地论文 PDF
+
+- [[论文PDF/时序预测/2024_TimeXer__arXiv-2402.19072.pdf|2024 · TimeXer]]
+- [[论文PDF/时序预测/2024_Timer-XL__arXiv-2410.04803.pdf|2024 · Timer-XL]]
+- [[论文PDF/时序预测/2025_Sundial__arXiv-2502.00816.pdf|2025 · Sundial]]
+- [[论文PDF/时序预测/2026_Timer-S1__arXiv-2603.04791.pdf|2026 · Timer-S1]]

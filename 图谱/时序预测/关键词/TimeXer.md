@@ -50,3 +50,10 @@ THUML 面向外生变量预测的专用 Transformer：内生变量走 Patch 自�
 
 - [[外生协变量]]：模型专精的建模对象，含过去与未来协变量。
 - [[通道相关（CD）]]：外生交叉注意力本质上是受控的通道交互。
+
+## 本地论文 PDF
+
+- [[论文PDF/时序预测/2024_TimeXer__arXiv-2402.19072.pdf|2024 · TimeXer]]
+- [[论文PDF/时序预测/2024_Timer-XL__arXiv-2410.04803.pdf|2024 · Timer-XL]]
+- [[论文PDF/时序预测/2025_Sundial__arXiv-2502.00816.pdf|2025 · Sundial]]
+- [[论文PDF/时序预测/2026_Timer-S1__arXiv-2603.04791.pdf|2026 · Timer-S1]]

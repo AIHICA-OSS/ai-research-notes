@@ -47,3 +47,11 @@ tags:
 - [[Patch 分块]]：PatchTST 确立的子序列分块范式。
 - [[倒置注意力]]：iTransformer 以变量维注意力取代时间维注意力。
 - [[通道独立]]：PatchTST 另一核心原则，与通道相关构成折中。
+
+## 本地论文 PDF
+
+- [[论文PDF/时序预测/2020_Informer__arXiv-2012.07436.pdf|2020 · Informer]]
+- [[论文PDF/时序预测/2021_Autoformer__arXiv-2106.13008.pdf|2021 · Autoformer]]
+- [[论文PDF/时序预测/2022_A Time Series is Worth 64 Words__arXiv-2211.14730.pdf|2022 · A Time Series is Worth 64 Words]]
+- [[论文PDF/时序预测/2023_iTransformer__arXiv-2310.06625.pdf|2023 · iTransformer]]
+- [[论文PDF/时序预测/2024_TimeXer__arXiv-2402.19072.pdf|2024 · TimeXer]]

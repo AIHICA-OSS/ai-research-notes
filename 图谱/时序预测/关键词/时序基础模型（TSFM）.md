@@ -52,3 +52,11 @@ tags:
 - [[零样本时序预测]]：TSFM 范式的核心目标与价值。
 - [[连续 Patch 掩码]]：连续 Patch 回归路线的关键解码机制。
 - [[跨频率泛化]]：预训练语料设计需覆盖的泛化维度。
+
+## 本地论文 PDF
+
+- [[论文PDF/时序预测/2024_Chronos__arXiv-2403.07815.pdf|2024 · Chronos]]
+- [[论文PDF/时序预测/2025_Aurora__arXiv-2509.22295.pdf|2025 · Aurora]]
+- [[论文PDF/时序预测/2025_Chronos-2__arXiv-2510.15821.pdf|2025 · Chronos-2]]
+- [[论文PDF/时序预测/2025_Moirai 2.0__arXiv-2511.11698.pdf|2025 · Moirai 2.0]]
+- [[论文PDF/时序预测/2025_Sundial__arXiv-2502.00816.pdf|2025 · Sundial]]

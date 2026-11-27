@@ -26,3 +26,7 @@ tags:
 ## 原文与代码
 
 - [ECCV 2022 / arXiv:2207.14315](https://arxiv.org/abs/2207.14315)
+
+## 本地论文 PDF
+
+- [[论文PDF/异常检测/2022_SPot-the-Difference Self-Supervised Pre-training for Anomaly Detection and Segmentation__arXiv-2207.14315.pdf|2022 · SPot-the-Difference Self-Supervised Pre-training for Anomaly]]

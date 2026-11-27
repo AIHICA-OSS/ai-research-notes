@@ -32,3 +32,7 @@ tags:
 - [[图像级指标]]：图像级缺陷判定的主评测口径。
 - [[像素级指标]]：73 种缺陷的像素级分割与定位评测。
 - [[AUROC]]：99.6% 图像级 AUROC 即该基准上的常用报告值。
+
+## 本地论文 PDF
+
+- [[论文PDF/异常检测/2019_MVTec AD__CVPR-2019.pdf|2019 · MVTec AD -- A Comprehensive Real-World Dataset for Unsupervi]]

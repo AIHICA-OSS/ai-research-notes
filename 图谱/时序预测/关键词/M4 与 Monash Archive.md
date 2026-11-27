@@ -38,3 +38,7 @@ tags:
 - [[sMAPE]]：M4 竞赛核心指标。
 - [[MASE]]：尺度无关点预测指标，适合跨频率比较。
 - [[跨频率泛化]]：6 频率与 9 领域的评测设计目标。
+
+## 本地论文 PDF
+
+- [[论文PDF/时序预测/2021_Monash Time Series Forecasting Archive__arXiv-2105.06643.pdf|2021 · Monash Time Series Forecasting Archive]]

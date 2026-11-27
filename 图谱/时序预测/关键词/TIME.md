@@ -30,3 +30,7 @@ tags:
 ## 原文与代码
 
 - [arXiv:2602.12147](https://arxiv.org/html/2602.12147v4)
+
+## 本地论文 PDF
+
+- [[论文PDF/时序预测/2026_It's TIME__arXiv-2602.12147.pdf|2026 · It's TIME]]

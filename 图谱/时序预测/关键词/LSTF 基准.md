@@ -38,3 +38,8 @@ tags:
 
 - [[长程时序预测（LTSF）]]：ETT/Weather/ECL/Traffic 的固定窗口长序列设定。
 - [[预测窗口（Horizon）]]：H 取 96/192/336/720 是该基准的核心超参。
+
+## 本地论文 PDF
+
+- [[论文PDF/时序预测/2020_Informer__arXiv-2012.07436.pdf|2020 · Informer]]
+- [[论文PDF/时序预测/2023_iTransformer__arXiv-2310.06625.pdf|2023 · iTransformer]]

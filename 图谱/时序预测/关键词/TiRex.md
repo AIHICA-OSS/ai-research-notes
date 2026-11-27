@@ -52,3 +52,11 @@ NXAI 的非 Transformer 路线：仅 35M 参数的纯 xLSTM（sLSTM 块）配连
 - [[xLSTM]]：纯 sLSTM 骨干，仅 35M 参数实现强零样本预测。
 - [[连续 Patch 掩码]]：CPM 与 xLSTM 组合完成单次非自回归解码。
 - [[分位数损失]]：非参数分位数输出的训练目标。
+
+## 本地论文 PDF
+
+- [[论文PDF/时序预测/2025_From Tables to Time__arXiv-2501.02945.pdf|2025 · From Tables to Time]]
+- [[论文PDF/时序预测/2025_TempoPFN__arXiv-2510.25502.pdf|2025 · TempoPFN]]
+- [[论文PDF/时序预测/2025_This Time is Different__arXiv-2505.14766.pdf|2025 · This Time is Different]]
+- [[论文PDF/时序预测/2025_TiRex__arXiv-2505.23719.pdf|2025 · TiRex]]
+- [[论文PDF/时序预测/2026_Toto 2.0__arXiv-2605.20119.pdf|2026 · Toto 2.0]]

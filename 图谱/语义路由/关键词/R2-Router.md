@@ -47,3 +47,8 @@ tags:
 ## 相关术语
 
 - [[Token 预算曲线]]：R2-Router 把每模型单点抽象扩展为输出预算曲线，并联合优化模型与预算。
+
+## 本地论文 PDF
+
+- [[论文PDF/语义路由/2025_RouterArena__arXiv-2510.00202.pdf|2025 · RouterArena]]
+- [[论文PDF/语义路由/2026_R2-Router__arXiv-2602.02823.pdf|2026 · R2-Router]]

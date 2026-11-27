@@ -47,3 +47,11 @@ THUML 的长上下文 Decoder-only 模型：用 2D TimeAttention 把 Next-Token 
 - [Sundial (ICML 2025 Oral)](https://arxiv.org/abs/2502.00816)
 - [Timer-S1](https://www.researchgate.net/publication/401600997_Timer-S1_A_Billion-Scale_Time_Series_Foundation_Model_with_Serial_Scaling)
 - [TimeXer (NeurIPS 2024)](https://arxiv.org/abs/2402.19072)
+
+## 本地论文 PDF
+
+- [[论文PDF/时序预测/2024_TimeXer__arXiv-2402.19072.pdf|2024 · TimeXer]]
+- [[论文PDF/时序预测/2024_Timer__arXiv-2402.02368.pdf|2024 · Timer]]
+- [[论文PDF/时序预测/2024_Timer-XL__arXiv-2410.04803.pdf|2024 · Timer-XL]]
+- [[论文PDF/时序预测/2025_Sundial__arXiv-2502.00816.pdf|2025 · Sundial]]
+- [[论文PDF/时序预测/2026_Timer-S1__arXiv-2603.04791.pdf|2026 · Timer-S1]]

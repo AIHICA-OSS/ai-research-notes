@@ -40,3 +40,7 @@ tags:
 ## 原文与代码
 
 - [arXiv:2405.15273](https://arxiv.org/html/2405.15273v4)
+
+## 本地论文 PDF
+
+- [[论文PDF/异常检测/2024_Towards a General Time Series Anomaly Detector with Adaptive Bottlenecks and Dual__arXiv-2405.15273.pdf|2024 · Towards a General Time Series Anomaly Detector with Adaptive]]

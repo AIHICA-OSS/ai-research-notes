@@ -1,3 +1,6 @@
 .DS_Store
 .obsidian/workspace.json
 .dsh/snapshots/
+.dsh-work/
+# 论文 PDF 体积大，不进 GitHub 仓库（清单 00_论文清单.md 仍会提交）
+论文PDF/**/*.pdf

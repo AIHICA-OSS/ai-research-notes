@@ -41,3 +41,7 @@ tags:
 ## 原文与代码
 
 - [arXiv:2506.09033](https://arxiv.org/abs/2506.09033)
+
+## 本地论文 PDF
+
+- [[论文PDF/语义路由/2025_Router-R1__arXiv-2506.09033.pdf|2025 · Router-R1]]

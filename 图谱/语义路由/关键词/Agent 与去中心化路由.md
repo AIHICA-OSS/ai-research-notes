@@ -39,3 +39,9 @@ tags:
 
 - [[DiSRouter]]
 - [[EvoRoute]]
+
+## 本地论文 PDF
+
+- [[论文PDF/语义路由/2025_DiSRouter__arXiv-2510.19208.pdf|2025 · DiSRouter]]
+- [[论文PDF/语义路由/2026_DeepSieve__EACL-2026.pdf|2026 · DeepSieve]]
+- [[论文PDF/语义路由/2026_EvoRoute__arXiv-2601.02695.pdf|2026 · EvoRoute]]

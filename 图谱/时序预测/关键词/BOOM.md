@@ -30,3 +30,7 @@ Datadog 提出的云原生可观测性基准：2,807 条真实运维指标、3.5
 ## 原文与代码
 
 - [arXiv:2505.14766](https://arxiv.org/abs/2505.14766)
+
+## 本地论文 PDF
+
+- [[论文PDF/时序预测/2025_This Time is Different__arXiv-2505.14766.pdf|2025 · This Time is Different]]

@@ -1,22 +1,58 @@
 {
-  "collapse-filter": false,
+  "collapse-filter": true,
   "search": "",
   "showTags": true,
   "showAttachments": true,
   "hideUnresolved": true,
   "showOrphans": true,
-  "collapse-color-groups": true,
-  "colorGroups": [],
-  "collapse-display": false,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "tag:#时序预测  ",
+      "color": {
+        "a": 1,
+        "rgb": 14701138
+      }
+    },
+    {
+      "query": "tag:#通用  ",
+      "color": {
+        "a": 1,
+        "rgb": 16113925
+      }
+    },
+    {
+      "query": "tag:#异常检测 ",
+      "color": {
+        "a": 1,
+        "rgb": 2883328
+      }
+    },
+    {
+      "query": "tag:#语义路由 ",
+      "color": {
+        "a": 1,
+        "rgb": 16639
+      }
+    },
+    {
+      "query": "tag:#图谱节点",
+      "color": {
+        "a": 1,
+        "rgb": 13893887
+      }
+    }
+  ],
+  "collapse-display": true,
   "showArrow": true,
-  "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 0.830882352941176,
-  "lineSizeMultiplier": 1.01617647058824,
+  "textFadeMultiplier": -0.3,
+  "nodeSizeMultiplier": 1.36617647058824,
+  "lineSizeMultiplier": 1.22205882352941,
   "collapse-forces": false,
-  "centerStrength": 0.607142857142857,
+  "centerStrength": 0.569327731092437,
   "repelStrength": 11.2165517241379,
-  "linkStrength": 0.607142857142857,
-  "linkDistance": 255,
-  "scale": 0.5359795996225646,
+  "linkStrength": 1,
+  "linkDistance": 30,
+  "scale": 2.9030989544096615,
   "close": false
 }

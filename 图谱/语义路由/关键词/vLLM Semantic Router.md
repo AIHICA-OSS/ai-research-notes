@@ -55,3 +55,8 @@ vLLM 生态的系统级信号路由：并行提取 13 类异构信号，用强�
 - [[布尔 DSL 路由]]：13 类信号经强类型布尔 DSL 编排为可审计决策树。
 - [[幻觉拦截]]：三阶段幻觉检测管线 HaluGate 即后置拦截实现。
 - [[PII 脱敏]]：网关侧安全信号与脱敏回退策略的组成部分。
+
+## 本地论文 PDF
+
+- [[论文PDF/语义路由/2025_When to Reason__arXiv-2510.08731.pdf|2025 · When to Reason]]
+- [[论文PDF/语义路由/2026_vLLM Semantic Router__arXiv-2603.04444.pdf|2026 · vLLM Semantic Router]]

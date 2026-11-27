@@ -45,3 +45,9 @@ tags:
 - [arXiv:2410.09453](https://arxiv.org/abs/2410.09453)
 - [GitHub](https://github.com/jam-cc/mmad)
 - [AnomalyGPT (AAAI 2024 Oral)](https://arxiv.org/abs/2308.15366)
+
+## 本地论文 PDF
+
+- [[论文PDF/异常检测/2023_AnomalyGPT__arXiv-2308.15366.pdf|2023 · AnomalyGPT]]
+- [[论文PDF/异常检测/2024_MMAD__arXiv-2410.09453.pdf|2024 · MMAD]]
+- [[论文PDF/异常检测/2025_AnomalyR1__arXiv-2504.11914.pdf|2025 · AnomalyR1]]

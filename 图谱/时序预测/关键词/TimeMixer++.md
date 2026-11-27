@@ -51,3 +51,12 @@ tags:
 
 - [[多速率采样]]：多尺度下采样与 PDM/FMM 跨尺度混合的基础。
 - [[时序分解]]：2D 多分辨率时间图像建立在多尺度分解混合之上。
+
+## 本地论文 PDF
+
+- [[论文PDF/时序预测/2024_TimeMixer++__arXiv-2410.16032.pdf|2024 · TimeMixer++]]
+- [[论文PDF/时序预测/2025_From Tables to Time__arXiv-2501.02945.pdf|2025 · From Tables to Time]]
+- [[论文PDF/时序预测/2025_TempoPFN__arXiv-2510.25502.pdf|2025 · TempoPFN]]
+- [[论文PDF/时序预测/2025_This Time is Different__arXiv-2505.14766.pdf|2025 · This Time is Different]]
+- [[论文PDF/时序预测/2025_TiRex__arXiv-2505.23719.pdf|2025 · TiRex]]
+- [[论文PDF/时序预测/2026_Toto 2.0__arXiv-2605.20119.pdf|2026 · Toto 2.0]]

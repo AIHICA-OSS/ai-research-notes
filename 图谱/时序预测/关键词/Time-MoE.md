@@ -43,3 +43,8 @@ tags:
 - [GitHub](https://github.com/Time-MoE/Time-MoE)
 - [IBM TTM (NeurIPS 2024)](https://arxiv.org/abs/2401.03955)
 - [Hugging Face](https://huggingface.co/ibm-research/ttm-research-r2)
+
+## 本地论文 PDF
+
+- [[论文PDF/时序预测/2024_Time-MoE__arXiv-2409.16040.pdf|2024 · Time-MoE]]
+- [[论文PDF/时序预测/2024_Tiny Time Mixers (TTMs)__arXiv-2401.03955.pdf|2024 · Tiny Time Mixers (TTMs)]]

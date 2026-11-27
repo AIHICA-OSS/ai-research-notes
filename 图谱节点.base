@@ -1,7 +1,7 @@
 filters:
   and:
-    - 'file.ext == "md"'
-    - 'file.hasTag("图谱节点")'
+    - file.ext == "md"
+    - file.hasTag("图谱节点")
 properties:
   file.name:
     displayName: 节点
@@ -16,7 +16,6 @@ properties:
 views:
   - type: table
     name: 全部节点
-    rowHeight: medium
     order:
       - file.name
       - type
@@ -26,6 +25,7 @@ views:
     sort:
       - property: file.name
         direction: ASC
+    rowHeight: medium
   - type: table
     name: 按类型分组
     groupBy:
@@ -61,7 +61,7 @@ views:
     name: 术语词典
     filters:
       and:
-        - 'type == "术语"'
+        - type == "术语"
     order:
       - file.name
       - category
@@ -72,7 +72,7 @@ views:
     name: 子项目清单
     filters:
       and:
-        - 'type != "术语"'
+        - type != "术语"
     order:
       - file.name
       - type

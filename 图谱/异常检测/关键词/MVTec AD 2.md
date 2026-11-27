@@ -30,3 +30,8 @@ MVTec AD 的进阶工业视觉基准，引入极端光照、复杂遮挡与真�
 
 - [MVTec AD 2](https://arxiv.org/pdf/2503.21622)
 - [MMAD (ICLR 2025)](https://arxiv.org/abs/2410.09453)
+
+## 本地论文 PDF
+
+- [[论文PDF/异常检测/2024_MMAD__arXiv-2410.09453.pdf|2024 · MMAD]]
+- [[论文PDF/异常检测/2025_The MVTec AD 2 Dataset__arXiv-2503.21622.pdf|2025 · The MVTec AD 2 Dataset]]
