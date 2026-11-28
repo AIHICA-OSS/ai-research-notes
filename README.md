@@ -22,7 +22,7 @@
 
 ![inline review 研究图谱](图谱/关系图.png)
 
-- 动态版：**在线打开** <https://aihica-oss.github.io/ai-research-notes/> ，或本地打开 `图谱/关系图.html`；基于 **Cytoscape.js + fcose**（本地 vendor，无 CDN 依赖），支持搜索、类型/方向筛选、邻居高亮、PDF 层开关、导出 PNG。
+- 动态版：**在线打开** <https://aihica-oss.github.io/ai-research-notes/> ，或本地打开 `图谱/关系图.html`；参考 Quartz Graph View 的交互（全局/本地图、深度、斥力/向心力/连线距离、悬停聚焦、访问态），基于 **Cytoscape.js + fcose**（本地 vendor，无 CDN 依赖），另支持搜索、类型/方向筛选、PDF 层开关、导出 PNG。
 - 静态版：`图谱/关系图.png` / `.svg`（README 预览即 PNG）。
 
 ## 阅读建议
