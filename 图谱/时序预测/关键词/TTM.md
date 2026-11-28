@@ -45,6 +45,16 @@ IBM 轻量路线：以 MLP-Mixer 与自适应分块仅用 1M 级参数，在零�
 - [Hugging Face](https://huggingface.co/ibm-research/ttm-research-r2)
 - [Time-MoE (ICLR 2025 Spotlight)](https://arxiv.org/abs/2409.16040)
 
+## 相关条目
+
+- [[TimesFM]]：同为 TSFM 代表
+- [[TiRex]]：同为轻量级 TSFM
+
+## 相关术语
+
+- [[外生协变量]]：TTM 支持外生变量混合微调
+- [[Fine-tuning（微调）]]：少样本微调是其核心用法
+
 ## 本地论文 PDF
 
 - [[论文PDF/时序预测/2024_Time-MoE__arXiv-2409.16040.pdf|2024 · Time-MoE]]

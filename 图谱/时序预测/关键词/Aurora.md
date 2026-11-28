@@ -47,6 +47,16 @@ tags:
 - [TempoPFN](https://arxiv.org/html/2510.25502v1)
 - [TiRex (NeurIPS 2025)](https://arxiv.org/abs/2505.23719)
 
+## 相关条目
+
+- [[GIFT-Eval-CTX]]：多模态情境预测的评测基准
+- [[TimesFM]]：同为 TSFM 的代际对照
+
+## 相关术语
+
+- [[Multimodal（多模态）]]：文本上下文与数值时序融合
+- [[流匹配]]：原型引导流匹配的生成式预测
+
 ## 本地论文 PDF
 
 - [[论文PDF/时序预测/2025_Aurora__arXiv-2509.22295.pdf|2025 · Aurora]]

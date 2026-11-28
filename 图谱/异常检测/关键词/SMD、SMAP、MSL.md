@@ -28,3 +28,13 @@ tags:
 ## 原文与代码
 
 - [OmniAnomaly / SMD](https://github.com/NetManAIOps/OmniAnomaly)
+
+## 相关条目
+
+- [[TSB-AD]]：时序异常检测评测基准
+- [[CATCH]]：常在该类服务器指标上评测
+
+## 相关术语
+
+- [[时序异常检测]]：服务器指标异常检测的归属
+- [[点异常]]：指标突刺类异常的主要形态

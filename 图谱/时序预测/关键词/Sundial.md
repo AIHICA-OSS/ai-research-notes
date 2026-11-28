@@ -46,6 +46,11 @@ THUML 的生成式模型：在万亿点 TimeBench 上预训练，以 TimeFlow Lo
 - [Timer-S1](https://www.researchgate.net/publication/401600997_Timer-S1_A_Billion-Scale_Time_Series_Foundation_Model_with_Serial_Scaling)
 - [TimeXer (NeurIPS 2024)](https://arxiv.org/abs/2402.19072)
 
+## 相关条目
+
+- [[TimesFM]]：同为 TSFM 代际代表
+- [[Chronos]]：同为 TSFM 代际代表
+
 ## 相关术语
 
 - [[流匹配]]：TimeFlow Loss 以连续空间流匹配替代离散量化。

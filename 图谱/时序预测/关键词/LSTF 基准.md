@@ -33,6 +33,11 @@ tags:
 - [Informer](https://arxiv.org/abs/2012.07436)
 - [iTransformer](https://arxiv.org/html/2310.06625v4)
 
+## 相关条目
+
+- [[Transformer 时序模型]]：该基准推动 Transformer 时序模型早期迭代
+- [[M4 与 Monash Archive]]：另一类跨频率单变量基准
+
 ## 相关术语
 
 - [[长程时序预测（LTSF）]]：ETT/Weather/ECL/Traffic 的固定窗口长序列设定。

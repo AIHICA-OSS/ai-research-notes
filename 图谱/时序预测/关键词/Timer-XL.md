@@ -48,6 +48,16 @@ THUML 的长上下文 Decoder-only 模型：用 2D TimeAttention 把 Next-Token 
 - [Timer-S1](https://www.researchgate.net/publication/401600997_Timer-S1_A_Billion-Scale_Time_Series_Foundation_Model_with_Serial_Scaling)
 - [TimeXer (NeurIPS 2024)](https://arxiv.org/abs/2402.19072)
 
+## 相关条目
+
+- [[TimeXer]]：同为清华 THUML 时序模型
+- [[TimesFM]]：同为 TSFM 代际对照
+
+## 相关术语
+
+- [[倒置注意力]]：Timer-XL 的 2D TimeAttention 与变量级注意力相关
+- [[外生协变量]]：长上下文多变量与协变量建模
+
 ## 本地论文 PDF
 
 - [[论文PDF/时序预测/2024_TimeXer__arXiv-2402.19072.pdf|2024 · TimeXer]]

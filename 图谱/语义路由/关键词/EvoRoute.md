@@ -34,6 +34,16 @@ tags:
 
 - [arXiv:2601.02695](https://arxiv.org/abs/2601.02695)
 
+## 相关条目
+
+- [[Router-R1]]：同为多轮/RL 路由的代表
+- [[Agent 与去中心化路由]]：EvoRoute 所属的 Agent 路由路线
+
+## 相关术语
+
+- [[Agent（智能体）]]：按 Agent 子步骤动态选模的服务对象
+- [[路由最优性]]：经验驱动路由仍要逼近 Oracle 最优
+
 ## 本地论文 PDF
 
 - [[论文PDF/语义路由/2026_EvoRoute__arXiv-2601.02695.pdf|2026 · EvoRoute]]
