@@ -20,7 +20,7 @@
 
 ## 关系图谱
 
-![inline review 研究图谱](图谱/关系图.svg)
+![inline review 研究图谱](图谱/关系图.png)
 
 - 交互版：**在线打开** <https://aihica-oss.github.io/ai-research-notes/> ，或本地打开 `图谱/关系图.html`（可缩放、拖拽、按类型筛选、开关 PDF 文件节点）。
 - 数据：6 篇研究笔记 + 170 个图谱节点 + 802 条连接；静态预览为 `图谱/关系图.svg` / `.png`。
