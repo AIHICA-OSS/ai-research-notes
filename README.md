@@ -22,9 +22,8 @@
 
 ![inline review 研究图谱](图谱/关系图.png)
 
-- 交互版：**在线打开** <https://aihica-oss.github.io/ai-research-notes/> ，或本地打开 `图谱/关系图.html`（可缩放、拖拽、按类型筛选、开关 PDF 文件节点）。
-- 数据：6 篇研究笔记 + 170 个图谱节点 + 802 条连接；静态预览为 `图谱/关系图.svg` / `.png`。
-- 生成脚本：`.dsh-work/task-link-audit/graph/build_graph.py`（只读 vault 的双链数据）。
+- 动态版：**在线打开** <https://aihica-oss.github.io/ai-research-notes/> ，或本地打开 `图谱/关系图.html`；基于 **Cytoscape.js + fcose**（本地 vendor，无 CDN 依赖），支持搜索、类型/方向筛选、邻居高亮、PDF 层开关、导出 PNG。
+- 静态版：`图谱/关系图.png` / `.svg`（README 预览即 PNG）。
 
 ## 阅读建议
 
