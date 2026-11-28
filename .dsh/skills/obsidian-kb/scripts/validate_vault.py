@@ -178,10 +178,10 @@ def main():
             structure[d] = {"units": u, "terms": t}
         if structure["docs"] != 6:
             errors.append("研究笔记应为 6 篇，实际 %d" % structure["docs"])
-        if structure["units"] != 79:
-            errors.append("关键词（图谱单元）应为 79 个，实际 %d" % structure["units"])
-        if structure["terms"] != 82:
-            errors.append("术语应为 82 个，实际 %d" % structure["terms"])
+        if structure["units"] != 85:
+            errors.append("关键词（图谱单元）应为 85 个，实际 %d" % structure["units"])
+        if structure["terms"] != 85:
+            errors.append("术语应为 85 个，实际 %d" % structure["terms"])
         for d in DIRS:
             if structure[d]["units"] == 0 or structure[d]["terms"] == 0:
                 errors.append("方向 %s 缺少关键词或术语目录" % d)

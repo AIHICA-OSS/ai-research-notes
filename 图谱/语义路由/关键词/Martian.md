@@ -28,3 +28,14 @@ tags:
 
 - [官网](https://withmartian.com/)
 - [文档](https://docs.withmartian.com/)
+
+## 相关条目
+
+- [[RouterBench]]：Martian 是 RouterBench 的发起方
+- [[RouteLLM]]：偏好数据驱动的强-弱路由代表
+- [[Not Diamond]]：同为商业模型路由平台
+- [[预测式路由]]：Martian 以模型能力预测做动态选模
+
+## 相关术语
+
+- [[路由最优性]]：RouterBench 用 Oracle 最优衡量路由器差距

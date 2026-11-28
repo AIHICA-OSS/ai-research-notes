@@ -43,9 +43,17 @@ tags:
 - [arXiv:2410.03834](https://arxiv.org/abs/2410.03834)
 - [GitHub](https://github.com/ulab-uiuc/GraphRouter)
 
+## 相关条目
+
+- [[EmbedLLM]]：同为面向新模型冷启动的表征/图路由
+- [[RouterDC]]：双对比学习路由的代表
+- [[预测式路由]]：GraphRouter 属于预测式路由的图结构分支
+
 ## 相关术语
 
 - [[异构图路由]]：以“任务-查询-LLM”异构图做边属性预测的代表实现。
+- [[模型互补性]]：异构图路由成立的前提是多模型能力互补
+
 
 ## 本地论文 PDF
 

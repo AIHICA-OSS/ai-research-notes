@@ -1,0 +1,16 @@
+model,win_rate_pct,skill_score_pct,median_runtime_s
+Chronos-2,90.7,47.3,3.6
+TiRex,80.8,42.6,1.4
+TimesFM-2.5,75.9,42.3,16.9
+Toto-1.0,66.6,40.7,90.7
+COSMIC,65.6,39.0,34.4
+Moirai-2.0,61.1,39.3,2.5
+Chronos-Bolt,60.3,38.9,1.0
+TabPFN-TS,59.3,39.6,305.5
+Sundial,41.0,33.4,35.6
+Stat. Ensemble,40.4,20.2,690.6
+AutoARIMA,35.2,20.6,186.8
+AutoETS,29.1,-26.8,17.0
+AutoTheta,21.8,5.5,9.3
+SeasonalNaive,14.5,0.0,2.3
+Naive,7.8,-45.4,2.2

@@ -48,6 +48,17 @@ Datadog 面向云可观测性高维指标：1.0 用比例因子化时空注意�
 - [TiRex (NeurIPS 2025)](https://arxiv.org/abs/2505.23719)
 - [TabPFN-TS (2025–2026)](https://arxiv.org/abs/2501.02945)
 
+## 相关条目
+
+- [[BOOM]]：Toto 的主评测基准，云可观测性指标
+- [[TabPFN-TS]]：Toto 2.0 的 TempoPFN 合成先验来源
+- [[TiRex]]：同为 2025 年 TSFM 代表
+
+## 相关术语
+
+- [[CRPS]]：Toto 在 BOOM 上报告的指标
+- [[MASE]]：Toto 在 BOOM 上报告的指标
+
 ## 本地论文 PDF
 
 - [[论文PDF/时序预测/2025_From Tables to Time__arXiv-2501.02945.pdf|2025 · From Tables to Time]]

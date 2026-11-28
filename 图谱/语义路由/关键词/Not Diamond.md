@@ -3,7 +3,6 @@ type: "工具"
 category: "语义路由"
 docs:
   - "[[01_语义路由_技术概括介绍]]"
-  - "[[02_语义路由_前沿论文与技术]]"
 tags:
   - 图谱节点
   - 语义路由
@@ -11,7 +10,7 @@ tags:
 
 # Not Diamond
 
-> **工具** · 语义路由 ｜ 所属文档：[[01_语义路由_技术概括介绍|语义路由 · 技术概览]] · [[02_语义路由_前沿论文与技术|语义路由 · 前沿论文]]
+> **工具** · 语义路由 ｜ 所属文档：[[01_语义路由_技术概括介绍|语义路由 · 技术概览]]
 
 ## 注释
 
@@ -29,3 +28,14 @@ tags:
 - [RoRF](https://github.com/Not-Diamond/RoRF)
 - [文档](https://docs.notdiamond.ai/docs/router-training-quickstart)
 - [Awesome 列表](https://github.com/Not-Diamond/awesome-ai-model-routing)
+
+## 相关条目
+
+- [[Martian]]：商业模型路由平台的直接同行
+- [[RouterBench]]：预测式路由的公开评测基准
+- [[OpenRouter Auto Router]]：网关内建自动选模的对照
+- [[预测式路由]]：Not Diamond 的核心产品形态
+
+## 相关术语
+
+- [[模型互补性]]：从多模型能力差异中学习选模策略

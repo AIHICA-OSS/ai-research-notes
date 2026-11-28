@@ -1,0 +1,11 @@
+model,wql_win_pct,wql_skill_pct,mase_win_pct,mase_skill_pct
+Chronos-2,79.8,46.6,81.5,26.5
+TiRex,70.4,41.7,67.1,22.2
+TimesFM-2.5,70.0,42.4,71.6,23.3
+Toto-1.0,60.9,41.9,58.0,22.3
+Moirai-2.0,56.0,40.9,53.5,19.8
+Chronos-Bolt,49.4,39.3,50.6,20.4
+TabPFN-TS,46.3,32.6,40.1,10.5
+COSMIC,42.8,36.7,42.0,18.1
+Sundial,14.4,24.1,21.8,9.5
+Seasonal Naive,10.1,0.0,13.8,0.0

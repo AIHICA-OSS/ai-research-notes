@@ -47,6 +47,17 @@ tags:
 - [TempoPFN](https://arxiv.org/html/2510.25502v1)
 - [TiRex (NeurIPS 2025)](https://arxiv.org/abs/2505.23719)
 
+## 相关条目
+
+- [[Toto]]：Toto 2.0 的 TempoPFN 合成先验与本页同源
+- [[TiRex]]：同为 2025 年 TSFM 代表
+- [[时序基础模型（TSFM）]]：TabPFN-TS 属于 TSFM 的合成先验路线
+
+## 相关术语
+
+- [[概率预测]]：单次前向输出离散黎曼概率分布
+- [[外生协变量]]：天然支持协变量与缺失值
+
 ## 本地论文 PDF
 
 - [[论文PDF/时序预测/2025_From Tables to Time__arXiv-2501.02945.pdf|2025 · From Tables to Time]]

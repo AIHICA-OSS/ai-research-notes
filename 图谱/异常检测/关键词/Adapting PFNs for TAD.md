@@ -43,6 +43,18 @@ tags:
 - [From Zero to Hero](https://arxiv.org/abs/2602.03018)
 - [arXiv:2601.17301](https://arxiv.org/pdf/2601.17301)
 
+## 相关条目
+
+- [[FoMo-0D]]：同属 PFN 零样本表格异常检测
+- [[Isolation Forest]]：表格异常检测的经典基线
+- [[PyOD]]：表格异常检测的工具生态
+- [[图异常检测]]：TabPFN 正被迁移到图异常检测
+
+## 相关术语
+
+- [[污染率]]：本页核心变量：参考集混入未知异常的比例
+- [[异常分数]]：PFN 输出离群概率后的打分对象
+
 ## 本地论文 PDF
 
 - [[论文PDF/异常检测/2026_Adapting prior-data fitted networks for tabular anomaly detection__arXiv-2610.06693.pdf|2026 · Adapting prior-data fitted networks for tabular anomaly dete]]

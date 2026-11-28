@@ -31,6 +31,16 @@ tags:
 
 - [arXiv:2602.02823](https://arxiv.org/abs/2602.02823)
 
+## 相关条目
+
+- [[R2-Router]]：R2-Bench 是 R2-Router 配套构建的数据集
+- [[RouterBench]]：路由离线评测基准的前作
+- [[LLMRouterBench]]：大规模统一重测基准
+
+## 相关术语
+
+- [[Token 预算曲线]]：R2-Bench 记录不同输出长度预算下的质量-成本曲线
+
 ## 本地论文 PDF
 
 - [[论文PDF/语义路由/2026_R2-Router__arXiv-2602.02823.pdf|2026 · R2-Router]]

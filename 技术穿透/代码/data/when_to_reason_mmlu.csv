@@ -1,0 +1,3 @@
+method,accuracy_pct,latency_s,tokens
+Semantic Router,58.57,13.09,887.5
+Direct vLLM,48.33,24.76,1722.1

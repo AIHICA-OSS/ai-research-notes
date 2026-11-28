@@ -52,4 +52,5 @@ tags:
 
 ## 本地论文 PDF
 
+- [[论文PDF/异常检测/2021_Towards a Rigorous Evaluation of Time-series Anomaly Detection__arXiv-2109.05257.pdf|2021 · Rigorous TSAD Evaluation]]
 - [[论文PDF/异常检测/2025_TAB__arXiv-2506.18046.pdf|2025 · TAB]]

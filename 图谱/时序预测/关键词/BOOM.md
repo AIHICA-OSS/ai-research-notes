@@ -31,6 +31,17 @@ Datadog 提出的云原生可观测性基准：2,807 条真实运维指标、3.5
 
 - [arXiv:2505.14766](https://arxiv.org/abs/2505.14766)
 
+## 相关条目
+
+- [[Toto]]：Toto 1.0 在 BOOM 上评测并报告 MASE/CRPS
+- [[GIFT-Eval]]：通用 TSFM 基准
+- [[fev-bench]]：面向真实任务的基准
+
+## 相关术语
+
+- [[CRPS]]：BOOM 上的核心概率预测指标
+- [[MASE]]：BOOM 上的尺度无关点预测指标
+
 ## 本地论文 PDF
 
 - [[论文PDF/时序预测/2025_This Time is Different__arXiv-2505.14766.pdf|2025 · This Time is Different]]

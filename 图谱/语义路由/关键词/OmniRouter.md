@@ -44,9 +44,18 @@ tags:
 - [arXiv:2502.20576](https://arxiv.org/abs/2502.20576)
 - [KDD PDF](https://kdd.org/exploration_files/p107_Omnirouter_camera_ready.pdf)
 
+## 相关条目
+
+- [[R2-Router]]：同属预算约束下的路由优化
+- [[GraphRouter]]：图结构路由与全局约束优化的对照
+- [[预测式路由]]：OmniRouter 属于预测式路由的全局优化分支
+
 ## 相关术语
 
 - [[拉格朗日对偶]]：用带自适应乘子的对偶分解求解全局预算、质量与并发约束下的流量分配。
+- [[成本-质量帕累托前沿]]：全局预算与质量底线即在前沿上取点
+- [[模型互补性]]：全局分配的理论前提
+
 
 ## 本地论文 PDF
 

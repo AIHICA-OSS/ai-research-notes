@@ -5,7 +5,6 @@ type: "工具"
 category: "语义路由"
 docs:
   - "[[01_语义路由_技术概括介绍]]"
-  - "[[02_语义路由_前沿论文与技术]]"
 tags:
   - 图谱节点
   - 语义路由
@@ -13,7 +12,7 @@ tags:
 
 # LiteLLM Router
 
-> **工具** · 语义路由 ｜ 所属文档：[[01_语义路由_技术概括介绍|语义路由 · 技术概览]] · [[02_语义路由_前沿论文与技术|语义路由 · 前沿论文]]
+> **工具** · 语义路由 ｜ 所属文档：[[01_语义路由_技术概括介绍|语义路由 · 技术概览]]
 
 ## 注释
 
@@ -30,3 +29,14 @@ tags:
 
 - [Routing 文档](https://docs.litellm.ai/docs/routing)
 - [Auto Router](https://docs.litellm.ai/docs/proxy/auto_routing)
+
+## 相关条目
+
+- [[Envoy AI Gateway]]：基础设施层网关，与 LiteLLM 的应用侧代理互补
+- [[OpenRouter Auto Router]]：同为网关内建自动选模的代表
+- [[vLLM Semantic Router]]：系统级信号路由的同层对照
+
+## 相关术语
+
+- [[语义路由]]：LiteLLM 的 Auto Router 属于语义路由的工程落地
+- [[模型互补性]]：统一网关聚合多供应商模型的前提

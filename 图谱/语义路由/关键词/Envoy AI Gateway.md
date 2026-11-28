@@ -28,3 +28,13 @@ tags:
 
 - [vLLM 集成文档](https://docs.vllm.ai/projects/production-stack/en/latest/use_cases/semantic-router-integration.html)
 - [教程](https://github.com/vllm-project/production-stack/blob/main/tutorials/24-semantic-router-integration.md)
+
+## 相关条目
+
+- [[vLLM Semantic Router]]：原生集成它，把语义路由下沉到 K8s 网关层
+- [[信号驱动系统级路由]]：Envoy 是该路线在云原生网关层的承载
+- [[LiteLLM Router]]：同属 LLM 网关/代理层的路由工具，侧重应用侧 SDK
+
+## 相关术语
+
+- [[语义路由]]：Envoy 把语义路由实现为可复用的基础设施能力

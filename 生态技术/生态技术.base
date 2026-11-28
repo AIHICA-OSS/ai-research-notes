@@ -1,0 +1,63 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.hasTag("生态技术")
+properties:
+  file.name:
+    displayName: 文献
+  kind:
+    displayName: 类型
+  dir:
+    displayName: 方向
+  source_type:
+    displayName: 来源
+  year:
+    displayName: 年份
+  local:
+    displayName: 本地文件
+  summary:
+    displayName: 摘要
+views:
+  - type: table
+    name: 全部文献
+    order:
+      - file.name
+      - kind
+      - dir
+      - source_type
+      - year
+      - local
+      - summary
+    sort:
+      - property: year
+        direction: DESC
+    rowHeight: medium
+  - type: table
+    name: 按方向分组
+    groupBy:
+      property: dir
+      direction: ASC
+    order:
+      - file.name
+      - kind
+      - year
+      - local
+  - type: table
+    name: 按类型分组
+    groupBy:
+      property: kind
+      direction: ASC
+    order:
+      - file.name
+      - dir
+      - year
+      - source_type
+  - type: table
+    name: 有本地 PDF
+    filters:
+      and:
+        - local != ""
+    order:
+      - file.name
+      - local
+      - kind

@@ -32,6 +32,17 @@ Salesforce 2026 年发布的多模态情境预测基准：首次将文本上下�
 - [arXiv:2610.17794](https://arxiv.org/html/2610.17794v1)
 - [博客](https://www.salesforce.com/blog/gift-eval-ctx/)
 
+## 相关条目
+
+- [[GIFT-Eval]]：GIFT-Eval 的多模态情境扩展
+- [[TIME]]：同为防泄露/严格时间切分基准
+- [[fev-bench]]：面向协变量与真实任务的基准
+
+## 相关术语
+
+- [[Multimodal（多模态）]]：把文本上下文与数值序列联合评测
+- [[外生协变量]]：文本情境在预测中充当外部协变量
+
 ## 本地论文 PDF
 
 - [[论文PDF/时序预测/2026_GIFT-Eval-CTX__arXiv-2610.17794.pdf|2026 · GIFT-Eval-CTX]]

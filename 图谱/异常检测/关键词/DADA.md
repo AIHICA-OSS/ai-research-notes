@@ -41,6 +41,16 @@ tags:
 
 - [arXiv:2405.15273](https://arxiv.org/html/2405.15273v4)
 
+## 相关条目
+
+- [[MOMENT]]：通用时序基础模型的对照基线
+- [[时序基础模型（TSFM）]]：DADA 属于通用 TSFM 路线
+
+## 相关术语
+
+- [[重构式异常检测]]：DADA 以重构难度与瓶颈调控为核心
+- [[零样本异常检测]]：跨领域“一模多用”的设定
+
 ## 本地论文 PDF
 
 - [[论文PDF/异常检测/2024_Towards a General Time Series Anomaly Detector with Adaptive Bottlenecks and Dual__arXiv-2405.15273.pdf|2024 · Towards a General Time Series Anomaly Detector with Adaptive]]

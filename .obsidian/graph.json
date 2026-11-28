@@ -1,5 +1,5 @@
 {
-  "collapse-filter": true,
+  "collapse-filter": false,
   "search": "",
   "showTags": true,
   "showAttachments": true,
@@ -53,6 +53,6 @@
   "repelStrength": 11.2165517241379,
   "linkStrength": 1,
   "linkDistance": 30,
-  "scale": 0.3823010968769899,
+  "scale": 0.6316047631280525,
   "close": false
 }

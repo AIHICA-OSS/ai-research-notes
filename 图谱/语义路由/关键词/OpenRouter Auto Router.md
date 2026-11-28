@@ -30,3 +30,14 @@ OpenRouter 网关内建的自动选模路由，通过 openrouter/auto 同时决�
 
 - [文档](https://openrouter.ai/docs/guides/routing/routers/auto-router)
 - [2026 公告](https://openrouter.ai/blog/announcements/introducing-the-new-auto-router/)
+
+## 相关条目
+
+- [[LiteLLM Router]]：同属网关内建自动选模
+- [[Envoy AI Gateway]]：基础设施层网关的对照
+- [[Not Diamond]]：商业路由 API 的同类
+
+## 相关术语
+
+- [[语义路由]]：Auto Router 是语义路由的商业网关实现
+- [[Token 预算曲线]]：2026 版把推理强度纳入选模，与预算曲线同源

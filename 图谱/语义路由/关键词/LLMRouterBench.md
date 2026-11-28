@@ -5,7 +5,6 @@ year: 2026
 venue: "2026"
 docs:
   - "[[01_语义路由_技术概括介绍]]"
-  - "[[02_语义路由_前沿论文与技术]]"
 tags:
   - 图谱节点
   - 语义路由
@@ -13,7 +12,7 @@ tags:
 
 # LLMRouterBench
 
-> **基准** · 语义路由 ｜ 所属文档：[[01_语义路由_技术概括介绍|语义路由 · 技术概览]] · [[02_语义路由_前沿论文与技术|语义路由 · 前沿论文]]
+> **基准** · 语义路由 ｜ 所属文档：[[01_语义路由_技术概括介绍|语义路由 · 技术概览]]
 
 ## 注释
 
@@ -31,6 +30,18 @@ tags:
 
 - [arXiv:2601.07206](https://arxiv.org/abs/2601.07206)
 
+## 相关条目
+
+- [[RouterBench]]：首个多 LLM 路由离线基准
+- [[RouterArena]]：开放式动态路由榜单
+- [[MMR-Bench]]：多模态路由基准
+- [[R2-Bench]]：推理预算路由数据集
+
+## 相关术语
+
+- [[路由最优性]]：LLMRouterBench 用 Oracle 召回差距衡量路由器
+
 ## 本地论文 PDF
 
 - [[论文PDF/语义路由/2026_LLMRouterBench__arXiv-2601.07206.pdf|2026 · LLMRouterBench]]
+- [[论文PDF/语义路由/2026_Task- and Session-Level Model Routing__arXiv-2608.14641.pdf|2026 · Task/Session Routing]]
