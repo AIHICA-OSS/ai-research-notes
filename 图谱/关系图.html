@@ -171,10 +171,11 @@ function addPdfs(){
   DATA.pdfEdges.forEach(([s,p],i)=>{
     if (cy.getElementById(s).length) edges.push({group:'edges', data:{id:'pe'+i,source:s,target:'pdf:'+p}});
   });
-  cy.add(nodes.concat(edges));
+  cy.add(nodes);
+  if (edges.length) cy.add(edges);
   pdfAdded=true;
 }
-function removePdfs(){cy.remove('node[type="pdf"]');}
+function removePdfs(){cy.remove('node[type="pdf"]'); pdfAdded=false;}
 document.getElementById('pdfBtn').onclick=()=>{
   const b=document.getElementById('pdfBtn'); pdfOn=!pdfOn; b.classList.toggle('on',pdfOn);
   if (pdfOn) addPdfs(); else removePdfs();
