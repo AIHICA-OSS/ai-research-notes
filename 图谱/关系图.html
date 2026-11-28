@@ -76,7 +76,8 @@ const DATA = {"nodes": [{"id": "01_语义路由_技术概括介绍", "label": "0
 const BASE = DATA.base;
 const COL = {doc:'#7aa2f7',keyword:'#e5c07b',term:'#c0caf5',general:'#9aa5b1',pdf:'#8fbc8f'};
 const TYPE_LABEL = {doc:'文档',keyword:'关键词',term:'术语',pdf:'PDF'};
-if (typeof cytoscapeFcose !== 'undefined') cytoscape.use(cytoscapeFcose);
+let FCOSE_OK = false;
+try { if (typeof cytoscapeFcose !== 'undefined') { cytoscape.use(cytoscapeFcose); FCOSE_OK = true; } } catch (e) { console.warn('fcose unavailable', e); }
 
 const elements = [];
 for (const n of DATA.nodes) elements.push({group:'nodes', data:n});
@@ -147,11 +148,12 @@ function applyFilters(){
 document.getElementById('search').addEventListener('input', e=>{query=e.target.value.trim().toLowerCase(); applyFilters();});
 
 function runLayout(){
-  const useFcose = typeof cytoscapeFcose !== 'undefined';
+  const useFcose = FCOSE_OK;
   const opts = {name: useFcose?'fcose':'cose', animate:true, animationDuration:1100, fit:true, padding:50};
   if (useFcose) Object.assign(opts,{quality:'default',randomize:true,nodeSep:70,idealEdgeLength:110,
     nodeRepulsion:5200,gravity:.25,numIter:2600,packComponents:true});
-  cy.layout(opts).run();
+  try { cy.layout(opts).run(); }
+  catch (e) { cy.layout({name:'cose',animate:true,animationDuration:900,fit:true,padding:50}).run(); }
 }
 cy.ready(()=>{runLayout(); applyFilters();});
 
