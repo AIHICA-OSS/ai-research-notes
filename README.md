@@ -22,7 +22,7 @@
 
 ![inline review 研究图谱](图谱/关系图.svg)
 
-- 交互版：打开 `图谱/关系图.html`（本地浏览器），可缩放、拖拽、按类型筛选、开关 PDF 文件节点。
+- 交互版：**在线打开** <https://aihica-oss.github.io/ai-research-notes/> ，或本地打开 `图谱/关系图.html`（可缩放、拖拽、按类型筛选、开关 PDF 文件节点）。
 - 数据：6 篇研究笔记 + 170 个图谱节点 + 802 条连接；静态预览为 `图谱/关系图.svg` / `.png`。
 - 生成脚本：`.dsh-work/task-link-audit/graph/build_graph.py`（只读 vault 的双链数据）。
 
