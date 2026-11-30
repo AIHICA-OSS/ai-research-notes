@@ -19,7 +19,7 @@
 - 记忆库页：`C:\Users\BTPA\.memory\projects\inline-review-obsidian-kb.md`
 - 校验/快照/链接脚本：`.dsh/skills/obsidian-kb/scripts/`
 - 远端：https://github.com/AIHICA-OSS/ai-research-notes（无本地 git，走 gh api；2026-11-27 起**全量**推送）
-- 论文库：`论文PDF/`（101 篇 PDF，**已入 Git**）+ `00_论文清单.md` + `manifest.csv`
+- 论文库：`论文PDF/`（104 篇 PDF，**已入 Git**）+ `00_论文清单.md` + `manifest.csv`
 
 ## 汇报
 

@@ -5,7 +5,7 @@ description: Use when maintaining this Obsidian knowledge base (the "inline revi
 
 # Obsidian 知识库维护（inline review vault）
 
-本 skill 面向 `C:\Users\BTPA\Documents\Obsidian Vault\inline review` 这个 Obsidian vault：6 篇 AI 研究方向笔记 + 85 个图谱单元（`图谱/<方向>/关键词/`）+ 85 条术语注释（`图谱/<方向>/术语/` 与 `图谱/通用/术语/`）+ 2 个 Bases 数据库。
+本 skill 面向 `C:\Users\BTPA\Documents\Obsidian Vault\inline review` 这个 Obsidian vault：6 篇 AI 研究方向笔记 + 88 个图谱单元（`图谱/<方向>/关键词/`）+ 85 条术语注释（`图谱/<方向>/术语/` 与 `图谱/通用/术语/`）+ 2 个 Bases 数据库。
 
 详细事实与规则在本 skill 的 base 目录下（`skill` 工具加载时会报告 base 目录路径；下表路径相对该目录）。
 
@@ -48,8 +48,8 @@ description: Use when maintaining this Obsidian knowledge base (the "inline revi
 
 ## 当前结构与计数（会随内容增长，先以校验脚本为准）
 
-- 图谱 170 个节点：85 关键词 + 85 术语；另有 6 篇文档、索引、总览、README
-- 6 篇文档内联双链 315 个：133 指向关键词、170 指向术语、12 个其他（文档/图片）；每篇每目标只一次
+- 图谱 173 个节点：88 关键词 + 85 术语；另有 6 篇文档、索引、总览、README
+- 6 篇文档内联双链 318 个：136 指向关键词、170 指向术语、12 个其他（文档/图片）；每篇每目标只一次
 - `图谱节点.base`（按 type 分 论文/模型/技术路线/基准/工具/术语）、`研究笔记数据库.base`（6 行）
 - 标签：`#图谱节点`=图谱成员、`#术语`=术语类型、`#AI研究`=文档库
 - 索引：`图谱/00_图谱索引.md`（唯一索引）
