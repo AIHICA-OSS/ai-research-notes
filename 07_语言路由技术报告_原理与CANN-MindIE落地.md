@@ -1,23 +1,23 @@
 ---
-title: 语言路由技术报告：原理、六篇论文与 CANN / MindIE 落地
+title: 语言路由技术报告：原理、六篇论文与工程落地
 category: 技术报告
 kind: 独立技术报告
 date: 2026-12-07
 paper_count: 6
-platform: Ascend / CANN / MindIE
+platform: 昇腾推理生态（正文落地实例）
 tags:
   - AI研究
   - 语义路由
   - 技术报告
   - Ascend
-summary: "语言路由独立技术报告：统一动作与约束目标、oracle 收益头空间、六篇论文的机制与口径核查、五张数据表及离线-shadow-灰度-在线闭环，并给出 CANN / MindIE 两条服务路径、三处接入点、六类场景和最小 PoC。"
+summary: "语言路由独立技术报告：统一动作与约束目标、oracle 收益头空间、六篇论文机制核查、五张数据表与上线闭环；正文以昇腾推理生态为落地实例，拆解各子生态、组合路径、接入点和最小 PoC。"
 ---
 
-# 语言路由技术报告：原理、六篇论文与 CANN / MindIE 落地
+# 语言路由技术报告：原理、六篇论文与工程落地
 
 > 主题：语言路由（Language Routing / LLM Routing，本库统一叫[[语义路由]]）
-> 范围：技术路线全景 → 六篇代表论文逐篇拆解 → 组合成系统的设计 → 昇腾 CANN / MindIE 生态的落地场景
-> 版本：2026-12-07 · v1.1（论文口径与昇腾落地核查完善版）
+> 范围：技术路线全景 → 六篇代表论文逐篇拆解 → 通用工程架构 → 以昇腾推理生态及其子生态为具体落地实例
+> 版本：2026-12-07 · v1.2（标题去平台化与昇腾子生态重构版）
 
 **阅读约定（全文遵守）**
 
@@ -437,18 +437,21 @@ flowchart LR
 
 ---
 
-## 5. 昇腾落地：CANN / MindIE
+## 5. 落地实例：昇腾推理生态与子生态
 
-### 5.1 生态坐标：谁提供什么
+前四章与具体厂商无关。本章把昇腾推理生态作为**一种工程落地实例**，不是把语言路由限定为 CANN/MindIE 的附属功能。这里的“生态”不是单品清单，而是硬件、计算、引擎、服务、集群、云平台和路由控制的组合；各子生态按需选用，不要求一次堆满。
 
-| 层 | 组件 | 职责 | 与路由的关系 |
+### 5.1 子生态地图：谁提供什么、边界在哪里
+
+| 子生态 | 代表组件 | 职责与边界 | 路由对接点 |
 | :--- | :--- | :--- | :--- |
-| 编译/执行 | **CANN** GE（图引擎）、Ascend C、ATB（Transformer 加速库）、AOE（自动调优） | 把模型图编译成 NPU 可执行，提供算子与加速库 | 路由算法本身不直接调用；通过主模型与信号模型的执行效率影响 $\hat c,\hat l$ |
-| 运行时/通信 | CANN ACL / aclnn、HCCL | 设备管理与集合通信 | 多卡 TP 时影响 TTFT，进而影响延迟项 $\hat l$ |
-| 推理服务 | **MindIE-Service** | MindIE-LLM 服务化栈的 endpoint 与协议入口 | 一种可选后端服务栈；不能与 Motor 默认画成串联 |
-| 调度/管理 | **MindIE-Motor** | Controller 管理生命周期，Coordinator 提供 OpenAI 入口并做单请求调度；支持 PD 分离、HPA 等 | **系统面信号来源之一**；后端接 vLLM-Ascend 或 SGLang |
-| 引擎 | **MindIE-LLM** / **vLLM-Ascend** | 推理执行、批调度与 KV 管理；属于不同服务路径，参数不能互套 | 输出上限与组批配置的实际执行者 |
-| 网关 | **vLLM Semantic Router** | 信号 + DSL + 插件 | 上层选模控制面；纯 CPU 部署可不占 NPU，本地信号/决策模型也有 NPU 路径 |
+| **硬件资源子生态** | Ascend 910/950、Atlas 服务器、超节点 | 提供 NPU、显存、互连与机型约束；硬件适配不等于所有特性组合均可用 | 决定模型池、并发上限、P/D 配比和拓扑约束 |
+| **计算与通信子生态** | CANN GE/ACL/aclnn、Ascend C、ATB、AOE、HCCL | 图编译、算子、设备与集合通信；路由算法本身不直接调用 | 通过主模型和信号模型效率影响 $\hat c,\hat l$ |
+| **推理引擎子生态** | MindIE-LLM、vLLM-Ascend、SGLang | 执行推理、continuous batching、KV 管理；属于不同路径，配置名与能力不能互套；vLLM-Ascend/SGLang 是开放栈组件，不是 MindIE 子组件 | 执行模型、预算和实例决策，产出 token、TTFT/TPOT、错误与资源数据 |
+| **服务与请求调度子生态** | MindIE-Service、MindIE-Motor | MindIE-Service 是 MindIE-LLM 服务入口；Motor Controller 管生命周期、Coordinator 提供 OpenAI 入口并做单请求调度；两者不默认串联 | 承接 endpoint、PD pair、KV 亲和、实例指标与 HPA；Motor 后端接 vLLM-Ascend/SGLang |
+| **集群调度与设备运维子生态** | MindCluster、Kubernetes、Volcano、Ascend Device Plugin、Ascend Operator、Infer Operator、NPU Exporter | 管 NPU 资源发现、容器挂载、Workload/Pod、副本与设备指标；**不负责语义选模**。NPU Exporter 可接 Prometheus/Telegraf | 提供设备利用率、显存、健康与扩缩容信号；与 Motor 的请求/实例指标分层采集（[MindCluster 快速入门](https://www.hiascend.com/document/detail/zh/mindcluster/2600/clustersched/dlug/docs/zh/scheduling/quick_start.md) · [NPU Exporter Metrics](https://www.hiascend.com/document/detail/zh/mindcluster/latest/clustersched/schedulingug/docs/zh/scheduling/06_api/00_npu_exporter/01_prometheus_metrics_api.md)） |
+| **华为云托管子生态（可选）** | ModelArts、SWR、OBS/SFS Turbo、AOM/LTS、IAM，以及按需使用的 CCE | 托管自定义镜像/模型与在线服务，覆盖存储、权限、日志和监控；**不是本地 Motor 接口的云上翻版** | 网关把在线服务当后端 endpoint，另做云端 request_id、指标、日志和权限映射（[自定义引擎](https://support.huaweicloud.com/intl/en-us/inference-modelarts/inference-modelarts-0128.html) · [在线服务日志](https://support.huaweicloud.com/intl/zh-cn/inference-modelarts/inference2.0-modelarts-0020.html)） |
+| **路由控制子生态（第三方/自研）** | vLLM Semantic Router、自定义 API 网关、策略与观测服务 | 信号、DSL/学习策略、预算、灰度、审计与回退；**不是华为官方组件** | 统一消费各子生态的只读信号，输出模型/预算/资源池决策，不越权替代底层调度 |
 
 【原文】版本事实（落地选型必须对齐）：MindIE-Motor README 列出 **3.3.0b1**（2026-11-11，配 vLLM-Ascend **0.32 RC**）/ **3.2.0**（配 **0.30.0**）/ **3.1.0**（配 **0.23.0**），并标明当前稳定版本为 3.2.0；3.2.0 正式配套还涉及 MindCluster、vLLM、Ascend HDK 等，不应跨版本混用（[Motor README](https://github.com/Ascend/MindIE-Motor) · [3.2.0 版本配套](https://github.com/Ascend/MindIE-Motor/blob/3.2.0/docs/zh/release_note_motor.md)）。Motor 已支持 vLLM 与 SGLang 两类引擎（`engine_type` 配置），控制面与数据面解耦；`engine_config` 应填写对应引擎的原生参数，不能把 MindIE-LLM 参数套给 vLLM-Ascend。
 
@@ -456,26 +459,54 @@ flowchart LR
 
 模型池可参考当前 README 的适配矩阵：DeepSeek-V4.1-Flash / V4-Pro、GLM-5.3 系、MiniMax-M3.1-Flash、Qwen3.8-Flash-Next、Qwen3-235B。**适配矩阵只证明“有部署配置”，不证明目标业务上的能力互补，也不证明自建集群存在固定价差。** Flash/Pro 可作为候选分层池，质量、卡秒与互补性仍须按 §1.5 实测；main/README 的模型矩阵还应记录实际 commit 或镜像 digest，不能默认等同于某个 release 标签。
 
+#### 子生态组合路径：按现有资产选一套，不做全量堆叠
+
+| 路径 | 推荐组合 | 适用场景 | 不能默认假设 |
+| :--- | :--- | :--- | :--- |
+| **A. 轻量开放栈** | CPU SR/自研网关 → vLLM-Ascend → CANN → Atlas | 快速验证选模、预算和路由开销，对应 PoC-A | 不自带 Motor 的 PD/KV/HPA 调度；需另加组件才有 |
+| **B. MindIE 原生服务栈** | SR/自研网关 → MindIE-Service → MindIE-LLM → CANN | 已有 MindIE 资产、模型与服务配置需要复用 | 不把 Motor 插件、指标或参数当成 MindIE-Service 自带能力 |
+| **C. 集群化请求调度栈** | SR/自研网关 → Motor → vLLM-Ascend/SGLang → CANN；MindCluster/K8s/NPU Exporter 在资源层配合 | 需要 PD 分离、KV 亲和、实例调度和 HPA，对应 PoC-B | Motor `/metrics` 与 NPU Exporter 不是同一层；Infer Operator/HPA 依赖必须单独验收 |
+| **D. 华为云托管栈** | SR/自研网关 → ModelArts 在线服务；SWR 镜像、OBS/SFS Turbo 模型与数据、LTS/AOM 观测、IAM 权限 | 希望减少底层集群运维，或已有华为云资产 | 不假设暴露本地 Coordinator、KV 亲和或自定义选点接口；云端 API、指标与日志需独立适配 |
+
+【原文】ModelArts 支持以 SWR 自定义引擎镜像和 OBS 模型包创建在线服务；新版推理文档也列出多机 PD 分离部署，但要求镜像/模型适配多角色架构（[自定义引擎](https://support.huaweicloud.com/intl/en-us/inference-modelarts/inference-modelarts-0128.html) · [ModelArts PD 分离部署](https://support.huaweicloud.com/intl/zh-cn/inference-modelarts/inference2.0-modelarts-0086.html)）。这证明云端可作为独立落地路径，**不证明它与 Motor 的部署、调度和指标接口相同**。
+
+#### 接口分层：路由系统到底接什么
+
+1. **请求接口**：OpenAI 兼容 endpoint、`model`、`max_tokens`、错误码、usage 和自定义请求头——解决“选择哪个模型服务、预算是否生效”。
+2. **实例调度接口**：Motor Coordinator 的实例/角色指标与选点策略——解决“哪个实例、哪对 P/D、缓存是否亲和”。
+3. **设备资源接口**：NPU Exporter、Prometheus、K8s/Event——解决“NPU 利用率、显存、健康、Pod 与副本是否正常”；设备利用率高不等于请求质量差，不能直接当质量奖励。
+4. **云平台运维接口**：ModelArts 服务状态/事件/监控、LTS 日志、IAM/OBS 权限——解决云端审计和故障定位；必须用统一 `request_id` 把网关决策、云端服务日志和执行结果关联起来。
+
 ### 5.2 三个接入点
 
 ```mermaid
 flowchart TB
-    U[业务请求] --> GW[接入点 A：语义路由网关<br/>纯 CPU 或独立信号模型加速]
-    GW -->|路径 1：OpenAI 请求| SVC[MindIE-Service]
+    U[业务请求] --> GW[接入点 A：路由控制子生态<br/>SR / 自研网关]
+    GW -->|OpenAI 请求| SVC[MindIE-Service]
+    GW -->|OpenAI 请求| COORD[接入点 B：Motor Coordinator<br/>P/D 与实例调度]
+    GW -->|云端 endpoint| MA[ModelArts 在线服务<br/>可选托管路径]
     SVC --> ENG1[MindIE-LLM]
-    GW -->|路径 2：OpenAI 请求| COORD[接入点 B：Motor Coordinator<br/>P/D 选点与实例调度]
     COORD --> ENG2[vLLM-Ascend]
     COORD --> ENG3[SGLang]
-    ENG1 --> NPU1[(NPU)]
-    ENG2 --> NPU2[(NPU P/D)]
-    ENG3 --> NPU2
-    COORD -.->|拉取 /metrics| OBS[指标适配器 + 缓存]
-    OBS -.->|负载 / 队列 / KV 信号| GW
+    MA --> ENG4[自定义推理镜像]
+    ENG1 --> CANN[(CANN / HCCL)]
+    ENG2 --> CANN
+    ENG3 --> CANN
+    ENG4 --> CANN
+    CANN --> NPU[(Ascend NPU<br/>接入点 C：预算执行)]
+    MC[MindCluster / K8s<br/>资源与 Workload] -.-> ENG2
+    MC -.-> ENG3
+    COORD -.->|请求与实例指标| OBS[指标适配器 + 缓存]
+    NPUX[NPU Exporter / Prometheus] -.->|设备资源指标| OBS
+    MA -.->|LTS / AOM / 服务事件| OBS
+    OBS -.->|系统面只读信号| GW
 ```
 
 - **A. 入口网关（控制面）**：跑 vLLM Semantic Router 一类网关，按模型服务 endpoint 做选择。纯 CPU Router 部署时路由进程可不占 NPU；但官方 Ascend 页面也允许本地信号/决策模型通过 `device: npu:N` 上 NPU，且明确标为**尚未 validated**，`device: auto` 不会自动选择 NPU。910B1/950DT 有文档路径，大模型推理由 vLLM HTTP endpoint 承担（[Ascend 安装](https://vllm-sr.ai/zh-hans/docs/installation/ascend-npu/)）。【原文】因此“x86/aarch64 网关 + 昇腾后端”应作为待实测的 HTTP 集成拓扑，而非该页认证的默认形态。
 - **B. Motor 调度层（资源面）**：Coordinator 是 OpenAI 业务入口并负责单请求调度，Controller 管生命周期，不参与每请求转发。它把“选哪个模型服务”之后的“选哪对 P/D、哪个实例”交给调度层；上层若要实时消费 Motor 指标，需要自建拉取、缓存和策略适配，HPA 只负责副本数，不负责单请求选点。
 - **C. 引擎层（预算面）**：按请求输出预算在 OpenAI HTTP 中通常用 `max_tokens`（部分接口为 `max_completion_tokens` 等）；Motor 会透传后端，SR 也可用 `request_params.max_tokens_limit` 在转发前裁剪。MindIE 的 `maxOutputLen` 是特定 C++ 请求对象属性，`maxIterTimes` 是服务全局上限；`maxBatchSize`、`maxPrefillBatchSize`、`maxQueueDelayMicroseconds` 是 **ScheduleConfig 服务配置**，控制组批与排队，不是按请求预算字段（[Motor 业务接口](https://mindie-motor.readthedocs.io/zh-cn/stable/user_guide/api/service_interfaces/) · [SR request_params](https://vllm-sr.ai/docs/tutorials/plugin/request-params/)）。【原文】吞吐与时延优化应同时标定请求级预算和服务级组批配置，且 MindIE 与 vLLM-Ascend 参数名不能互套。
+
+三个接入点是**决策类型**，不是三个产品名。ModelArts 只是把这些决策的执行迁移到云端：若云端未暴露实例选点接口，则只能直接复用 A/C，S6 的 B 类能力必须另行适配或降级，不能凭“支持 PD 部署”推定“支持自定义 PD 路由”。
 
 ### 5.3 六个可落地场景
 
@@ -547,16 +578,16 @@ flowchart TB
 
 ### 5.5 落地前必须核验（8 条）
 
-1. **锁完整兼容栈**：Motor、vLLM/vLLM-Ascend、CANN/HDK、PyTorch/torch_npu、MindCluster 与镜像 digest；3.3.0b1 ↔ 0.32 RC 属测试线，stable/latest/main 文档能力不得混写。
-2. **确认服务路径与扩展点**：MindIE-Service 与 Motor 是可选栈而非默认串联；MindIE-Service 是否有自定义选模插件须按确切版本核查，Motor 的 endpoint 插件不能当成它的接口。
+1. **锁完整兼容栈**：按 A–D 路径冻结 Motor、vLLM/vLLM-Ascend、CANN/HDK、PyTorch/torch_npu、MindCluster、Ascend Operator、Infer Operator、NPU Exporter 与镜像 digest；云端另锁 ModelArts 区域/资源池、SWR 镜像和推理 API 版本。3.3.0b1 ↔ 0.32 RC 属测试线，stable/latest/main 文档能力不得混写。
+2. **确认服务路径与扩展点**：先选定轻量开放、MindIE 原生、Motor 集群或 ModelArts 托管路径，再谈插件；MindIE-Service 与 Motor 不默认串联，云端也不复用本地 Coordinator 接口。MindIE-Service 自定义选模能力须按确切版本核查。
 3. **验证 SR 部署形态**：目标机型、aarch64/x86 网关、NPU 信号模型、设备权限与 CANN 依赖；官方 NPU 路径尚未 validated，必须先做 CPU 回退。
-4. **打通指标适配**：实测 Coordinator `/metrics` 的 full/instance/role 视图、字段与角色口径；确认网关拉取/缓存延迟和请求关联方式，卡秒需自定义归因，不能假设存在通用 `npu_card_seconds` 指标。
+4. **打通三层观测适配**：Motor `/metrics` 看请求/实例，NPU Exporter 看设备资源，ModelArts/LTS/AOM 看云端服务与日志；分别实测字段、角色口径、拉取延迟和权限，用 `request_id` 关联决策与执行。卡秒需自定义归因，不能假设存在通用 `npu_card_seconds`，也不能用 NPU 利用率代替质量奖励。
 5. **验证预算真正生效**：检查上游收到的 `max_tokens` 或路由裁剪值，而非只看客户端请求；覆盖流式 usage、工具调用、错误码、`finish_reason=length` 与思考预算耗尽。服务级 `maxBatchSize` 等不属于按请求 API。
 6. **验证 PD/亲和边界**：请求是否完成 P→D 协同，能否按请求跨不同 P:D 配比池选路；KV 亲和所需 kv-conductor/events 是否齐全。Agent Hint、自定义插件按目标 release 核验；过载解除已有 pin 按自定义能力测试。HPA 另查 Infer Operator 与 External Metrics 链路。
 7. **实测新增开销**：固定后端比较直连与经网关的 P50/P95/P99，包含网络、信号、指标拉取和后置复核；“同机房 <1 ms 才划算”不是通用分界线，收益与开销要在同负载下对账。
-8. **实测信号模型与故障路径**：BERT/嵌入模型在 CPU/NPU 的吞吐、显存与竞争开销是否满足路由预算；断后端、指标缺失、奖励异常、配置回滚和默认模型回退是否可用，并核验日志脱敏与最小留存。
+8. **实测信号模型与故障路径**：BERT/嵌入模型在 CPU/NPU 的吞吐、显存与竞争开销是否满足路由预算；断后端、指标缺失、奖励异常、配置回滚和默认模型回退是否可用；云端另测 IAM 最小权限、OBS/SWR 访问、LTS 留存与 AOM 告警，所有日志统一脱敏与最小留存。
 
-### 5.6 最小 PoC：先打通两条短链路，不要一次堆满能力
+### 5.6 最小 PoC：先打通所选路径，不要一次堆满能力
 
 **PoC-A：两个 vLLM-Ascend 后端 + CPU SR（先验证选模与预算）。**
 
@@ -572,7 +603,13 @@ flowchart TB
 3. 分别拉取 `/metrics?type=instance`、`/metrics?type=role&role=prefill` 与 `/metrics?type=role&role=decode`，核对队列、KV、token counter、Prefill 时间与 Decode TTFT/TPOT 口径；Counter 用 `rate()`，累计值不能直接当速率。
 4. KV 亲和按“健康检查 → worker 注册 → KV events → 超过实际 block 的重复前缀 → scheduled 选点日志 → 同负载 TTFT 对照”验收。HPA 最后开启，先确认 External Metrics 非空，再观察扩容、停流缩容、冷 KV 和资源 Pending。
 
-PoC-A/B 都通过后，再叠加 S2/S5 的学习型路由；否则一旦收益不达预期，将无法区分是算法无效、字段未透传、PD/KV 未生效，还是版本不兼容。
+**PoC-C（仅在选择华为云托管路径时）：ModelArts 在线服务 + 路由网关。**
+
+1. 用 SWR 自定义引擎镜像与 OBS/SFS Turbo 模型创建最小在线服务，先绕过网关验证模型加载、非流式/流式推理、权限和直连延迟。
+2. 网关接入云端 endpoint，验证 `model`、输出上限、usage、错误码与 `request_id` 透传/关联；在 LTS 能找到同一次请求，在 AOM 能触发一条测试告警。
+3. 用最小 IAM 权限做正向/反向测试；若启用 PD 分离，另验证镜像的 P/D 角色与日志，不把“部署成功”当成“可自定义选点”。
+
+所选 PoC 路径通过后，再叠加 S2/S5 的学习型路由；否则一旦收益不达预期，将无法区分是算法无效、字段未透传、PD/KV 未生效、云端权限不足，还是版本不兼容。
 
 ---
 
@@ -700,6 +737,8 @@ PoC-A/B 都通过后，再叠加 S2/S5 的学习型路由；否则一旦收益�
 - Motor 调度与观测：[PD 分离](https://mindie-motor.readthedocs.io/zh-cn/stable/user_guide/features/pd_disaggregation/) · [指标接口](https://mindie-motor.readthedocs.io/zh-cn/stable/user_guide/api/metrics_interfaces/) · [HPA](https://mindie-motor.readthedocs.io/zh-cn/stable/user_guide/features/auto_scaling/) · [KV Cache 亲和](https://mindie-motor.readthedocs.io/zh-cn/stable/user_guide/features/kvcache_affinity/) · [max_tokens 自适应](https://mindie-motor.readthedocs.io/zh-cn/stable/user_guide/features/max_tokens_adaptation/)
 - Motor `latest` 能力（不得默认归入 3.2.0）：[自定义选点插件](https://mindie-motor.readthedocs.io/zh-cn/latest/user_guide/features/inference_scheduling/scheduler_policy_plugin/) · [Agent Hint 会话亲和](https://mindie-motor.readthedocs.io/zh-cn/latest/user_guide/features/inference_scheduling/agent_hint/)
 - vLLM Semantic Router：[Ascend NPU 安装](https://vllm-sr.ai/zh-hans/docs/installation/ascend-npu/)（当前 main 文档，NPU 路径尚未 validated）· [request_params 预算裁剪](https://vllm-sr.ai/docs/tutorials/plugin/request-params/) · [v0.2 选模算法清单](https://vllm-sr.ai/docs/v0.2/tutorials/intelligent-route/model-selection/overview/)
+- 集群运维子生态：[MindCluster 快速入门](https://www.hiascend.com/document/detail/zh/mindcluster/2600/clustersched/dlug/docs/zh/scheduling/quick_start.md) · [NPU Exporter Metrics](https://www.hiascend.com/document/detail/zh/mindcluster/latest/clustersched/schedulingug/docs/zh/scheduling/06_api/00_npu_exporter/01_prometheus_metrics_api.md)
+- 华为云托管子生态：[ModelArts 自定义引擎](https://support.huaweicloud.com/intl/en-us/inference-modelarts/inference-modelarts-0128.html) · [PD 分离部署](https://support.huaweicloud.com/intl/zh-cn/inference-modelarts/inference2.0-modelarts-0086.html) · [在线服务详情与监控](https://support.huaweicloud.com/intl/zh-cn/inference-modelarts/inference2.0-modelarts-0018.html) · [在线服务日志](https://support.huaweicloud.com/intl/zh-cn/inference-modelarts/inference2.0-modelarts-0020.html)
 - CANN：[官方文档导读](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/83RC1alpha001/index/index.html)
 
 > 在线文档核查日期：2026-12-07。`stable` 会随当前稳定版移动，`latest` / `main` / `next` 可能包含未发布能力；实施时应把上述页面替换为实际 release 的固定链接，并记录镜像 digest 或 commit。
