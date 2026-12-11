@@ -296,7 +296,7 @@ details.acc[open] summary{color:var(--cy);margin-bottom:8px}
     <div>
       <div class="kicker">Interactive · 一条请求的旅程</div>
       <h1>把请求<span class="grad">发进路由系统</span>，<br>看它如何被分派</h1>
-      <div class="lead">这不是分类器，是<b>带约束的效用决策</b>：g(x) = argmax [ q̂ − λ·ĉ − μ·l̂ ]。输入任意请求或点预设，粒子会穿过信号层 → 护栏 → 决策核，飞向被选中的模型。拖动 λ，观察成本偏好如何改写选择。</div>
+      <div class="lead">路由每次都在解一个<b>带约束的效用决策</b>，目标函数是 g(x) = argmax [ q̂ − λ·ĉ − μ·l̂ ]。输入任意请求或点预设，粒子会穿过信号层 → 护栏 → 决策核，飞向被选中的模型。拖动 λ，观察成本偏好如何改写选择。</div>
     </div>
     <div class="herostats">
       <div class="hstat"><div class="v" id="lgCount">0</div><div class="k">已路由请求</div></div>
@@ -349,8 +349,8 @@ details.acc[open] summary{color:var(--cy);margin-bottom:8px}
 <section class="station" id="chain">
   <div class="reveal">
     <div class="kicker">Six Papers · One Chain</div>
-    <h2>六篇不是六个候选方案，是一条<span class="grad">补洞链</span></h2>
-    <div class="lead">前五篇共用同一份原料——观测表 <b>A（查询 × 模型）</b>，各取不同的量；第六篇提供承载它们的网关。选型问「<b>你缺哪一环</b>」，不是「谁分最高」。点击任意节点进入它的交互实验。</div>
+    <h2>六篇合起来是一条<span class="grad">补洞链</span></h2>
+    <div class="lead">前五篇共用同一份原料——观测表 <b>A（查询 × 模型）</b>，各取不同的量；第六篇提供承载它们的网关。选型要看的是自己缺哪一环。点击任意节点进入它的交互实验。</div>
   </div>
   <div class="chain reveal">
     <div class="chainnode" data-goto="p-dc"><span class="hole">缺则无法泛化</span><div class="cn">RouterDC</div><div class="cr">表示</div><div class="cd">双对比 + 余弦打分<br>监督不再浪费</div></div>
@@ -365,7 +365,7 @@ details.acc[open] summary{color:var(--cy);margin-bottom:8px}
     <div class="chainarrow">→</div>
     <div class="chainnode" data-goto="p-sr" style="border-color:var(--cy)"><span class="hole" style="background:var(--am)">缺则上不了线</span><div class="cn">vLLM SR</div><div class="cr" style="color:var(--am)">容器</div><div class="cd">信号+DSL+插件<br>可审计网关</div></div>
   </div>
-  <div class="callout cy reveal" style="margin-top:20px"><b>先量头空间再上算法：</b>ΔQ<sub>oracle</sub> = 事后全知选择 − 最强单模型。CARROT 实证【原文】：RouterBench 上预测式路由相对成本匹配的随机强模型基线几乎无增益——收益上限在<b>数据</b>里（模型池互补性及其可预测性），不在算法里。下面 CARROT 实验里可以直观看到这条警告，或直接进<a href="#headroom">头空间实验室</a>亲手算一遍。</div>
+  <div class="callout cy reveal" style="margin-top:20px"><b>上算法之前先量头空间。</b>ΔQ<sub>oracle</sub> 等于事后全知选择减去最强单模型的质量。CARROT 的实证【原文】显示，RouterBench 上预测式路由相对成本匹配的随机强模型基线几乎无增益——收益上限在<b>数据</b>里（模型池互补性及其可预测性），不在算法里。下面 CARROT 实验里可以直观看到这条警告，或直接进<a href="#headroom">头空间实验室</a>亲手算一遍。</div>
 </section>
 
 <!-- ================= 头空间实验室 ================= -->
@@ -373,7 +373,7 @@ details.acc[open] summary{color:var(--cy);margin-bottom:8px}
   <div class="reveal">
     <div class="kicker">P0 Gate · 先量再上</div>
     <h2>头空间实验室：<span class="grad">点观测矩阵</span>，算值不值得做</h2>
-    <div class="lead">报告 §1.5 那条常被跳过的前置动作，现在可以亲手算：A[q,m] 是「查询 × 模型」答对矩阵（<b>点格子翻转 0/1</b>）。ΔQ<sub>oracle</sub> 是事后全知选择相对最强单模型的质量头空间；D<sub>set</sub> 诊断答对集合差异；四类简单基线回答「不投入能拿到多少」。<b>互补性 × 可预测性 ρ</b> 共同决定路由器能否覆盖开销。</div>
+    <div class="lead">报告 §1.5 那条常被跳过的前置动作，现在可以亲手算。A[q,m] 是「查询 × 模型」答对矩阵（<b>点格子翻转 0/1</b>）。ΔQ<sub>oracle</sub> 是事后全知选择相对最强单模型的质量头空间；D<sub>set</sub> 诊断答对集合差异；四类简单基线回答「不投入能拿到多少」。<b>互补性 × 可预测性 ρ</b> 共同决定路由器能否覆盖开销。</div>
   </div>
   <div class="modgrid reveal" style="margin-top:18px">
     <div class="vizcard">
@@ -404,7 +404,7 @@ details.acc[open] summary{color:var(--cy);margin-bottom:8px}
         <div class="c">连续质量任务不硬套 0/1 集合公式，直接用 ΔQ<sub>oracle</sub> 与成本感知 oracle；只有质量头空间回答不了「同质量能省多少卡秒」。</div>
       </div>
       <div class="infoblock"><div class="t am">立项门槛（四条同时）</div><div class="c"><ul><li>相对最强单模型/始终最便宜/随机强模型/静态规则四类基线有稳定增益；</li><li>时间外/领域外留出集仍成立；</li><li>配对 bootstrap 置信区间排除零增益；</li><li>增益覆盖全量标注 + 信号提取 + 网关运维成本。</li></ul></div></div>
-      <div class="infoblock"><div class="t vi">五类收益，不作通用排序</div><div class="c"><b>模型互补性</b>（潜在最大、最不确定）· <b>价差</b>（规则简单，但总成本须实测）· <b>预算维度</b>（R2：强+短胜弱+全）· <b>缓存与安全</b>（与选模正交，净收益单独实测）· <b>实例与阶段放置</b>（昇腾特色，分对照实测）。最优决策互相冲突：亲和 vs 均衡、缓存命中让选模贬值、护栏抬高固定开销。</div></div>
+      <div class="infoblock"><div class="t vi">五类收益，不作通用排序</div><div class="c"><b>模型互补性</b>（潜在最大、最不确定）· <b>价差</b>（规则简单，但总成本须实测）· <b>预算维度</b>（R2 的做法是强模型配短预算，胜过弱模型配全量输出）· <b>缓存与安全</b>（与选模正交，净收益单独实测）· <b>实例与阶段放置</b>（昇腾特色，分对照实测）。几项最优决策彼此冲突，亲和与均衡、缓存命中让选模贬值、护栏抬高固定开销。</div></div>
     </div>
   </div>
 </section>
@@ -470,13 +470,13 @@ default -> plus</textarea>
       </div>
     </div>
     <div class="info">
-      <div class="infoblock"><div class="t">解决什么问题</div><div class="c">生产网关要在一次请求内完成意图、风险、选模、预算、拦幻觉，且<b>可审计、可灰度、可回滚</b>。前五篇都不回答「算法往哪装」。2026 版扩到 MoM 混合模态：多云/隐私合规/成本优先只是不同配置。<br><span class="mini">出处：vLLM 团队 / Red Hat · Rust/Candle + Envoy ExtProc 架构 · v0.4.0 · Apache 2.0 · 情景记忆 + ReflectionGate · <a href="https://github.com/vllm-project/semantic-router" target="_blank">GitHub</a>。2025 前身《When to Reason》核心是<b>推理开关</b>：拦截简单请求的过度思考（上方插件开关可演示）。</span></div></div>
+      <div class="infoblock"><div class="t">解决什么问题</div><div class="c">生产网关要在一次请求内完成意图、风险、选模、预算、拦幻觉，且<b>可审计、可灰度、可回滚</b>。前五篇都不回答「算法往哪装」。2026 版扩到 MoM 混合模态，多云、隐私合规、成本优先只是不同配置。<br><span class="mini">出处是 vLLM 团队 / Red Hat · Rust/Candle + Envoy ExtProc 架构 · v0.4.0 · Apache 2.0 · 情景记忆 + ReflectionGate · <a href="https://github.com/vllm-project/semantic-router" target="_blank">GitHub</a>。2025 前身《When to Reason》核心是<b>推理开关</b>，拦截简单请求的过度思考（上方插件开关可演示）。</span></div></div>
       <div class="infoblock"><div class="t am">关键数字【原文 · 注意出处】</div>
         <div class="statline">
           <div class="stat"><div class="num">+10.24 pp</div><div class="lab">MMLU-Pro</div><div class="cal">58.57% vs 48.33%（p&lt;0.01）；出自前身论文，Qwen3-30B-A3B / L4 TP=4 / 14 领域</div></div>
           <div class="stat"><div class="num gr">−47.1%</div><div class="lab">延迟</div><div class="cal">13.09s vs 24.76s；token −48.5%；11/14 领域提升</div></div>
         </div>
-        <div class="c" style="margin-top:6px">系统侧：关键词信号中位 &lt;0.1ms、p99 &lt;0.5ms；mmBERT-32K @8K token CPU 9656ms → GPU 237ms（41×）；SDPA 重导出算子 2902→1342。选模算法 2026 报告 13 种 / v0.2 文档 9 种——数量绑定版本。</div>
+        <div class="c" style="margin-top:6px">系统侧实测的关键词信号中位延迟 &lt;0.1ms、p99 &lt;0.5ms；mmBERT-32K @8K token CPU 9656ms → GPU 237ms（41×）；SDPA 重导出算子 2902→1342。选模算法 2026 报告 13 种 / v0.2 文档 9 种——数量绑定版本。</div>
       </div>
       <div class="infoblock"><div class="t rd">硬边界</div><div class="c"><ul><li>规则与 DSL 要人维护，模型池变化策略要跟着改；</li><li>HaluGate Detector+NLI 抬高尾时延；</li><li>关键信号失准（领域分类漂移）带偏整条链；</li><li>给骨架，不给「该用哪个算法」的答案。</li></ul></div></div>
     </div>
@@ -505,8 +505,8 @@ default -> plus</textarea>
       <div class="logits" id="grLogits">EdgePred：GNN 消息传递后对每条「查询–LLM」候选边输出 logits，选最大者。<b>点击图中查询节点</b>查看它的候选边打分。</div>
     </div>
     <div class="info">
-      <div class="infoblock"><div class="t">机制 · 异构图 + 边分类</div><div class="c">三类节点：<b>任务 / 查询 / LLM</b>，初始边特征含质量与成本。训练：按质量—成本 Reward 找每条训练查询的最佳 LLM，<b>最佳边标 1、其余 0</b>；EdgePred 在 GNN 消息传递后输出 edge logits，以边分类目标训练；测试选 logits 最大的候选 LLM。<b>不是</b>推理时回归边属性再临时加权。<br><span class="mini">出处：UIUC（Tao Feng, Yanzhen Shen, Jiaxuan You）· <a href="https://github.com/ulab-uiuc/GraphRouter" target="_blank">GitHub</a> · 英文标题 GraphRouter: A Graph-based Router for LLM Selections</span></div></div>
-      <div class="infoblock"><div class="t vi">inductive few-shot 接入</div><div class="c">新 LLM 用训练集均匀抽出的 <b>80 条查询交互</b> + 能力/价格描述编码，作为新节点与边接入，<b>不重训已训练 GNN</b>。探针查询自带任务归属，所以新模型经「任务→查询→新模型」路径进入图结构。不是零样本零数据；80 条是论文设置而非通用保证。</div></div>
+      <div class="infoblock"><div class="t">机制 · 异构图 + 边分类</div><div class="c">图里三类节点是<b>任务、查询与 LLM</b>，初始边特征含质量与成本。训练时按质量—成本 Reward 找每条训练查询的最佳 LLM，<b>最佳边标 1、其余 0</b>；EdgePred 在 GNN 消息传递后输出 edge logits，以边分类目标训练；测试选 logits 最大的候选 LLM。<b>推理阶段不做边属性回归再临时加权。</b><br><span class="mini">出处是 UIUC（Tao Feng, Yanzhen Shen, Jiaxuan You）· <a href="https://github.com/ulab-uiuc/GraphRouter" target="_blank">GitHub</a> · 英文标题 GraphRouter: A Graph-based Router for LLM Selections</span></div></div>
+      <div class="infoblock"><div class="t vi">inductive few-shot 接入</div><div class="c">新 LLM 用训练集均匀抽出的 <b>80 条查询交互</b> + 能力/价格描述编码，作为新节点与边接入，<b>不重训已训练 GNN</b>。探针查询自带任务归属，所以新模型经「任务→查询→新模型」路径进入图结构。80 条是论文给出的设置，换数据量要重新标定。</div></div>
       <div class="infoblock"><div class="t am">关键数字【原文】</div>
         <div class="statline">
           <div class="stat"><div class="num">+12.3%</div><div class="lab">综合 Reward</div><div class="cal">三种性能—成本设置下至少领先基线；非统一准确率口径</div></div>
@@ -557,14 +557,14 @@ default -> plus</textarea>
           <button class="chipbtn" id="arenaDsc">Always-DSC</button>
           <span class="sig" id="arenaS" style="font-size:14px"><b>S = 72.08</b></span>
         </div>
-        <div class="mini" style="margin-top:6px">C 为【示意】映射（由论文 S 与 a 反推）；鲁棒性另列（Orca 22.62），不含在 S。两个预设复现论文 72.08 vs 70.31——<b>+1.77 分伴随十倍榜单成本</b>。Arena 双维度：最优性 = 命中 oracle 比率，鲁棒性 = 扰动下决策一致性（arXiv:2510.00202）。</div>
+        <div class="mini" style="margin-top:6px">C 为【示意】映射（由论文 S 与 a 反推）；鲁棒性另列（Orca 22.62），不含在 S。两个预设复现论文 72.08 vs 70.31——<b>+1.77 分伴随十倍榜单成本</b>。Arena 的两个维度是最优性与鲁棒性，前者看命中 oracle 的比率，后者看扰动下的决策一致性（arXiv:2510.00202）。</div>
       </div>
       <div class="vizbar">
         <button class="ctrl on" id="orcaQuality">奖励回流：质量+运维</button>
         <span class="mini">切「仅运维」：质量项不可观测 → 估计塌缩、选择近随机（论文边界：不能无偏更新质量项）</span>
       </div>
       <div style="margin-top:12px">
-        <div class="mini" style="margin-bottom:6px">每臂 ridge 估计 θ̂ 与置信区间 · LinUCB：s_a(x) = xᵀθ̂_a + α√(xᵀA_a⁻¹x)【示意】</div>
+        <div class="mini" style="margin-bottom:6px">每臂 ridge 估计 θ̂ 与置信区间 · LinUCB 的分数是 s_a(x) = xᵀθ̂_a + α√(xᵀA_a⁻¹x)【示意】</div>
         <div id="orcaArms"></div>
       </div>
       <div style="margin-top:10px">
@@ -579,9 +579,9 @@ default -> plus</textarea>
       </div>
     </div>
     <div class="info">
-      <div class="infoblock"><div class="t">机制</div><div class="c">上下文 Bandit：动作 = 模型池里的一个模型。每臂一个 ridge 回归：</div>
+      <div class="infoblock"><div class="t">机制</div><div class="c">上下文 Bandit 的动作是模型池里的一个模型，每臂各有一个 ridge 回归。</div>
         <div class="formula"><i>s</i><sub>a</sub>(<i>x</i>) <span class="op">=</span> <i>x</i><sup>⊤</sup><i>θ̂</i><sub>a</sub> <span class="op">+</span> <i>α</i>√(<i>x</i><sup>⊤</sup><i>A</i><sub>a</sub><sup>−1</sup><i>x</i>)</div>
-        <div class="c"><b>离线预热</b>：全信息奖励矩阵闭式解 θ̂<sub>a</sub>=(XᵀX+λI)⁻¹Xᵀr<sub>a</sub> 一次算所有臂；<b>在线只更新被选臂</b>，可冻结/持续两种模式。奖励四项加权里<b>三项是系统面信号</b>——这是它最接近生产的原因。<br><span class="mini">出处：Continuum AI（Zhenghua Bao, Yi Shi 等）· <a href="https://www.orcarouter.ai/" target="_blank">orcarouter.ai</a> · 英文标题 OrcaRouter: A Production-Oriented LLM Router with Hybrid Offline-Online Learning · 新臂接入只需补预热奖励</span></div>
+        <div class="c"><b>离线预热</b>用全信息奖励矩阵的闭式解 θ̂<sub>a</sub>=(XᵀX+λI)⁻¹Xᵀr<sub>a</sub> 一次算所有臂；<b>在线只更新被选臂</b>，可冻结/持续两种模式。奖励四项加权里<b>三项是系统面信号</b>——这是它最接近生产的原因。<br><span class="mini">出处是 Continuum AI（Zhenghua Bao, Yi Shi 等）· <a href="https://www.orcarouter.ai/" target="_blank">orcarouter.ai</a> · 英文标题 OrcaRouter: A Production-Oriented LLM Router with Hybrid Offline-Online Learning · 新臂接入只需补预热奖励</span></div>
       </div>
       <div class="infoblock"><div class="t am">关键数字【原文 · Arena S 口径】</div>
         <div class="statline">
@@ -589,7 +589,7 @@ default -> plus</textarea>
           <div class="stat"><div class="num rd">+1.77 分</div><div class="lab">vs 最佳固定臂</div><div class="cal">Always-DSC 70.31（70.27% @ $0.10/千次）——提分伴随<b>十倍榜单成本</b>；oracle 80.72 非部署上界</div></div>
         </div>
       </div>
-      <div class="infoblock"><div class="t rd">硬边界</div><div class="c"><ul><li>鲁棒性短板：pick-flip 16.7%（平手规则→2.4%，−0.86 分）；</li><li>奖励权重人工设定，权重漂移=策略漂移；</li><li>需要稳定低延迟奖励回流，否则更新变噪声；</li><li>榜单是冻结评估；线上只有超时/限流/格式失败时只能学运维项，不能无偏更新质量项。</li></ul></div></div>
+      <div class="infoblock"><div class="t rd">硬边界</div><div class="c"><ul><li>鲁棒性短板集中在几处。pick-flip 16.7%（平手规则→2.4%，−0.86 分）；</li><li>奖励权重人工设定，权重漂移=策略漂移；</li><li>需要稳定低延迟奖励回流，否则更新变噪声；</li><li>榜单是冻结评估；线上只有超时/限流/格式失败时只能学运维项，不能无偏更新质量项。</li></ul></div></div>
     </div>
   </div>
 </section>
@@ -632,11 +632,11 @@ default -> plus</textarea>
       <div class="explain" id="irtExplain"></div>
     </div>
     <div class="info">
-      <div class="infoblock"><div class="t">机制 · IRT 心理测量学</div><div class="c">LLM 是考生（隐能力 <b>θ<sub>M</sub></b>），查询是题目（难度 <b>b<sub>q</sub></b>、区分度 <b>a<sub>q</sub></b>）：</div>
+      <div class="infoblock"><div class="t">机制 · IRT 心理测量学</div><div class="c">LLM 是考生，隐能力记为 <b>θ<sub>M</sub></b>；查询是题目，难度 <b>b<sub>q</sub></b>、区分度 <b>a<sub>q</sub></b>。</div>
         <div class="formula"><i>P̂</i>(<i>q,M</i>) <span class="op">=</span> <i>σ</i>( <b>a</b><sub>q</sub><sup>⊤</sup><b>θ</b><sub>M</sub> <span class="op">−</span> <i>b</i><sub>q</sub> )</div>
-        <div class="c">决策 S(q,M)=αP̂−βC(M)，α+β=1。NIRT 加能力相关性 r<sub>q</sub>：UMAP+HDBSCAN 聚类 → LLM 标注每簇能力维 → 测试查询 5-NN 近似。<br><span class="mini">出处：中科大 / 新加坡国立 / 网易伏羲（Wei Song, Zhenya Huang 等）· ACL 2025 Long pp.15629–15644 · <a href="https://github.com/Mercidaiha/IRT-Router" target="_blank">GitHub</a></span></div>
+        <div class="c">决策 S(q,M)=αP̂−βC(M)，α+β=1。NIRT 加能力相关性 r<sub>q</sub>，做法是 UMAP+HDBSCAN 聚类 → LLM 标注每簇能力维 → 测试查询 5-NN 近似。<br><span class="mini">出处是 中科大 / 新加坡国立 / 网易伏羲（Wei Song, Zhenya Huang 等）· ACL 2025 Long pp.15629–15644 · <a href="https://github.com/Mercidaiha/IRT-Router" target="_blank">GitHub</a></span></div>
       </div>
-      <div class="infoblock"><div class="t vi">冷启动 warm-up</div><div class="c">作用于<b>输入嵌入</b>：e<sub>q</sub> ← (1−λ)e<sub>q</sub> + λe<sub>q</sub><sup>warm</sup>（训练集 k 近邻嵌入均值），再由已训练 W<sub>a</sub>,W<sub>b</sub> 算难度/区分度。与「未见 LLM 接入」是两项不同实验，不能混谈。</div></div>
+      <div class="infoblock"><div class="t vi">冷启动 warm-up</div><div class="c">作用于<b>输入嵌入</b>，按 e<sub>q</sub> ← (1−λ)e<sub>q</sub> + λe<sub>q</sub><sup>warm</sup>（训练集 k 近邻嵌入均值），再由已训练 W<sub>a</sub>,W<sub>b</sub> 算难度/区分度。与「未见 LLM 接入」是两项不同实验，不能混谈。</div></div>
       <div class="infoblock"><div class="t am">关键数字【原文】</div>
         <div class="statline">
           <div class="stat"><div class="num">20 × 12</div><div class="lab">LLM × 数据集</div><div class="cal">效果与可解释性优于多数基线；冷启动优势最明显；能力谱可直接画图审计</div></div>
@@ -672,9 +672,9 @@ default -> plus</textarea>
       <div style="margin-top:10px" id="dcScores"></div>
     </div>
     <div class="info">
-      <div class="infoblock"><div class="t">机制 · 双对比损失</div><div class="c">查询编码器 f(q)（&lt;100M 参数）+ 每模型可学习嵌入 e<sub>m</sub>：</div>
+      <div class="infoblock"><div class="t">机制 · 双对比损失</div><div class="c">查询编码器 f(q) 参数不到 100M，每个模型另有一个可学习嵌入 e<sub>m</sub>。</div>
         <div class="formula"><i>s</i>(<i>q,m</i>) <span class="op">=</span> cos( <i>f</i>(<i>q</i>), <b>e</b><sub>m</sub> )<br>ℒ <span class="op">=</span> ℒ<sub>q↔m</sub> <span class="op">+</span> <i>λ</i>·ℒ<sub>q↔q</sub></div>
-        <div class="c">ℒ<sub>q↔m</sub>：正例 = 得分最高 <b>top-K₊</b>（实验 K₊=3），负例 = bottom-K₋ 且得分 &lt;0.5——不是「所有答对模型」。ℒ<sub>q↔q</sub>：预训练嵌入经 t-SNE+k-means <b>无监督聚类</b>（不用模型偏好标签），同簇相互借力。推理只需一次编码+候选打分；原文无跨硬件「10ms」保证。<br><span class="mini">出处：南科大 / 港科大（Shuhao Chen 等）· <a href="https://github.com/shuhao02/RouterDC" target="_blank">GitHub</a> · 英文标题 RouterDC: Query-Based Router by Dual Contrastive Learning for Assembling Large Language Models</span></div>
+        <div class="c">ℒ<sub>q↔m</sub> 的正例是得分最高的 <b>top-K₊</b>（实验 K₊=3），负例取 bottom-K₋ 且得分低于 0.5。ℒ<sub>q↔q</sub> 则让预训练嵌入经 t-SNE+k-means <b>无监督聚类</b>（不用模型偏好标签），同簇相互借力。推理只需一次编码+候选打分；原文无跨硬件「10ms」保证。<br><span class="mini">出处是 南科大 / 港科大（Shuhao Chen 等）· <a href="https://github.com/shuhao02/RouterDC" target="_blank">GitHub</a> · 英文标题 RouterDC: Query-Based Router by Dual Contrastive Learning for Assembling Large Language Models</span></div>
       </div>
       <div class="infoblock"><div class="t am">关键数字【原文】</div>
         <div class="statline">
@@ -708,7 +708,7 @@ default -> plus</textarea>
         <button class="ctrl warn" id="carrotPrice">价格快照 ×1.3</button>
         <span class="mini" id="carrotPick"></span>
       </div>
-      <div class="mini" style="margin-top:10px">Φ̂(X) 条件期望风险矩阵（9 个 (模型,预算) 动作 × 2 类风险，<b>全部越低越好</b>）· plug-in：ĝ_μ = argmin_m Σ_k μ_k·Φ̂_mk —— <b style="color:var(--cy)">Φ̂ 固定，滑 μ 只重算 argmin，不必重训</b>。绿行与上图最优点严格同步。</div>
+      <div class="mini" style="margin-top:10px">Φ̂(X) 条件期望风险矩阵（9 个 (模型,预算) 动作 × 2 类风险，<b>全部越低越好</b>）· plug-in 的写法是 ĝ_μ = argmin_m Σ_k μ_k·Φ̂_mk —— <b style="color:var(--cy)">Φ̂ 固定，滑 μ 只重算 argmin，不必重训</b>。绿行与上图最优点严格同步。</div>
       <div class="tblwrap" style="margin-top:8px">
         <table class="tbl" id="carrotMatrix">
           <tr><th>动作</th><th>质量损失 1−q̂</th><th>成本 ĉ/13</th><th>风险分 μ·Φ̂</th><th></th></tr>
@@ -716,7 +716,7 @@ default -> plus</textarea>
       </div>
     </div>
     <div class="info">
-      <div class="infoblock"><div class="t">机制 · 两步 + 理论边界</div><div class="c">① 学 <b>Φ̂(X) ≈ E[Y|X]</b>：Y 是成本、错误率等构成的 M×K 风险矩阵，<b>所有指标越低越好</b>（准确率须转 1−acc）；② 给定权重 μ 取 plug-in argmin。先证任意路由器 <b>minimax excess risk 下界</b>，再在 Hölder 平滑 + margin + 估计器条件下证 plug-in 上界<b>样本复杂度/收敛速率匹配</b>（非无条件精确达到下界）。<br><span class="mini">出处：密歇根大学 / IBM Research / 滑铁卢大学（Seamus Somerstep, Subha Maity 等）· <a href="https://huggingface.co/CARROT-LLM-Routing" target="_blank">HuggingFace</a> · 英文标题 CARROT: A Cost Aware Rate Optimal Router</span></div>
+      <div class="infoblock"><div class="t">机制 · 两步 + 理论边界</div><div class="c">① 学 <b>Φ̂(X) ≈ E[Y|X]</b>，其中 Y 是成本、错误率等构成的 M×K 风险矩阵，<b>所有指标越低越好</b>（准确率须转 1−acc）；② 给定权重 μ 取 plug-in argmin。先证任意路由器 <b>minimax excess risk 下界</b>，再在 Hölder 平滑 + margin + 估计器条件下证 plug-in 上界<b>样本复杂度/收敛速率匹配</b>（非无条件精确达到下界）。<br><span class="mini">出处是 密歇根大学 / IBM Research / 滑铁卢大学（Seamus Somerstep, Subha Maity 等）· <a href="https://huggingface.co/CARROT-LLM-Routing" target="_blank">HuggingFace</a> · 英文标题 CARROT: A Cost Aware Rate Optimal Router</span></div>
         <div class="formula"><i>ĝ</i><sub>μ</sub>(<i>X</i>) <span class="op">=</span> argmin<sub>m</sub> Σ<sub>k</sub> <i>μ</i><sub>k</sub>[<i>Φ̂</i>(<i>X</i>)]<sub>m,k</sub></div>
       </div>
       <div class="infoblock"><div class="t am">关键数字【原文】</div>
@@ -725,7 +725,7 @@ default -> plus</textarea>
           <div class="stat"><div class="num vi">14×4.5万</div><div class="lab">SPROUT</div><div class="cal">14 模型 × 约 4.5 万 prompt × 6 基准，记录真实输入/输出 token</div></div>
         </div>
       </div>
-      <div class="callout rd"><b>反直觉【原文】：</b>RouterBench 上预测式路由相对成本匹配的随机强模型基线几乎无增益 → <b>先量头空间再上算法</b>。它没有证明「任何路由器都赢不了随机」，也不是 D_set 公式的理论证明。</div>
+      <div class="callout rd"><b>反直觉的实证【原文】。</b>RouterBench 上预测式路由相对成本匹配的随机强模型基线几乎无增益 → <b>先量头空间再上算法</b>。它没有证明「任何路由器都赢不了随机」，也不能当作 D_set 公式的理论证明。</div>
       <div class="infoblock"><div class="t rd">硬边界</div><div class="c">全信息采集（每模型每查询 token+质量）比只采对错更贵；速率保证依赖假设；新模型/输出分布变化需补数据重估。保留原始 token+质量时，价格变化只需重算价格列——不能一概写「价格一变就重训」。μ 与「降本 30%」无一一对应，改权重要重新校准验收。</div></div>
     </div>
   </div>
@@ -736,7 +736,7 @@ default -> plus</textarea>
   <div class="reveal">
     <div class="kicker am">Part 2 · CANN / MindIE 落地实例</div>
     <h2>昇腾生态：两次关键<span class="grad">改写</span></h2>
-    <div class="lead"><b>改写① 成本口径</b>：美元/千次 → NPU 卡秒 + 排队时延两本账，KV 未命中不重复计费。<b>改写② 决策空间</b>：选模型 → 选实例、选 P/D 配比、选缓存亲和。点击生态层查看边界；切换路径看组件如何串联。</div>
+    <div class="lead"><b>改写① 落在成本口径上</b>，美元/千次 → NPU 卡秒 + 排队时延两本账，KV 未命中不重复计费。<b>改写② 落在决策空间上</b>，选模型 → 选实例、选 P/D 配比、选缓存亲和。点击生态层查看边界；切换路径看组件如何串联。</div>
   </div>
 
   <div class="vizbar reveal" style="margin-top:18px">
@@ -755,11 +755,11 @@ default -> plus</textarea>
   </div>
 
   <div class="reveal" style="margin-top:36px">
-    <div class="kicker am">三个接入点 · 是决策类型，不是三个产品名</div>
+    <div class="kicker am">三个接入点 · 三类决策类型</div>
     <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:10px">
       <div class="infoblock"><div class="t">A · 入口网关（控制面）</div><div class="c">SR 一类网关按模型服务 <b>endpoint</b> 选择；纯 CPU 部署不占 NPU。官方 Ascend 页允许信号/决策模型 device:npu:N 上 NPU，但<b>明确标为尚未 validated</b>，device:auto 不会自动选 NPU——先做 CPU 回退。「x86/aarch64 网关 + 昇腾后端」是待实测的 HTTP 集成拓扑。【原文】</div></div>
       <div class="infoblock"><div class="t vi">B · Motor 调度层（资源面）</div><div class="c">Coordinator 是 OpenAI 业务入口并负责<b>单请求调度</b>（选哪对 P/D、哪个实例、缓存是否亲和）；Controller 管生命周期，不参与每请求转发。实时消费 Motor 指标需<b>自建拉取、缓存与策略适配</b>；HPA 只管副本数，不管单请求选点。</div></div>
-      <div class="infoblock"><div class="t am">C · 引擎层（预算面）</div><div class="c">请求级预算：OpenAI <b>max_tokens</b> / SR request_params.max_tokens_limit 转发前裁剪。MindIE 的 maxOutputLen 是 C++ 请求属性、maxIterTimes 是全局上限、maxBatchSize/maxPrefillBatchSize/maxQueueDelayMicroseconds 是 <b>ScheduleConfig 服务配置</b>——不是按请求字段，参数名不能互套。【原文】</div></div>
+      <div class="infoblock"><div class="t am">C · 引擎层（预算面）</div><div class="c">请求级预算靠 OpenAI <b>max_tokens</b> / SR request_params.max_tokens_limit 转发前裁剪。MindIE 的 maxOutputLen 是 C++ 请求属性、maxIterTimes 是全局上限、maxBatchSize/maxPrefillBatchSize/maxQueueDelayMicroseconds 是 <b>ScheduleConfig 服务配置</b>，都按服务级生效，参数名不能互套。【原文】</div></div>
     </div>
   </div>
 
@@ -788,14 +788,14 @@ default -> plus</textarea>
     </div>
     <div class="info">
       <div class="infoblock"><div class="t am">与 GPU 方案的五个差异【推演】</div><div class="c"><ul>
-        <li><b>成本时延分账</b>：卡秒 c = n_P·t_P + n_D·t_D；排队归 l；prefill 不重复计；</li>
+        <li><b>成本时延分账</b>，卡秒 c = n_P·t_P + n_D·t_D；排队归 l；prefill 不重复计；</li>
         <li><b>continuous batching</b> 改写单请求成本，须在目标并发下实测合批，不能独占卡秒线性相加；</li>
         <li><b>PD 分离</b>把决策扩成选一对 (P,D)，P 偏计算 D 偏访存，每段都要执行；</li>
         <li><b>前缀缓存</b>使换模型/实例有隐性成本，不能固定写「翻倍」；命中不合格旧答案也不应返回；</li>
-        <li><b>信号模型上 NPU</b> 算独立账（mmBERT @8K：CPU 9.7s vs GPU 0.24s【原文】，非所有请求都 41×）。</li>
+        <li><b>信号模型上 NPU</b> 算独立账（mmBERT 处理 8K token 时 CPU 9.7s、GPU 0.24s【原文】，非所有请求都 41×）。</li>
       </ul></div></div>
       <div class="infoblock"><div class="t">版本事实【原文】</div><div class="c">Motor <b>3.2.0</b>（stable）配 vLLM-Ascend <b>0.30.0</b>；3.3.0b1 配 0.32 RC 属测试线。MindIE-Service 与 Motor 不默认串联；参数名不能互套；SR 的 NPU 信号路径尚未 validated，先做 CPU 回退。HPA 只管副本数，不管单请求选点。</div></div>
-      <div class="callout"><b>结论：</b>论文的记账方式只能借结构，不能借数值。成本函数必须自己定义、自己归因，用同负载对照实验回答。</div>
+      <div class="callout"><b>结论是</b>论文的记账方式只能借结构，不能借数值。成本函数必须自己定义、自己归因，用同负载对照实验回答。</div>
     </div>
   </div>
 
@@ -808,7 +808,7 @@ default -> plus</textarea>
     </div>
     <div class="road" id="roadmap"></div>
     <div class="scengrid" id="scenGrid"></div>
-    <div class="callout rd" style="margin-top:14px"><b>五类反模式：</b>没算头空间就上学习算法 · 美元当卡秒/重复计费 · 同域两套主算法无回退链 · 在线学习默认开启 · 只监控省钱不监控质量。<b>验收闭环：</b>离线回放 → Shadow → 灰度 A/B → 在线学习，先证明「值得」再证明「安全」；五张数据表（A质量/C成本/P探针/D决策日志/R反馈）用 request_id 关联，D 必须记录选择概率供 IPS/DR 离策略评估。</div>
+    <div class="callout rd" style="margin-top:14px"><b>五类反模式</b>是没算头空间就上学习算法 · 美元当卡秒/重复计费 · 同域两套主算法无回退链 · 在线学习默认开启 · 只监控省钱不监控质量。<b>验收闭环</b>走离线回放 → Shadow → 灰度 A/B → 在线学习，先证明「值得」再证明「安全」；五张数据表（A质量/C成本/P探针/D决策日志/R反馈）用 request_id 关联，D 必须记录选择概率供 IPS/DR 离策略评估。</div>
 
     <div class="reveal" style="margin-top:24px">
       <div class="kicker am">冷启动五步 · 新模型进池（点击切换）</div>
@@ -825,16 +825,16 @@ default -> plus</textarea>
     <div class="reveal" style="margin-top:24px">
       <div class="kicker am">验收闭环 · 四阶段（先证明「值得」，再证明「安全」）</div>
       <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:10px">
-        <div class="infoblock"><div class="t">① 离线回放</div><div class="c"><b>问</b>：优于简单基线？<br><b>设计</b>：时间外+领域外留出集；四类基线；同判分器同成本口径。<br><b>过</b>：达预注册质量—成本目标，配对 bootstrap 给区间而非点估计。</div></div>
-        <div class="infoblock"><div class="t vi">② Shadow</div><div class="c"><b>问</b>：决策稳定？开销可接受？<br><b>设计</b>：只打分不改流量；记录候选分、pick-flip、P95/P99 路由开销、异常与回退率。<br><b>过</b>：无高危决策、开销在预算内、可复现。</div></div>
-        <div class="infoblock"><div class="t am">③ 灰度 A/B</div><div class="c"><b>问</b>：真实系统收益为正？<br><b>设计</b>：同时间段随机分流；固定模型/引擎/策略版本；同看质量、E2E、卡秒、缓存命中与错误率。<br><b>过</b>：质量非劣且收益覆盖新增开销；回滚演练通过。</div></div>
-        <div class="infoblock"><div class="t rd">④ 在线学习</div><div class="c"><b>问</b>：持续更新优于冻结？<br><b>设计</b>：带选择概率的探索流量 + 离策略评估；冻结策略作对照；限定更新频率与探索预算。<br><b>过</b>：护栏不触发、增益可持续；异常自动回最近稳定版。</div></div>
+        <div class="infoblock"><div class="t">① 离线回放</div><div class="c"><b>能否优于简单基线</b><br>设计上取时间外+领域外留出集；四类基线；同判分器同成本口径。<br>通过标准是达到预注册质量—成本目标，配对 bootstrap 给区间而非点估计。</div></div>
+        <div class="infoblock"><div class="t vi">② Shadow</div><div class="c"><b>决策是否稳定、开销是否可接受</b><br>设计上取只打分不改流量；记录候选分、pick-flip、P95/P99 路由开销、异常与回退率。<br>通过标准是无高危决策、开销在预算内、可复现。</div></div>
+        <div class="infoblock"><div class="t am">③ 灰度 A/B</div><div class="c"><b>真实系统收益是否为正</b><br>设计上取同时间段随机分流；固定模型/引擎/策略版本；同看质量、E2E、卡秒、缓存命中与错误率。<br>通过标准是质量非劣且收益覆盖新增开销；回滚演练通过。</div></div>
+        <div class="infoblock"><div class="t rd">④ 在线学习</div><div class="c"><b>持续更新是否优于冻结</b><br>设计上取带选择概率的探索流量 + 离策略评估；冻结策略作对照；限定更新频率与探索预算。<br>通过标准是护栏不触发、增益可持续；异常自动回最近稳定版。</div></div>
       </div>
       <div class="vizbar">
         <span class="mini">漂移监控六量：</span>
         <span class="sig">输入信号分布</span><span class="sig">候选集/流量占比</span><span class="sig">分领域在线质量</span><span class="sig">成本/尾时延</span><span class="sig">pick-flip 率</span><span class="sig">反馈缺失率</span>
       </div>
-      <div class="callout rd" style="margin-top:8px"><b>突变第一动作是告警、定位、必要时回滚，不是自动开在线学习</b>——数据管线故障也会被 Bandit 当成奖励漂移，自动学习只会放大错误。两个常见评测错误：同一批复查询调阈值又报效果（泄漏）；只报平均值掩盖长尾与高风险领域退化。非劣界值/最小可检测效应/流量比例/灰度时长<b>实验前冻结</b>。</div>
+      <div class="callout rd" style="margin-top:8px"><b>突变时第一动作是告警、定位，必要时回滚，不开在线学习</b>。数据管线故障也会被 Bandit 当成奖励漂移，自动学习只会放大错误。常见评测错误有两个，一是同一批查询既调阈值又报效果（泄漏），二是只报平均值，让长尾与高风险领域的退化看不出来。非劣界值/最小可检测效应/流量比例/灰度时长<b>实验前冻结</b>。</div>
     </div>
 
     <div class="reveal" style="margin-top:24px">
@@ -849,7 +849,7 @@ default -> plus</textarea>
           <tr><td><b>R 反馈表</b> R[t]</td><td>决策随后到达的结果</td><td>request_id、即时/延迟质量、卡秒、TTFT/TPOT/E2E、错误码、反馈时间、判分器版本、<b>缺失标记</b></td><td>奖励构造、监控、Orca 更新</td></tr>
         </table>
       </div>
-      <div class="mini" style="margin-top:6px">D 与 R 用 request_id 关联；Bandit 每次只观测被选臂，必须保留上下文、选中动作与当时策略版本，否则无法复现训练样本、无法区分「策略变差」与「流量变了」。随机探索记录行为策略 propensity 供 IPS/DR；确定性日志不能凭空还原未选臂反事实。日志默认脱敏/假名化，原始 prompt/PII 按最小留存单独控制。昇腾 C 表同时保留原始 token、卡秒、价格与归因版本：token 对齐论文、卡秒核算容量、货币由价格快照事后换算。</div>
+      <div class="mini" style="margin-top:6px">D 与 R 用 request_id 关联；Bandit 每次只观测被选臂，必须保留上下文、选中动作与当时策略版本，否则无法复现训练样本、无法区分「策略变差」与「流量变了」。随机探索记录行为策略 propensity 供 IPS/DR；确定性日志不能凭空还原未选臂反事实。日志默认脱敏/假名化，原始 prompt/PII 按最小留存单独控制。昇腾 C 表同时保留原始 token、卡秒、价格与归因版本，其中 token 对齐论文、卡秒核算容量、货币由价格快照事后换算。</div>
     </div>
   </div>
 </section>
@@ -859,7 +859,7 @@ default -> plus</textarea>
   <div class="reveal">
     <div class="kicker">Required Baselines · RouteLLM & R2</div>
     <h2>两个必备对照：<span class="grad">CPT 口径</span> 与 <span class="grad">预算维度</span></h2>
-    <div class="lead">不在六篇之内，但凡做二元强弱路由或预算路由都会直接用到它们的指标与结论。左：RouteLLM 的 CPT/PGR——<b>x% 约束的是强弱差距恢复率 PGR，不是强模型原始性能的 x%</b>；右：R2 把决策从「选模型」扩成「模型 × 输出预算」。</div>
+    <div class="lead">不在六篇之内，但凡做二元强弱路由或预算路由都会直接用到它们的指标与结论。左边是 RouteLLM 的 CPT/PGR，<b>x% 约束的是强弱差距恢复率 PGR，与强模型原始性能的那个 x% 无关</b>。右边是 R2，把决策从「选模型」扩成「模型 × 输出预算」。</div>
   </div>
   <div class="reveal" style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px">
     <div class="vizcard">
@@ -894,7 +894,7 @@ default -> plus</textarea>
   <div class="reveal">
     <div class="kicker">Benchmark · arXiv 2601.07206（2026-01-12）</div>
     <h2>LLMRouterBench <span class="grad">评估实验室</span>：统一重测，谁在裸泳</h2>
-    <div class="lead">大规模基准 + 统一框架：<b>21 数据集 × 33 模型 × 10 路由基线</b>，双范式（性能导向 / 性能-成本权衡）统一重测。核心发现【原文】：互补性成立，但<b>许多方法在统一评测下表现相近</b>，部分新方法乃至商业路由（OpenRouter）<b>不能可靠胜过 Best Single</b>；与 Oracle 的差距主要来自<b>「少数模型才答对」时的召回失败</b>；骨干嵌入影响有限；模型池扩大收益递减，<b>精心策展胜过堆规模</b>。下方用一张示意观测表重演这套评估方法。</div>
+    <div class="lead">它给出的是一套大规模路由基准和统一框架，覆盖 <b>21 数据集 × 33 模型 × 10 路由基线</b>，用双范式（性能导向 / 性能-成本权衡）统一重测。核心发现【原文】有这么几条。互补性成立，但<b>许多方法在统一评测下表现相近</b>，部分新方法乃至商业路由（OpenRouter）<b>不能可靠胜过 Best Single</b>；与 Oracle 的差距主要来自<b>「少数模型才答对」时的召回失败</b>；骨干嵌入影响有限；模型池扩大收益递减，<b>精心策展胜过堆规模</b>。下方用一张示意观测表重演这套评估方法。</div>
     <div class="statline">
       <div class="stat"><div class="num">23,945</div><div class="lab">prompts</div><div class="cal">Table 2 精确口径（摘要称 400K+ 实例）</div></div>
       <div class="stat"><div class="num">391,645</div><div class="lab">instances</div><div class="cal">21 数据集 × 33 模型</div></div>
@@ -905,7 +905,7 @@ default -> plus</textarea>
   </div>
 
   <div class="reveal" style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px">
-    <div class="infoblock"><div class="t">Collector · 采集器</div><div class="c">统一 API 对接候选 LLM：<b>缓存、重试、成本追踪</b>，把所有模型输出收敛成标准化观测格式（每 prompt × 每模型的正确性/成本）——这就是报告 §3.0 那张观测表 A 的工业级来源。</div></div>
+    <div class="infoblock"><div class="t">Collector · 采集器</div><div class="c">统一 API 对接候选 LLM，负责<b>缓存、重试、成本追踪</b>，把所有模型输出收敛成标准化观测格式（每 prompt × 每模型的正确性/成本）——这就是报告 §3.0 那张观测表 A 的工业级来源。</div></div>
     <div class="infoblock"><div class="t vi">Evaluator · 评估器</div><div class="c"><b>数据集专属判分</b>（数学/代码/逻辑/知识/情感/指令遵循/工具使用各有判法），保证跨模型公平比较；指标见右侧公式。</div></div>
     <div class="infoblock"><div class="t am">Adaptor · 适配器</div><div class="c">标准化格式 → 各算法专属输入，<b>同一随机种子固定 train/test 切分</b>；公开路由实现只需最小改动即可接入——可复现统一评测的关键。</div></div>
   </div>
@@ -920,7 +920,7 @@ default -> plus</textarea>
   <div class="modgrid reveal" style="margin-top:12px">
     <div class="vizcard">
       <div id="rbPerfPanel">
-        <div class="mini" style="margin-bottom:8px">统一评测【示意重演】：20 条查询 × 5 个模型（A 数学 / B 代码 / C 通才 / D 情感指令 / E 逻辑知识），8 种路由策略跑同一张表。点矩阵任意行查看该查询的正确集合与各路由选择。</div>
+        <div class="mini" style="margin-bottom:8px">统一评测的示意重演用 20 条查询 × 5 个模型（A 数学 / B 代码 / C 通才 / D 情感指令 / E 逻辑知识），8 种路由策略跑同一张表。点矩阵任意行查看该查询的正确集合与各路由选择。</div>
         <div id="rbMatrix"></div>
         <div class="explain" id="rbInspect" style="min-height:44px">点击矩阵行 → 查看该查询的正确集合与各路由命中情况。</div>
         <div class="tblwrap" style="margin-top:10px"><table class="tbl" id="rbTable"></table></div>
@@ -937,7 +937,7 @@ default -> plus</textarea>
           <button class="ctrl" id="rbCurate" style="border-color:var(--gr);color:var(--gr)">精心策展（最优 3 模型子集）</button>
           <span class="mini" id="rbPoolStats"></span>
         </div>
-        <div class="mini" style="margin-top:8px">成本按每次尝试计费：级联式方法多跳就要付多跳的钱，均成本列已含这一步【示意】。</div>
+        <div class="mini" style="margin-top:8px">成本按每次尝试计费，级联式方法多跳就要付多跳的钱，均成本列已含这一步【示意】。</div>
       </div>
       <div id="rbCostPanel" style="display:none">
         <canvas id="rbPareto" style="height:360px"></canvas>
@@ -959,17 +959,17 @@ default -> plus</textarea>
         <div class="formula" style="font-size:13px">PerfGain = AvgAcc(θ*)/AvgAcc(ℬ) − 1</div>
         <div class="formula" style="font-size:13px">CostSave = 1 − Cost(θ†)/Cost(ℬ)</div>
         <div class="formula" style="font-size:13px">ParetoDist = mean<sub>θ</sub> min<sub>y*∈𝒫</sub> ‖θ̃ − ỹ*‖₁</div>
-        <div class="c">三基线：ℛ 随机（下界）、ℬ 事后最强单模型、𝒪 事后逐题选对（多个正确时取<b>成本最小</b>）。θ* = argmax AvgAcc；θ† = argmin Cost s.t. AvgAcc ≥ AvgAcc(ℬ)。</div>
+        <div class="c">三个基线分别是 ℛ 随机（下界）、ℬ 事后最强单模型、𝒪 事后逐题选对（多个正确时取<b>成本最小</b>）。θ* = argmax AvgAcc；θ† = argmin Cost s.t. AvgAcc ≥ AvgAcc(ℬ)。</div>
       </div>
       <div class="infoblock"><div class="t am">六大发现【原文】</div><div class="c"><ul>
-        <li><b>互补性成立</b>：没有单模型通吃所有域（性能与成本效率都是）；</li>
+        <li><b>互补性成立</b>，没有单模型通吃所有域（性能与成本效率都是）；</li>
         <li><b>头部方法相近</b>，甚至可以不做神经网络训练；</li>
         <li>部分新方法乃至<b>商业路由不敌 Best Single</b>，也不能可靠「降本不降质」；</li>
         <li><b>Gap@𝒪 仍大</b>，主因是稀有正确题（论文按「≤3 个模型答对」切片，410 条 / 11.9%）上的召回失败；</li>
         <li><b>骨干嵌入影响有限</b>（消融）；</li>
         <li><b>池扩大收益递减</b>，精心策展的子集显著更好；Avengers-Pro 达 Pareto 最优；框架支持<b>时延感知</b>分析 → 性能-成本-时延三目标。</li>
       </ul></div></div>
-      <div class="infoblock"><div class="t vi">与本报告的关系</div><div class="c">LLMRouterBench 的观测表 = 报告 §3.0 的 A；三基线中 ℛ≈随机强模型、ℬ=最强单模型，对应 §1.5 四类基线里的两条；𝒪 不是基线而是头空间上界（Gap@𝒪 的分子），另两条（始终最便宜 / 静态规则）需自建；Gap@𝒪 = oracle 头空间的另一种归一化；ParetoDist 与 CARROT 的质量-成本前沿同构；时延感知 = 昇腾第三本账（排队/TTFT）。<b>基准方法可直接搬进 P0 观测与 P1/P2 验收。</b></div></div>
+      <div class="infoblock"><div class="t vi">与本报告的关系</div><div class="c">LLMRouterBench 的观测表 = 报告 §3.0 的 A；三基线中 ℛ≈随机强模型、ℬ=最强单模型，对应 §1.5 四类基线里的两条；𝒪 是头空间上界（Gap@𝒪 的分子），不参与基线对比，另两条（始终最便宜 / 静态规则）需自建；Gap@𝒪 = oracle 头空间的另一种归一化；ParetoDist 与 CARROT 的质量-成本前沿同构；时延感知 = 昇腾第三本账（排队/TTFT）。<b>基准方法可直接搬进 P0 观测与 P1/P2 验收。</b></div></div>
     </div>
   </div>
 
@@ -990,8 +990,8 @@ default -> plus</textarea>
         <tr><td><b>商业路由不敌简单基线</b>的发现</td><td>自研 vs 采购路由决策评审</td><td>用自家观测表统一重测商业路由，再决定买不买</td></tr>
       </table>
     </div>
-    <div class="mini" style="margin-top:8px;color:var(--am)">边界：基准只覆盖英文单轮文本与 API 美元成本，不含中文/长上下文/RAG/多模态、PD 分离与卡秒、安全护栏；70/30 随机切属同分布留出，不等于时间外/领域外漂移。</div>
-    <div class="mini" style="margin-top:8px">出处：arXiv:2601.07206v1（核查 2026-12-11）· <a href="https://github.com/ynulihao/LLMRouterBench" target="_blank">GitHub</a> · 西工大 / 上海人工智能实验室（Hao Li 等）· 本页模拟器为【示意重演】，复现的是论文的<b>定性结论与指标定义</b>，不是论文数值。</div>
+    <div class="mini" style="margin-top:8px;color:var(--am)">边界在于，基准只覆盖英文单轮文本与 API 美元成本，不含中文/长上下文/RAG/多模态、PD 分离与卡秒、安全护栏；70/30 随机切属同分布留出，不等于时间外/领域外漂移。</div>
+    <div class="mini" style="margin-top:8px">出处是 arXiv:2601.07206v1（核查 2026-12-11）· <a href="https://github.com/ynulihao/LLMRouterBench" target="_blank">GitHub</a> · 西工大 / 上海人工智能实验室（Hao Li 等）· 本页模拟器只做【示意重演】，复现的是论文的<b>定性结论与指标定义</b>，具体数值不对应论文。</div>
   </div>
 </section>
 
@@ -1000,7 +1000,7 @@ default -> plus</textarea>
   <div class="reveal">
     <div class="kicker">Conclusion</div>
     <h2>六篇一页对照 · <span class="grad">只可定性比较</span></h2>
-    <div class="callout rd" style="margin-top:12px"><b>口径警示：</b>六个数字分属 RouterBench / RouterArena / MMLU-Pro 等不同基准与模型池，互不通约、不能横向加减，也不能折算为昇腾收益承诺。+10.24pp 是「同一模型开不开语义路由」，S=72.08 是「跨模型选模」榜单分。</div>
+    <div class="callout rd" style="margin-top:12px"><b>口径上要当心。</b>六个数字分属 RouterBench / RouterArena / MMLU-Pro 等不同基准与模型池，互不通约、不能横向加减，也不能折算为昇腾收益承诺。+10.24pp 是「同一模型开不开语义路由」，S=72.08 是「跨模型选模」榜单分。</div>
     <div class="tblwrap">
       <table class="tbl">
         <tr><th>论文</th><th>补的洞</th><th>机制</th><th>关键数字【原文】</th><th>硬边界</th><th>昇腾落点</th></tr>
@@ -1012,7 +1012,7 @@ default -> plus</textarea>
         <tr><td><b>CARROT</b></td><td>统计</td><td>极小极大 + Φ̂ plug-in</td><td>GPT-4o 30% 成本持平或更优</td><td>采集贵；假设有条件</td><td>数据采集与对账方法论</td></tr>
       </table>
     </div>
-    <div class="mini" style="margin-top:8px">必备对照：RouteLLM（ICLR 2025，CPT/PGR 指标，MT-Bench CPT@95 降本 3.66×；CPT(x%) 约束的是强弱差距恢复率 PGR≥x%）· R2-Router（ICML 2026，模型×预算，同质量降本 4–5×，R2-Bench 6 基准×15 模型）。均为其特定模型对与基准口径。</div>
+    <div class="mini" style="margin-top:8px">必备对照是 RouteLLM（ICLR 2025，CPT/PGR 指标，MT-Bench CPT@95 降本 3.66×；CPT(x%) 约束的是强弱差距恢复率 PGR≥x%）· R2-Router（ICML 2026，模型×预算，同质量降本 4–5×，R2-Bench 6 基准×15 模型）。均为其特定模型对与基准口径。</div>
     <div class="tblwrap reveal" style="margin-top:16px">
       <table class="tbl">
         <tr><th>三方向共用骨架（§7）</th><th>LLM（01/02）</th><th>时序预测（03/04）</th><th>异常检测（05/06）</th></tr>
@@ -1024,7 +1024,7 @@ default -> plus</textarea>
         <tr><td><b>昇腾落点</b></td><td>网关 + Motor + 引擎</td><td>训练/推理任务调度</td><td>在线检测服务</td></tr>
       </table>
     </div>
-    <div class="mini reveal" style="margin-top:8px">选型矩阵就是静态路由（决策由人选、写死在文档里）。迁移成本【推演】：LLM → 异常检测 → 时序预测（质量信号 0/1 → 排序 → 连续回归，标注成本递进）；换的是数据表与质量函数，不是架构。AD 线最该继承的教训：指标选错（PA 争议）曾让整批方法结论失真——<b style="color:var(--tx)">奖励函数定义是路由的第一性设计，不是上线后调参</b>。</div>
+    <div class="mini reveal" style="margin-top:8px">选型矩阵就是静态路由（决策由人选、写死在文档里）。迁移成本【推演】：LLM → 异常检测 → 时序预测（质量信号 0/1 → 排序 → 连续回归，标注成本递进）；换的是数据表与质量函数，架构不动。AD 线最该继承的教训：指标选错（PA 争议）曾让整批方法结论失真——<b style="color:var(--tx)">奖励函数是路由设计里的第一性部分，上线后再调已晚</b>。</div>
     <details class="acc reveal">
       <summary>九类风险清单（§8）· 触发条件 / 后果 / 对策 —— 立项评审逐行回答「我们这里会不会发生」</summary>
       <table class="tbl">
@@ -1043,10 +1043,10 @@ default -> plus</textarea>
     </details>
     <div class="concl">
       <div class="ccard"><h3>① 路由是带约束的效用决策</h3><div class="c">当分类器会在质量不可观测、成本非定值、分布漂移三处连续失手；当决策问题才会把预算、实例、缓存与安全纳入可行动作集。</div></div>
-      <div class="ccard vi"><h3>② 六篇是补洞链</h3><div class="c">缺哪环补哪环，比追 SOTA 有用：表示→结构→解释→统计→更新→容器。</div></div>
-      <div class="ccard am"><h3>③ 收益上限在数据里</h3><div class="c">oracle 头空间是立项闸门不是汇报数字；覆盖不了标注+信号+网关开销时，正确决策是不做，或只做静态价差路由。</div></div>
+      <div class="ccard vi"><h3>② 六篇是补洞链</h3><div class="c">缺哪环补哪环，比追 SOTA 更有用，链条是表示→结构→解释→统计→更新→容器。</div></div>
+      <div class="ccard am"><h3>③ 收益上限在数据里</h3><div class="c">oracle 头空间是立项闸门，不能当汇报数字；覆盖不了标注+信号+网关开销时，正确决策是不做，或只做静态价差路由。</div></div>
       <div class="ccard am"><h3>④ 昇腾两次改写</h3><div class="c">成本口径（卡秒/排队/KV）+ 决策空间（实例/PD/亲和），都只能用同负载对照实验回答。</div></div>
-      <div class="ccard gr" style="grid-column:span 2"><h3>⑤ 观测 → 静态 → 学习 → 在线，不能跳级</h3><div class="c">价值不在稳，而在<b>可归因</b>：每阶段收益说得清来自哪里，出问题知道回退到哪一版。四件待实测：本业务 oracle 头空间稳定性 · 卡秒归因可加性误差 · SR 在 NPU 的信号开销与回退 · P/D 联合选点的增量收益。</div></div>
+      <div class="ccard gr" style="grid-column:span 2"><h3>⑤ 观测 → 静态 → 学习 → 在线，不能跳级</h3><div class="c">价值不止于稳，还要<b>可归因</b>，每阶段收益说得清来自哪里，出问题知道回退到哪一版。四件待实测的事情是本业务 oracle 头空间稳定性 · 卡秒归因可加性误差 · SR 在 NPU 的信号开销与回退 · P/D 联合选点的增量收益。</div></div>
     </div>
     <div class="panel reveal" style="margin-top:18px">
       <h4>参考（核查日期 2026-12-07）</h4>
@@ -2150,7 +2150,7 @@ const PRESETS=[
       ctx.strokeStyle="rgba(55,214,208,.5)";ctx.setLineDash([5,4]);
       ctx.beginPath();ctx.moveTo(pad.l,Y(BEST_SINGLE));ctx.lineTo(w-pad.r,Y(BEST_SINGLE));ctx.stroke();ctx.setLineDash([]);
       ctx.fillStyle=C.cy;ctx.font="10px 'Microsoft YaHei',sans-serif";ctx.textAlign="left";
-      ctx.fillText("阴影 = ΔQ oracle 头空间（立项闸门，不是承诺收益）",pad.l+8,Y(ORACLE.q)+(Y(BEST_SINGLE)-Y(ORACLE.q))/2+4);
+      ctx.fillText("阴影 = ΔQ oracle 头空间（立项闸门，不等于承诺收益）",pad.l+8,Y(ORACLE.q)+(Y(BEST_SINGLE)-Y(ORACLE.q))/2+4);
       ctx.fillStyle=C.tx3;ctx.font="10px 'Microsoft YaHei',sans-serif";
       ctx.fillText("最强单模型 q=0.93",pad.l+8,Y(BEST_SINGLE)+13);
     }
