@@ -5,9 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>语言路由 · 交互实验室 Routing Lab</title>
 <!--
-  交互式 Routing Lab（单文件自包含，无外部依赖，离线双击打开）
+  交互式 Routing Lab v2.1（单文件自包含，无外部依赖，离线双击打开）
   依据：07_语言路由技术报告 v1.3（事实核查 2026-12-07）
   论文数字标【原文】；所有模拟/可视化数据标【示意】，非实测。
+  v2.1：修复 GraphRouter 任务连接 / IRT 热图联动 / CARROT 等效用线；
+        补全 DSL 编辑、EdgePred logits、LinUCB 奖励分解与预热、IRT warm-up、
+        RouterDC 训练动画、CARROT Φ̂ 风险矩阵、HaluGate 三阶段动画。
   旧幻灯片版备份：同目录 slides.html
 -->
 <style>
@@ -37,7 +40,6 @@ body{
 a{color:var(--bl);text-decoration:none}
 a:hover{text-decoration:underline}
 b,strong{color:var(--tx)}
-/* nav */
 #nav{
   position:fixed;top:0;left:0;right:0;z-index:90;height:56px;
   display:flex;align-items:center;gap:20px;padding:0 26px;
@@ -47,13 +49,10 @@ b,strong{color:var(--tx)}
 #nav .logo{font-weight:800;font-size:16px;letter-spacing:.5px;white-space:nowrap}
 #nav .logo em{font-style:normal;background:linear-gradient(90deg,var(--cy),var(--vi));-webkit-background-clip:text;background-clip:text;color:transparent}
 #nav .links{display:flex;gap:4px;flex:1}
-#nav .links a{
-  color:var(--tx2);font-size:13.5px;padding:6px 14px;border-radius:8px;transition:.2s;white-space:nowrap;
-}
+#nav .links a{color:var(--tx2);font-size:13.5px;padding:6px 14px;border-radius:8px;transition:.2s;white-space:nowrap}
 #nav .links a:hover{color:var(--cy);background:rgba(55,214,208,.07);text-decoration:none}
 #nav .simbadge{font-size:11px;color:var(--am);border:1px solid rgba(245,181,68,.4);padding:3px 10px;border-radius:20px;white-space:nowrap}
 #scrollProg{position:fixed;top:56px;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--cy),var(--vi));z-index:91;transition:width .1s}
-/* stations */
 main{padding-top:56px}
 .station{max-width:1380px;margin:0 auto;padding:64px 30px 30px}
 .kicker{font-size:12.5px;letter-spacing:3px;color:var(--cy);font-weight:700;text-transform:uppercase;margin-bottom:10px}
@@ -64,7 +63,6 @@ h2{font-size:clamp(24px,2.6vw,34px);line-height:1.25;font-weight:800}
 .lead{color:var(--tx2);font-size:15px;line-height:1.75;margin-top:12px;max-width:980px}
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
-/* hero */
 #lab .herotop{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
 .herostats{display:flex;gap:10px;flex-wrap:wrap}
 .hstat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 16px;min-width:104px}
@@ -72,36 +70,32 @@ h2{font-size:clamp(24px,2.6vw,34px);line-height:1.25;font-weight:800}
 .hstat .v.gr{color:var(--gr)} .hstat .v.am{color:var(--am)} .hstat .v.rd{color:var(--rd)}
 .hstat .k{font-size:11px;color:var(--tx3);margin-top:2px}
 .labgrid{display:grid;grid-template-columns:1fr 330px;gap:16px;margin-top:22px;align-items:start}
-.vizcard{
-  background:var(--panel);border:1px solid var(--line);border-radius:16px;
-  padding:16px;backdrop-filter:blur(6px);position:relative;overflow:hidden;
-}
+.vizcard{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;backdrop-filter:blur(6px);position:relative;overflow:hidden}
 .vizcard canvas{width:100%;display:block;border-radius:10px}
 #heroCanvas{height:440px}
 .vizbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}
 .vizhint{font-size:12px;color:var(--tx3);margin-top:8px;line-height:1.6}
 .vizhint b{color:var(--cy)}
-.ctrl{
-  background:var(--panel2);border:1px solid var(--line2);color:var(--tx);
-  border-radius:9px;padding:7px 14px;font-size:13px;cursor:pointer;transition:.2s;font-family:inherit;
-}
+.ctrl{background:var(--panel2);border:1px solid var(--line2);color:var(--tx);border-radius:9px;padding:7px 14px;font-size:13px;cursor:pointer;transition:.2s;font-family:inherit}
 .ctrl:hover{border-color:var(--cy);color:var(--cy)}
 .ctrl.on{border-color:var(--cy);color:var(--cy);background:rgba(55,214,208,.1)}
 .ctrl.warn.on{border-color:var(--am);color:var(--am);background:rgba(245,181,68,.1)}
 .ctrl.danger.on{border-color:var(--rd);color:var(--rd);background:rgba(248,113,113,.1)}
 .ctrl:disabled{opacity:.4;cursor:default}
-.chipbtn{
-  background:var(--bg2);border:1px solid var(--line);color:var(--tx2);border-radius:20px;
-  padding:6px 14px;font-size:12.5px;cursor:pointer;transition:.2s;font-family:inherit;
-}
+.chipbtn{background:var(--bg2);border:1px solid var(--line);color:var(--tx2);border-radius:20px;padding:6px 14px;font-size:12.5px;cursor:pointer;transition:.2s;font-family:inherit}
 .chipbtn:hover{border-color:var(--line2);color:var(--tx)}
 .chipbtn.sel{border-color:var(--cy);color:var(--cy);background:rgba(55,214,208,.08)}
-input[type=text]{
-  background:var(--bg2);border:1px solid var(--line2);color:var(--tx);border-radius:9px;
-  padding:8px 14px;font-size:13.5px;font-family:inherit;flex:1;min-width:180px;outline:none;
-}
+input[type=text]{background:var(--bg2);border:1px solid var(--line2);color:var(--tx);border-radius:9px;padding:8px 14px;font-size:13.5px;font-family:inherit;flex:1;min-width:180px;outline:none}
 input[type=text]:focus{border-color:var(--cy)}
 input[type=range]{accent-color:var(--cy);width:150px}
+select.ctrl{padding:6px 10px}
+textarea.dslarea{
+  width:100%;min-height:118px;background:var(--bg2);border:1px solid var(--line2);color:var(--gr);
+  border-radius:9px;padding:10px 13px;font-family:var(--mono);font-size:12.5px;line-height:1.7;outline:none;resize:vertical;
+}
+textarea.dslarea:focus{border-color:var(--cy)}
+.dslerr{font-size:11.5px;font-family:var(--mono);margin-top:5px;color:var(--gr)}
+.dslerr.bad{color:var(--rd)}
 .sidepanel{display:flex;flex-direction:column;gap:12px}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
 .panel h4{font-size:12px;letter-spacing:2px;color:var(--cy);margin-bottom:9px;font-weight:700}
@@ -121,26 +115,17 @@ input[type=range]{accent-color:var(--cy);width:150px}
 .mrow.win .ms{color:var(--cy)}
 .sliderRow{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--tx2)}
 .sliderRow .lv{font-family:var(--mono);color:var(--cy);min-width:40px}
-/* chain */
 .chain{display:flex;gap:0;align-items:stretch;flex-wrap:wrap;margin-top:24px}
-.chainnode{
-  flex:1;min-width:158px;background:var(--panel);border:1px solid var(--line2);border-radius:13px;
-  padding:15px 13px;text-align:center;cursor:pointer;transition:.25s;position:relative;
-}
+.chainnode{flex:1;min-width:158px;background:var(--panel);border:1px solid var(--line2);border-radius:13px;padding:15px 13px;text-align:center;cursor:pointer;transition:.25s;position:relative}
 .chainnode:hover{border-color:var(--cy);transform:translateY(-4px);box-shadow:0 8px 24px rgba(55,214,208,.12)}
 .chainnode .cn{font-size:14.5px;font-weight:800}
 .chainnode .cr{font-size:12px;color:var(--cy);margin-top:4px;font-weight:700}
 .chainnode .cd{font-size:11.5px;color:var(--tx3);margin-top:5px;line-height:1.5}
 .chainnode .hole{position:absolute;top:-9px;right:-6px;font-size:10px;background:var(--rd);color:#1a0505;border-radius:10px;padding:2px 8px;font-weight:700}
 .chainarrow{display:flex;align-items:center;padding:0 5px;color:var(--tx3);font-size:19px}
-/* modules */
 .module{padding-top:70px}
 .modhead{display:flex;gap:18px;align-items:flex-start;margin-bottom:18px}
-.modno{
-  font-family:var(--mono);font-size:22px;font-weight:900;color:var(--bg);
-  background:linear-gradient(135deg,var(--cy),var(--vi));border-radius:12px;
-  padding:10px 16px;line-height:1;flex:none;
-}
+.modno{font-family:var(--mono);font-size:22px;font-weight:900;color:var(--bg);background:linear-gradient(135deg,var(--cy),var(--vi));border-radius:12px;padding:10px 16px;line-height:1;flex:none}
 .modkicker{font-size:11.5px;letter-spacing:2px;color:var(--cy);font-weight:700;margin-bottom:4px}
 .venue{font-size:12.5px;color:var(--tx3);font-family:var(--mono);font-weight:400;margin-left:10px}
 .modtags{display:flex;gap:7px;flex-wrap:wrap;margin-top:8px}
@@ -154,11 +139,7 @@ input[type=range]{accent-color:var(--cy);width:150px}
 .infoblock .c{font-size:12.8px;color:var(--tx2);line-height:1.7}
 .infoblock .c ul{padding-left:16px}
 .infoblock .c li{margin-bottom:4px}
-.formula{
-  font-family:var(--math);font-size:16.5px;background:var(--bg2);border:1px solid var(--line2);
-  border-radius:9px;padding:10px 14px;text-align:center;line-height:1.8;color:var(--tx);
-  overflow-x:auto;white-space:nowrap;margin:6px 0;
-}
+.formula{font-family:var(--math);font-size:16.5px;background:var(--bg2);border:1px solid var(--line2);border-radius:9px;padding:10px 14px;text-align:center;line-height:1.8;color:var(--tx);overflow-x:auto;white-space:nowrap;margin:6px 0}
 .formula i{font-style:italic}
 .formula sub,.formula sup{font-size:.62em}
 .formula .op{color:var(--cy);padding:0 3px}
@@ -172,7 +153,6 @@ input[type=range]{accent-color:var(--cy);width:150px}
 .callout b{color:var(--am)}
 .callout.rd{border-color:var(--rd);background:rgba(248,113,113,.06)} .callout.rd b{color:var(--rd)}
 .callout.cy{border-color:var(--cy);background:rgba(55,214,208,.05)} .callout.cy b{color:var(--cy)}
-/* SR layers */
 .layers{display:flex;flex-direction:column;gap:8px}
 .layer{background:var(--bg2);border:1px solid var(--line2);border-radius:11px;overflow:hidden;transition:.2s}
 .layer .lh{display:flex;justify-content:space-between;align-items:center;padding:11px 15px;cursor:pointer;font-size:14px;font-weight:700}
@@ -187,7 +167,6 @@ input[type=range]{accent-color:var(--cy);width:150px}
 .sigcell.fast .lat{color:var(--gr)} .sigcell.slow .lat{color:var(--am)}
 .mixbar{display:flex;height:22px;border-radius:7px;overflow:hidden;margin-top:8px;border:1px solid var(--line2)}
 .mixbar div{display:flex;align-items:center;justify-content:center;font-size:10.5px;font-family:var(--mono);color:#06101f;font-weight:700;transition:width .5s}
-/* orca arms */
 .armrow{display:grid;grid-template-columns:86px 1fr 92px;gap:8px;align-items:center;margin-bottom:7px;font-size:12px}
 .armrow .an{font-weight:700;font-size:12.5px}
 .armrow .an small{display:block;color:var(--tx3);font-weight:400;font-size:10px;font-family:var(--mono)}
@@ -196,22 +175,31 @@ input[type=range]{accent-color:var(--cy);width:150px}
 .armbar .ci{position:absolute;top:-2px;bottom:-2px;border-left:2px solid var(--am);border-right:2px solid var(--am);opacity:.75;transition:.3s}
 .armrow .am2{font-family:var(--mono);font-size:10.5px;color:var(--tx3);text-align:right;line-height:1.4}
 .armrow.sel .an{color:var(--cy)}
-/* IRT */
+.rewardgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+.rcell{background:var(--bg2);border:1px solid var(--line2);border-radius:9px;padding:8px 10px}
+.rcell .rk{font-size:10.5px;color:var(--tx3)}
+.rcell .rv{font-family:var(--mono);font-size:16px;font-weight:800;margin-top:2px}
+.rcell .rv.pos{color:var(--gr)} .rcell .rv.neg{color:var(--rd)} .rcell .rv.net{color:var(--cy)}
 .heatgrid{display:grid;grid-template-columns:96px repeat(5,1fr);gap:4px;margin-top:10px;font-size:11px}
-.heatgrid .hl{display:flex;align-items:center;color:var(--tx2);font-size:11.5px;padding-right:4px}
-.heatgrid .hc{height:34px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-weight:700;color:#06101f;cursor:pointer;transition:.15s;border:1px solid transparent}
+.heatgrid .hl{display:flex;align-items:center;color:var(--tx2);font-size:11.5px;padding-right:4px;border-radius:6px;padding-left:6px;transition:.2s}
+.heatgrid .hl.rowsel{background:rgba(55,214,208,.12);color:var(--cy);font-weight:700}
+.heatgrid .hc{height:34px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-weight:700;color:#06101f;cursor:pointer;transition:.15s;border:2px solid transparent}
 .heatgrid .hc:hover{transform:scale(1.06)}
-.heatgrid .hc.selcell{border-color:#fff}
-.heatgrid .ht{display:flex;align-items:flex-end;justify-content:center;color:var(--tx3);font-size:10.5px;height:22px;text-align:center}
+.heatgrid .hc.colsel{border-color:rgba(245,181,68,.85)}
+.heatgrid .hc.rowsel{border-color:rgba(55,214,208,.85)}
+.heatgrid .hc.selcell{border-color:#fff;box-shadow:0 0 10px rgba(255,255,255,.35)}
+.heatgrid .ht{display:flex;align-items:flex-end;justify-content:center;color:var(--tx3);font-size:10.5px;height:22px;text-align:center;border-radius:6px;transition:.2s}
+.heatgrid .ht.colsel{background:rgba(245,181,68,.12);color:var(--am);font-weight:700}
 .explain{font-size:12.5px;color:var(--tx2);line-height:1.7;background:var(--bg2);border:1px solid var(--line2);border-radius:9px;padding:10px 13px;margin-top:10px;min-height:58px}
 .explain b{color:var(--cy)}
-/* ascend stack */
+.logits{font-family:var(--mono);font-size:12px;background:var(--bg2);border:1px solid var(--line2);border-radius:9px;padding:10px 13px;margin-top:10px;line-height:1.8;color:var(--tx2);min-height:52px}
+.logits b{color:var(--cy)}
+.logits .lg-win{color:var(--gr);font-weight:700}
+.lossread{font-family:var(--mono);font-size:12px;color:var(--tx2);background:var(--bg2);border:1px solid var(--line2);border-radius:9px;padding:8px 13px;margin-top:8px;line-height:1.7}
+.lossread b{color:var(--am)}
 .stackgrid{display:grid;grid-template-columns:1fr 360px;gap:16px;align-items:start}
 .stack{display:flex;flex-direction:column;gap:6px}
-.srow{
-  display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--line);
-  border-radius:11px;padding:11px 16px;cursor:pointer;transition:.2s;
-}
+.srow{display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:11px 16px;cursor:pointer;transition:.2s}
 .srow:hover{border-color:var(--line2)}
 .srow.sel{border-color:var(--cy);background:rgba(55,214,208,.06)}
 .srow.onpath{box-shadow:inset 3px 0 0 var(--am)}
@@ -219,14 +207,12 @@ input[type=range]{accent-color:var(--cy);width:150px}
 .srow .nm{font-size:14px;font-weight:700;min-width:170px}
 .srow .cp{font-size:11px;color:var(--tx3);font-family:var(--mono);flex:1;line-height:1.5}
 .srow .pathmark{font-size:10px;color:var(--am);font-family:var(--mono);white-space:nowrap}
-/* PD ledger */
 .ledger{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
 .ledger .lcard{background:var(--bg2);border:1px solid var(--line2);border-radius:10px;padding:10px 14px}
 .ledger .lk{font-size:11px;color:var(--tx3);letter-spacing:1px}
 .ledger .lv2{font-family:var(--mono);font-size:22px;font-weight:800;margin-top:3px;color:var(--cy)}
 .ledger .lv2.am{color:var(--am)} .ledger .lv2.rd{color:var(--rd)}
 .ledger .ln{font-size:10.5px;color:var(--tx3);margin-top:3px;line-height:1.5}
-/* roadmap */
 .road{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
 .phase{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:15px;position:relative;transition:.3s}
 .phase .pn{font-family:var(--mono);font-size:19px;font-weight:900;color:var(--cy)}
@@ -236,7 +222,6 @@ input[type=range]{accent-color:var(--cy);width:150px}
 .phase .pg{font-size:11px;color:var(--am);margin-top:7px;border-top:1px dashed var(--line);padding-top:6px;line-height:1.55}
 .phase.locked{opacity:.45;filter:grayscale(.6)}
 .phase.locked::after{content:"🔒 门槛未过 · 停在 P1";position:absolute;inset:auto 10px 10px;font-size:11px;color:var(--rd);font-weight:700}
-/* scenarios */
 .scengrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
 .scen{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 15px}
 .scen .sh{display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin-bottom:6px}
@@ -246,12 +231,13 @@ input[type=range]{accent-color:var(--cy);width:150px}
 .scen.first{border-color:var(--cy)} .scen.star{border-color:var(--vi)}
 .effort{height:5px;background:var(--bg2);border-radius:3px;margin-top:8px;overflow:hidden}
 .effort div{height:100%;background:linear-gradient(90deg,var(--am),var(--rd));border-radius:3px}
-/* finale */
 .tblwrap{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:16px}
 table.tbl{width:100%;border-collapse:collapse;font-size:12.5px}
 table.tbl th{text-align:left;padding:9px 12px;background:var(--panel2);color:var(--tx);border-bottom:1px solid var(--line2);font-size:12px;white-space:nowrap}
 table.tbl td{padding:8px 12px;border-bottom:1px solid var(--line);color:var(--tx2);line-height:1.55;vertical-align:top}
 table.tbl tr:hover td{background:rgba(55,214,208,.03)}
+table.tbl tr.winrow td{background:rgba(55,214,208,.09);color:var(--tx)}
+table.tbl tr.winrow td:first-child{box-shadow:inset 3px 0 0 var(--cy)}
 .concl{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:16px}
 .ccard{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--cy);border-radius:12px;padding:14px 17px}
 .ccard.vi{border-left-color:var(--vi)} .ccard.am{border-left-color:var(--am)} .ccard.gr{border-left-color:var(--gr)}
@@ -259,14 +245,27 @@ table.tbl tr:hover td{background:rgba(55,214,208,.03)}
 .ccard .c{font-size:12.5px;color:var(--tx2);line-height:1.7}
 footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 30px 40px;text-align:center;color:var(--tx3);font-size:12.5px;line-height:1.9}
 .mini{font-size:11.5px;color:var(--tx3);line-height:1.6}
-.badge-demo{display:inline-block;font-size:10px;color:var(--am);border:1px solid rgba(245,181,68,.45);border-radius:5px;padding:1px 7px;margin-left:8px;vertical-align:middle;letter-spacing:1px}
+.hrgrid{display:grid;grid-template-columns:110px repeat(4,1fr);gap:5px}
+.hrgrid .hlab{display:flex;align-items:center;font-size:11.5px;color:var(--tx2);padding-right:4px}
+.hrgrid .hhead{display:flex;align-items:flex-end;justify-content:center;font-size:11px;color:var(--tx3);height:30px;text-align:center;line-height:1.3}
+.hr-cell{height:38px;border-radius:7px;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-weight:800;font-size:14px;cursor:pointer;border:1px solid var(--line2);transition:.15s;user-select:none}
+.hr-cell:hover{transform:scale(1.06);border-color:var(--cy)}
+.hr-cell.one{background:rgba(74,222,128,.85);color:#06101f}
+.hr-cell.zero{background:var(--bg2);color:var(--tx3)}
+details.acc{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin-top:10px}
+details.acc summary{cursor:pointer;font-weight:700;font-size:13.5px;color:var(--tx);list-style:none}
+details.acc summary::before{content:"▸ ";color:var(--cy)}
+details.acc[open] summary::before{content:"▾ "}
+details.acc[open] summary{color:var(--cy);margin-bottom:8px}
+.csdesc{font-size:12.5px;color:var(--tx2);line-height:1.7;background:var(--bg2);border:1px solid var(--line2);border-radius:9px;padding:10px 13px;margin-top:10px;min-height:52px}
+.csdesc b{color:var(--am)}
 @media (max-width:1080px){
   .labgrid,.modgrid,.stackgrid{grid-template-columns:1fr}
   .road,.scengrid,.concl{grid-template-columns:1fr 1fr}
   #nav .links a{padding:6px 9px;font-size:12.5px}
 }
 @media (max-width:680px){
-  .road,.scengrid,.concl{grid-template-columns:1fr}
+  .road,.scengrid,.concl,.rewardgrid{grid-template-columns:1fr 1fr}
   .station{padding:48px 16px 20px}
   #heroCanvas{height:360px}
 }
@@ -279,7 +278,9 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 30px 40px;t
   <div class="links">
     <a href="#lab">路由实验室</a>
     <a href="#chain">六篇补洞链</a>
+    <a href="#headroom">头空间实验室</a>
     <a href="#ascend">昇腾落地</a>
+    <a href="#baselines">必备对照</a>
     <a href="#finale">结论与参考</a>
   </div>
   <div class="simbadge">模拟数据均为【示意】</div>
@@ -288,7 +289,7 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 30px 40px;t
 
 <main>
 
-<!-- ================= HERO：活的路由系统 ================= -->
+<!-- ================= HERO ================= -->
 <section class="station" id="lab">
   <div class="herotop reveal">
     <div>
@@ -364,7 +365,49 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 30px 40px;t
     <div class="chainarrow">→</div>
     <div class="chainnode" data-goto="p-sr" style="border-color:var(--cy)"><span class="hole" style="background:var(--am)">缺则上不了线</span><div class="cn">vLLM SR</div><div class="cr" style="color:var(--am)">容器</div><div class="cd">信号+DSL+插件<br>可审计网关</div></div>
   </div>
-  <div class="callout cy reveal" style="margin-top:20px"><b>先量头空间再上算法：</b>ΔQ<sub>oracle</sub> = 事后全知选择 − 最强单模型。CARROT 实证【原文】：RouterBench 上预测式路由相对成本匹配的随机强模型基线几乎无增益——收益上限在<b>数据</b>里（模型池互补性及其可预测性），不在算法里。下面 CARROT 实验里可以直观看到这条警告。</div>
+  <div class="callout cy reveal" style="margin-top:20px"><b>先量头空间再上算法：</b>ΔQ<sub>oracle</sub> = 事后全知选择 − 最强单模型。CARROT 实证【原文】：RouterBench 上预测式路由相对成本匹配的随机强模型基线几乎无增益——收益上限在<b>数据</b>里（模型池互补性及其可预测性），不在算法里。下面 CARROT 实验里可以直观看到这条警告，或直接进<a href="#headroom">头空间实验室</a>亲手算一遍。</div>
+</section>
+
+<!-- ================= 头空间实验室 ================= -->
+<section class="station" id="headroom">
+  <div class="reveal">
+    <div class="kicker">P0 Gate · 先量再上</div>
+    <h2>头空间实验室：<span class="grad">点观测矩阵</span>，算值不值得做</h2>
+    <div class="lead">报告 §1.5 那条常被跳过的前置动作，现在可以亲手算：A[q,m] 是「查询 × 模型」答对矩阵（<b>点格子翻转 0/1</b>）。ΔQ<sub>oracle</sub> 是事后全知选择相对最强单模型的质量头空间；D<sub>set</sub> 诊断答对集合差异；四类简单基线回答「不投入能拿到多少」。<b>互补性 × 可预测性 ρ</b> 共同决定路由器能否覆盖开销。</div>
+  </div>
+  <div class="modgrid reveal" style="margin-top:18px">
+    <div class="vizcard">
+      <div class="vizbar" style="margin-top:0">
+        <span class="mini">预设池</span>
+        <button class="chipbtn sel" data-hr="comp">互补池</button>
+        <button class="chipbtn" data-hr="homo">同质池</button>
+        <button class="chipbtn" data-hr="zero">零覆盖</button>
+        <span class="mini" style="margin-left:8px">成本【示意】：7B=1 · 32B=3 · 72B=8 · 专精=2 卡秒/查询</span>
+      </div>
+      <div id="hrMatrix" style="margin-top:12px"></div>
+      <div class="vizbar">
+        <span class="mini">可预测性 ρ</span>
+        <input type="range" id="hrRho" min="0" max="100" value="60">
+        <span class="lv" id="hrRhoVal">0.60</span>
+        <span class="mini">成本兑换 λ</span>
+        <input type="range" id="hrLambda" min="0" max="100" value="25">
+        <span class="lv" id="hrLambdaVal">0.25</span>
+      </div>
+      <div class="statline" id="hrStats"></div>
+      <div class="callout" id="hrVerdict" style="margin-top:12px"></div>
+      <div class="vizhint">💡 <b>玩法</b>：切「同质池」——ΔQ≈0、D_set≈0，判定立刻变「停在 P1，只做静态价差路由」，这就是 CARROT 的 RouterBench 教训；「零覆盖」时 D_set 报 <b>N/A</b>（不能偷偷记 0）。拖 ρ：头空间存在但不可预测时，路由器收益照样归零。五类收益（互补/价差/预算/缓存安全/实例放置）口径不同，<b>不做跨类加权汇总</b>。</div>
+    </div>
+    <div class="info">
+      <div class="infoblock"><div class="t">公式（报告 §1.5）</div>
+        <div class="formula" style="font-size:13.5px">ΔQ<sub>oracle</sub> = mean<sub>i</sub> max<sub>m</sub> y<sub>im</sub> − max<sub>m</sub> mean<sub>i</sub> y<sub>im</sub></div>
+        <div class="formula" style="font-size:13.5px">D<sub>set</sub> = (至少一个答对 − 全部答对) / 至少一个答对</div>
+        <div class="formula" style="font-size:13.5px">H<sub>λ</sub> = mean<sub>i</sub> max<sub>m</sub>(q−λc) − max<sub>m</sub> mean<sub>i</sub>(q−λc)</div>
+        <div class="c">连续质量任务不硬套 0/1 集合公式，直接用 ΔQ<sub>oracle</sub> 与成本感知 oracle；只有质量头空间回答不了「同质量能省多少卡秒」。</div>
+      </div>
+      <div class="infoblock"><div class="t am">立项门槛（四条同时）</div><div class="c"><ul><li>相对最强单模型/始终最便宜/随机强模型/静态规则四类基线有稳定增益；</li><li>时间外/领域外留出集仍成立；</li><li>配对 bootstrap 置信区间排除零增益；</li><li>增益覆盖全量标注 + 信号提取 + 网关运维成本。</li></ul></div></div>
+      <div class="infoblock"><div class="t vi">五类收益，不作通用排序</div><div class="c"><b>模型互补性</b>（潜在最大、最不确定）· <b>价差</b>（规则简单，但总成本须实测）· <b>预算维度</b>（R2：强+短胜弱+全）· <b>缓存与安全</b>（与选模正交，净收益单独实测）· <b>实例与阶段放置</b>（昇腾特色，分对照实测）。最优决策互相冲突：亲和 vs 均衡、缓存命中让选模贬值、护栏抬高固定开销。</div></div>
+    </div>
+  </div>
 </section>
 
 <!-- ================= 01 vLLM SR ================= -->
@@ -374,7 +417,7 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 30px 40px;t
     <div>
       <div class="modkicker">补洞链 · 容器</div>
       <h2>vLLM Semantic Router<span class="venue">2025–2026 · arXiv:2603.04444 / 前身 2510.08731</span></h2>
-      <div class="modtags"><span class="tag hot">多信号融合</span><span class="tag hot">决策路由</span><span class="tag">Signal–Decision–Plugin 三层</span></div>
+      <div class="modtags"><span class="tag hot">多信号融合</span><span class="tag hot">决策路由</span><span class="tag">Signal–Decision–Plugin 三层</span><span class="tag">可编辑 DSL</span><span class="tag">HaluGate 三阶段</span></div>
     </div>
   </div>
   <div class="modgrid reveal">
@@ -382,54 +425,62 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 30px 40px;t
       <div class="layers" id="srLayers">
         <div class="layer open" data-layer="signal">
           <div class="lh">① 信号层 · 13 类异构信号并行 <span class="arr">▶</span></div>
-          <div class="lb">从亚毫秒启发式到神经网络信号，<b>不能统称全部亚毫秒</b>。点击展开查看示意枚举与延迟量级：
+          <div class="lb">从亚毫秒启发式到神经网络信号，<b>不能统称全部亚毫秒</b>。示意枚举与延迟量级：
             <div class="siggrid" id="srSigGrid"></div>
           </div>
         </div>
-        <div class="layer" data-layer="decision">
-          <div class="lh">② 决策层 · 强类型布尔 DSL <span class="arr">▶</span></div>
-          <div class="lb">决策树可版本化、可灰度、可回滚。2026 系统报告列 13 种选模算法，v0.2 文档列 9 种——数量绑定版本。切换下方策略预设，看 100 条模拟请求的模型配比如何变化：
-            <div class="dsl" style="margin-top:8px">domain == code &amp;&amp; complexity &gt; 0.7  →  tier = strong, budget = 4096</div>
+        <div class="layer open" data-layer="decision">
+          <div class="lh">② 决策层 · 强类型布尔 DSL（可编辑） <span class="arr">▶</span></div>
+          <div class="lb">直接改规则，点「应用并回放」看 100 条请求的配比变化。语法：<span style="font-family:var(--mono)">条件 &amp;&amp; 条件 -&gt; flash|plus|pro|block</span>，字段 domain / complexity / risk，末行 default 兜底。
+            <textarea class="dslarea" id="srDsl" spellcheck="false" style="margin-top:8px">risk == jailbreak -> block
+domain == math -> pro
+domain == code && complexity > 0.6 -> pro
+complexity < 0.3 -> flash
+default -> plus</textarea>
+            <div class="vizbar" style="margin-top:8px">
+              <button class="ctrl" id="srApply" style="border-color:var(--cy);color:var(--cy)">✓ 应用并回放 100 条</button>
+              <span class="mini">预设</span>
+              <button class="chipbtn sel" data-srpreset="balanced">均衡</button>
+              <button class="chipbtn" data-srpreset="cost">成本优先</button>
+              <button class="chipbtn" data-srpreset="quality">质量优先</button>
+            </div>
+            <div class="dslerr" id="srDslErr"></div>
           </div>
         </div>
-        <div class="layer" data-layer="plugin">
-          <div class="lh">③ 插件层 · 缓存 / 护栏 / HaluGate <span class="arr">▶</span></div>
-          <div class="lb">HaluGate 三阶段：Sentinel 请求级门控 → Detector token 级幻觉 span → NLI explanation。开关插件，观察同一批请求的时延/成本/拦截变化（批处理模拟【示意】）。</div>
+        <div class="layer open" data-layer="plugin">
+          <div class="lh">③ 插件层 · 缓存 / 护栏 / HaluGate 三阶段 <span class="arr">▶</span></div>
+          <div class="lb">HaluGate：<b>Sentinel</b> 请求级门控（非事实性查询可跳过）→ <b>Detector</b> 响应 token 级幻觉 span 识别 → <b>NLI explanation</b>（区分 contradiction 与 neutral/unsupported）。下方动画里红点 = 被检出幻觉走 NLI 解释分支。
+            <canvas id="haluCanvas" style="height:150px;margin-top:8px"></canvas>
+          </div>
         </div>
       </div>
       <div class="vizbar">
-        <span class="mini">策略预设</span>
-        <button class="chipbtn sel" data-srpreset="balanced">均衡</button>
-        <button class="chipbtn" data-srpreset="cost">成本优先</button>
-        <button class="chipbtn" data-srpreset="quality">质量优先</button>
-        <span class="mini" style="margin-left:8px">插件</span>
+        <span class="mini">插件开关</span>
         <button class="ctrl on" id="srCache">语义缓存</button>
-        <button class="ctrl" id="srHalu">HaluGate</button>
+        <button class="ctrl on" id="srHalu">HaluGate</button>
         <button class="ctrl on" id="srPii">PII 脱敏</button>
-      </div>
-      <div class="vizbar">
-        <span class="mini">缓存命中率</span>
+        <button class="ctrl on" id="srReason">推理开关</button>
+        <span class="mini" style="margin-left:8px">缓存命中率</span>
         <input type="range" id="srHit" min="0" max="60" value="30">
         <span class="lv" id="srHitVal" style="font-family:var(--mono);color:var(--cy)">30%</span>
-        <button class="ctrl" id="srRun" style="border-color:var(--cy);color:var(--cy)">▶ 重放 100 条请求</button>
       </div>
       <div style="margin-top:12px">
         <div class="mini">模型配比（100 条模拟请求【示意】）</div>
         <div class="mixbar" id="srMix"></div>
         <div class="statline" id="srStats"></div>
       </div>
-      <div class="vizhint">💡 <b>玩法</b>：开 HaluGate 看尾时延上涨（应按请求价值门控）；拉高缓存命中率看成本下降——但命中一个质量不合格的旧答案也不应返回，缓存与选模要联合评估。</div>
+      <div class="vizhint">💡 <b>玩法</b>：把 DSL 第一行删掉再回放——越狱请求不再被拦截（安全事故）；把 <span style="font-family:var(--mono)">complexity &lt; 0.3 -&gt; flash</span> 改成 0.8，看流量涌向 7B、成本骤降但质量承压。开 HaluGate 看尾时延上涨——应按请求价值门控。</div>
     </div>
     <div class="info">
-      <div class="infoblock"><div class="t">解决什么问题</div><div class="c">生产网关要在一次请求内完成意图、风险、选模、预算、拦幻觉，且<b>可审计、可灰度、可回滚</b>。前五篇都不回答「算法往哪装」。</div></div>
+      <div class="infoblock"><div class="t">解决什么问题</div><div class="c">生产网关要在一次请求内完成意图、风险、选模、预算、拦幻觉，且<b>可审计、可灰度、可回滚</b>。前五篇都不回答「算法往哪装」。2026 版扩到 MoM 混合模态：多云/隐私合规/成本优先只是不同配置。<br><span class="mini">出处：vLLM 团队 / Red Hat · Rust/Candle + Envoy ExtProc 架构 · v0.4.0 · Apache 2.0 · 情景记忆 + ReflectionGate · <a href="https://github.com/vllm-project/semantic-router" target="_blank">GitHub</a>。2025 前身《When to Reason》核心是<b>推理开关</b>：拦截简单请求的过度思考（上方插件开关可演示）。</span></div></div>
       <div class="infoblock"><div class="t am">关键数字【原文 · 注意出处】</div>
         <div class="statline">
           <div class="stat"><div class="num">+10.24 pp</div><div class="lab">MMLU-Pro</div><div class="cal">58.57% vs 48.33%（p&lt;0.01）；出自前身论文，Qwen3-30B-A3B / L4 TP=4 / 14 领域</div></div>
-          <div class="stat"><div class="num gr">−47.1%</div><div class="lab">延迟</div><div class="cal">13.09s vs 24.76s；token −48.5%</div></div>
+          <div class="stat"><div class="num gr">−47.1%</div><div class="lab">延迟</div><div class="cal">13.09s vs 24.76s；token −48.5%；11/14 领域提升</div></div>
         </div>
-        <div class="c" style="margin-top:6px">系统侧：关键词信号中位 &lt;0.1ms；mmBERT-32K @8K token CPU 9656ms → GPU 237ms（41×）。</div>
+        <div class="c" style="margin-top:6px">系统侧：关键词信号中位 &lt;0.1ms、p99 &lt;0.5ms；mmBERT-32K @8K token CPU 9656ms → GPU 237ms（41×）；SDPA 重导出算子 2902→1342。选模算法 2026 报告 13 种 / v0.2 文档 9 种——数量绑定版本。</div>
       </div>
-      <div class="infoblock"><div class="t rd">硬边界</div><div class="c"><ul><li>规则与 DSL 要人维护；</li><li>HaluGate 抬高尾时延；</li><li>关键信号失准带偏整条链；</li><li>给骨架，不给「该用哪个算法」的答案。</li></ul></div></div>
+      <div class="infoblock"><div class="t rd">硬边界</div><div class="c"><ul><li>规则与 DSL 要人维护，模型池变化策略要跟着改；</li><li>HaluGate Detector+NLI 抬高尾时延；</li><li>关键信号失准（领域分类漂移）带偏整条链；</li><li>给骨架，不给「该用哪个算法」的答案。</li></ul></div></div>
     </div>
   </div>
 </section>
@@ -441,30 +492,31 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 30px 40px;t
     <div>
       <div class="modkicker">补洞链 · 结构</div>
       <h2>GraphRouter<span class="venue">ICLR 2025 · arXiv:2410.03834</span></h2>
-      <div class="modtags"><span class="tag hot">图神经网络</span><span class="tag hot">新模型泛化</span><span class="tag">任务–查询–LLM 异构图 · 边分类</span></div>
+      <div class="modtags"><span class="tag hot">图神经网络</span><span class="tag hot">新模型泛化</span><span class="tag">任务–查询–LLM 异构图</span><span class="tag">EdgePred 边分类</span></div>
     </div>
   </div>
   <div class="modgrid reveal">
     <div class="vizcard">
-      <canvas id="graphCanvas" style="height:430px"></canvas>
+      <canvas id="graphCanvas" style="height:440px;cursor:pointer"></canvas>
       <div class="vizbar">
         <button class="ctrl" id="grAdd" style="border-color:var(--cy);color:var(--cy)">＋ 接入新模型（80 条探针）</button>
         <button class="ctrl warn" id="grRetrain">对照：RouterDC 式全量重训</button>
         <button class="ctrl" id="grReset">重置</button>
-        <span class="mini" id="grStatus">图已训练 · GNN 权重就绪</span>
+        <span class="mini" id="grStatus">图已训练 · 点击任意查询节点看 EdgePred logits</span>
       </div>
-      <div class="vizhint">💡 <b>玩法</b>：点「接入新模型」——新 LLM 节点带着 80 条探针交互边接入，<b>GNN 权重全程冻结 🔒</b>；再点重训对照，看 RouterDC 为什么模型池一变就得全量重训（嵌入是参数）。绿色边 = 质量—成本 Reward 标出的最佳边（边分类标签 1）。</div>
+      <div class="logits" id="grLogits">EdgePred：GNN 消息传递后对每条「查询–LLM」候选边输出 logits，选最大者。<b>点击图中查询节点</b>查看它的候选边打分。</div>
+      <div class="vizhint">💡 <b>玩法</b>：点「接入新模型」——新 LLM 节点带 80 条探针交互边接入，<b>探针查询把新模型连进任务层</b>（青色路径 任务→查询→新模型），GNN 权重全程冻结 🔒；接入完成后部分查询的<b>最佳边自动切换</b>到新模型（绿边迁移），立即参与路由。再点重训对照，看 RouterDC 为什么池变即全量重训。绿边 = 质量—成本 Reward 标出的最佳边（标签 1），流动光点 = 消息传递。</div>
     </div>
     <div class="info">
-      <div class="infoblock"><div class="t">机制</div><div class="c">三类节点：任务/查询/LLM。按质量—成本 Reward 找每条训练查询的最佳 LLM，<b>最佳边标 1、其余 0</b>；EdgePred 在 GNN 消息传递后输出 edge logits，测试选最大者。inductive few-shot：新模型用训练集均匀抽出的 <b>80 条查询交互</b> + 能力/价格描述编码接入，<b>不重训已训练 GNN</b>——不是零样本。</div></div>
+      <div class="infoblock"><div class="t">机制 · 异构图 + 边分类</div><div class="c">三类节点：<b>任务 / 查询 / LLM</b>，初始边特征含质量与成本。训练：按质量—成本 Reward 找每条训练查询的最佳 LLM，<b>最佳边标 1、其余 0</b>；EdgePred 在 GNN 消息传递后输出 edge logits，以边分类目标训练；测试选 logits 最大的候选 LLM。<b>不是</b>推理时回归边属性再临时加权。<br><span class="mini">出处：UIUC（Tao Feng, Yanzhen Shen, Jiaxuan You）· <a href="https://github.com/ulab-uiuc/GraphRouter" target="_blank">GitHub</a> · 英文标题 GraphRouter: A Graph-based Router for LLM Selections</span></div></div>
+      <div class="infoblock"><div class="t vi">inductive few-shot 接入</div><div class="c">新 LLM 用训练集均匀抽出的 <b>80 条查询交互</b> + 能力/价格描述编码，作为新节点与边接入，<b>不重训已训练 GNN</b>。探针查询自带任务归属，所以新模型经「任务→查询→新模型」路径进入图结构。不是零样本零数据；80 条是论文设置而非通用保证。</div></div>
       <div class="infoblock"><div class="t am">关键数字【原文】</div>
         <div class="statline">
           <div class="stat"><div class="num">+12.3%</div><div class="lab">综合 Reward</div><div class="cal">三种性能—成本设置下至少领先基线；非统一准确率口径</div></div>
           <div class="stat"><div class="num vi">+9.5%</div><div class="lab">新模型 effect</div><div class="cal">新 LLM 场景至少提升；同样非准确率口径</div></div>
         </div>
       </div>
-      <div class="infoblock"><div class="t rd">硬边界</div><div class="c"><ul><li>依赖任务标签，开放域新任务先建节点；</li><li>图规模增长，训练成本高于纯嵌入；</li><li>不建模 token 预算；</li><li>80 条是论文设置，不是通用保证。</li></ul></div></div>
-      <div class="callout cy"><b>昇腾契合：</b>模型池月月变、任务域相对固定的政企场景；新模型接入 &lt;1 天仅作探针链路【建议阈值】。</div>
+      <div class="infoblock"><div class="t rd">硬边界</div><div class="c"><ul><li>依赖任务标签，开放域新任务先建节点；</li><li>图规模增长，训练成本高于纯嵌入；</li><li>不建模 token 预算；</li><li>探针覆盖度、能力/价格描述与分布匹配影响泛化。</li></ul></div></div>
     </div>
   </div>
 </section>
@@ -476,39 +528,72 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 30px 40px;t
     <div>
       <div class="modkicker">补洞链 · 更新</div>
       <h2>OrcaRouter<span class="venue">2026 · arXiv:2605.30736 · RouterArena #2</span></h2>
-      <div class="modtags"><span class="tag hot">上下文多臂老虎机</span><span class="tag hot">在线学习</span><span class="tag">LinUCB + 全信息预热</span></div>
+      <div class="modtags"><span class="tag hot">上下文多臂老虎机</span><span class="tag hot">在线学习</span><span class="tag">LinUCB + 全信息预热</span><span class="tag">四项奖励分解</span></div>
     </div>
   </div>
   <div class="modgrid reveal">
     <div class="vizcard">
-      <canvas id="orcaCanvas" style="height:330px"></canvas>
+      <canvas id="orcaCanvas" style="height:300px"></canvas>
       <div class="vizbar">
         <button class="ctrl" id="orcaPlay">⏸ 暂停</button>
         <button class="ctrl danger" id="orcaDrift" style="border-color:var(--rd);color:var(--rd)">⚡ 触发分布漂移</button>
         <button class="ctrl on" id="orcaAdaptive">自适应对照：开</button>
+        <button class="ctrl" id="orcaWarm">离线全信息预热</button>
         <button class="ctrl" id="orcaReset">重置</button>
       </div>
+      <div class="vizbar">
+        <span class="mini">探索系数 α</span>
+        <input type="range" id="orcaAlpha" min="0" max="50" value="22">
+        <span class="lv" id="orcaAlphaVal" style="font-family:var(--mono);color:var(--cy)">0.22</span>
+        <span class="mini">上下文 x：40 维词法 + 384 维 MiniLM = <b style="color:var(--tx2)">424 维</b></span>
+      </div>
+      <div class="panel" style="margin-top:12px">
+        <h4 class="am">RouterArena S 计算器 · S = 100(1+β)aC/(βa+C)，β=0.1</h4>
+        <div class="vizbar" style="margin-top:0">
+          <span class="mini">准确率 a</span>
+          <input type="range" id="arenaA" min="50" max="95" step="0.1" value="75.5">
+          <span class="lv" id="arenaAVal">0.755</span>
+          <span class="mini">归一化 log-cost C</span>
+          <input type="range" id="arenaC" min="0" max="100" step="0.1" value="49.4">
+          <span class="lv" id="arenaCVal">0.494</span>
+          <button class="chipbtn" id="arenaOrca">Orca 提交</button>
+          <button class="chipbtn" id="arenaDsc">Always-DSC</button>
+          <span class="sig" id="arenaS" style="font-size:14px"><b>S = 72.08</b></span>
+        </div>
+        <div class="mini" style="margin-top:6px">C 为【示意】映射（由论文 S 与 a 反推）；鲁棒性另列（Orca 22.62），不含在 S。两个预设复现论文 72.08 vs 70.31——<b>+1.77 分伴随十倍榜单成本</b>。Arena 双维度：最优性 = 命中 oracle 比率，鲁棒性 = 扰动下决策一致性（arXiv:2510.00202）。</div>
+      </div>
+      <div class="vizbar">
+        <button class="ctrl on" id="orcaQuality">奖励回流：质量+运维</button>
+        <span class="mini">切「仅运维」：质量项不可观测 → 估计塌缩、选择近随机（论文边界：不能无偏更新质量项）</span>
+      </div>
       <div style="margin-top:12px">
-        <div class="mini" style="margin-bottom:6px">每臂 ridge 估计 θ̂ 与置信区间（LinUCB：s_a(x) = xᵀθ̂_a + α√(xᵀA_a⁻¹x)）【示意】</div>
+        <div class="mini" style="margin-bottom:6px">每臂 ridge 估计 θ̂ 与置信区间 · LinUCB：s_a(x) = xᵀθ̂_a + α√(xᵀA_a⁻¹x)【示意】</div>
         <div id="orcaArms"></div>
+      </div>
+      <div style="margin-top:10px">
+        <div class="mini">最近一次决策的奖励分解（质量 − 成本 − 时延 − 运维惩罚，三项系统面信号）</div>
+        <div class="rewardgrid" id="orcaReward"></div>
       </div>
       <div class="vizbar" style="margin-top:8px">
         <span class="mini">释义扰动 pick-flip：</span>
         <span class="sig" id="orcaFlip">16.7%</span>
         <button class="ctrl" id="orcaTie">加 0.02 平手规则</button>
-        <span class="mini">（降到 2.4%，代价 −0.86 S 分【原文】）</span>
+        <span class="mini">（降到 2.4%，代价 −0.86 S 分【原文】）· 鲁棒性分 22.62（另列，不含在 S）</span>
       </div>
-      <div class="vizhint">💡 <b>玩法</b>：先让两条线跑稳，再点「触发分布漂移」——<b style="color:var(--bl)">冻结策略</b>（离线训练后不动）系统性失准一路下坠；<b style="color:var(--cy)">自适应</b>靠探索重新估准被选臂，几秒后爬回。这就是「上线即冻结」的代价。注意：真实上线默认冻结，验证合格才限量开启。</div>
+      <div class="vizhint">💡 <b>玩法</b>：跑稳后点「触发分布漂移」——冻结策略一路下坠，自适应靠探索爬回。把 α 拉到 0 看纯 exploitation 如何卡在旧臂；拉高看探索抖动。「离线全信息预热」用闭式解重置所有臂（漂移后预热 = 回到过期知识，说明为什么还需要在线更新）。真实上线<b>默认冻结</b>，验证合格才限量开启。</div>
     </div>
     <div class="info">
-      <div class="infoblock"><div class="t">机制</div><div class="c">上下文 424 维（40 词法 + 384 MiniLM）；每臂一个 ridge。<b>离线全信息预热</b>闭式解算所有臂初值；<b>在线只更新被选臂</b>，可冻结/持续两种模式。奖励 = 质量 − 成本 − 延迟 − 运维惩罚，<b>四项里三项是系统面信号</b>。</div></div>
+      <div class="infoblock"><div class="t">机制</div><div class="c">上下文 Bandit：动作 = 模型池里的一个模型。每臂一个 ridge 回归：</div>
+        <div class="formula"><i>s</i><sub>a</sub>(<i>x</i>) <span class="op">=</span> <i>x</i><sup>⊤</sup><i>θ̂</i><sub>a</sub> <span class="op">+</span> <i>α</i>√(<i>x</i><sup>⊤</sup><i>A</i><sub>a</sub><sup>−1</sup><i>x</i>)</div>
+        <div class="c"><b>离线预热</b>：全信息奖励矩阵闭式解 θ̂<sub>a</sub>=(XᵀX+λI)⁻¹Xᵀr<sub>a</sub> 一次算所有臂；<b>在线只更新被选臂</b>，可冻结/持续两种模式。奖励四项加权里<b>三项是系统面信号</b>——这是它最接近生产的原因。<br><span class="mini">出处：Continuum AI（Zhenghua Bao, Yi Shi 等）· <a href="https://www.orcarouter.ai/" target="_blank">orcarouter.ai</a> · 英文标题 OrcaRouter: A Production-Oriented LLM Router with Hybrid Offline-Online Learning · 新臂接入只需补预热奖励</span></div>
+      </div>
       <div class="infoblock"><div class="t am">关键数字【原文 · Arena S 口径】</div>
         <div class="statline">
-          <div class="stat"><div class="num">S=72.08</div><div class="lab">Arena #2</div><div class="cal">75.54% @ $1.00/千次；S 不含鲁棒性</div></div>
-          <div class="stat"><div class="num rd">+1.77 分</div><div class="lab">vs 最佳固定臂</div><div class="cal">Always-DSC 70.31（70.27% @ $0.10/千次）——提分伴随<b>十倍榜单成本</b></div></div>
+          <div class="stat"><div class="num">S=72.08</div><div class="lab">Arena #2</div><div class="cal">75.54% @ $1.00/千次；S=100(1+β)aC/(βa+C)，β=0.1，不含鲁棒性</div></div>
+          <div class="stat"><div class="num rd">+1.77 分</div><div class="lab">vs 最佳固定臂</div><div class="cal">Always-DSC 70.31（70.27% @ $0.10/千次）——提分伴随<b>十倍榜单成本</b>；oracle 80.72 非部署上界</div></div>
         </div>
       </div>
-      <div class="infoblock"><div class="t rd">硬边界</div><div class="c"><ul><li>鲁棒性短板：pick-flip 16.7%；</li><li>奖励权重人工设定，权重漂移=策略漂移；</li><li>需要稳定低延迟奖励回流；</li><li>榜单是冻结评估，未证明生产漂移下必然获益。</li></ul></div></div>
+      <div class="infoblock"><div class="t rd">硬边界</div><div class="c"><ul><li>鲁棒性短板：pick-flip 16.7%（平手规则→2.4%，−0.86 分）；</li><li>奖励权重人工设定，权重漂移=策略漂移；</li><li>需要稳定低延迟奖励回流，否则更新变噪声；</li><li>榜单是冻结评估；线上只有超时/限流/格式失败时只能学运维项，不能无偏更新质量项。</li></ul></div></div>
     </div>
   </div>
 </section>
@@ -520,7 +605,7 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 30px 40px;t
     <div>
       <div class="modkicker">补洞链 · 解释</div>
       <h2>IRT-Router<span class="venue">ACL 2025 · 2025.acl-long.761</span></h2>
-      <div class="modtags"><span class="tag hot">模型能力画像</span><span class="tag hot">题目难度建模</span><span class="tag">心理测量学 IRT · 可审计</span></div>
+      <div class="modtags"><span class="tag hot">模型能力画像</span><span class="tag hot">题目难度建模</span><span class="tag">逐题难度 b_q</span><span class="tag">冷启动 warm-up</span></div>
     </div>
   </div>
   <div class="modgrid reveal">
@@ -534,35 +619,36 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 30px 40px;t
         <button class="chipbtn" data-irtmodel="3">代码专精 7B</button>
       </div>
       <div class="vizbar">
-        <span class="mini">题目类型</span>
-        <select id="irtQuery" class="ctrl" style="padding:6px 10px">
+        <span class="mini">题目</span>
+        <select id="irtQuery" class="ctrl">
           <option value="0">数学证明</option>
           <option value="1" selected>代码实现</option>
           <option value="2">新闻稿写作</option>
           <option value="3">闲聊润色</option>
           <option value="4">跨语言摘要</option>
         </select>
-        <span class="mini">难度 b</span>
-        <input type="range" id="irtB" min="0" max="100" value="50">
-        <span class="lv" id="irtBVal" style="font-family:var(--mono);color:var(--cy)">0.50</span>
+        <span class="mini">该题难度 b_q</span>
+        <input type="range" id="irtB" min="0" max="100" value="55">
+        <span class="lv" id="irtBVal" style="font-family:var(--mono);color:var(--cy)">0.55</span>
+        <button class="ctrl" id="irtWarm" style="border-color:var(--vi);color:var(--vi)">新查询冷启动 warm-up</button>
       </div>
       <div class="heatgrid" id="irtHeat"></div>
-      <div class="explain" id="irtExplain">点击热图任意格子，查看「为什么是这个概率」——这就是可审计。</div>
-      <div class="vizhint">💡 <b>玩法</b>：选「代码专精 7B」再出数学题——雷达图上它代码维度突出、数学塌陷，P̂ 立刻掉下来。<b>单调性假设</b>（能力越强越可能答对）对这种专长型小模型不成立，这是 IRT 的硬边界。拖动难度 b，看 sigmoid 曲线上的工作点滑动。</div>
+      <div class="explain" id="irtExplain"></div>
+      <div class="vizhint">💡 <b>玩法</b>：热图<b>每格 = 该模型 × 该题在当前难度下的 P̂</b>——选模型高亮行、选题高亮列，难度滑杆只改<b>当前题目</b>的 b_q（逐题难度，整列 pattern 随之变化）。点任意格子直接选中该组合并生成审计解释。选「代码专精 7B」出数学题看单调性假设失效；点 warm-up 看新查询从邻居先验收敛到真实难度。</div>
     </div>
     <div class="info">
-      <div class="infoblock"><div class="t">机制</div><div class="c">LLM 是考生（隐能力 <b>θ<sub>M</sub></b>），查询是题目（难度 <b>b<sub>q</sub></b>、区分度 <b>a<sub>q</sub></b>）：</div>
+      <div class="infoblock"><div class="t">机制 · IRT 心理测量学</div><div class="c">LLM 是考生（隐能力 <b>θ<sub>M</sub></b>），查询是题目（难度 <b>b<sub>q</sub></b>、区分度 <b>a<sub>q</sub></b>）：</div>
         <div class="formula"><i>P̂</i>(<i>q,M</i>) <span class="op">=</span> <i>σ</i>( <b>a</b><sub>q</sub><sup>⊤</sup><b>θ</b><sub>M</sub> <span class="op">−</span> <i>b</i><sub>q</sub> )</div>
-        <div class="c">NIRT 加能力相关性 r<sub>q</sub>（UMAP+HDBSCAN 聚类 + LLM 标注能力维 + 5-NN）；冷启动 warm-up 作用于<b>输入嵌入</b>，与「未见 LLM 接入」是两项不同实验。</div>
+        <div class="c">决策 S(q,M)=αP̂−βC(M)，α+β=1。NIRT 加能力相关性 r<sub>q</sub>：UMAP+HDBSCAN 聚类 → LLM 标注每簇能力维 → 测试查询 5-NN 近似。<br><span class="mini">出处：中科大 / 新加坡国立 / 网易伏羲（Wei Song, Zhenya Huang 等）· ACL 2025 Long pp.15629–15644 · <a href="https://github.com/Mercidaiha/IRT-Router" target="_blank">GitHub</a></span></div>
       </div>
+      <div class="infoblock"><div class="t vi">冷启动 warm-up</div><div class="c">作用于<b>输入嵌入</b>：e<sub>q</sub> ← (1−λ)e<sub>q</sub> + λe<sub>q</sub><sup>warm</sup>（训练集 k 近邻嵌入均值），再由已训练 W<sub>a</sub>,W<sub>b</sub> 算难度/区分度。与「未见 LLM 接入」是两项不同实验，不能混谈。</div></div>
       <div class="infoblock"><div class="t am">关键数字【原文】</div>
         <div class="statline">
-          <div class="stat"><div class="num">20 × 12</div><div class="lab">LLM × 数据集</div><div class="cal">效果与可解释性优于多数基线；冷启动优势最明显</div></div>
-          <div class="stat"><div class="num rd">0.67</div><div class="lab">未见 LLM ACC</div><div class="cal">作者自认泛化不足——新模型不是它的强项</div></div>
+          <div class="stat"><div class="num">20 × 12</div><div class="lab">LLM × 数据集</div><div class="cal">效果与可解释性优于多数基线；冷启动优势最明显；能力谱可直接画图审计</div></div>
+          <div class="stat"><div class="num rd">0.67</div><div class="lab">未见 LLM ACC</div><div class="cal">作者自认泛化不足</div></div>
         </div>
       </div>
-      <div class="infoblock"><div class="t rd">硬边界</div><div class="c"><ul><li>单调性假设对专长型小模型不成立；</li><li>成本按输出定价近似常数，不看实际 token。</li></ul></div></div>
-      <div class="callout cy"><b>用法：</b>不一定做最终决策，但能力谱 θ × 难度 b 的分解图就是评审材料——「为什么该上 32B 而不是 72B」。</div>
+      <div class="infoblock"><div class="t rd">硬边界</div><div class="c"><ul><li>单调性假设对专长型小模型不成立（代码专精 7B 被系统性低估）；</li><li>成本按输出定价近似常数，不看实际 token。</li></ul></div></div>
     </div>
   </div>
 </section>
@@ -574,7 +660,7 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 30px 40px;t
     <div>
       <div class="modkicker">补洞链 · 表示</div>
       <h2>RouterDC<span class="venue">NeurIPS 2024 · arXiv:2409.19886</span></h2>
-      <div class="modtags"><span class="tag hot">双重对比学习</span><span class="tag hot">语义向量匹配</span><span class="tag">s(q,m) = cos(f(q), e_m)</span></div>
+      <div class="modtags"><span class="tag hot">双重对比学习</span><span class="tag hot">语义向量匹配</span><span class="tag">训练动画</span><span class="tag">损失读数</span></div>
     </div>
   </div>
   <div class="modgrid reveal">
@@ -583,16 +669,18 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 30px 40px;t
       <div class="vizbar">
         <button class="ctrl on" id="dcDual">双对比监督</button>
         <button class="ctrl" id="dcSingle">对照：单标签交叉熵</button>
-        <button class="ctrl" id="dcQQ">q↔q 聚类借力：开</button>
-        <span class="mini" id="dcWaste"></span>
+        <button class="ctrl" id="dcStep" style="border-color:var(--gr);color:var(--gr)">▶ 训练一步</button>
+        <button class="ctrl" id="dcCont">连续训练：关</button>
+        <button class="ctrl on" id="dcQQ">q↔q 聚类借力：开</button>
       </div>
+      <div class="lossread" id="dcLoss"></div>
       <div style="margin-top:10px" id="dcScores"></div>
-      <div class="vizhint">💡 <b>玩法</b>：<b>拖动那颗发光的查询点</b>在嵌入空间里走，余弦分数实时变化——路由就是「查询被拉向哪些模型」。双对比模式下 top-K₊(=3) 绿环、bottom-K₋ 红环；切到单标签对照，看「哪些模型也行」的监督被白白丢掉。背景三色点簇是 t-SNE+k-means 的查询聚类（q↔q 项）。</div>
+      <div class="vizhint">💡 <b>玩法</b>：<b>拖动发光查询点</b>，余弦分数实时变化。点「训练一步」看对比学习的力学：查询被<b style="color:var(--gr)">拉向 top-K₊(=3) 正例集合</b>、<b style="color:var(--rd)">推离 bottom-K₋ 负例</b>（绿/红箭头），q↔q 项把它拉向所属查询簇。切单标签对照，看「哪些模型也行」的监督被丢掉。连续训练开着，看查询点逐步漂向它的语义簇。</div>
     </div>
     <div class="info">
-      <div class="infoblock"><div class="t">机制</div><div class="c">查询编码器 f(q) + 每模型可学习嵌入 e<sub>m</sub>，打分取余弦：</div>
+      <div class="infoblock"><div class="t">机制 · 双对比损失</div><div class="c">查询编码器 f(q)（&lt;100M 参数）+ 每模型可学习嵌入 e<sub>m</sub>：</div>
         <div class="formula"><i>s</i>(<i>q,m</i>) <span class="op">=</span> cos( <i>f</i>(<i>q</i>), <b>e</b><sub>m</sub> )<br>ℒ <span class="op">=</span> ℒ<sub>q↔m</sub> <span class="op">+</span> <i>λ</i>·ℒ<sub>q↔q</sub></div>
-        <div class="c">正例 = top-K₊（实验 K₊=3），负例 = bottom-K₋ 且得分 &lt;0.5；查询侧无监督聚类让同簇相互借力。编码器 &lt;100M 参数，但原文没有跨硬件「10ms」保证。</div>
+        <div class="c">ℒ<sub>q↔m</sub>：正例 = 得分最高 <b>top-K₊</b>（实验 K₊=3），负例 = bottom-K₋ 且得分 &lt;0.5——不是「所有答对模型」。ℒ<sub>q↔q</sub>：预训练嵌入经 t-SNE+k-means <b>无监督聚类</b>（不用模型偏好标签），同簇相互借力。推理只需一次编码+候选打分；原文无跨硬件「10ms」保证。<br><span class="mini">出处：南科大 / 港科大（Shuhao Chen 等）· <a href="https://github.com/shuhao02/RouterDC" target="_blank">GitHub</a> · 英文标题 RouterDC: Query-Based Router by Dual Contrastive Learning for Assembling Large Language Models</span></div>
       </div>
       <div class="infoblock"><div class="t am">关键数字【原文】</div>
         <div class="statline">
@@ -600,7 +688,7 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 30px 40px;t
           <div class="stat"><div class="num vi">+1.90 pp</div><div class="lab">分布外 OOD</div><div class="cal">同一口径</div></div>
         </div>
       </div>
-      <div class="infoblock"><div class="t rd">硬边界</div><div class="c"><ul><li><b>换模型要重训嵌入</b>（GraphRouter 补的正是这个洞）；</li><li>判分质量敏感——判错=标签错；</li><li>只建模单轮，不建模输出预算。</li></ul></div></div>
+      <div class="infoblock"><div class="t rd">硬边界</div><div class="c"><ul><li><b>换模型要重训嵌入</b>（GraphRouter 补的正是这个洞）；</li><li>判分质量敏感——判错=标签错；</li><li>只建模单轮，不建模输出预算，遇推理模型低估「强模型+短输出」。</li></ul></div></div>
     </div>
   </div>
 </section>
@@ -612,34 +700,40 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 30px 40px;t
     <div>
       <div class="modkicker">补洞链 · 统计</div>
       <h2>CARROT<span class="venue">2025 · arXiv:2502.03261 · SPROUT 数据集</span></h2>
-      <div class="modtags"><span class="tag hot">效果—成本联合优化</span><span class="tag hot">统计效率理论</span><span class="tag">minimax + plug-in 风险矩阵</span></div>
+      <div class="modtags"><span class="tag hot">效果—成本联合优化</span><span class="tag hot">统计效率理论</span><span class="tag">Φ̂ 风险矩阵</span><span class="tag">plug-in 决策</span></div>
     </div>
   </div>
   <div class="modgrid reveal">
     <div class="vizcard">
-      <canvas id="carrotCanvas" style="height:400px"></canvas>
+      <canvas id="carrotCanvas" style="height:380px"></canvas>
       <div class="vizbar">
-        <span class="mini">成本偏好 λ</span>
+        <span class="mini">成本权重 μ₂（μ₁=1 固定于质量损失）</span>
         <input type="range" id="carrotLambda" min="0" max="100" value="25">
         <span class="lv" id="carrotLambdaVal" style="font-family:var(--mono);color:var(--cy)">0.25</span>
         <button class="ctrl on" id="carrotHead">显示 oracle 头空间</button>
+        <button class="ctrl warn" id="carrotPrice">价格快照 ×1.3</button>
         <span class="mini" id="carrotPick"></span>
       </div>
-      <div class="vizhint">💡 <b>玩法</b>：每个点是一个 (模型, 预算) 动作【示意】。拖动 λ，等效用切线扫过 Pareto 前沿，最优点随之滑动——<b>估的是风险矩阵 Φ̂，换偏好不必重训</b>，只需重校准 μ。注意右上角：oracle（事后全知）与最强单模型之间的阴影就是头空间；而「随机强模型基线」点离路由选择很近——这正是 CARROT 在 RouterBench 上的反直觉警告【原文】。</div>
+      <div class="mini" style="margin-top:10px">Φ̂(X) 条件期望风险矩阵（9 个 (模型,预算) 动作 × 2 类风险，<b>全部越低越好</b>）· plug-in：ĝ_μ = argmin_m Σ_k μ_k·Φ̂_mk —— <b style="color:var(--cy)">Φ̂ 固定，滑 μ 只重算 argmin，不必重训</b>。绿行与上图最优点严格同步。</div>
+      <div class="tblwrap" style="margin-top:8px">
+        <table class="tbl" id="carrotMatrix">
+          <tr><th>动作</th><th>质量损失 1−q̂</th><th>成本 ĉ/13</th><th>风险分 μ·Φ̂</th><th></th></tr>
+        </table>
+      </div>
+      <div class="vizhint">💡 <b>玩法</b>：拖 μ₂，等效用切线<b>始终精确经过最优点</b>（q − μ₂·c/13 = u），矩阵绿行同步切换。μ₂=0 纯质量、拉满纯成本。注意右上：oracle（事后全知）与最强单模型之间的阴影 = 头空间（立项闸门）；「随机强模型基线」红点贴着路由选择——CARROT 在 RouterBench 上的反直觉警告【原文】。点「价格快照 ×1.3」：<b>Φ̂ 质量列不动，只重算价格列，不必重训</b>（论文边界：保留原始 token+质量时价格变化只需重算价格列）。</div>
     </div>
     <div class="info">
-      <div class="infoblock"><div class="t">机制 · 两步</div><div class="c">① 学 Φ̂(X) ≈ E[Y|X]，Y 是成本/错误率等构成的 M×K 风险矩阵，<b>全部越低越好</b>（准确率须转 1−acc）；② 给定权重 μ：</div>
+      <div class="infoblock"><div class="t">机制 · 两步 + 理论边界</div><div class="c">① 学 <b>Φ̂(X) ≈ E[Y|X]</b>：Y 是成本、错误率等构成的 M×K 风险矩阵，<b>所有指标越低越好</b>（准确率须转 1−acc）；② 给定权重 μ 取 plug-in argmin。先证任意路由器 <b>minimax excess risk 下界</b>，再在 Hölder 平滑 + margin + 估计器条件下证 plug-in 上界<b>样本复杂度/收敛速率匹配</b>（非无条件精确达到下界）。<br><span class="mini">出处：密歇根大学 / IBM Research / 滑铁卢大学（Seamus Somerstep, Subha Maity 等）· <a href="https://huggingface.co/CARROT-LLM-Routing" target="_blank">HuggingFace</a> · 英文标题 CARROT: A Cost Aware Rate Optimal Router</span></div>
         <div class="formula"><i>ĝ</i><sub>μ</sub>(<i>X</i>) <span class="op">=</span> argmin<sub>m</sub> Σ<sub>k</sub> <i>μ</i><sub>k</sub>[<i>Φ̂</i>(<i>X</i>)]<sub>m,k</sub></div>
-        <div class="c">先证任意路由器 minimax 下界，再在 Hölder 平滑 + margin 条件下证 plug-in 上界速率匹配（非无条件达到下界）。</div>
       </div>
       <div class="infoblock"><div class="t am">关键数字【原文】</div>
         <div class="statline">
-          <div class="stat"><div class="num">30%</div><div class="lab">GPT-4o 成本</div><div class="cal">各基准持平或更优；与 S=72.08、+10.24pp 分属三套口径</div></div>
-          <div class="stat"><div class="num vi">14×4.5万</div><div class="lab">SPROUT</div><div class="cal">14 模型 × 约 4.5 万 prompt × 6 基准，真实 token 数</div></div>
+          <div class="stat"><div class="num">30%</div><div class="lab">GPT-4o 成本</div><div class="cal">各基准持平或更优；与 S=72.08、+10.24pp 分属三套口径，不可同表比大小</div></div>
+          <div class="stat"><div class="num vi">14×4.5万</div><div class="lab">SPROUT</div><div class="cal">14 模型 × 约 4.5 万 prompt × 6 基准，记录真实输入/输出 token</div></div>
         </div>
       </div>
-      <div class="callout rd"><b>反直觉【原文】：</b>RouterBench 上预测式路由相对成本匹配的随机强模型基线几乎无增益 → <b>先量头空间再上算法</b>。它没有证明「任何路由器都赢不了随机」。</div>
-      <div class="infoblock"><div class="t rd">硬边界</div><div class="c">全信息采集贵；速率保证有假设；新模型/分布变化需补数据。保留原始 token+质量时，价格变化只需重算价格列。</div></div>
+      <div class="callout rd"><b>反直觉【原文】：</b>RouterBench 上预测式路由相对成本匹配的随机强模型基线几乎无增益 → <b>先量头空间再上算法</b>。它没有证明「任何路由器都赢不了随机」，也不是 D_set 公式的理论证明。</div>
+      <div class="infoblock"><div class="t rd">硬边界</div><div class="c">全信息采集（每模型每查询 token+质量）比只采对错更贵；速率保证依赖假设；新模型/输出分布变化需补数据重估。保留原始 token+质量时，价格变化只需重算价格列——不能一概写「价格一变就重训」。μ 与「降本 30%」无一一对应，改权重要重新校准验收。</div></div>
     </div>
   </div>
 </section>
@@ -667,6 +761,15 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 30px 40px;t
     </div>
   </div>
 
+  <div class="reveal" style="margin-top:36px">
+    <div class="kicker am">三个接入点 · 是决策类型，不是三个产品名</div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:10px">
+      <div class="infoblock"><div class="t">A · 入口网关（控制面）</div><div class="c">SR 一类网关按模型服务 <b>endpoint</b> 选择；纯 CPU 部署不占 NPU。官方 Ascend 页允许信号/决策模型 device:npu:N 上 NPU，但<b>明确标为尚未 validated</b>，device:auto 不会自动选 NPU——先做 CPU 回退。「x86/aarch64 网关 + 昇腾后端」是待实测的 HTTP 集成拓扑。【原文】</div></div>
+      <div class="infoblock"><div class="t vi">B · Motor 调度层（资源面）</div><div class="c">Coordinator 是 OpenAI 业务入口并负责<b>单请求调度</b>（选哪对 P/D、哪个实例、缓存是否亲和）；Controller 管生命周期，不参与每请求转发。实时消费 Motor 指标需<b>自建拉取、缓存与策略适配</b>；HPA 只管副本数，不管单请求选点。</div></div>
+      <div class="infoblock"><div class="t am">C · 引擎层（预算面）</div><div class="c">请求级预算：OpenAI <b>max_tokens</b> / SR request_params.max_tokens_limit 转发前裁剪。MindIE 的 maxOutputLen 是 C++ 请求属性、maxIterTimes 是全局上限、maxBatchSize/maxPrefillBatchSize/maxQueueDelayMicroseconds 是 <b>ScheduleConfig 服务配置</b>——不是按请求字段，参数名不能互套。【原文】</div></div>
+    </div>
+  </div>
+
   <div class="modhead reveal" style="margin-top:44px">
     <div class="modno" style="background:linear-gradient(135deg,var(--am),var(--rd))">PD</div>
     <div>
@@ -682,23 +785,24 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 30px 40px;t
         <button class="ctrl" id="pdSame">同前缀再发一条</button>
         <button class="ctrl warn" id="pdSwitch">换模型（KV 失效）</button>
         <button class="ctrl on" id="pdCache">前缀缓存亲和：开</button>
+        <button class="ctrl" id="pdLoop">连续流量：关</button>
         <button class="ctrl danger" id="pdWrong">错误记账演示：关</button>
       </div>
       <div class="ledger">
         <div class="lcard"><div class="lk">资源成本 · 卡秒（n_P·t_P + n_D·t_D）</div><div class="lv2" id="pdCard">0.00</div><div class="ln" id="pdCardNote">独占口径【示意】；共享卡秒需按 batch 权重分摊</div></div>
         <div class="lcard"><div class="lk">时延 · 排队（属于 l，不属于 c）</div><div class="lv2 am" id="pdQueue">0.00 s</div><div class="ln">排队记时延；KV 未命中的额外 prefill 已含在 t_P，不能再加一遍</div></div>
       </div>
-      <div class="vizhint" id="pdHint">💡 <b>玩法</b>：发一条请求看 P 生成 KV → Connector 传输 → D 解码；开缓存后「同前缀再发」会跳过大部分 prefill（卡秒骤降）；「换模型」让 KV 失效回到全量 prefill。打开<b style="color:var(--rd)">错误记账</b>看重复计费如何把账算错——这是照抄论文美元口径最常见的翻车方式。</div>
+      <div class="vizhint" id="pdHint">💡 <b>玩法</b>：发一条请求看 P 生成 KV → Connector 传输 → D 解码；开缓存后「同前缀再发」跳过大部分 prefill（卡秒骤降）；「换模型」让 KV 失效回全量。开「连续流量」看缓存命中如何累积省钱。打开<b style="color:var(--rd)">错误记账</b>看重复计费怎么把账算错。</div>
     </div>
     <div class="info">
       <div class="infoblock"><div class="t am">与 GPU 方案的五个差异【推演】</div><div class="c"><ul>
         <li><b>成本时延分账</b>：卡秒 c = n_P·t_P + n_D·t_D；排队归 l；prefill 不重复计；</li>
-        <li><b>continuous batching</b> 改写单请求成本，须在目标并发下实测合批；</li>
-        <li><b>PD 分离</b>把决策扩成选一对 (P,D)，每段都要执行；</li>
-        <li><b>前缀缓存</b>使换模型/实例有隐性成本，不能固定写「翻倍」；</li>
+        <li><b>continuous batching</b> 改写单请求成本，须在目标并发下实测合批，不能独占卡秒线性相加；</li>
+        <li><b>PD 分离</b>把决策扩成选一对 (P,D)，P 偏计算 D 偏访存，每段都要执行；</li>
+        <li><b>前缀缓存</b>使换模型/实例有隐性成本，不能固定写「翻倍」；命中不合格旧答案也不应返回；</li>
         <li><b>信号模型上 NPU</b> 算独立账（mmBERT @8K：CPU 9.7s vs GPU 0.24s【原文】，非所有请求都 41×）。</li>
       </ul></div></div>
-      <div class="infoblock"><div class="t">版本事实【原文】</div><div class="c">Motor <b>3.2.0</b>（stable）配 vLLM-Ascend <b>0.30.0</b>；3.3.0b1 配 0.32 RC 属测试线。MindIE-Service 与 Motor 不默认串联；参数名不能互套；SR 的 NPU 信号路径尚未 validated，先做 CPU 回退。</div></div>
+      <div class="infoblock"><div class="t">版本事实【原文】</div><div class="c">Motor <b>3.2.0</b>（stable）配 vLLM-Ascend <b>0.30.0</b>；3.3.0b1 配 0.32 RC 属测试线。MindIE-Service 与 Motor 不默认串联；参数名不能互套；SR 的 NPU 信号路径尚未 validated，先做 CPU 回退。HPA 只管副本数，不管单请求选点。</div></div>
       <div class="callout"><b>结论：</b>论文的记账方式只能借结构，不能借数值。成本函数必须自己定义、自己归因，用同负载对照实验回答。</div>
     </div>
   </div>
@@ -712,7 +816,84 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 30px 40px;t
     </div>
     <div class="road" id="roadmap"></div>
     <div class="scengrid" id="scenGrid"></div>
-    <div class="callout rd" style="margin-top:14px"><b>五类反模式：</b>没算头空间就上学习算法 · 美元当卡秒/重复计费 · 同域两套主算法无回退链 · 在线学习默认开启 · 只监控省钱不监控质量。<b>验收闭环：</b>离线回放 → Shadow → 灰度 A/B → 在线学习，先证明「值得」再证明「安全」；在线更新默认冻结，异常自动回滚。</div>
+    <div class="callout rd" style="margin-top:14px"><b>五类反模式：</b>没算头空间就上学习算法 · 美元当卡秒/重复计费 · 同域两套主算法无回退链 · 在线学习默认开启 · 只监控省钱不监控质量。<b>验收闭环：</b>离线回放 → Shadow → 灰度 A/B → 在线学习，先证明「值得」再证明「安全」；五张数据表（A质量/C成本/P探针/D决策日志/R反馈）用 request_id 关联，D 必须记录选择概率供 IPS/DR 离策略评估。</div>
+
+    <div class="reveal" style="margin-top:24px">
+      <div class="kicker am">冷启动五步 · 新模型进池（点击切换）</div>
+      <div class="vizbar" style="margin-top:8px" id="csSteps">
+        <button class="chipbtn sel" data-cs="0">① 探针离线评测</button>
+        <button class="chipbtn" data-cs="1">② Shadow</button>
+        <button class="chipbtn" data-cs="2">③ 小流量 A/B</button>
+        <button class="chipbtn" data-cs="3">④ 样本量/置信达标</button>
+        <button class="chipbtn" data-cs="4">⑤ 并入主策略</button>
+      </div>
+      <div class="csdesc" id="csDesc"></div>
+    </div>
+
+    <div class="reveal" style="margin-top:24px">
+      <div class="kicker am">验收闭环 · 四阶段（先证明「值得」，再证明「安全」）</div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:10px">
+        <div class="infoblock"><div class="t">① 离线回放</div><div class="c"><b>问</b>：优于简单基线？<br><b>设计</b>：时间外+领域外留出集；四类基线；同判分器同成本口径。<br><b>过</b>：达预注册质量—成本目标，配对 bootstrap 给区间而非点估计。</div></div>
+        <div class="infoblock"><div class="t vi">② Shadow</div><div class="c"><b>问</b>：决策稳定？开销可接受？<br><b>设计</b>：只打分不改流量；记录候选分、pick-flip、P95/P99 路由开销、异常与回退率。<br><b>过</b>：无高危决策、开销在预算内、可复现。</div></div>
+        <div class="infoblock"><div class="t am">③ 灰度 A/B</div><div class="c"><b>问</b>：真实系统收益为正？<br><b>设计</b>：同时间段随机分流；固定模型/引擎/策略版本；同看质量、E2E、卡秒、缓存命中与错误率。<br><b>过</b>：质量非劣且收益覆盖新增开销；回滚演练通过。</div></div>
+        <div class="infoblock"><div class="t rd">④ 在线学习</div><div class="c"><b>问</b>：持续更新优于冻结？<br><b>设计</b>：带选择概率的探索流量 + 离策略评估；冻结策略作对照；限定更新频率与探索预算。<br><b>过</b>：护栏不触发、增益可持续；异常自动回最近稳定版。</div></div>
+      </div>
+      <div class="vizbar">
+        <span class="mini">漂移监控六量：</span>
+        <span class="sig">输入信号分布</span><span class="sig">候选集/流量占比</span><span class="sig">分领域在线质量</span><span class="sig">成本/尾时延</span><span class="sig">pick-flip 率</span><span class="sig">反馈缺失率</span>
+      </div>
+      <div class="callout rd" style="margin-top:8px"><b>突变第一动作是告警、定位、必要时回滚，不是自动开在线学习</b>——数据管线故障也会被 Bandit 当成奖励漂移，自动学习只会放大错误。两个常见评测错误：同一批复查询调阈值又报效果（泄漏）；只报平均值掩盖长尾与高风险领域退化。非劣界值/最小可检测效应/流量比例/灰度时长<b>实验前冻结</b>。</div>
+    </div>
+
+    <div class="reveal" style="margin-top:24px">
+      <div class="kicker am">五张数据表 · 落地第一周就定</div>
+      <div class="tblwrap">
+        <table class="tbl">
+          <tr><th>表</th><th>一行代表</th><th>必备字段/口径</th><th>用途</th></tr>
+          <tr><td><b>A 质量表</b> A[q,m]</td><td>一条查询 × 一个模型</td><td>查询/模型版本、质量分、判分器版本、是否截断</td><td>质量估计、oracle 头空间（采集贵）</td></tr>
+          <tr><td><b>C 成本表</b> C[q,m]</td><td>一次执行的资源消耗</td><td>输入/输出 token、P/D 卡秒、排队与执行时间、batch 归因方法、价格快照</td><td>成本估计、质量—成本前沿</td></tr>
+          <tr><td><b>P 探针表</b> P[m,probe]</td><td>新模型 × 探针查询</td><td>探针版本、质量/成本、任务标签</td><td>GraphRouter 新模型接入（低–中成本）</td></tr>
+          <tr><td><b>D 决策日志</b> D[t]</td><td>一次线上路由决策</td><td>request_id、信号快照、候选集与各候选分、选中动作、<b>选择概率</b>、策略/特征/模型版本、路由时延、超时/回退</td><td>审计、回放、shadow 对比、归因</td></tr>
+          <tr><td><b>R 反馈表</b> R[t]</td><td>决策随后到达的结果</td><td>request_id、即时/延迟质量、卡秒、TTFT/TPOT/E2E、错误码、反馈时间、判分器版本、<b>缺失标记</b></td><td>奖励构造、监控、Orca 更新</td></tr>
+        </table>
+      </div>
+      <div class="mini" style="margin-top:6px">D 与 R 用 request_id 关联；Bandit 每次只观测被选臂，必须保留上下文、选中动作与当时策略版本，否则无法复现训练样本、无法区分「策略变差」与「流量变了」。随机探索记录行为策略 propensity 供 IPS/DR；确定性日志不能凭空还原未选臂反事实。日志默认脱敏/假名化，原始 prompt/PII 按最小留存单独控制。昇腾 C 表同时保留原始 token、卡秒、价格与归因版本：token 对齐论文、卡秒核算容量、货币由价格快照事后换算。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 两个必备对照 ================= -->
+<section class="station" id="baselines">
+  <div class="reveal">
+    <div class="kicker">Required Baselines · RouteLLM & R2</div>
+    <h2>两个必备对照：<span class="grad">CPT 口径</span> 与 <span class="grad">预算维度</span></h2>
+    <div class="lead">不在六篇之内，但凡做二元强弱路由或预算路由都会直接用到它们的指标与结论。左：RouteLLM 的 CPT/PGR——<b>x% 约束的是强弱差距恢复率 PGR，不是强模型原始性能的 x%</b>；右：R2 把决策从「选模型」扩成「模型 × 输出预算」。</div>
+  </div>
+  <div class="reveal" style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px">
+    <div class="vizcard">
+      <h3 style="font-size:16px;margin-bottom:4px">RouteLLM · CPT@95 交互<span class="venue">ICLR 2025 · Berkeley/LMSYS/Anyscale</span></h3>
+      <canvas id="cptCanvas" style="height:280px"></canvas>
+      <div class="vizbar">
+        <span class="mini">强模型调用占比</span>
+        <input type="range" id="cptRatio" min="0" max="100" value="28">
+        <span class="lv" id="cptRatioVal">28%</span>
+      </div>
+      <div class="statline" id="cptStats"></div>
+      <div class="vizhint">💡 拖占比看 PGR = (Q<sub>router</sub> − Q<sub>weak</sub>)/(Q<sub>strong</sub> − Q<sub>weak</sub>)；<b>CPT@95</b> = PGR≥95% 所需最小强模型占比（虚线）。四类路由器：相似度加权 / 矩阵分解 / BERT / 因果 LLM + 阈值校准，可迁移到训练未见的强-弱对。曲线形状【示意】；论文 MT-Bench CPT@95 降本 <b>3.66×</b> 是其特定模型对与价格快照口径。比较时必须保留强弱基线。</div>
+    </div>
+    <div class="vizcard">
+      <h3 style="font-size:16px;margin-bottom:4px">R2-Router · 预算曲线<span class="venue">ICML 2026 · UCF · 录用时登顶 Arena</span></h3>
+      <canvas id="r2Canvas" style="height:280px"></canvas>
+      <div class="vizbar">
+        <span class="mini">强模型输出预算</span>
+        <select id="r2Budget" class="ctrl">
+          <option>256</option><option>512</option><option selected>1024</option><option>2048</option><option>4096</option><option>8192</option>
+        </select>
+        <span class="mini" id="r2Verdict"></span>
+      </div>
+      <div class="statline" id="r2Stats"></div>
+      <div class="vizhint">💡 每个点 = 一个 (模型, 预算) 动作【示意】。选 1024：<b>强模型+短预算支配弱模型+全量输出</b>（质量更高且成本更低）——「同质量降本 4–5×」的来源；与动态池路由器结合后同质量成本可降 80%（图谱节点口径）。R2 用 length-constrained instructions 控预算，<b>不等同引擎硬 max_tokens</b>；低预算要盯 finish_reason=length 与「思考预算耗尽但没有最终答案」。配 R2-Bench：6 基准 × 15 个 0.6B–235B 模型。</div>
+    </div>
   </div>
 </section>
 
@@ -733,7 +914,35 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 30px 40px;t
         <tr><td><b>CARROT</b></td><td>统计</td><td>极小极大 + Φ̂ plug-in</td><td>GPT-4o 30% 成本持平或更优</td><td>采集贵；假设有条件</td><td>数据采集与对账方法论</td></tr>
       </table>
     </div>
-    <div class="mini" style="margin-top:8px">必备对照：RouteLLM（ICLR 2025，CPT/PGR 指标，MT-Bench CPT@95 降本 3.66×）· R2-Router（ICML 2026，模型×预算，同质量降本 4–5×）。均为其特定模型对与基准口径。</div>
+    <div class="mini" style="margin-top:8px">必备对照：RouteLLM（ICLR 2025，CPT/PGR 指标，MT-Bench CPT@95 降本 3.66×；CPT(x%) 约束的是强弱差距恢复率 PGR≥x%）· R2-Router（ICML 2026，模型×预算，同质量降本 4–5×，R2-Bench 6 基准×15 模型）。均为其特定模型对与基准口径。</div>
+    <div class="tblwrap reveal" style="margin-top:16px">
+      <table class="tbl">
+        <tr><th>三方向共用骨架（§7）</th><th>LLM（01/02）</th><th>时序预测（03/04）</th><th>异常检测（05/06）</th></tr>
+        <tr><td><b>模型池</b></td><td>通用 LLM + 推理模型</td><td>TSFM + 专用监督模型</td><td>跨模态检测器</td></tr>
+        <tr><td><b>请求信号 x</b></td><td>语义、模态、轮次、风险</td><td>序列画像、协变量可得性</td><td>模态、标注量、污染率</td></tr>
+        <tr><td><b>质量形态</b></td><td>0/1 或偏好排序</td><td>连续误差（MASE/CRPS 越低越好，先定义 q=−r 并归一化）</td><td>排序 / 连续（VUS-PR）</td></tr>
+        <tr><td><b>成本单位</b></td><td>token / 卡秒</td><td>卡秒 / 窗口</td><td>标注 + 误报运维代价</td></tr>
+        <tr><td><b>基准即标注</b></td><td>RouterBench / RouterArena</td><td>GIFT-Eval / fev-bench / TIME</td><td>ADBench / MVTec AD 2 / TSB-AD</td></tr>
+        <tr><td><b>昇腾落点</b></td><td>网关 + Motor + 引擎</td><td>训练/推理任务调度</td><td>在线检测服务</td></tr>
+      </table>
+    </div>
+    <div class="mini reveal" style="margin-top:8px">选型矩阵就是静态路由（决策由人选、写死在文档里）。迁移成本【推演】：LLM → 异常检测 → 时序预测（质量信号 0/1 → 排序 → 连续回归，标注成本递进）；换的是数据表与质量函数，不是架构。AD 线最该继承的教训：指标选错（PA 争议）曾让整批方法结论失真——<b style="color:var(--tx)">奖励函数定义是路由的第一性设计，不是上线后调参</b>。</div>
+    <details class="acc reveal">
+      <summary>九类风险清单（§8）· 触发条件 / 后果 / 对策 —— 立项评审逐行回答「我们这里会不会发生」</summary>
+      <table class="tbl">
+        <tr><th>风险</th><th>触发条件</th><th>后果</th><th>对策</th></tr>
+        <tr><td><b>互补性不足</b></td><td>模型池同质或差异不可预测</td><td>收益≈价差，投入打水漂</td><td>oracle 与简单基线前置；不满足只做静态价差</td></tr>
+        <tr><td><b>成本口径错配</b></td><td>照抄美元成本或重复计费</td><td>流量引向「便宜但排队久」</td><td>token/卡秒/价格分列；排队归时延；prefill 不重复计</td></tr>
+        <tr><td><b>缓存被路由破坏</b></td><td>频繁跨模型/跨实例切换</td><td>命中率下降，卡秒上升</td><td>联合评估缓存与选模；亲和+过载策略实测</td></tr>
+        <tr><td><b>信号漂移</b></td><td>领域分类器过期</td><td>整条决策链系统性偏</td><td>监控信号置信度与输入分布；周审 DSL</td></tr>
+        <tr><td><b>奖励噪声/投毒</b></td><td>稀疏反馈、判分器故障、恶意反馈</td><td>策略抖动或收敛到退化解</td><td>默认冻结；反馈覆盖监控；限速探索；异常自动回滚</td></tr>
+        <tr><td><b>反事实评估失真</b></td><td>日志无选择概率或只留被选结果</td><td>离策略评估偏置，误判新策略</td><td>D 日志保留 propensity；小流量随机探索 + IPS/DR</td></tr>
+        <tr><td><b>隐私与合规</b></td><td>决策日志存原始 prompt/PII</td><td>日志成为新的敏感数据集中点</td><td>假名化、字段最小化、访问控制、分级留存</td></tr>
+        <tr><td><b>尾延迟</b></td><td>HaluGate 全量开启</td><td>P95/P99 劣化</td><td>只对高价值请求开；比例与长尾监控</td></tr>
+        <tr><td><b>版本漂移</b></td><td>Motor/vLLM-Ascend 频繁迭代，stable/latest 混用</td><td>文档与行为不符</td><td>锁 release + 镜像 digest；升级前回归核验清单</td></tr>
+      </table>
+      <div class="mini" style="margin-top:6px">前三类决定「值不值得做」，中间四类决定「做得稳不稳」，后两类决定「养不养得起」——前一类结论直接改写后一类的必要性。</div>
+    </details>
     <div class="concl">
       <div class="ccard"><h3>① 路由是带约束的效用决策</h3><div class="c">当分类器会在质量不可观测、成本非定值、分布漂移三处连续失手；当决策问题才会把预算、实例、缓存与安全纳入可行动作集。</div></div>
       <div class="ccard vi"><h3>② 六篇是补洞链</h3><div class="c">缺哪环补哪环，比追 SOTA 有用：表示→结构→解释→统计→更新→容器。</div></div>
@@ -780,7 +989,67 @@ function rr(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w
 const COL={code:"#37d6d0",math:"#8b7cf6",writing:"#f5b544",chat:"#4ade80",risk:"#f87171"};
 const C={cy:"#37d6d0",vi:"#8b7cf6",am:"#f5b544",gr:"#4ade80",rd:"#f87171",bl:"#60a5fa",tx:"#e8edf7",tx2:"#a7b4d0",tx3:"#67769b",line:"#22315a",bg2:"#0b1122"};
 
-/* canvas viz manager: one rAF, only draw visible canvases */
+/* pure helpers (also used by headless smoke assertions) */
+function irtAbility(th,a){let s=0,sa=0;for(let i=0;i<th.length;i++){s+=th[i]*a[i];sa+=a[i];}return s/sa;}
+function irtProb(th,a,b){return 1/(1+Math.exp(-6*(irtAbility(th,a)-b)));}
+/* iso-utility segment q(c)=u+lambda*c/CN clipped to plot box [0,cmax]x[qmin,qmax] — no clamp distortion */
+function isoSegment(u,lambda,CN,qmin,qmax,cmax){
+  if(lambda<1e-6){ return (u>=qmin&&u<=qmax)?{c0:0,c1:cmax,q0:u,q1:u}:null; }
+  const cA=(qmin-u)*CN/lambda, cB=(qmax-u)*CN/lambda;
+  const c0=Math.max(0,Math.min(cA,cB)), c1=Math.min(cmax,Math.max(cA,cB));
+  if(c1<=c0) return null;
+  return {c0,c1,q0:u+lambda*c0/CN,q1:u+lambda*c1/CN};
+}
+
+/* arena score: S = 100(1+beta)aC/(beta a+C), beta=0.1 (OrcaRouter / RouterArena 口径) */
+function arenaS(a,Cc,beta){beta=(beta===undefined)?0.1:beta;return 100*(1+beta)*a*Cc/(beta*a+Cc);}
+/* headroom math (report §1.5) — pure, smoke-testable */
+const HR_COSTS=[1,3,8,2];
+const HR_DOMAINS=["code","math","writing","chat","code","math","writing","chat"];
+function headroomStats(mat,costs,lambda,rho,domains){
+  domains=domains||HR_DOMAINS;
+  const N=mat.length,K=costs.length;
+  const colMean=[];for(let m=0;m<K;m++){let s=0;for(let i=0;i<N;i++)s+=mat[i][m];colMean.push(s/N);}
+  let qo=0;const rowMax=[],rowArg=[];
+  for(let i=0;i<N;i++){let mx=0,am=0;for(let m=0;m<K;m++){if(mat[i][m]>mx){mx=mat[i][m];am=m;}}rowMax.push(mx);rowArg.push(am);qo+=mx;}
+  qo/=N;
+  let best=0;colMean.forEach((v,m)=>{if(v>colMean[best])best=m;});
+  const qb=colMean[best],dq=qo-qb;
+  let any=0,all=0;
+  for(let i=0;i<N;i++){let mn=1;for(let m=0;m<K;m++)mn=Math.min(mn,mat[i][m]);if(rowMax[i]>0)any++;if(mn===1)all++;}
+  const dset=any>0?(any-all)/any:null;
+  const cheap=costs.indexOf(Math.min.apply(null,costs));
+  const top2=colMean.map((v,m)=>[v,m]).sort((a,b)=>b[0]-a[0]).slice(0,2).map(x=>x[1]);
+  const rndQ=(colMean[top2[0]]+colMean[top2[1]])/2, rndC=(costs[top2[0]]+costs[top2[1]])/2;
+  let sq=0,sc=0;
+  for(let i=0;i<N;i++){const m=domains[i]==="math"?2:domains[i]==="code"?3:1;sq+=mat[i][m];sc+=costs[m];}
+  const CN=Math.max.apply(null,costs);
+  const u=(q,c)=>q-lambda*c/CN;
+  const baselines=[
+    {n:"最强单模型",q:qb,c:costs[best]},
+    {n:"始终最便宜",q:colMean[cheap],c:costs[cheap]},
+    {n:"随机强模型",q:rndQ,c:rndC},
+    {n:"静态规则",q:sq/N,c:sc/N}
+  ];
+  let orcU=0;
+  for(let i=0;i<N;i++){let mx=-1e9;for(let m=0;m<K;m++)mx=Math.max(mx,mat[i][m]-lambda*costs[m]/CN);orcU+=mx;}
+  orcU/=N;
+  let bestU=-1e9;
+  for(let m=0;m<K;m++){let s=0;for(let i=0;i<N;i++)s+=mat[i][m]-lambda*costs[m]/CN;bestU=Math.max(bestU,s/N);}
+  const hlam=orcU-bestU;
+  let rc=0;for(let i=0;i<N;i++)rc+=costs[rowArg[i]];rc/=N;
+  const router={n:"路由器(ρ示意)",q:qb+rho*dq,c:rho*rc+(1-rho)*costs[best]};
+  const uRouter=u(router.q,router.c);
+  const uBaseMax=Math.max.apply(null,baselines.map(b=>u(b.q,b.c)));
+  return {qo,qb,dq,dset,any,hlam,baselines,router,uRouter,uBaseMax,gap:uRouter-uBaseMax,best,colMean};
+}
+/* R2 budget curves (示意) */
+function r2Strong(b){return {q:0.93-0.25*Math.exp(-b/900),c:0.8+b/1024*1.1};}
+function r2Weak(b){return {q:0.74-0.30*Math.exp(-b/700),c:0.15+b/1024*0.25};}
+/* CPT(x%): min strong-call ratio with PGR>=x; PGR(r)=r^k (示意曲线形状) */
+function cptAt(k,target){return Math.pow(target,1/k);}
+
+/* canvas viz manager */
 const vizs=[];
 function makeCanvas(id,draw){
   const c=document.getElementById(id); if(!c) return null;
@@ -807,7 +1076,6 @@ function loop(ts){
 }
 requestAnimationFrame(loop);
 
-/* scroll reveal + progress */
 if(window.IntersectionObserver){
   const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target);}}),{threshold:0.08});
   $$(".reveal").forEach(el=>ro.observe(el));
@@ -865,7 +1133,6 @@ const PRESETS=[
   const particles=[], bursts=[];
   const loads=[0,0,0];
   let lastEval=null;
-
   function nodes(w,h){
     return {
       entry:{x:76,y:h/2},
@@ -925,10 +1192,9 @@ const PRESETS=[
     }
     updateLedger();
   }
-  const v=makeCanvas("heroCanvas",(ctx,w,h,dt,t)=>{
+  makeCanvas("heroCanvas",(ctx,w,h,dt,t)=>{
     ctx.clearRect(0,0,w,h);
     const N=nodes(w,h);
-    /* paths */
     ctx.lineWidth=1.4; ctx.strokeStyle="rgba(49,69,126,.55)"; ctx.setLineDash([5,7]); ctx.lineDashOffset=-t*22;
     const wp=[N.entry,N.signal,N.guard,N.core];
     ctx.beginPath(); ctx.moveTo(wp[0].x,wp[0].y);
@@ -936,7 +1202,6 @@ const PRESETS=[
     ctx.stroke();
     N.models.forEach(m=>{ctx.beginPath();ctx.moveTo(N.core.x,N.core.y);ctx.quadraticCurveTo((N.core.x+m.x)/2,N.core.y,m.x,m.y);ctx.stroke();});
     ctx.setLineDash([]);
-    /* stage nodes */
     function stage(nd,label,sub,color){
       ctx.save();
       ctx.shadowColor=color||C.cy; ctx.shadowBlur=14;
@@ -950,7 +1215,6 @@ const PRESETS=[
     stage(N.entry,"请求入口","OpenAI 协议");
     stage(N.signal,"信号层","13 类并行");
     stage(N.guard,"缓存 / 护栏","命中·拦截·放行",C.am);
-    /* decision core */
     ctx.save();
     ctx.translate(N.core.x,N.core.y);
     ctx.strokeStyle=C.vi; ctx.lineWidth=2; ctx.setLineDash([8,6]); ctx.lineDashOffset=t*30;
@@ -960,7 +1224,6 @@ const PRESETS=[
     ctx.shadowBlur=0; ctx.fillStyle=C.tx; ctx.font="700 12px 'Microsoft YaHei',sans-serif"; ctx.textAlign="center";
     ctx.fillText("决策核",0,-2); ctx.fillStyle=C.vi; ctx.font="9px Consolas,monospace"; ctx.fillText("argmax u",0,12);
     ctx.restore();
-    /* model nodes */
     MODELS.forEach((m,i)=>{
       const nd=N.models[i];
       loads[i]=Math.max(0,loads[i]-dt*0.22);
@@ -975,9 +1238,7 @@ const PRESETS=[
       ctx.fillStyle=i===2?C.vi:C.cy; rr(ctx,nd.x-56,nd.y+13,112*loads[i],6,3); ctx.fill();
       ctx.restore();
     });
-    /* auto flow */
     if(auto){autoAcc+=dt; if(autoAcc>1.05){autoAcc=0; spawn(PRESETS[Math.floor(Math.random()*4)]);}}
-    /* particles */
     for(let i=particles.length-1;i>=0;i--){
       const pt=particles[i];
       const target = pt.blocked ? [N.entry,N.signal,N.guard] : [N.entry,N.signal,N.guard,N.core,N.models[pt.win]];
@@ -998,18 +1259,15 @@ const PRESETS=[
       ctx.beginPath(); ctx.arc(x,y,5,0,Math.PI*2); ctx.fill();
       ctx.restore();
     }
-    /* bursts */
     for(let i=bursts.length-1;i>=0;i--){
       const b=bursts[i]; b.r+=dt*70; b.a-=dt*1.8;
       if(b.a<=0){bursts.splice(i,1);continue;}
       ctx.save(); ctx.globalAlpha=b.a; ctx.strokeStyle=b.color; ctx.lineWidth=2;
       ctx.beginPath(); ctx.arc(b.x,b.y,b.r,0,Math.PI*2); ctx.stroke(); ctx.restore();
     }
-    /* caption */
     ctx.fillStyle=C.tx3; ctx.font="10.5px Consolas,monospace"; ctx.textAlign="left";
     ctx.fillText("粒子 = 请求 · 颜色 = 领域 · 红 = 拦截 · 模型条 = 近期负载【示意】",12,h-10);
   });
-  /* controls */
   $$("#lab [data-preset]").forEach(b=>b.onclick=()=>{
     $$("#lab [data-preset]").forEach(x=>x.classList.toggle("sel",x===b));
     spawn(PRESETS[+b.dataset.preset]);
@@ -1021,7 +1279,7 @@ const PRESETS=[
   updateLedger();
 })();
 
-/* ============ 01 SR layers + batch sim ============ */
+/* ============ 01 SR: layers + editable DSL + HaluGate + batch ============ */
 (function(){
   const SIGNALS=[["关键词命中","<0.1ms","fast"],["正则规则","<0.1ms","fast"],["语言识别","<0.5ms","fast"],["长度统计","<0.1ms","fast"],["领域分类","ms 级","slow"],["复杂度打分","ms 级","slow"],["语义嵌入","ms–百ms","slow"],["PII 检测","ms 级","slow"],["越狱风险","ms 级","slow"],["输入模态","ms 级","slow"],["推理需求","ms 级","slow"],["对话轮次","<0.1ms","fast"],["毒性检测","ms 级","slow"]];
   const grid=$("#srSigGrid");
@@ -1030,73 +1288,266 @@ const PRESETS=[
     d.innerHTML=n+'<span class="lat">'+lat+"</span>"; grid.appendChild(d);
   });
   $$("#srLayers .lh").forEach(h=>h.onclick=()=>h.parentElement.classList.toggle("open"));
-  let preset="balanced", cache=true, halu=false, pii=true, hit=0.30;
+
+  /* --- DSL parser --- */
+  const DSL_PRESETS={
+    balanced:'risk == jailbreak -> block\ndomain == math -> pro\ndomain == code && complexity > 0.6 -> pro\ncomplexity < 0.3 -> flash\ndefault -> plus',
+    cost:'risk == jailbreak -> block\ncomplexity < 0.55 -> flash\ndefault -> plus',
+    quality:'risk == jailbreak -> block\ndefault -> pro'
+  };
+  function parseDsl(text){
+    const rules=[];
+    const lines=String(text).split("\n");
+    for(let raw of lines){
+      const ln=raw.trim();
+      if(!ln||ln.startsWith("#")) continue;
+      const parts=ln.split("->");
+      if(parts.length!==2) return {error:"行格式应为「条件 -> 动作」："+ln};
+      const act=parts[1].trim().toLowerCase();
+      if(!["flash","plus","pro","block"].includes(act)) return {error:"未知动作「"+act+"」（可选 flash/plus/pro/block）："+ln};
+      const condText=parts[0].trim();
+      if(condText==="default"){ rules.push({conds:[],act}); continue; }
+      const conds=[];
+      for(let ct of condText.split("&&")){
+        ct=ct.trim();
+        const m=/^(domain|complexity|risk)\s*(==|!=|>=|<=|>|<)\s*(.+)$/.exec(ct);
+        if(!m) return {error:"无法解析条件「"+ct+"」（字段 domain/complexity/risk）"};
+        let val=m[3].trim().replace(/^["']|["']$/g,"");
+        if(m[1]==="complexity"){ val=parseFloat(val); if(isNaN(val)) return {error:"complexity 需要数值："+ct}; }
+        conds.push({f:m[1],op:m[2],v:val});
+      }
+      rules.push({conds,act});
+    }
+    if(!rules.length) return {error:"没有有效规则"};
+    return {rules};
+  }
+  function cmp(a,op,b){
+    switch(op){case "==":return a===b;case "!=":return a!==b;case ">":return a>b;case "<":return a<b;case ">=":return a>=b;case "<=":return a<=b;}
+    return false;
+  }
+  function evalRules(sig,rules){
+    for(const r of rules){
+      let ok=true;
+      for(const c of r.conds){
+        const val=c.f==="complexity"?sig.complexity:(c.f==="domain"?sig.domain:sig.risk);
+        if(!cmp(val,c.op,c.v)){ok=false;break;}
+      }
+      if(ok) return r.act;
+    }
+    return "plus";
+  }
+  let currentRules=parseDsl(DSL_PRESETS.balanced).rules;
+  let cache=true, halu=true, pii=true, reasonSwitch=true, hit=0.30;
+
   function runBatch(){
-    const mix=[0,0,0]; let cost=0,lat=0,blocked=0,cached=0,haluCatch=0;
+    const mix=[0,0,0]; let cost=0,lat=0,blocked=0,cached=0,haluCatch=0,riskBlock=0,skipThink=0;
     for(let i=0;i<100;i++){
       const dom=["code","math","writing","chat"][i%4];
       const cx=0.2+((i*37)%70)/100;
-      const sig={domain:dom,complexity:cx,tokens_in:30};
+      const sig={domain:dom,complexity:cx,risk:(i%31===0?"jailbreak":"none"),tokens_in:30};
+      const act=evalRules(sig,currentRules);
+      if(act==="block"){blocked++;riskBlock++;continue;}
       if(pii&&i%17===0){blocked++;continue;}
       if(cache&&((i*13)%100)/100<hit){cached++;lat+=0.05;continue;}
-      const sc=scoreAll(sig,preset==="cost"?0.7:preset==="quality"?0.02:0.25);
-      let w=0; sc.forEach((s,k)=>{if(s.u>sc[w].u)w=k;});
-      mix[w]++; cost+=sc[w].c; lat+=sc[w].l;
-      if(halu){lat+=0.35; if(i%23===0)haluCatch++;}
+      const mi=["flash","plus","pro"].indexOf(act);
+      const sc=scoreAll(sig,0.25)[mi];
+      mix[mi]++;
+      if(reasonSwitch&&cx<0.4){cost+=sc.c*0.55;lat+=sc.l*0.6;skipThink++;}
+      else{cost+=sc.c;lat+=sc.l;}
+      if(halu&&dom!=="chat"){lat+=0.35; if(i%23===0)haluCatch++;}
     }
     const mb=$("#srMix"); mb.innerHTML="";
     const colors=[C.cy,C.vi,C.am];
     mix.forEach((n,i)=>{const d=document.createElement("div");d.style.width=n+"%";d.style.background=colors[i];d.textContent=n>6?MODELS[i].name.split(" ")[0]+" "+n:"";mb.appendChild(d);});
-    const done=100-blocked-cached;
+    const done=Math.max(1,100-blocked-cached);
     $("#srStats").innerHTML=
-      '<div class="stat"><div class="num">'+(cost/Math.max(1,done)).toFixed(1)+'</div><div class="lab">平均卡秒/请求</div><div class="cal">示意批处理</div></div>'+
+      '<div class="stat"><div class="num">'+(cost/done).toFixed(1)+'</div><div class="lab">平均卡秒/请求</div><div class="cal">示意批处理</div></div>'+
       '<div class="stat"><div class="num am">'+(lat/100).toFixed(2)+'s</div><div class="lab">平均时延</div><div class="cal">HaluGate 抬尾时延</div></div>'+
       '<div class="stat"><div class="num gr">'+cached+'</div><div class="lab">缓存命中</div><div class="cal">省一次推理</div></div>'+
-      '<div class="stat"><div class="num rd">'+(blocked+haluCatch)+'</div><div class="lab">拦截/幻觉捕获</div><div class="cal">PII '+blocked+" · Halu "+haluCatch+"</div></div>";
+      '<div class="stat"><div class="num rd">'+blocked+'</div><div class="lab">拦截</div><div class="cal">DSL block '+riskBlock+" · PII "+(blocked-riskBlock)+" · Halu 捕获 "+haluCatch+"</div></div>"+
+      '<div class="stat"><div class="num vi">'+skipThink+'</div><div class="lab">过度思考拦截</div><div class="cal">推理开关：简单请求跳过 thinking【示意】</div></div>';
   }
-  $$("[data-srpreset]").forEach(b=>b.onclick=()=>{preset=b.dataset.srpreset;$$("[data-srpreset]").forEach(x=>x.classList.toggle("sel",x===b));runBatch();});
+  function applyDsl(fromPreset){
+    const res=parseDsl($("#srDsl").value);
+    const errEl=$("#srDslErr");
+    if(res.error){ errEl.textContent="✗ "+res.error; errEl.className="dslerr bad"; return; }
+    currentRules=res.rules;
+    errEl.textContent="✓ 已应用 "+res.rules.length+" 条规则（首条命中生效，default 兜底）";
+    errEl.className="dslerr";
+    runBatch();
+  }
+  $("#srApply").onclick=()=>applyDsl();
+  $$("[data-srpreset]").forEach(b=>b.onclick=()=>{
+    $$("[data-srpreset]").forEach(x=>x.classList.toggle("sel",x===b));
+    $("#srDsl").value=DSL_PRESETS[b.dataset.srpreset];
+    applyDsl(true);
+  });
   $("#srCache").onclick=function(){cache=!cache;this.classList.toggle("on",cache);runBatch();};
   $("#srHalu").onclick=function(){halu=!halu;this.classList.toggle("on",halu);runBatch();};
   $("#srPii").onclick=function(){pii=!pii;this.classList.toggle("on",pii);runBatch();};
+  $("#srReason").onclick=function(){reasonSwitch=!reasonSwitch;this.classList.toggle("on",reasonSwitch);runBatch();};
   $("#srHit").oninput=function(){hit=this.value/100;$("#srHitVal").textContent=this.value+"%";runBatch();};
-  $("#srRun").onclick=runBatch;
-  runBatch();
+
+  /* --- HaluGate 3-stage animation --- */
+  const hp=[]; let hAcc=0;
+  makeCanvas("haluCanvas",(ctx,w,h,dt,t)=>{
+    ctx.clearRect(0,0,w,h);
+    const y=h*0.42;
+    const boxes=[{x:w*0.16,l:"Sentinel",s:"请求级门控"},{x:w*0.46,l:"Detector",s:"token 级幻觉 span"},{x:w*0.76,l:"NLI explanation",s:"contradiction 判定"}];
+    const on=halu;
+    boxes.forEach((b,i)=>{
+      ctx.save();
+      ctx.globalAlpha=on?1:0.35;
+      ctx.shadowColor=i===2?C.rd:C.cy; ctx.shadowBlur=on?10:0;
+      ctx.fillStyle="rgba(18,27,51,.94)"; ctx.strokeStyle=i===2?"rgba(248,113,113,.7)":C.line2; ctx.lineWidth=1.4;
+      rr(ctx,b.x-62,y-24,124,48,10); ctx.fill(); ctx.stroke();
+      ctx.shadowBlur=0; ctx.textAlign="center";
+      ctx.fillStyle=C.tx; ctx.font="700 12px 'Segoe UI','Microsoft YaHei',sans-serif"; ctx.fillText(b.l,b.x,y-4);
+      ctx.fillStyle=C.tx3; ctx.font="9.5px 'Microsoft YaHei',sans-serif"; ctx.fillText(b.s,b.x,y+12);
+      ctx.restore();
+    });
+    ctx.strokeStyle="rgba(49,69,126,.7)"; ctx.lineWidth=1.6;
+    ctx.beginPath(); ctx.moveTo(boxes[0].x+62,y); ctx.lineTo(boxes[1].x-62,y); ctx.moveTo(boxes[1].x+62,y); ctx.lineTo(boxes[2].x-62,y); ctx.stroke();
+    /* bypass path (chat / non-factual skips) */
+    ctx.setLineDash([4,5]); ctx.strokeStyle="rgba(74,222,128,.5)";
+    ctx.beginPath(); ctx.moveTo(20,y); ctx.quadraticCurveTo(w*0.46,h*0.92,w-20,y); ctx.stroke(); ctx.setLineDash([]);
+    ctx.fillStyle=C.gr; ctx.font="10px 'Microsoft YaHei',sans-serif"; ctx.textAlign="center";
+    ctx.fillText("非事实性查询 → Sentinel 门控跳过复核",w*0.46,h*0.92-4);
+    if(!on){ ctx.fillStyle=C.tx3; ctx.font="700 12px 'Microsoft YaHei',sans-serif"; ctx.fillText("HaluGate 未启用：全部直接放行（尾时延最低，幻觉不设防）",w/2,h*0.16); }
+    hAcc+=dt;
+    if(hAcc>0.75){hAcc=0;
+      const chat=Math.random()<0.35;
+      const flagged=!chat&&Math.random()<0.22;
+      hp.push({chat,flagged,x:14,y,seg:0,p:0,dead:false});
+    }
+    for(let i=hp.length-1;i>=0;i--){
+      const p=hp[i];
+      let path;
+      if(!on) path=[{x:14,y},{x:w-14,y}];
+      else if(p.chat) path=[{x:14,y},{x:w*0.46,y:h*0.86},{x:w-14,y}];
+      else if(p.flagged) path=[{x:14,y},{x:boxes[0].x,y},{x:boxes[1].x,y},{x:boxes[2].x,y},{x:w-14,y:y+26}];
+      else path=[{x:14,y},{x:boxes[0].x,y},{x:boxes[1].x,y},{x:w-14,y}];
+      if(p.seg>=path.length-1){hp.splice(i,1);continue;}
+      const a=path[p.seg],b=path[p.seg+1];
+      const d=Math.hypot(b.x-a.x,b.y-a.y)||1;
+      p.p+=dt*130/d;
+      if(p.p>=1){p.p=0;p.seg++;continue;}
+      const x=lerp(a.x,b.x,p.p), yy=lerp(a.y,b.y,p.p);
+      const col=p.flagged&&p.seg>=2?C.rd:(p.chat?C.gr:COL[["code","math","writing"][i%3]]);
+      ctx.save(); ctx.shadowColor=col; ctx.shadowBlur=10; ctx.fillStyle=col;
+      ctx.beginPath(); ctx.arc(x,yy,4.5,0,Math.PI*2); ctx.fill(); ctx.restore();
+      if(p.flagged&&p.seg===3){
+        ctx.fillStyle=C.rd; ctx.font="700 10px 'Microsoft YaHei',sans-serif"; ctx.textAlign="center";
+        ctx.fillText("contradiction → 拦截/升级（最多一次）",boxes[2].x,y+44);
+      }
+    }
+  });
+  applyDsl();
 })();
 
-/* ============ 02 GraphRouter ============ */
+/* ============ 02 GraphRouter: tasks + probes + best-edge switch + logits ============ */
 (function(){
-  const st={phase:"idle",prog:0,retrain:0,newEdges:0};
-  const tasks=[{x:.2,y:.12,l:"代码任务"},{x:.5,y:.1,l:"数学任务"},{x:.8,y:.12,l:"写作任务"}];
-  const queries=[]; for(let i=0;i<12;i++){queries.push({x:.12+(i%6)*.15+(i>5?.07:0),y:.36+Math.floor(i/6)*.16+((i*29)%10)/100,best:i%3,ph:i*1.7});}
-  const llms=[{x:.22,y:.86,l:"Flash 7B"},{x:.5,y:.88,l:"Plus 32B"},{x:.78,y:.86,l:"Pro 72B"}];
-  const newLlm={x:.95,y:.86,l:"新模型 X"};
+  const st={phase:"idle",prog:0,retrain:0,newEdges:0,selQ:null,pulses:[],pulseAcc:0,lastT:0};
+  const tasks=[{x:.2,y:.11,l:"代码任务"},{x:.5,y:.09,l:"数学任务"},{x:.8,y:.11,l:"写作任务"}];
+  const queries=[];
+  for(let i=0;i<12;i++){
+    queries.push({x:.1+(i%6)*.155+(i>5?.075:0),y:.36+Math.floor(i/6)*.17+((i*29)%10)/110,best:i%3,task:i%3,probe:i<10,ph:i*1.7});
+  }
+  const llms=[{x:.2,y:.87,l:"Flash 7B"},{x:.46,y:.89,l:"Plus 32B"},{x:.72,y:.87,l:"Pro 72B"},{x:.93,y:.87,l:"新模型 X",isNew:true}];
   function pos(n,w,h,t){return {x:n.x*w+Math.sin(t*0.8+(n.ph||0))*3,y:n.y*h+Math.cos(t*0.7+(n.ph||0))*3};}
-  const v=makeCanvas("graphCanvas",(ctx,w,h,dt,t)=>{
+  function integrated(){return st.phase==="done"||(st.phase==="enter"&&st.prog>0.6);}
+  function logitsFor(i){
+    const q=queries[i];
+    const vals=llms.map((m,k)=>{
+      if(m.isNew&&!integrated()) return null;
+      let v=0.2+0.15*((i+k)%3);
+      if(m.isNew) v=0.35+0.1*((i*7)%4);
+      if(k===q.best) v+=0.9;
+      return v;
+    });
+    return vals;
+  }
+  function renderLogits(){
+    const el=$("#grLogits");
+    if(st.selQ===null){ el.innerHTML="EdgePred：GNN 消息传递后对每条「查询–LLM」候选边输出 logits，选最大者。<b>点击图中查询节点</b>查看它的候选边打分。"; return; }
+    const i=st.selQ,q=queries[i];
+    const vals=logitsFor(i);
+    let best=0; vals.forEach((v,k)=>{if(v!==null&&(vals[best]===null||v>vals[best]))best=k;});
+    let html="<b>查询 q"+(i+1)+"</b> · 任务="+tasks[q.task].l+" · 探针="+ (q.probe?"是（80 条交互之一）":"否")+"<br>EdgePred logits（示意）：";
+    llms.forEach((m,k)=>{
+      const v=vals[k];
+      html+= v===null ? m.l+"=<span style='color:var(--tx3)'>未接入</span> · "
+        : "<span class='"+(k===best?"lg-win":"")+"'>"+m.l+"="+v.toFixed(2)+(k===best?" ← argmax":"")+"</span> · ";
+    });
+    html+="<br>边分类标签：最佳边=1，其余=0（按质量—成本 Reward 标定）";
+    html+="<br>边特征 (质量, 成本)【示意】：";
+    llms.forEach((m,k)=>{ if(vals[k]===null)return; const qv=(0.5+0.1*((i+k)%4)).toFixed(2), cv=[1,3,8,2][k]; html+=m.l+"("+qv+", "+cv+") "; });
+    el.innerHTML=html;
+  }
+  makeCanvas("graphCanvas",(ctx,w,h,dt,t)=>{
+    st.lastT=t;
     ctx.clearRect(0,0,w,h);
-    if(st.phase==="enter"){st.prog=Math.min(1,st.prog+dt/2.6);st.newEdges=Math.floor(st.prog*80);if(st.prog>=1){st.phase="done";$("#grStatus").textContent="✅ 新模型已接入 · 80/80 探针 · GNN 未重训";$("#grAdd").disabled=true;}}
+    if(st.phase==="enter"){
+      st.prog=Math.min(1,st.prog+dt/2.8);
+      st.newEdges=Math.floor(st.prog*80);
+      if(st.prog>=1){
+        st.phase="done";
+        let sw=0; queries.forEach((q,i)=>{if(i%4===0){q.best=3;sw++;}});
+        $("#grStatus").textContent="✅ 已接入 · 80/80 探针 · "+sw+" 条查询最佳边切换到新模型 · GNN 未重训";
+        $("#grAdd").disabled=true;
+        renderLogits();
+      }
+    }
     if(st.phase==="retrain"){st.retrain+=dt;if(st.retrain>2.6){st.phase="idle";st.retrain=0;$("#grStatus").textContent="重训完成（示意：小时级）· 全部嵌入已更新";}}
     const jitter=st.phase==="retrain"?6:0;
-    /* edges task-query */
-    ctx.lineWidth=1;ctx.strokeStyle="rgba(49,69,126,.4)";
-    queries.forEach((q,i)=>{const a=pos(tasks[i%3],w,h,t),b=pos(q,w,h,t);ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();});
-    /* edges query-llm */
+    /* task -> query edges (probe path highlighted when integrating) */
+    queries.forEach((q,i)=>{
+      const a=pos(tasks[q.task],w,h,t),b=pos(q,w,h,t);
+      const probePath=q.probe&&(st.phase==="enter"||st.phase==="done");
+      ctx.strokeStyle=probePath?"rgba(55,214,208,.75)":"rgba(49,69,126,.45)";
+      ctx.lineWidth=probePath?2:1;
+      ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();
+    });
+    /* query -> llm edges */
     queries.forEach((q,i)=>{
       const a=pos(q,w,h,t);
       llms.forEach((m,k)=>{
+        if(m.isNew){
+          if(!(st.phase==="enter"||st.phase==="done")) return;
+          if(!q.probe) return;
+          if(i>=Math.ceil(st.prog*10)&&st.phase==="enter") return;
+          const b=pos(m,w,h,t);
+          const best=q.best===k;
+          ctx.strokeStyle=best?"rgba(74,222,128,.9)":"rgba(55,214,208,.65)";
+          ctx.lineWidth=best?2.4:1.6;
+          ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();
+          return;
+        }
         const b=pos(m,w,h,t);
         const best=k===q.best;
-        ctx.strokeStyle=best?"rgba(74,222,128,.75)":"rgba(49,69,126,.45)";
-        ctx.lineWidth=best?2:1;
+        ctx.strokeStyle=best?"rgba(74,222,128,.8)":"rgba(49,69,126,.45)";
+        ctx.lineWidth=best?2.2:1;
         ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();
       });
-      if(st.phase!=="idle"&&st.phase!=="retrain"){
-        const nb=pos(newLlm,w,h,t);
-        if(i<Math.ceil(st.newEdges/80*12)){
-          ctx.strokeStyle="rgba(55,214,208,.8)";ctx.lineWidth=1.8;
-          ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(nb.x,nb.y);ctx.stroke();
-        }
-      }
     });
+    /* message-passing pulses */
+    st.pulseAcc+=dt;
+    if(st.pulseAcc>0.35&&st.pulses.length<8){
+      st.pulseAcc=0;
+      const qi=Math.floor(Math.random()*12);
+      const q=queries[qi];
+      const cand=llms.filter((m,k)=>!m.isNew||integrated());
+      const m=cand[Math.floor(Math.random()*cand.length)];
+      st.pulses.push({qi,mi:llms.indexOf(m),p:0});
+    }
+    for(let i=st.pulses.length-1;i>=0;i--){
+      const pl=st.pulses[i]; pl.p+=dt*1.1;
+      if(pl.p>=1){st.pulses.splice(i,1);continue;}
+      const a=pos(queries[pl.qi],w,h,t),b=pos(llms[pl.mi],w,h,t);
+      const x=lerp(a.x,b.x,pl.p),y=lerp(a.y,b.y,pl.p);
+      ctx.save();ctx.shadowColor=C.vi;ctx.shadowBlur=8;ctx.fillStyle=C.vi;
+      ctx.beginPath();ctx.arc(x,y,3,0,Math.PI*2);ctx.fill();ctx.restore();
+    }
     /* nodes */
     function node(p,label,color,r){
       ctx.save();ctx.shadowColor=color;ctx.shadowBlur=12;
@@ -1109,18 +1560,23 @@ const PRESETS=[
     queries.forEach((q,i)=>{
       let p=pos(q,w,h,t);
       if(jitter){p={x:p.x+(Math.random()-.5)*jitter,y:p.y+(Math.random()-.5)*jitter};}
-      ctx.fillStyle=COL[["code","math","writing"][i%3]];ctx.globalAlpha=.9;
+      ctx.fillStyle=COL[["code","math","writing"][q.task]];ctx.globalAlpha=.92;
       ctx.beginPath();ctx.arc(p.x,p.y,5.5,0,Math.PI*2);ctx.fill();ctx.globalAlpha=1;
+      if(st.selQ===i){
+        ctx.strokeStyle="#fff";ctx.lineWidth=1.6;
+        ctx.beginPath();ctx.arc(p.x,p.y,10,0,Math.PI*2);ctx.stroke();
+      }
     });
-    llms.forEach(n=>{const p=pos(n,w,h,t);node(p,n.l,C.vi,16);});
-    if(st.phase==="enter"||st.phase==="done"){
-      const p=pos(newLlm,w,h,t);
-      const alpha=st.phase==="enter"?st.prog:1;
-      ctx.globalAlpha=alpha;node(p,newLlm.l,C.cy,16);ctx.globalAlpha=1;
-      ctx.fillStyle=C.cy;ctx.font="700 11px Consolas,monospace";ctx.textAlign="center";
-      ctx.fillText("探针 "+st.newEdges+"/80",p.x,p.y-24);
-    }
-    /* overlays */
+    llms.forEach((m,k)=>{
+      if(m.isNew&&!(st.phase==="enter"||st.phase==="done")) return;
+      const p=pos(m,w,h,t);
+      const alpha=m.isNew&&st.phase==="enter"?st.prog:1;
+      ctx.globalAlpha=alpha;node(p,m.l,m.isNew?C.cy:C.vi,16);ctx.globalAlpha=1;
+      if(m.isNew){
+        ctx.fillStyle=C.cy;ctx.font="700 11px Consolas,monospace";ctx.textAlign="center";
+        ctx.fillText("探针 "+st.newEdges+"/80",p.x,p.y-24);
+      }
+    });
     if(st.phase==="retrain"){
       ctx.fillStyle="rgba(248,113,113,.1)";ctx.fillRect(0,0,w,h);
       ctx.fillStyle=C.rd;ctx.font="800 16px 'Microsoft YaHei',sans-serif";ctx.textAlign="center";
@@ -1129,42 +1585,61 @@ const PRESETS=[
     }
     if(st.phase==="done"||st.phase==="enter"){
       ctx.fillStyle=C.cy;ctx.font="700 12px 'Microsoft YaHei',sans-serif";ctx.textAlign="left";
-      ctx.fillText("🔒 GNN 权重冻结 · 只加节点与探针边",14,24);
+      ctx.fillText("🔒 GNN 权重冻结 · 任务→探针查询→新模型 路径接入",14,24);
     }
     ctx.fillStyle=C.tx3;ctx.font="10.5px Consolas,monospace";ctx.textAlign="left";
-    ctx.fillText("● 任务  ● 查询  ● LLM · 绿边 = Reward 最佳边(标签1) · 青边 = 新模型探针【示意】",12,h-10);
+    ctx.fillText("● 任务  ● 查询(点它看 logits)  ● LLM · 绿边=Reward 最佳边(标签1) · 青边=探针 · 光点=消息传递【示意】",12,h-10);
   });
-  $("#grAdd").onclick=()=>{if(st.phase==="idle"||st.phase==="done"){st.phase="enter";st.prog=0;st.newEdges=0;$("#grStatus").textContent="接入中：新节点 + 探针边…";}};
+  const cv=$("#graphCanvas");
+  cv.addEventListener("click",e=>{
+    const r=cv.getBoundingClientRect();
+    const x=e.clientX-r.left,y=e.clientY-r.top;
+    const t=st.lastT;
+    let hit=null;
+    queries.forEach((q,i)=>{
+      const p=pos(q,r.width,r.height,t);
+      if(Math.hypot(p.x-x,p.y-y)<14) hit=i;
+    });
+    st.selQ=hit;
+    renderLogits();
+  });
+  $("#grAdd").onclick=()=>{if(st.phase==="idle"||st.phase==="done"){st.phase="enter";st.prog=0;st.newEdges=0;$("#grStatus").textContent="接入中：新节点 + 探针边 + 任务层路径…";}};
   $("#grRetrain").onclick=()=>{st.phase="retrain";st.retrain=0;$("#grStatus").textContent="对照演示：全量重训…";};
-  $("#grReset").onclick=()=>{st.phase="idle";st.prog=0;st.newEdges=0;$("#grAdd").disabled=false;$("#grStatus").textContent="图已训练 · GNN 权重就绪";};
+  $("#grReset").onclick=()=>{st.phase="idle";st.prog=0;st.newEdges=0;st.selQ=null;queries.forEach((q,i)=>q.best=i%3);$("#grAdd").disabled=false;$("#grStatus").textContent="图已训练 · 点击任意查询节点看 EdgePred logits";renderLogits();};
+  renderLogits();
 })();
 
 /* ============ 03 OrcaRouter ============ */
 (function(){
-  const st={t:0,run:true,adaptive:true,driftT:null,samples:[],est:[0.35,0.55,0.62],pulls:[0,0,0],acc:0,tie:false,sel:2};
+  const st={t:0,run:true,adaptive:true,driftT:null,samples:[],est:[0.35,0.55,0.62],pulls:[0,0,0],acc:0,tie:false,sel:2,alpha:0.22,lastReward:null,qualityReward:true};
   const TRUE_PRE=[0.35,0.55,0.62], TRUE_POST=[0.72,0.50,0.40];
+  const ARM_C=[0.75,2.8,7.5], ARM_L=[1.06,2.4,5.3];
   function truth(i){return st.driftT===null?TRUE_PRE[i]:TRUE_POST[i];}
   function step(){
     st.t+=0.2;
-    /* frozen picks arm 2 (stale warm-up) */
     const fv=truth(2)+(Math.random()-.5)*0.05;
-    let av=null;
+    let av=null, pickA=2;
     if(st.adaptive){
-      const ucb=st.est.map((e,i)=>e+0.22/Math.sqrt(st.pulls[i]+1));
+      const ucb=st.est.map((e,i)=>e+st.alpha/Math.sqrt(st.pulls[i]+1));
       let a=0;ucb.forEach((u,i)=>{if(u>ucb[a])a=i;});
-      st.sel=a; st.pulls[a]++;
-      const obs=truth(a)+(Math.random()-.5)*0.08;
+      st.sel=a; pickA=a; st.pulls[a]++;
+      const obs = st.qualityReward ? truth(a)+(Math.random()-.5)*0.08 : 0.05+(Math.random()-.5)*0.04;
       st.est[a]=st.est[a]*0.82+obs*0.18;
       av=truth(a)+(Math.random()-.5)*0.05;
     }
+    const q=truth(pickA);
+    const cost=0.25*ARM_C[pickA]/16;
+    const lat=0.10*ARM_L[pickA]/8;
+    const ops=Math.random()<0.06?0.05:0;
+    st.lastReward={arm:pickA,q,cost,lat,ops,net:q-cost-lat-ops};
     st.samples.push({t:st.t,f:fv,a:av});
     if(st.samples.length>240)st.samples.shift();
-    renderArms();
+    renderArms(); renderReward();
   }
   function renderArms(){
     const box=$("#orcaArms");box.innerHTML="";
     MODELS.forEach((m,i)=>{
-      const ci=0.22/Math.sqrt(st.pulls[i]+1);
+      const ci=st.alpha/Math.sqrt(st.pulls[i]+1);
       const row=document.createElement("div");
       row.className="armrow"+(st.adaptive&&st.sel===i?" sel":"");
       const est=st.adaptive?st.est[i]:TRUE_PRE[i];
@@ -1173,6 +1648,15 @@ const PRESETS=[
         '<div class="am2">θ̂ '+est.toFixed(2)+"<br>±"+ci.toFixed(2)+"</div>";
       box.appendChild(row);
     });
+  }
+  function renderReward(){
+    const r=st.lastReward; const box=$("#orcaReward");
+    if(!r){box.innerHTML='<div class="rcell"><div class="rk">等待决策…</div><div class="rv">—</div></div>';return;}
+    box.innerHTML=
+      '<div class="rcell"><div class="rk">质量 +q̂（'+MODELS[r.arm].name.split(" ")[0]+'）</div><div class="rv pos">+'+r.q.toFixed(2)+'</div></div>'+
+      '<div class="rcell"><div class="rk">成本 −λĉ</div><div class="rv neg">−'+r.cost.toFixed(2)+'</div></div>'+
+      '<div class="rcell"><div class="rk">时延 −μl̂</div><div class="rv neg">−'+r.lat.toFixed(2)+'</div></div>'+
+      '<div class="rcell"><div class="rk">运维惩罚 / 净奖励</div><div class="rv neg">−'+r.ops.toFixed(2)+'</div><div class="rv net">Σ '+r.net.toFixed(2)+'</div></div>';
   }
   makeCanvas("orcaCanvas",(ctx,w,h,dt)=>{
     if(st.run){st.acc+=dt;while(st.acc>0.2){st.acc-=0.2;step();}}
@@ -1200,17 +1684,40 @@ const PRESETS=[
     ctx.fillStyle=C.bl;ctx.fillText("— 冻结策略（上线即不动）",pad.l+8,pad.t+12);
     if(st.adaptive){ctx.fillStyle=C.cy;ctx.fillText("— 自适应 LinUCB（只更新被选臂）",pad.l+8,pad.t+28);}
     ctx.fillStyle=C.tx3;ctx.font="10px Consolas,monospace";
-    ctx.fillText("纵轴 =  achieved utility【示意】",pad.l+8,h-8);
+    ctx.fillText("纵轴 = 选中臂真实效用【示意】",pad.l+8,h-8);
   });
   $("#orcaPlay").onclick=function(){st.run=!st.run;this.textContent=st.run?"⏸ 暂停":"▶ 继续";};
   $("#orcaDrift").onclick=()=>{st.driftT=st.t;};
   $("#orcaAdaptive").onclick=function(){st.adaptive=!st.adaptive;this.classList.toggle("on",st.adaptive);this.textContent="自适应对照："+(st.adaptive?"开":"关");if(!st.adaptive)st.sel=2;renderArms();};
-  $("#orcaReset").onclick=()=>{st.t=0;st.driftT=null;st.samples=[];st.est=[0.35,0.55,0.62];st.pulls=[0,0,0];st.sel=2;renderArms();};
+  $("#orcaWarm").onclick=function(){
+    st.est=TRUE_PRE.slice();st.pulls=[0,0,0];renderArms();
+    const btn=this; btn.textContent="✓ 已预热（闭式解）";
+    setTimeout(()=>{btn.textContent="离线全信息预热";},1600);
+  };
+  $("#orcaReset").onclick=()=>{st.t=0;st.driftT=null;st.samples=[];st.est=TRUE_PRE.slice();st.pulls=[0,0,0];st.sel=2;st.lastReward=null;renderArms();renderReward();};
   $("#orcaTie").onclick=function(){st.tie=!st.tie;this.classList.toggle("on",st.tie);$("#orcaFlip").textContent=st.tie?"2.4%":"16.7%";};
-  renderArms();
+  $("#orcaAlpha").oninput=function(){st.alpha=this.value/100;$("#orcaAlphaVal").textContent=st.alpha.toFixed(2);renderArms();};
+  $("#orcaQuality").onclick=function(){
+    st.qualityReward=!st.qualityReward;
+    this.classList.toggle("on",st.qualityReward);
+    this.textContent="奖励回流："+(st.qualityReward?"质量+运维":"仅运维信号");
+  };
+  /* Arena S calculator */
+  function arenaRefresh(){
+    const a=parseFloat($("#arenaA").value)/100, Cc=parseFloat($("#arenaC").value)/100;
+    $("#arenaAVal").textContent=a.toFixed(3);
+    $("#arenaCVal").textContent=Cc.toFixed(3);
+    $("#arenaS").innerHTML="<b>S = "+arenaS(a,Cc).toFixed(2)+"</b>";
+  }
+  $("#arenaA").oninput=arenaRefresh;
+  $("#arenaC").oninput=arenaRefresh;
+  $("#arenaOrca").onclick=()=>{$("#arenaA").value="75.54";$("#arenaC").value="49.44";arenaRefresh();};
+  $("#arenaDsc").onclick=()=>{$("#arenaA").value="70.27";$("#arenaC").value="70.72";arenaRefresh();};
+  arenaRefresh();
+  renderArms(); renderReward();
 })();
 
-/* ============ 04 IRT ============ */
+/* ============ 04 IRT: per-query difficulty + reactive heatmap + warm-up ============ */
 (function(){
   const DIMS=["数学","代码","写作","推理","多语言"];
   const IRT_MODELS=[
@@ -1221,41 +1728,52 @@ const PRESETS=[
   ];
   const QUERIES=[
     {name:"数学证明",a:[1,0.1,0,0.9,0.1]},
-    {name:"代码实现",a:[0.2,1,0,0.6,0.1]},
+    {name:"代码实现",a:[0.05,1,0,0.15,0.05]},
     {name:"新闻稿写作",a:[0,0.1,1,0.2,0.3]},
     {name:"闲聊润色",a:[0.1,0,0.6,0.1,0.4]},
     {name:"跨语言摘要",a:[0.2,0.1,0.5,0.3,1]}
   ];
-  let mi=1,qi=1,b=0.5;
-  function ability(th,a){let s=0,sa=0;for(let i=0;i<5;i++){s+=th[i]*a[i];sa+=a[i];}return s/sa;}
-  function prob(th,a,bb){const s=ability(th,a);return 1/(1+Math.exp(-6*(s-bb)));}
+  const bArr=[0.65,0.55,0.45,0.20,0.50];
+  let mi=1,qi=1,warmT=0;
   function heatColor(p){
     const r=Math.round(lerp(248,74,p)),g=Math.round(lerp(113,222,p)),bl=Math.round(lerp(113,128,p));
     return "rgb("+r+","+g+","+bl+")";
   }
+  function explain(r,c){
+    const m=IRT_MODELS[r],q=QUERIES[c];
+    const s=irtAbility(m.th,q.a),p=irtProb(m.th,q.a,bArr[c]);
+    $("#irtExplain").innerHTML="<b>"+m.name+" × "+q.name+"</b>：需求加权能力 a·θ/Σa = <b>"+s.toFixed(2)+"</b>，该题难度 b_q = <b>"+bArr[c].toFixed(2)+"</b> → P̂ = σ(6×(能力−难度)) = <b>"+p.toFixed(2)+"</b>。"+(s>bArr[c]?"能力高于难度，大概率答对。":"能力低于难度，建议升级模型或降难度。")+(r===3&&c!==1?" ⚠ 专长型小模型：单调性假设在此失效——代码极强但数学塌陷。":"")+" <span class='mini'>NIRT r_q（5-NN）：属簇 #"+(c%3+1)+"，能力相关维="+["数学/推理","代码/推理","写作/多语言"][c%3]+"（UMAP+HDBSCAN 聚类 + LLM 标注）</span>";
+  }
   function buildHeat(){
     const g=$("#irtHeat");g.innerHTML="";
     g.appendChild(document.createElement("div"));
-    QUERIES.forEach(q=>{const d=document.createElement("div");d.className="ht";d.textContent=q.name;g.appendChild(d);});
+    QUERIES.forEach((q,c)=>{
+      const d=document.createElement("div");d.className="ht"+(c===qi?" colsel":"");d.textContent=q.name;g.appendChild(d);
+    });
     IRT_MODELS.forEach((m,r)=>{
-      const l=document.createElement("div");l.className="hl";l.textContent=m.name;g.appendChild(l);
+      const l=document.createElement("div");l.className="hl"+(r===mi?" rowsel":"");l.textContent=m.name;g.appendChild(l);
       QUERIES.forEach((q,c)=>{
-        const p=prob(m.th,q.a,b);
-        const cell=document.createElement("div");cell.className="hc";cell.style.background=heatColor(p);
+        const p=irtProb(m.th,q.a,bArr[c]);
+        const cell=document.createElement("div");
+        cell.className="hc"+(r===mi?" rowsel":"")+(c===qi?" colsel":"")+(r===mi&&c===qi?" selcell":"");
+        cell.style.background=heatColor(p);
         cell.textContent=p.toFixed(2);
         cell.onclick=()=>{
-          $$("#irtHeat .hc").forEach(x=>x.classList.remove("selcell"));cell.classList.add("selcell");
-          const s=ability(m.th,q.a);
-          $("#irtExplain").innerHTML="<b>"+m.name+" × "+q.name+"</b>：需求加权能力 a·θ/Σa = <b>"+s.toFixed(2)+"</b>，题目难度 b = <b>"+b.toFixed(2)+"</b> → P̂ = σ(6×(能力−难度)) = <b>"+p.toFixed(2)+"</b>。"+(s>b?"能力高于难度，大概率答对。":"能力低于难度，建议升级模型或降难度。")+(r===3&&c!==1?" ⚠ 专长型小模型：单调性假设在此失效——它代码极强但数学塌陷。":"");
+          mi=r;qi=c;
+          $$("[data-irtmodel]").forEach(x=>x.classList.toggle("sel",+x.dataset.irtmodel===mi));
+          $("#irtQuery").value=String(qi);
+          $("#irtB").value=Math.round(bArr[qi]*100);
+          $("#irtBVal").textContent=bArr[qi].toFixed(2);
+          buildHeat(); explain(r,c);
         };
         g.appendChild(cell);
       });
     });
   }
-  makeCanvas("irtCanvas",(ctx,w,h)=>{
+  makeCanvas("irtCanvas",(ctx,w,h,dt)=>{
+    if(warmT>0)warmT=Math.max(0,warmT-dt);
     ctx.clearRect(0,0,w,h);
     const m=IRT_MODELS[mi],q=QUERIES[qi];
-    /* radar left */
     const cx=w*0.24,cy=h*0.5,R=Math.min(w*0.17,h*0.36);
     ctx.strokeStyle="rgba(49,69,126,.7)";ctx.lineWidth=1;
     for(let ring=1;ring<=3;ring++){
@@ -1283,20 +1801,29 @@ const PRESETS=[
     ctx.fillStyle=C.cy;ctx.font="700 12px 'Microsoft YaHei',sans-serif";ctx.textAlign="center";
     ctx.fillText(m.name+" 能力谱 θ",cx,h-12);
     ctx.fillStyle=C.am;ctx.font="10.5px 'Microsoft YaHei',sans-serif";
-    ctx.fillText("虚线 = 题目能力需求 a",cx,h-30);
-    /* sigmoid right */
+    ctx.fillText("虚线 = 题目能力需求 a（区分度方向）",cx,h-30);
     const px=w*0.52,pw=w*0.44,py=h*0.14,ph=h*0.62;
     ctx.strokeStyle="rgba(49,69,126,.7)";
     ctx.beginPath();ctx.moveTo(px,py+ph);ctx.lineTo(px+pw,py+ph);ctx.moveTo(px,py);ctx.lineTo(px,py+ph);ctx.stroke();
     ctx.fillStyle=C.tx3;ctx.font="10.5px Consolas,monospace";ctx.textAlign="center";
-    ctx.fillText("题目难度 b →",px+pw/2,py+ph+18);
+    ctx.fillText("题目难度 b_q →",px+pw/2,py+ph+18);
     ctx.save();ctx.translate(px-26,py+ph/2);ctx.rotate(-Math.PI/2);ctx.fillText("答对概率 P̂",0,0);ctx.restore();
-    const s=ability(m.th,q.a);
+    const s=irtAbility(m.th,q.a);
     ctx.strokeStyle=C.vi;ctx.lineWidth=2.4;ctx.beginPath();
     for(let i=0;i<=100;i++){const bb=i/100;const p=1/(1+Math.exp(-6*(s-bb)));const x=px+bb*pw,y=py+(1-p)*ph;i?ctx.lineTo(x,y):ctx.moveTo(x,y);}
     ctx.stroke();
-    const pnow=prob(m.th,q.a,b);
-    const mx=px+b*pw,my=py+(1-pnow)*ph;
+    const bEff = warmT>0 ? lerp(0.85,bArr[qi],1-warmT/1.5) : bArr[qi];
+    if(warmT>0){
+      const gx=px+0.85*pw;
+      ctx.strokeStyle="rgba(139,124,246,.6)";ctx.setLineDash([3,4]);
+      ctx.beginPath();ctx.moveTo(gx,py);ctx.lineTo(gx,py+ph);ctx.stroke();ctx.setLineDash([]);
+      ctx.fillStyle=C.vi;ctx.font="10px 'Microsoft YaHei',sans-serif";ctx.textAlign="center";
+      ctx.fillText("冷启动先验（k-NN 邻居均值）",gx,py-4);
+      ctx.fillStyle=C.vi;ctx.font="700 11px 'Microsoft YaHei',sans-serif";ctx.textAlign="left";
+      ctx.fillText("warm-up: e_q ← (1−λ)e_q + λ·e_q^warm …",px+8,py+46);
+    }
+    const pnow=irtProb(m.th,q.a,bEff);
+    const mx=px+bEff*pw,my=py+(1-pnow)*ph;
     ctx.strokeStyle="rgba(245,181,68,.6)";ctx.setLineDash([4,4]);
     ctx.beginPath();ctx.moveTo(mx,py+ph);ctx.lineTo(mx,my);ctx.lineTo(px,my);ctx.stroke();ctx.setLineDash([]);
     ctx.save();ctx.shadowColor=C.am;ctx.shadowBlur=14;ctx.fillStyle=C.am;
@@ -1304,45 +1831,92 @@ const PRESETS=[
     ctx.fillStyle=C.tx;ctx.font="700 13px Consolas,monospace";ctx.textAlign="left";
     ctx.fillText("P̂ = "+pnow.toFixed(2),px+8,py+14);
     ctx.fillStyle=C.tx3;ctx.font="10.5px 'Microsoft YaHei',sans-serif";
-    ctx.fillText("P̂ = σ(a·θ − b) · 工作点随难度滑动",px+8,py+30);
+    ctx.fillText("P̂ = σ(a·θ − b_q) · 当前题: "+q.name,px+8,py+30);
   });
-  $$("[data-irtmodel]").forEach(btn=>btn.onclick=()=>{mi=+btn.dataset.irtmodel;$$("[data-irtmodel]").forEach(x=>x.classList.toggle("sel",x===btn));buildHeat();});
-  $("#irtQuery").onchange=function(){qi=+this.value;buildHeat();};
-  $("#irtB").oninput=function(){b=this.value/100;$("#irtBVal").textContent=b.toFixed(2);buildHeat();};
-  buildHeat();
+  $$("[data-irtmodel]").forEach(btn=>btn.onclick=()=>{
+    mi=+btn.dataset.irtmodel;
+    $$("[data-irtmodel]").forEach(x=>x.classList.toggle("sel",x===btn));
+    buildHeat(); explain(mi,qi);
+  });
+  $("#irtQuery").onchange=function(){
+    qi=+this.value;
+    $("#irtB").value=Math.round(bArr[qi]*100);
+    $("#irtBVal").textContent=bArr[qi].toFixed(2);
+    buildHeat(); explain(mi,qi);
+  };
+  $("#irtB").oninput=function(){
+    bArr[qi]=this.value/100;
+    $("#irtBVal").textContent=bArr[qi].toFixed(2);
+    buildHeat(); explain(mi,qi);
+  };
+  $("#irtWarm").onclick=function(){
+    if(warmT>0)return;
+    warmT=1.5;
+    $("#irtExplain").innerHTML="<b>冷启动 warm-up：</b>新查询没有历史作答，先用训练集 k 近邻查询嵌入均值 e_q^warm 混合输入嵌入（e_q ← (1−λ)e_q + λe_q^warm），再由已训练 W_a,W_b 估难度/区分度——工作点从先验收敛到真实 b_q。注意：这与「未见 LLM 接入」（ACC 仅 0.67）是两项不同实验。";
+  };
+  buildHeat(); explain(mi,qi);
 })();
 
-/* ============ 05 RouterDC ============ */
+/* ============ 05 RouterDC: drag + training animation + loss ============ */
 (function(){
   const EMB=[{x:.28,y:.70,l:"Flash 7B"},{x:.55,y:.48,l:"Plus 32B"},{x:.80,y:.28,l:"Pro 72B"},{x:.34,y:.24,l:"代码专精 7B"}];
   const clusters=[{cx:.34,cy:.28,col:COL.code,n:8},{cx:.76,cy:.34,col:COL.math,n:8},{cx:.38,cy:.74,col:COL.writing,n:8}];
   const dots=[];
   clusters.forEach(cl=>{for(let i=0;i<cl.n;i++){const ang=i/cl.n*Math.PI*2;dots.push({cl,ang,r:0.05+((i*17)%10)/160,ph:i*1.3});}});
-  let drag={x:.52,y:.55},dragging=false,dual=true,qq=true;
+  let drag={x:.52,y:.55},dragging=false,dual=true,qq=true,cont=false,contAcc=0;
+  let anim=null;
   function cos(ax,ay,bx,by){const la=Math.hypot(ax,ay),lb=Math.hypot(bx,by);return (ax*bx+ay*by)/(la*lb);}
   function scores(){return EMB.map(e=>cos(drag.x,drag.y,e.x,e.y));}
+  function ranked(){return scores().map((s,i)=>[s,i]).sort((a,b)=>b[0]-a[0]);}
+  function nearestCentroid(){
+    let best=clusters[0],bd=1e9;
+    clusters.forEach(cl=>{const d=Math.hypot(cl.cx-drag.x,cl.cy-drag.y);if(d<bd){bd=d;best=cl;}});
+    return {cl:best,d:bd};
+  }
+  function trainStep(){
+    const order=ranked();
+    const top=order.slice(0,3).map(x=>x[1]);
+    const bot=order.slice(3).filter(x=>x[0]<0.5).map(x=>x[1]);
+    let tx=0,ty=0; top.forEach(i=>{tx+=EMB[i].x;ty+=EMB[i].y;}); tx/=top.length;ty/=top.length;
+    let bx=0,by=0; if(bot.length){bot.forEach(i=>{bx+=EMB[i].x;by+=EMB[i].y;});bx/=bot.length;by/=bot.length;}
+    let nx=drag.x+0.3*(tx-drag.x), ny=drag.y+0.3*(ty-drag.y);
+    if(bot.length){nx+=0.12*(drag.x-bx);ny+=0.12*(drag.y-by);}
+    if(qq){const nc=nearestCentroid();nx+=0.1*(nc.cl.cx-nx);ny+=0.1*(nc.cl.cy-ny);}
+    anim={t:0,dur:0.9,from:{x:drag.x,y:drag.y},to:{x:clamp(nx,0.05,0.95),y:clamp(ny,0.06,0.94)}};
+  }
   function renderBars(){
-    const sc=scores();
-    const order=sc.map((s,i)=>[s,i]).sort((a,b)=>b[0]-a[0]);
+    const order=ranked();
     const box=$("#dcScores");box.innerHTML="";
     order.forEach(([s,i],rank)=>{
       const isTop=dual?rank<3:rank===0;
-      const isBot=dual&&rank===3&&s<0.6;
+      const isBot=dual&&rank===3&&s<0.5;
       const row=document.createElement("div");row.className="mrow"+(isTop?" win":"");
       row.innerHTML='<div class="mn">'+EMB[i].l+'<small>cos = '+s.toFixed(3)+'</small></div>'+
         '<div class="mbar"><div class="fill" style="width:'+clamp(s*100,2,100)+'%;background:'+(isBot?"linear-gradient(90deg,#7f1d1d,#f87171)":isTop?"linear-gradient(90deg,#166534,#4ade80)":"linear-gradient(90deg,var(--vi),var(--cy))")+'"></div></div>'+
         '<div class="ms">'+(isTop?(dual?"top-K₊ 正例":"唯一正例"):isBot?"bottom-K₋ 负例":"")+"</div>";
       box.appendChild(row);
     });
-    const usable=sc.filter(s=>s>0.6).length;
-    $("#dcWaste").textContent=dual?"":"单标签丢弃的可用监督 ≈ "+Math.max(0,usable-1)+" 个模型【示意】";
+    const sc=scores();
+    const order2=ranked();
+    const top=order2.slice(0,3).map(x=>x[0]);
+    const bot=order2.slice(3).filter(x=>x[0]<0.5).map(x=>x[0]);
+    const Lqm=top.reduce((a,s)=>a+(1-s),0)/3 + bot.reduce((a,s)=>a+Math.max(0,s-0.2),0);
+    const Lqq=qq?nearestCentroid().d:0;
+    const usable=sc.filter(s=>s>0.5).length;
+    $("#dcLoss").innerHTML="ℒ = ℒ<sub>q↔m</sub> + λ·ℒ<sub>q↔q</sub> = <b>"+Lqm.toFixed(3)+"</b> + 0.5×<b>"+Lqq.toFixed(3)+"</b> = <b>"+(Lqm+0.5*Lqq).toFixed(3)+"</b>（示意读数）"+(dual?"":" · 单标签丢弃的可用监督 ≈ "+Math.max(0,usable-1)+" 个模型");
   }
-  const v=makeCanvas("dcCanvas",(ctx,w,h,dt,t)=>{
+  let barAcc=0;
+  makeCanvas("dcCanvas",(ctx,w,h,dt,t)=>{
     ctx.clearRect(0,0,w,h);
-    /* background grid */
+    if(anim){
+      anim.t+=dt;
+      const k=clamp(anim.t/anim.dur,0,1),e=k*k*(3-2*k);
+      drag.x=lerp(anim.from.x,anim.to.x,e);drag.y=lerp(anim.from.y,anim.to.y,e);
+      if(k>=1)anim=null;
+    }
+    if(cont&&!anim){contAcc+=dt;if(contAcc>1.3){contAcc=0;trainStep();}}
     ctx.fillStyle="rgba(49,69,126,.25)";
     for(let gx=0;gx<w;gx+=34)for(let gy=0;gy<h;gy+=34){ctx.fillRect(gx,gy,1.5,1.5);}
-    /* cluster dots */
     dots.forEach(d=>{
       const pull=qq?0.55:1;
       const ang=d.ang+t*0.12;
@@ -1351,19 +1925,38 @@ const PRESETS=[
       ctx.beginPath();ctx.arc(x,y,3.4,0,Math.PI*2);ctx.fill();ctx.globalAlpha=1;
     });
     const sc=scores();
-    const order=sc.map((s,i)=>[s,i]).sort((a,b)=>b[0]-a[0]);
+    const order=ranked();
     const topSet=new Set(dual?order.slice(0,3).map(x=>x[1]):[order[0][1]]);
-    const botSet=new Set(dual?order.slice(3).filter(x=>x[0]<0.6).map(x=>x[1]):[]);
-    /* lines to embeddings */
+    const botSet=new Set(dual?order.slice(3).filter(x=>x[0]<0.5).map(x=>x[1]):[]);
+    const dx=drag.x*w,dy=drag.y*h;
+    /* q<->q attraction */
+    if(qq){
+      const nc=nearestCentroid();
+      ctx.strokeStyle="rgba(245,181,68,.5)";ctx.setLineDash([3,5]);ctx.lineWidth=1.4;
+      ctx.beginPath();ctx.moveTo(dx,dy);ctx.lineTo(nc.cl.cx*w,nc.cl.cy*h);ctx.stroke();ctx.setLineDash([]);
+    }
     EMB.forEach((e,i)=>{
       const x=e.x*w,y=e.y*h;
       ctx.strokeStyle=topSet.has(i)?"rgba(74,222,128,.8)":botSet.has(i)?"rgba(248,113,113,.8)":"rgba(103,118,155,.5)";
       ctx.lineWidth=1+sc[i]*3;
-      ctx.beginPath();ctx.moveTo(drag.x*w,drag.y*h);ctx.lineTo(x,y);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(dx,dy);ctx.lineTo(x,y);ctx.stroke();
       ctx.fillStyle=C.tx2;ctx.font="10px Consolas,monospace";ctx.textAlign="center";
-      ctx.fillText(sc[i].toFixed(2),(drag.x*w+x)/2,(drag.y*h+y)/2-5);
+      ctx.fillText(sc[i].toFixed(2),(dx+x)/2,(dy+y)/2-5);
+      /* training force arrows */
+      if(anim){
+        const ux=(x-dx),uy=(y-dy),L=Math.hypot(ux,uy)||1;
+        if(topSet.has(i)){
+          ctx.strokeStyle="rgba(74,222,128,.9)";ctx.lineWidth=2;
+          const ax=dx+ux/L*26,ay=dy+uy/L*26;
+          ctx.beginPath();ctx.moveTo(dx+ux/L*12,dy+uy/L*12);ctx.lineTo(ax,ay);ctx.stroke();
+          ctx.beginPath();ctx.moveTo(ax,ay);ctx.lineTo(ax-ux/L*7-uy/L*4,ay-uy/L*7+ux/L*4);ctx.moveTo(ax,ay);ctx.lineTo(ax-ux/L*7+uy/L*4,ay-uy/L*7-ux/L*4);ctx.stroke();
+        }else if(botSet.has(i)){
+          ctx.strokeStyle="rgba(248,113,113,.9)";ctx.lineWidth=2;
+          const ax=dx-ux/L*26,ay=dy-uy/L*26;
+          ctx.beginPath();ctx.moveTo(dx-ux/L*12,dy-uy/L*12);ctx.lineTo(ax,ay);ctx.stroke();
+        }
+      }
     });
-    /* model stars */
     EMB.forEach((e,i)=>{
       const x=e.x*w,y=e.y*h;
       const col=topSet.has(i)?C.gr:botSet.has(i)?C.rd:C.vi;
@@ -1374,8 +1967,6 @@ const PRESETS=[
       ctx.fillStyle=C.tx;ctx.font="700 11.5px 'Microsoft YaHei',sans-serif";ctx.fillText(e.l,x,y-22);
       ctx.restore();
     });
-    /* draggable query */
-    const dx=drag.x*w,dy=drag.y*h;
     ctx.save();ctx.shadowColor=C.cy;ctx.shadowBlur=22;
     ctx.fillStyle=C.cy;ctx.beginPath();ctx.arc(dx,dy,8,0,Math.PI*2);ctx.fill();
     ctx.strokeStyle="rgba(55,214,208,.5)";ctx.lineWidth=1.5;
@@ -1383,42 +1974,56 @@ const PRESETS=[
     ctx.shadowBlur=0;ctx.fillStyle=C.tx;ctx.font="700 11.5px 'Microsoft YaHei',sans-serif";ctx.textAlign="center";
     ctx.fillText("查询 f(q) · 拖我",dx,dy-22);ctx.restore();
     ctx.fillStyle=C.tx3;ctx.font="10.5px Consolas,monospace";ctx.textAlign="left";
-    ctx.fillText("嵌入空间（2D 示意）· 点簇 = t-SNE+k-means 查询聚类 · 线宽 ∝ cos",12,h-10);
-    renderBarsThrottled(dt);
+    ctx.fillText("嵌入空间（2D 示意）· 点簇 = t-SNE+k-means 查询聚类 · 线宽 ∝ cos · 绿箭头=拉向正例 红箭头=推离负例",12,h-10);
+    barAcc+=dt;if(barAcc>0.12){barAcc=0;renderBars();}
   });
-  let barAcc=0;
-  function renderBarsThrottled(dt){barAcc+=dt;if(barAcc>0.12){barAcc=0;renderBars();}}
   const cv=$("#dcCanvas");
   function toUnit(e){const r=cv.getBoundingClientRect();return {x:clamp((e.clientX-r.left)/r.width,0.03,0.97),y:clamp((e.clientY-r.top)/r.height,0.05,0.95)};}
-  cv.addEventListener("pointerdown",e=>{const p=toUnit(e);if(Math.hypot(p.x-drag.x,p.y-drag.y)<0.08){dragging=true;cv.setPointerCapture(e.pointerId);cv.style.cursor="grabbing";}});
+  cv.addEventListener("pointerdown",e=>{const p=toUnit(e);if(Math.hypot(p.x-drag.x,p.y-drag.y)<0.08){dragging=true;anim=null;cv.setPointerCapture(e.pointerId);cv.style.cursor="grabbing";}});
   cv.addEventListener("pointermove",e=>{if(dragging){drag=toUnit(e);}});
   cv.addEventListener("pointerup",()=>{dragging=false;cv.style.cursor="grab";});
   $("#dcDual").onclick=function(){dual=true;this.classList.add("on");$("#dcSingle").classList.remove("on");renderBars();};
   $("#dcSingle").onclick=function(){dual=false;this.classList.add("on");$("#dcDual").classList.remove("on");renderBars();};
-  $("#dcQQ").onclick=function(){qq=!qq;this.classList.toggle("on",qq);this.textContent="q↔q 聚类借力："+(qq?"开":"关");};
+  $("#dcStep").onclick=()=>trainStep();
+  $("#dcCont").onclick=function(){cont=!cont;this.classList.toggle("on",cont);this.textContent="连续训练："+(cont?"开":"关");};
+  $("#dcQQ").onclick=function(){qq=!qq;this.classList.toggle("on",qq);this.textContent="q↔q 聚类借力："+(qq?"开":"关");renderBars();};
   renderBars();
 })();
 
-/* ============ 06 CARROT ============ */
+/* ============ 06 CARROT: exact iso-line + Phi matrix ============ */
 (function(){
   const ACT=[
     {l:"7B·短预算",c:0.6,q:0.62},{l:"7B·中预算",c:0.9,q:0.70},{l:"7B·长预算",c:1.3,q:0.74},
     {l:"32B·短预算",c:2.2,q:0.78},{l:"32B·中预算",c:3.0,q:0.84},{l:"32B·长预算",c:4.2,q:0.87},
     {l:"72B·短预算",c:6.0,q:0.86},{l:"72B·中预算",c:9.0,q:0.90},{l:"72B·长预算",c:13.0,q:0.93}
   ];
+  const CN=13, CMAXP=14, QMIN=0.45, QMAX=1.02;
   const ORACLE={c:5.5,q:0.97}, BEST_SINGLE=0.93, RANDOM={c:7.5,q:0.895};
-  let lambda=0.25,showHead=true;
-  function pick(){let b=0;ACT.forEach((a,i)=>{const u=a.q-lambda*a.c/13;if(u>ACT[b].q-lambda*ACT[b].c/13)b=i;});return b;}
+  let lambda=0.25,showHead=true,priceFactor=1;
+  function util(a){return a.q-lambda*a.c*priceFactor/CN;}
+  function pick(){let b=0;ACT.forEach((a,i)=>{if(util(a)>util(ACT[b]))b=i;});return b;}
+  function renderMatrix(){
+    const tb=$("#carrotMatrix");
+    tb.innerHTML="<tr><th>动作</th><th>质量损失 1−q̂</th><th>成本 ĉ/13</th><th>风险分 μ·Φ̂</th><th></th></tr>";
+    const bi=pick();
+    ACT.forEach((a,i)=>{
+      const err=1-a.q, cn=a.c*priceFactor/CN, score=1-util(a);
+      const tr=document.createElement("tr");
+      if(i===bi)tr.className="winrow";
+      tr.innerHTML="<td><b>"+a.l+"</b></td><td>"+err.toFixed(2)+"</td><td>"+cn.toFixed(3)+"</td><td>"+score.toFixed(3)+"</td><td>"+(i===bi?"← argmin ✓":"")+"</td>";
+      tb.appendChild(tr);
+    });
+  }
   makeCanvas("carrotCanvas",(ctx,w,h)=>{
     ctx.clearRect(0,0,w,h);
     const pad={l:52,r:20,t:24,b:36};
     const pw=w-pad.l-pad.r,ph=h-pad.t-pad.b;
-    const X=c=>pad.l+c/14*pw, Y=q=>pad.t+(1-(q-0.5)/0.52)*ph;
+    const cmaxNow=CMAXP*priceFactor;
+    const X=c=>pad.l+c/cmaxNow*pw, Y=q=>pad.t+(1-(q-QMIN)/(QMAX-QMIN))*ph;
     ctx.strokeStyle="rgba(34,49,90,.8)";ctx.lineWidth=1;ctx.fillStyle=C.tx3;ctx.font="10px Consolas,monospace";
-    for(let g=0;g<=4;g++){const q=0.5+g*0.13;const y=Y(q);ctx.beginPath();ctx.moveTo(pad.l,y);ctx.lineTo(w-pad.r,y);ctx.stroke();ctx.textAlign="right";ctx.fillText(q.toFixed(2),pad.l-6,y+3);}
-    for(let c=0;c<=14;c+=2){ctx.textAlign="center";ctx.fillText(c+"",X(c),h-14);}
+    for(let g=0;g<=4;g++){const q=QMIN+g*(QMAX-QMIN)/4;const y=Y(q);ctx.beginPath();ctx.moveTo(pad.l,y);ctx.lineTo(w-pad.r,y);ctx.stroke();ctx.textAlign="right";ctx.fillText(q.toFixed(2),pad.l-6,y+3);}
+    for(let k=0;k<=7;k++){const c=cmaxNow*k/7;ctx.textAlign="center";ctx.fillText(c.toFixed(1),X(c),h-14);}
     ctx.fillText("资源成本（卡秒【示意】）→",pad.l+pw/2,h-2);
-    /* headroom */
     if(showHead){
       ctx.fillStyle="rgba(55,214,208,.08)";
       ctx.fillRect(pad.l,Y(ORACLE.q),pw,Y(BEST_SINGLE)-Y(ORACLE.q));
@@ -1428,23 +2033,22 @@ const PRESETS=[
       ctx.fillText("最强单模型 q=0.93",pad.l+6,Y(BEST_SINGLE)-6);
       ctx.fillText("阴影 = ΔQ oracle 头空间（立项闸门，不是承诺收益）",pad.l+6,Y(ORACLE.q)+14);
     }
-    /* frontier */
     const front=[];let mx=-1;
     ACT.forEach(a=>{if(a.q>mx){front.push(a);mx=a.q;}});
     ctx.strokeStyle="rgba(139,124,246,.85)";ctx.lineWidth=2;ctx.beginPath();
     front.forEach((a,i)=>{i?ctx.lineTo(X(a.c),Y(a.q)):ctx.moveTo(X(a.c),Y(a.q));});
     ctx.stroke();
-    /* iso-utility tangent */
-    const bi=pick(),bp=ACT[bi],u=bp.q-lambda*bp.c/13;
-    ctx.strokeStyle="rgba(245,181,68,.75)";ctx.lineWidth=1.6;ctx.setLineDash([7,5]);
-    ctx.beginPath();
-    const q0=u, q14=u+lambda;
-    ctx.moveTo(X(0),Y(clamp(q0,0.5,1.02)));ctx.lineTo(X(14),Y(clamp(q14,0.5,1.02)));ctx.stroke();ctx.setLineDash([]);
+    /* exact iso-utility line through winner */
+    const bi=pick(),bp=ACT[bi],u=util(bp);
+    const seg=isoSegment(u,lambda,CN,QMIN,QMAX,cmaxNow);
+    if(seg){
+      ctx.strokeStyle="rgba(245,181,68,.85)";ctx.lineWidth=1.8;ctx.setLineDash([7,5]);
+      ctx.beginPath();ctx.moveTo(X(seg.c0),Y(seg.q0));ctx.lineTo(X(seg.c1),Y(seg.q1));ctx.stroke();ctx.setLineDash([]);
+    }
     ctx.fillStyle=C.am;ctx.font="10.5px Consolas,monospace";ctx.textAlign="left";
-    ctx.fillText("等效用线 q − λc/13 = "+u.toFixed(3),pad.l+8,pad.t+12);
-    /* points */
+    ctx.fillText("等效用线 q − μ₂·c/13 = "+u.toFixed(3)+"（恒过最优点）",pad.l+8,pad.t+12);
     ACT.forEach((a,i)=>{
-      const x=X(a.c),y=Y(a.q);
+      const x=X(a.c*priceFactor),y=Y(a.q);
       const win=i===bi;
       ctx.save();
       if(win){ctx.shadowColor=C.cy;ctx.shadowBlur=18;}
@@ -1455,18 +2059,191 @@ const PRESETS=[
       ctx.fillStyle=win?C.tx:C.tx3;ctx.font=(win?"700 ":"")+"10px 'Microsoft YaHei',sans-serif";ctx.textAlign="center";
       ctx.fillText(a.l,x,y-13);
     });
-    /* oracle & random */
     ctx.save();ctx.shadowColor=C.gr;ctx.shadowBlur=14;ctx.fillStyle=C.gr;
-    ctx.beginPath();ctx.moveTo(X(ORACLE.c),Y(ORACLE.q)-7);ctx.lineTo(X(ORACLE.c)+7,Y(ORACLE.q)+5);ctx.lineTo(X(ORACLE.c)-7,Y(ORACLE.q)+5);ctx.closePath();ctx.fill();ctx.restore();
+    ctx.beginPath();ctx.moveTo(X(ORACLE.c*priceFactor),Y(ORACLE.q)-7);ctx.lineTo(X(ORACLE.c*priceFactor)+7,Y(ORACLE.q)+5);ctx.lineTo(X(ORACLE.c*priceFactor)-7,Y(ORACLE.q)+5);ctx.closePath();ctx.fill();ctx.restore();
     ctx.fillStyle=C.gr;ctx.font="700 10.5px 'Microsoft YaHei',sans-serif";ctx.textAlign="center";
-    ctx.fillText("oracle 事后全知",X(ORACLE.c),Y(ORACLE.q)-13);
-    ctx.fillStyle=C.rd;ctx.beginPath();ctx.arc(X(RANDOM.c),Y(RANDOM.q),5.5,0,Math.PI*2);ctx.fill();
+    ctx.fillText("oracle 事后全知",X(ORACLE.c*priceFactor),Y(ORACLE.q)-13);
+    ctx.fillStyle=C.rd;ctx.beginPath();ctx.arc(X(RANDOM.c*priceFactor),Y(RANDOM.q),5.5,0,Math.PI*2);ctx.fill();
     ctx.font="10.5px 'Microsoft YaHei',sans-serif";ctx.textAlign="left";
-    ctx.fillText("随机强模型基线",X(RANDOM.c)+9,Y(RANDOM.q)+4);
-    $("#carrotPick").innerHTML="当前 argmin：<b style='color:var(--cy)'>"+bp.l+"</b> · q̂ "+bp.q.toFixed(2)+" · ĉ "+bp.c.toFixed(1)+" 卡秒";
+    ctx.fillText("随机强模型基线",X(RANDOM.c*priceFactor)+9,Y(RANDOM.q)+4);
   });
-  $("#carrotLambda").oninput=function(){lambda=this.value/100;$("#carrotLambdaVal").textContent=lambda.toFixed(2);};
+  function refreshReadout(){
+    const bp=ACT[pick()];
+    $("#carrotPick").innerHTML="当前 argmin：<b style='color:var(--cy)'>"+bp.l+"</b> · q̂ "+bp.q.toFixed(2)+" · ĉ "+(bp.c*priceFactor).toFixed(1)+" 卡秒 · μ=(1, "+lambda.toFixed(2)+")";
+    renderMatrix();
+  }
+  $("#carrotLambda").oninput=function(){lambda=this.value/100;$("#carrotLambdaVal").textContent=lambda.toFixed(2);refreshReadout();};
   $("#carrotHead").onclick=function(){showHead=!showHead;this.classList.toggle("on",showHead);};
+  $("#carrotPrice").onclick=function(){
+    priceFactor=priceFactor===1?1.3:1;
+    this.classList.toggle("on",priceFactor!==1);
+    this.textContent=priceFactor===1?"价格快照 ×1.3":"价格快照 ×1.0（还原）";
+    refreshReadout();
+  };
+  refreshReadout();
+})();
+
+/* ============ Headroom lab (report §1.5) ============ */
+(function(){
+  const NAMES=["7B","32B","72B","代码专精"];
+  const PRESETS={
+    comp:[[0,1,0,1],[0,0,1,0],[0,0,1,0],[1,0,0,0],[0,1,0,1],[0,0,1,0],[0,1,1,0],[1,0,1,0]],
+    homo:[[1,1,1,1],[0,0,0,0],[1,1,1,1],[0,0,0,0],[1,1,1,1],[0,0,0,0],[1,1,1,1],[0,0,0,0]],
+    zero:[[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]]
+  };
+  let mat=PRESETS.comp.map(r=>r.slice()),rho=0.6,lambda=0.25;
+  function build(){
+    const g=$("#hrMatrix");g.innerHTML="";
+    const grid=document.createElement("div");grid.className="hrgrid";
+    grid.appendChild(document.createElement("div"));
+    NAMES.forEach((n,m)=>{const d=document.createElement("div");d.className="hhead";d.innerHTML=n+"<br>c="+HR_COSTS[m];grid.appendChild(d);});
+    mat.forEach((row,i)=>{
+      const l=document.createElement("div");l.className="hlab";l.textContent="q"+(i+1)+" · "+HR_DOMAINS[i];grid.appendChild(l);
+      row.forEach((v,m)=>{
+        const cell=document.createElement("div");cell.className="hr-cell "+(v?"one":"zero");cell.textContent=v;
+        cell.onclick=()=>{mat[i][m]=v?0:1;build();render();};
+        grid.appendChild(cell);
+      });
+    });
+    g.appendChild(grid);
+  }
+  function stat(lab,num,cal){return '<div class="stat"><div class="num">'+num+'</div><div class="lab">'+lab+'</div><div class="cal">'+cal+'</div></div>';}
+  function render(){
+    const s=headroomStats(mat,HR_COSTS,lambda,rho);
+    $("#hrStats").innerHTML=
+      stat("Q_oracle",s.qo.toFixed(3),"事后全知选择")+
+      stat("Q_best",s.qb.toFixed(3),"最强单模型: "+NAMES[s.best])+
+      stat("ΔQ_oracle","+"+(s.dq*100).toFixed(1)+"pp","质量头空间（上限）")+
+      stat("D_set",s.dset===null?"N/A":s.dset.toFixed(2),s.dset===null?"零覆盖，不能记 0":"答对集合差异")+
+      stat("H_λ",s.hlam.toFixed(3),"效用头空间（λ="+lambda.toFixed(2)+"）")+
+      stat("路由器−最优基线",(s.gap>=0?"+":"")+s.gap.toFixed(3),"效用差 · ρ="+rho.toFixed(2));
+    const v=$("#hrVerdict");
+    if(s.dq<=0.001){
+      v.className="callout rd";
+      v.innerHTML="<b>判定：停在 P1。</b>互补性不足（ΔQ≈0）——没有质量头空间，只剩静态价差路由可做。这正是 CARROT 在 RouterBench 上的警告：先量头空间，再上算法。";
+    }else if(s.gap>0.02){
+      v.className="callout cy";
+      v.innerHTML="<b>判定：头空间可覆盖开销（示意阈值 0.02）→ 可进 P2。</b>路由器效用 "+s.uRouter.toFixed(3)+" 优于四类基线最优 "+s.uBaseMax.toFixed(3)+"。注意：ρ 是【示意】可预测性系数，真实值要用留出集 + 配对 bootstrap 区间估计，且增益须覆盖标注/信号/网关全成本。";
+    }else{
+      v.className="callout rd";
+      v.innerHTML="<b>判定：停在 P1。</b>头空间存在（ΔQ="+(s.dq*100).toFixed(1)+"pp）但按当前 ρ/λ 不足以覆盖路由开销——互补性必须<b>可预测</b>才能变现。把 ρ 拖到 0 看收益归零。";
+    }
+  }
+  $$("[data-hr]").forEach(b=>b.onclick=()=>{
+    $$("[data-hr]").forEach(x=>x.classList.toggle("sel",x===b));
+    mat=PRESETS[b.dataset.hr].map(r=>r.slice());
+    build();render();
+  });
+  $("#hrRho").oninput=function(){rho=this.value/100;$("#hrRhoVal").textContent=rho.toFixed(2);render();};
+  $("#hrLambda").oninput=function(){lambda=this.value/100;$("#hrLambdaVal").textContent=lambda.toFixed(2);render();};
+  build();render();
+})();
+
+/* ============ RouteLLM CPT + R2 budget baselines ============ */
+(function(){
+  const K=0.04,QW=0.55,QS=0.88,CW=0.1,CS=1.0;
+  let r=0.28;
+  const cpt95=cptAt(K,0.95);
+  function qAt(x){return x<=0?QW:QW+(QS-QW)*Math.pow(x,K);}
+  function stat(lab,num,cal){return '<div class="stat"><div class="num">'+num+'</div><div class="lab">'+lab+'</div><div class="cal">'+cal+'</div></div>';}
+  makeCanvas("cptCanvas",(ctx,w,h)=>{
+    ctx.clearRect(0,0,w,h);
+    const pad={l:46,r:16,t:20,b:30},pw=w-pad.l-pad.r,ph=h-pad.t-pad.b;
+    const X=x=>pad.l+x*pw, Y=q=>pad.t+(1-(q-0.5)/0.42)*ph;
+    ctx.strokeStyle="rgba(34,49,90,.8)";ctx.lineWidth=1;ctx.fillStyle=C.tx3;ctx.font="10px Consolas,monospace";
+    for(let g=0;g<=4;g++){const q=0.5+g*0.105;const y=Y(q);ctx.beginPath();ctx.moveTo(pad.l,y);ctx.lineTo(w-pad.r,y);ctx.stroke();ctx.textAlign="right";ctx.fillText(q.toFixed(2),pad.l-6,y+3);}
+    ctx.textAlign="center";ctx.fillText("强模型调用占比 →",pad.l+pw/2,h-8);
+    /* baselines */
+    ctx.setLineDash([5,5]);
+    ctx.strokeStyle="rgba(96,165,250,.7)";ctx.beginPath();ctx.moveTo(pad.l,Y(QW));ctx.lineTo(w-pad.r,Y(QW));ctx.stroke();
+    ctx.strokeStyle="rgba(139,124,246,.7)";ctx.beginPath();ctx.moveTo(pad.l,Y(QS));ctx.lineTo(w-pad.r,Y(QS));ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.fillStyle=C.bl;ctx.font="10.5px 'Microsoft YaHei',sans-serif";ctx.textAlign="left";
+    ctx.fillText("弱模型基线 0.55",pad.l+6,Y(QW)-5);
+    ctx.fillStyle=C.vi;ctx.fillText("强模型基线 0.88",pad.l+6,Y(QS)-5);
+    /* router curve */
+    ctx.strokeStyle=C.cy;ctx.lineWidth=2.4;ctx.beginPath();
+    for(let i=0;i<=100;i++){const x=i/100;const y=Y(qAt(x));i?ctx.lineTo(X(x),y):ctx.moveTo(X(x),y);}
+    ctx.stroke();
+    /* CPT@95 line */
+    const cx=X(cpt95);
+    ctx.strokeStyle="rgba(245,181,68,.85)";ctx.setLineDash([4,4]);ctx.lineWidth=1.6;
+    ctx.beginPath();ctx.moveTo(cx,pad.t);ctx.lineTo(cx,pad.t+ph);ctx.stroke();ctx.setLineDash([]);
+    ctx.fillStyle=C.am;ctx.font="700 11px 'Microsoft YaHei',sans-serif";ctx.textAlign="center";
+    ctx.fillText("CPT@95 ≈ "+(cpt95*100).toFixed(1)+"%",cx,pad.t+12);
+    /* marker */
+    const mx=X(r),my=Y(qAt(r));
+    ctx.save();ctx.shadowColor=C.cy;ctx.shadowBlur=14;ctx.fillStyle=C.cy;
+    ctx.beginPath();ctx.arc(mx,my,7,0,Math.PI*2);ctx.fill();ctx.restore();
+    ctx.strokeStyle="rgba(55,214,208,.5)";ctx.setLineDash([3,4]);
+    ctx.beginPath();ctx.moveTo(mx,pad.t+ph);ctx.lineTo(mx,my);ctx.stroke();ctx.setLineDash([]);
+    ctx.fillStyle=C.tx3;ctx.font="10px Consolas,monospace";ctx.textAlign="left";
+    ctx.fillText("曲线形状【示意】· PGR = 占比^0.04",pad.l+6,pad.t+ph+16);
+  });
+  function renderCpt(){
+    const pgr=r<=0?0:Math.pow(r,K);
+    const cost=CW+r*(CS-CW);
+    $("#cptRatioVal").textContent=Math.round(r*100)+"%";
+    $("#cptStats").innerHTML=
+      stat("PGR",(pgr*100).toFixed(1)+"%","强弱差距恢复率")+
+      stat("Q_router",qAt(r).toFixed(3),"路由器质量【示意】")+
+      stat("成本","$"+cost.toFixed(2),"每查询【示意】")+
+      stat("vs 始终强模型",(CS/cost).toFixed(2)+"×","降本倍数（示意曲线）");
+  }
+  $("#cptRatio").oninput=function(){r=this.value/100;renderCpt();};
+  renderCpt();
+
+  /* R2 */
+  const BUD=[256,512,1024,2048,4096,8192];
+  let bi=2;
+  makeCanvas("r2Canvas",(ctx,w,h)=>{
+    ctx.clearRect(0,0,w,h);
+    const pad={l:46,r:16,t:20,b:30},pw=w-pad.l-pad.r,ph=h-pad.t-pad.b;
+    const X=c=>pad.l+c/10*pw, Y=q=>pad.t+(1-(q-0.45)/0.52)*ph;
+    ctx.strokeStyle="rgba(34,49,90,.8)";ctx.lineWidth=1;ctx.fillStyle=C.tx3;ctx.font="10px Consolas,monospace";
+    for(let g=0;g<=4;g++){const q=0.45+g*0.13;const y=Y(q);ctx.beginPath();ctx.moveTo(pad.l,y);ctx.lineTo(w-pad.r,y);ctx.stroke();ctx.textAlign="right";ctx.fillText(q.toFixed(2),pad.l-6,y+3);}
+    for(let c=0;c<=10;c+=2){ctx.textAlign="center";ctx.fillText(c+"",X(c),h-14);}
+    ctx.fillText("成本（卡秒【示意】）→",pad.l+pw/2,h-2);
+    function curve(fn,color,label){
+      ctx.strokeStyle=color;ctx.lineWidth=2.2;ctx.beginPath();
+      BUD.forEach((b,i)=>{const p=fn(b);i?ctx.lineTo(X(p.c),Y(p.q)):ctx.moveTo(X(p.c),Y(p.q));});
+      ctx.stroke();
+      BUD.forEach(b=>{const p=fn(b);ctx.fillStyle=color;ctx.beginPath();ctx.arc(X(p.c),Y(p.q),4,0,Math.PI*2);ctx.fill();});
+      const last=fn(BUD[BUD.length-1]);
+      ctx.fillStyle=color;ctx.font="700 11px 'Microsoft YaHei',sans-serif";ctx.textAlign="left";
+      ctx.fillText(label,X(last.c)-60,Y(last.q)-12);
+    }
+    curve(r2Weak,C.vi,"弱 7B");
+    curve(r2Strong,C.cy,"强 72B");
+    /* selected strong point */
+    const sp=r2Strong(BUD[bi]);
+    ctx.save();ctx.shadowColor=C.cy;ctx.shadowBlur=16;
+    ctx.strokeStyle="#fff";ctx.lineWidth=1.6;
+    ctx.beginPath();ctx.arc(X(sp.c),Y(sp.q),10,0,Math.PI*2);ctx.stroke();ctx.restore();
+    ctx.fillStyle=C.tx;ctx.font="700 10.5px Consolas,monospace";ctx.textAlign="center";
+    ctx.fillText("b="+BUD[bi],X(sp.c),Y(sp.q)-16);
+    /* weak full marker */
+    const wf=r2Weak(8192);
+    ctx.strokeStyle="rgba(248,113,113,.9)";ctx.lineWidth=1.6;ctx.setLineDash([3,3]);
+    ctx.beginPath();ctx.arc(X(wf.c),Y(wf.q),9,0,Math.PI*2);ctx.stroke();ctx.setLineDash([]);
+    ctx.fillStyle=C.rd;ctx.font="10px 'Microsoft YaHei',sans-serif";ctx.textAlign="center";
+    ctx.fillText("弱+全量",X(wf.c),Y(wf.q)+22);
+  });
+  function renderR2(){
+    const s=r2Strong(BUD[bi]),wf=r2Weak(8192);
+    const dq=s.q-wf.q, dc=s.c-wf.c;
+    const v=$("#r2Verdict");
+    if(dq>0&&dc<0){v.innerHTML="<b style='color:var(--gr)'>强+短预算 支配 弱+全量 ✓</b>";}
+    else if(dc<0){v.innerHTML="<b style='color:var(--am)'>成本更低，质量略逊</b>";}
+    else{v.innerHTML="<b style='color:var(--tx2)'>预算拉满，回到单点抽象</b>";}
+    $("#r2Stats").innerHTML=
+      stat("强@"+BUD[bi],s.q.toFixed(2),"q̂ · ĉ "+s.c.toFixed(2)+" 卡秒")+
+      stat("弱@8192",wf.q.toFixed(2),"q̂ · ĉ "+wf.c.toFixed(2)+" 卡秒")+
+      stat("Δ质量",(dq>=0?"+":"")+(dq*100).toFixed(1)+"pp","强短 − 弱全")+
+      stat("Δ成本",(dc>=0?"+":"")+dc.toFixed(2),"卡秒"+(BUD[bi]<=512?" · ⚠ 盯截断率":""));
+  }
+  $("#r2Budget").onchange=function(){bi=BUD.indexOf(parseInt(this.value,10));if(bi<0)bi=2;renderR2();};
+  renderR2();
 })();
 
 /* ============ Ascend stack + paths ============ */
@@ -1504,9 +2281,9 @@ const PRESETS=[
   render();
 })();
 
-/* ============ PD animation + ledger ============ */
+/* ============ PD animation + ledger + loop ============ */
 (function(){
-  const st={phase:"idle",blocks:0,trans:0,tokens:0,tP:0,tD:0,queue:0,hit:false,cacheOn:true,wrong:false,kvValid:true,hasPrev:false,flash:0,doneTimer:0};
+  const st={phase:"idle",blocks:0,trans:0,tokens:0,tP:0,tD:0,queue:0,hit:false,cacheOn:true,wrong:false,kvValid:true,hasPrev:false,flash:0,loop:false,idleAcc:0};
   const TOTAL=8,TOKENS=40;
   function send(same){
     if(st.phase!=="idle")return;
@@ -1517,7 +2294,7 @@ const PRESETS=[
     $("#pdSend").disabled=true;$("#pdSame").disabled=true;
   }
   function finish(){
-    st.phase="idle";st.hasPrev=true;st.kvValid=true;
+    st.phase="idle";st.hasPrev=true;st.kvValid=true;st.idleAcc=0;
     $("#pdSend").disabled=false;$("#pdSame").disabled=false;
     updateLedger();
   }
@@ -1538,7 +2315,6 @@ const PRESETS=[
   makeCanvas("pdCanvas",(ctx,w,h,dt,t)=>{
     ctx.clearRect(0,0,w,h);
     if(st.flash>0)st.flash-=dt;
-    /* state machine */
     if(st.phase==="prefill"){
       st.blocks=Math.min(TOTAL,st.blocks+dt*6);st.tP=st.blocks*0.12;
       if(st.blocks>=TOTAL)st.phase="transfer";
@@ -1550,6 +2326,9 @@ const PRESETS=[
       st.tokens=Math.min(TOKENS,st.tokens+dt*14);st.tD=st.tokens*0.03;
       updateLedger();
       if(st.tokens>=TOKENS)finish();
+    }else if(st.loop){
+      st.idleAcc+=dt;
+      if(st.idleAcc>1.0){send(st.hasPrev);}
     }
     const py=h*0.42, pw=170, ph=110;
     const px=w*0.14, dx=w*0.66;
@@ -1564,19 +2343,16 @@ const PRESETS=[
     }
     box(px,"P 实例 · Prefill","计算密集 · 生成 KV",C.cy);
     box(dx,"D 实例 · Decode","访存密集 · 逐 token 解码",C.vi);
-    /* connector */
     ctx.strokeStyle="rgba(49,69,126,.9)";ctx.lineWidth=3;
     ctx.beginPath();ctx.moveTo(px+pw,py+ph/2);ctx.lineTo(dx,py+ph/2);ctx.stroke();
     ctx.fillStyle=C.tx3;ctx.font="10px Consolas,monospace";ctx.textAlign="center";
     ctx.fillText("Connector（KV 传输，RDMA 视配置）",(px+pw+dx)/2,py+ph/2-12);
-    /* KV blocks in P */
     for(let i=0;i<TOTAL;i++){
       const bx=px+16+(i%4)*36, by=py+58+Math.floor(i/4)*24;
       const filled=i<st.blocks;
       ctx.fillStyle=filled?(st.hit&&i<6?"rgba(74,222,128,.85)":"rgba(55,214,208,.85)"):"rgba(34,49,90,.6)";
       rr(ctx,bx,by,28,16,4);ctx.fill();
     }
-    /* moving blocks */
     if(st.phase==="transfer"){
       for(let i=0;i<Math.floor(st.trans);i++){
         const prog=((st.trans-i)/TOTAL);
@@ -1585,8 +2361,7 @@ const PRESETS=[
         rr(ctx,x-10,py+ph/2-8,20,16,4);ctx.fill();ctx.restore();
       }
     }
-    /* tokens out of D */
-    if(st.phase==="decode"||st.phase==="idle"&&st.tokens>=TOKENS){
+    if(st.phase==="decode"||(st.phase==="idle"&&st.tokens>=TOKENS)){
       const n=Math.floor(st.tokens);
       for(let i=0;i<Math.min(n,14);i++){
         const x=dx+pw+14+(i%7)*16, y=py+30+Math.floor(i/7)*20;
@@ -1595,11 +2370,9 @@ const PRESETS=[
       ctx.fillStyle=C.tx2;ctx.font="10.5px Consolas,monospace";ctx.textAlign="left";
       ctx.fillText("tokens "+Math.floor(st.tokens)+"/"+TOKENS,dx+pw+14,py+ph-8);
     }
-    /* phase label */
     const labels={idle:"待机 · 点「发送请求」",prefill:st.hit?"Prefill（缓存命中，跳过 6/8 块）":"Prefill · 全量生成 KV",transfer:"KV 经 Connector 传输 P → D",decode:"Decode · 逐 token 生成"};
     ctx.fillStyle=st.phase==="idle"?C.tx3:C.cy;ctx.font="700 13px 'Microsoft YaHei',sans-serif";ctx.textAlign="center";
     ctx.fillText(labels[st.phase]||"",w/2,h-16);
-    /* cache badge */
     ctx.textAlign="left";ctx.font="700 11px 'Microsoft YaHei',sans-serif";
     ctx.fillStyle=st.cacheOn?C.gr:C.tx3;
     ctx.fillText("前缀缓存亲和："+(st.cacheOn?"开":"关")+(st.kvValid?"":" · KV 已失效（换模型）"),14,22);
@@ -1616,8 +2389,26 @@ const PRESETS=[
   $("#pdSame").onclick=()=>send(true);
   $("#pdSwitch").onclick=()=>{st.kvValid=false;st.hasPrev=false;st.flash=1.6;};
   $("#pdCache").onclick=function(){st.cacheOn=!st.cacheOn;this.classList.toggle("on",st.cacheOn);this.textContent="前缀缓存亲和："+(st.cacheOn?"开":"关");};
+  $("#pdLoop").onclick=function(){st.loop=!st.loop;this.classList.toggle("on",st.loop);this.textContent="连续流量："+(st.loop?"开":"关");};
   $("#pdWrong").onclick=function(){st.wrong=!st.wrong;this.classList.toggle("on",st.wrong);this.textContent="错误记账演示："+(st.wrong?"开":"关");updateLedger();};
   updateLedger();
+})();
+
+/* ============ cold-start stepper ============ */
+(function(){
+  const DESC=[
+    "<b>① 探针离线评测：</b>用覆盖领域、难度、长度和风险的探针表做离线评测。GraphRouter 的少量交互边与 IRT 的冷启动估计能减少训练成本，但<b>不能替代安全、质量与吞吐验收</b>。",
+    "<b>② Shadow：</b>新模型/新策略只打分不改流量；记录候选分、pick-flip、P95/P99 路由开销、异常与回退率。无高危决策、开销在预算内、结果可复现才放行。",
+    "<b>③ 小流量 A/B：</b>同时间段随机分流；固定模型/引擎/策略版本；同时看质量、E2E、卡秒、缓存命中与错误率。质量非劣且收益覆盖新增开销。",
+    "<b>④ 样本量/置信达标：</b>配对 bootstrap 置信区间排除零增益；增益覆盖标注+信号+网关全成本；回滚演练通过。界值与灰度时长实验前冻结，不能看到结果再调。",
+    "<b>⑤ 并入主策略：</b>达标后才并入。在线更新仍默认冻结——离策略评估与 shadow 合格后才限量开启，异常自动回到最近稳定版本。"
+  ];
+  function show(i){$("#csDesc").innerHTML=DESC[i];}
+  $$("[data-cs]").forEach(b=>b.onclick=()=>{
+    $$("[data-cs]").forEach(x=>x.classList.toggle("sel",x===b));
+    show(+b.dataset.cs);
+  });
+  show(0);
 })();
 
 /* ============ roadmap + scenarios ============ */
