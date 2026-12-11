@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>语言路由：资产分层、统一重测与工程落地 · 汇报演示</title>
+<!--
+  汇报演示版（单文件自包含，无外部依赖，离线双击打开）
+  依据：09_语言路由总报告_资产分层与统一重测.md v1.0 · arXiv 2601.07206v1
+  操作：← → 空格 翻页 · Home/End 首末页 · N 显示讲者备注 · F 全屏 · P 打印
+  论文数字标【原文】；推演与示意标【推演】/【示意】，非实测。
+-->
+<style>
+:root{
+  color-scheme: light dark;
+  --bg:#f5f5f7; --card:#ffffff; --panel:#f5f5f7;
+  --line:rgba(0,0,0,.08); --line2:rgba(0,0,0,.14);
+  --tx:#1d1d1f; --tx2:#515154; --tx3:#86868b;
+  --cy:#0071e3; --vi:#af52de; --am:#ff9500; --gr:#34c759; --rd:#ff3b30; --bl:#0a84ff;
+  --mono:"SF Mono",ui-monospace,"Cascadia Code","Consolas",monospace;
+  --math:"Cambria Math","STIX Two Math","Times New Roman",serif;
+  --shadow:0 1px 2px rgba(0,0,0,.04), 0 8px 24px rgba(0,0,0,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#000000; --card:#1c1c1e; --panel:#2c2c2e;
+    --line:rgba(255,255,255,.10); --line2:rgba(255,255,255,.18);
+    --tx:#f5f5f7; --tx2:#a1a1a6; --tx3:#86868b;
+    --cy:#0a84ff; --vi:#bf5af2; --am:#ff9f0a; --gr:#30d158; --rd:#ff453a; --bl:#64d2ff;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.5);
+  }
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;overflow:hidden}
+body{
+  background:var(--bg);color:var(--tx);
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Helvetica Neue","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased;letter-spacing:-.01em;
+}
+#stage{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+#deck{width:1280px;height:720px;position:relative;transform-origin:center center}
+.slide{
+  position:absolute;inset:0;display:none;flex-direction:column;justify-content:center;
+  padding:72px 88px;background:var(--bg);
+}
+.slide.on{display:flex}
+.kicker{font-size:15px;letter-spacing:.08em;color:var(--cy);font-weight:600;text-transform:uppercase;margin-bottom:14px}
+h1{font-size:64px;line-height:1.08;font-weight:700;letter-spacing:-.03em}
+h2{font-size:44px;line-height:1.14;font-weight:700;letter-spacing:-.022em;margin-bottom:26px}
+h3{font-size:26px;font-weight:600;letter-spacing:-.015em;margin-bottom:12px}
+.sub{font-size:22px;color:var(--tx2);line-height:1.55;margin-top:18px;max-width:920px}
+.lead{font-size:20px;color:var(--tx2);line-height:1.65;max-width:980px}
+ul{list-style:none;margin-top:8px}
+li{font-size:21px;line-height:1.6;color:var(--tx2);padding-left:26px;position:relative;margin-bottom:14px}
+li::before{content:"";position:absolute;left:6px;top:13px;width:7px;height:7px;border-radius:50%;background:var(--cy)}
+li b,li strong{color:var(--tx);font-weight:600}
+li.r::before{background:var(--rd)} li.a::before{background:var(--am)} li.g::before{background:var(--gr)} li.v::before{background:var(--vi)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:10px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;box-shadow:var(--shadow)}
+.card .t{font-size:13px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;color:var(--cy);margin-bottom:10px}
+.card .t.am{color:var(--am)} .card .t.rd{color:var(--rd)} .card .t.vi{color:var(--vi)} .card .t.gr{color:var(--gr)}
+.card .b{font-size:18px;line-height:1.6;color:var(--tx2)}
+.card .b b{color:var(--tx);font-weight:600}
+.card .n{font-family:var(--mono);font-size:34px;font-weight:600;color:var(--cy);margin-bottom:6px;font-variant-numeric:tabular-nums}
+.card .n.am{color:var(--am)} .card .n.rd{color:var(--rd)} .card .n.gr{color:var(--gr)} .card .n.vi{color:var(--vi)}
+table{width:100%;border-collapse:collapse;font-size:17px;margin-top:8px}
+th{text-align:left;padding:12px 14px;background:var(--panel);color:var(--tx);border-bottom:1px solid var(--line);font-weight:600;font-size:15px;white-space:nowrap}
+td{padding:11px 14px;border-bottom:1px solid var(--line);color:var(--tx2);line-height:1.5;vertical-align:top}
+tr:last-child td{border-bottom:none}
+td b{color:var(--tx);font-weight:600}
+.tag{display:inline-block;font-size:13px;padding:3px 10px;border-radius:999px;background:var(--panel);border:1px solid var(--line);color:var(--tx2);margin-right:6px}
+.tag.hot{border-color:color-mix(in srgb,var(--cy) 40%,transparent);color:var(--cy);background:color-mix(in srgb,var(--cy) 8%,transparent)}
+.formula{font-family:var(--math);font-size:30px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 26px;text-align:center;margin:18px 0;color:var(--tx);box-shadow:var(--shadow)}
+.formula .op{color:var(--cy);padding:0 4px}
+.callout{border:1px solid color-mix(in srgb,var(--am) 35%,transparent);background:color-mix(in srgb,var(--am) 7%,transparent);border-radius:14px;padding:16px 20px;font-size:18px;line-height:1.6;color:var(--tx2);margin-top:14px}
+.callout b{color:var(--am)}
+.callout.rd{border-color:color-mix(in srgb,var(--rd) 35%,transparent);background:color-mix(in srgb,var(--rd) 7%,transparent)} .callout.rd b{color:var(--rd)}
+.callout.cy{border-color:color-mix(in srgb,var(--cy) 30%,transparent);background:color-mix(in srgb,var(--cy) 6%,transparent)} .callout.cy b{color:var(--cy)}
+.mini{font-size:14px;color:var(--tx3);line-height:1.6;margin-top:12px}
+.src{position:absolute;left:88px;bottom:34px;font-size:13px;color:var(--tx3)}
+.pageno{position:absolute;right:88px;bottom:34px;font-size:13px;color:var(--tx3);font-family:var(--mono)}
+.notes{display:none;position:absolute;left:0;right:0;bottom:0;max-height:46%;overflow:auto;
+  background:var(--card);border-top:2px solid var(--cy);padding:18px 88px 22px;font-size:15px;line-height:1.7;color:var(--tx2);z-index:5}
+body.shownotes .slide.on .notes{display:block}
+.notes b{color:var(--tx);font-weight:600}
+#bar{position:fixed;top:0;left:0;height:3px;background:var(--cy);transition:width .25s cubic-bezier(.25,.8,.25,1);z-index:20}
+#hint{position:fixed;right:18px;bottom:14px;font-size:12px;color:var(--tx3);z-index:20;font-family:var(--mono)}
+.cover{justify-content:center;align-items:flex-start}
+.cover .sub{margin-top:26px}
+.cover .meta{margin-top:44px;font-size:15px;color:var(--tx3);line-height:1.8}
+@media print{
+  html,body{overflow:visible;height:auto}
+  #stage{position:static;display:block}
+  #deck{width:100%;height:auto;transform:none!important}
+  .slide{display:flex!important;position:relative;page-break-after:always;height:720px;border-bottom:1px solid var(--line)}
+  .notes{display:block!important;position:static;max-height:none;border-top:1px solid var(--line);margin-top:20px}
+  #bar,#hint{display:none}
+}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<div id="stage"><div id="deck">
+
+<!-- ============ 1 封面 ============ -->
+<section class="slide cover on">
+  <div class="kicker">技术汇报 · 2026-12</div>
+  <h1>语言路由：<br>资产分层、统一重测<br>与工程落地</h1>
+  <div class="sub">六篇论文该怎么读 · LLMRouterBench 怎么判 · 昇腾上怎么装</div>
+  <div class="meta">
+    依据：09 语言路由总报告 v1.0（合成 07 技术报告 v1.3 与 arXiv 2601.07206v1）<br>
+    交互版：presentation/language-routing/index-3.html　·　讲义：同目录 演讲讲义.md
+  </div>
+  <div class="notes"><b>开场（约 1 分钟）。</b>这次汇报讲三件事：六篇路由论文到底该怎么读、2026 年的统一重测给它们定了什么价、以及在昇腾上落地要改写什么。全部结论可以回溯到 09 报告与论文原文；推演部分会明确标注。交互版页面里每个机制都能动手试，讲到对应处我会切过去演示。</div>
+</section>
+
+<!-- ============ 2 一页结论 ============ -->
+<section class="slide">
+  <div class="kicker">一页结论</div>
+  <h2>五条，按顺序读</h2>
+  <ul>
+    <li><b>路由是带约束的效用决策，不是分类。</b>目标函数 g(x)=argmax[q̂−λĉ−μl̂]，难点在质量不可观测、成本随输出长度浮动、上线后分布漂移。</li>
+    <li><b>六篇按资产分层读，不按分数排。</b>容器 → 方法论 → 变更成本 → 闭环 → 解释 → 表示。选型问的是缺哪类资产。</li>
+    <li><b>统一重测把「算法更准」整体削弱。</b>头部方法相近、免训练也能进头部、骨干嵌入影响有限、池扩大收益递减。</li>
+    <li><b>收益上限在数据里，有两次独立实证。</b>CARROT 在 RouterBench 上的随机强模型基线无增益；LLMRouterBench 报告商业路由 −24.7%。</li>
+    <li><b>工程顺序是观测 → 静态 → 学习 → 在线，不能跳级。</b>价值不在稳，在可归因。</li>
+  </ul>
+  <div class="notes"><b>这页是全场的锚（约 2 分钟）。</b>如果听众只记一件事，记第 4 条：先量头空间再上算法。第 2 条是这次相对 07 报告最大的口径变化——从"补洞链"改成"资产分层"，理由在第 3 条。第 3 条的四个事实都来自 arXiv 2601.07206 的统一重测，后面第 12–15 页会展开。</div>
+</section>
+
+<!-- ============ 3 问题定义 ============ -->
+<section class="slide">
+  <div class="kicker">问题定义</div>
+  <h2>路由在优化什么</h2>
+  <div class="formula">g(x) = argmax<sub>a∈𝒜(x)</sub> [ <b>q̂</b>(x,a) − λ·<b>ĉ</b>(x,a) − μ·<b>l̂</b>(x,a) ]</div>
+  <div class="grid3">
+    <div class="card"><div class="t">困难一</div><div class="b"><b>质量不可直接观测</b><br>要真跑一遍才知道对错，全量采集＝每条查询跑遍模型池。</div></div>
+    <div class="card"><div class="t am">困难二</div><div class="b"><b>成本不是常量</b><br>推理模型让成本随输出长度剧烈变化，「选弱模型省钱」不再成立。</div></div>
+    <div class="card"><div class="t rd">困难三</div><div class="b"><b>分布会漂移</b><br>历史答对矩阵一过期，路由器就系统性失准。</div></div>
+  </div>
+  <div class="mini">动作 a=(模型 m, 预算 b, 实例 i)；λ、μ 是把成本与时延换算到质量量纲的兑换率，不是可跨数据集复用的无量纲权重。</div>
+  <div class="notes"><b>约 2 分钟。</b>把路由当分类器会在三处连续失手：质量不可观测、成本非定值、分布会漂移。六篇论文的差别，主要在「怎么估 q」「怎么省标注」「怎么跟漂移」。运维更常用约束形式——质量不低于 Qmin、尾时延不超 SLO 的前提下最小化成本——加权形式与约束形式在离散池上不能保证一一对应，落地时直接校验约束形式。</div>
+</section>
+
+<!-- ============ 4 立项闸门 ============ -->
+<section class="slide">
+  <div class="kicker">立项闸门</div>
+  <h2>上路由器之前，先量头空间</h2>
+  <div class="formula">ΔQ<sub>oracle</sub> = 事后全知选择 − 最强单模型</div>
+  <div class="grid2">
+    <div class="card">
+      <div class="t">四类简单基线</div>
+      <div class="b">最强单模型 · 始终最便宜 · 随机分配给若干强模型 · 静态规则<br><span class="mini">立项门槛：四类都有稳定增益，且在时间外/领域外留出集仍成立，配对 bootstrap 区间排除零增益，增益覆盖标注＋信号＋网关开销。</span></div>
+    </div>
+    <div class="card">
+      <div class="t rd">两次独立实证</div>
+      <div class="b"><b>CARROT</b>【原文】：RouterBench 上预测式路由相对成本匹配的随机强模型基线几乎无增益。<br><b>LLMRouterBench</b>【原文】：商业路由 OpenRouter 相对 Best Single <b>−24.7%</b>。</div>
+    </div>
+  </div>
+  <div class="callout"><b>顺序反了就是白干。</b>先挑算法、再找数据、最后发现模型池根本没有互补性——投入全部沉没，还得出「路由没用」的错误结论。</div>
+  <div class="notes"><b>约 2 分钟。</b>ΔQ_oracle 是事后全知选择相对最强单模型的质量头空间，它回答「最好情况下能拿到多少」，简单基线回答「不投入能拿到多少」。两者之差覆盖不了标注、信号与网关开销时，正确决策是不做，或只做静态价差路由。两次实证年份、基准、模型池都不同，却指向同一件事，所以这不是一家之言。头空间实验室在交互版第 3 页，可以点观测矩阵亲手算。</div>
+</section>
+
+<!-- ============ 5 资产分层总览 ============ -->
+<section class="slide">
+  <div class="kicker">六篇论文</div>
+  <h2>按资产分层读，不按分数排</h2>
+  <table>
+    <tr><th>资产层</th><th>论文</th><th>交出的资产</th><th>被削弱的卖点</th></tr>
+    <tr><td><b>容器层</b></td><td>vLLM Semantic Router</td><td>信号–决策–插件骨架；布尔 DSL 可版本化/可灰度/可回滚</td><td>—（重测未覆盖，但商业路由负增益反向抬高其价值）</td></tr>
+    <tr><td><b>方法论层</b></td><td>CARROT</td><td>立项闸门量法；Φ̂ 风险矩阵「越低越好」口径；换 μ 不重训</td><td>plug-in 的精度收益</td></tr>
+    <tr><td><b>变更成本层</b></td><td>GraphRouter</td><td>80 条探针 inductive 接入，不重训已训练 GNN</td><td>图结构带来的精度提升</td></tr>
+    <tr><td><b>闭环层</b></td><td>OrcaRouter</td><td>四项奖励（三项系统面）；离线闭式预热；只更新被选臂</td><td>RouterArena 的 S 分（榜单口径）</td></tr>
+    <tr><td><b>解释层</b></td><td>IRT-Router</td><td>能力谱 θ × 难度 b，可画图审计；新查询嵌入 warm-up</td><td>决策精度（未见 LLM 接入 ACC 0.67）</td></tr>
+    <tr><td><b>表示层</b></td><td>RouterDC</td><td>top-K₊ / bottom-K₋ 多标签监督构造；查询簇无监督聚类</td><td>表示学习壁垒（嵌入影响有限、免训练可进头部）</td></tr>
+  </table>
+  <div class="mini">07 报告按「补洞链」排（表示→结构→解释→统计→更新→容器），那是能力完备性视角；本报告按资产排，因为统一重测动摇了「每一环都带来增量精度」这个隐含假设。</div>
+  <div class="notes"><b>约 2 分钟。</b>前两层不受重测影响，因为它们决定「能不能改、能不能退、值不值得上」。第三、四层的价值来自成本而非精度。后两层的定位要下调：解释层从决策器退为审计器，表示层从默认起点退为数据侧技巧。这张表是全场最重要的一页，后面六页逐篇展开。</div>
+</section>
+
+<!-- ============ 6 vLLM SR ============ -->
+<section class="slide">
+  <div class="kicker">容器层</div>
+  <h2>vLLM Semantic Router：唯一生态级资产</h2>
+  <div class="grid2">
+    <div class="card">
+      <div class="t">可取点</div>
+      <div class="b">决策层的<b>强类型布尔 DSL</b>：可版本化、可灰度、可回滚。<br>13 类信号的<b>延迟分层</b>：关键词中位 &lt;0.1ms / p99 &lt;0.5ms；mmBERT-32K 在 8K token 上 CPU 9,656ms → GPU 237ms【原文】。</div>
+    </div>
+    <div class="card">
+      <div class="t rd">硬边界</div>
+      <div class="b">规则与 DSL 要人维护，池变策略要跟着改；<br>HaluGate 的 Detector 与 NLI 抬高尾时延，应按请求价值门控；<br>关键信号失准会带偏整条链；<br>它给骨架，不给「该用哪个算法」。</div>
+    </div>
+  </div>
+  <div class="callout cy"><b>为什么价值上升。</b>商业路由 OpenRouter 相对 Best Single 为 −24.7%，且用平台自有池、不可配置【原文】。工程含义是<b>不要把选模交给黑盒</b>——自持信号与决策层，才能把其他资产装进去，出事也能退回上一版。</div>
+  <div class="src">vLLM Semantic Router：arXiv 2603.04444（2026）· 前身 arXiv 2510.08731（NeurIPS 2025 Workshop）</div>
+  <div class="notes"><b>约 2 分钟。</b>注意 13 类信号不能统称「全部亚毫秒」——从亚毫秒启发式到神经网络信号都有。HaluGate 是 Sentinel→Detector→NLI 三阶段：非事实性查询（论文说 40–60%）直接跳过复核；NLI 区分 contradiction（确凿幻觉）与 neutral（仅无支撑），对应 block / header / body / none 四种动作。数字出处要分清：+10.24pp 来自前身论文，不是 2026 系统报告。</div>
+</section>
+
+<!-- ============ 7 CARROT ============ -->
+<section class="slide">
+  <div class="kicker">方法论层</div>
+  <h2>CARROT：反直觉结论比算法更值钱</h2>
+  <div class="grid2">
+    <div class="card">
+      <div class="t">可取点</div>
+      <div class="b"><b>立项闸门</b>：RouterBench 上预测式路由相对成本匹配的随机强模型基线几乎无增益【原文】。<br><b>口径资产</b>：Φ̂ 风险矩阵所有指标<b>越低越好</b>（准确率须先转 1−acc）；估计的是 Φ 不是固定权重的路由器，换 μ 只重算 argmin；保留原始 token 与质量时，价格变化只重算价格列。</div>
+    </div>
+    <div class="card">
+      <div class="t rd">硬边界</div>
+      <div class="b">全信息采集比只采对错更贵；<br>速率保证依赖 Hölder 平滑与 margin 假设，是上下界<b>匹配</b>而非无条件精确达到下界；<br>μ 与「降本 30%」没有一一映射。</div>
+    </div>
+  </div>
+  <div class="callout"><b>昇腾上的直接对应。</b>「美元换卡秒」正是同一种变更——保留原始 token 与质量，成本列换算即可，不必重训 Φ̂。</div>
+  <div class="src">CARROT：arXiv 2502.03261（2025）· SPROUT：14 模型 × 约 4.5 万 prompt × 6 基准</div>
+  <div class="notes"><b>约 2 分钟。</b>它的 plug-in 精度收益可以放下，但「先量头空间」这条方法论不能放。Φ̂ 的条件期望 E[Y|X] 是随查询变的——交互版 CARROT 节可以切换三个示意查询，看到 argmin 随之改变，这才是「学的是 Φ(X) 而不是某个固定权重的路由器」的直观含义。数字口径：GPT-4o 30% 成本下各基准持平或更优。</div>
+</section>
+
+<!-- ============ 8 GraphRouter ============ -->
+<section class="slide">
+  <div class="kicker">变更成本层</div>
+  <h2>GraphRouter：解决的是变更成本，不是精度</h2>
+  <div class="grid2">
+    <div class="card">
+      <div class="t">可取点</div>
+      <div class="b">inductive few-shot：新 LLM 用训练集均匀抽出的 <b>80 条查询交互</b>＋能力/价格描述编码，作为新节点与交互边接入，<b>不重训已训练的 GNN</b>【原文】。<br>在「模型池按月上线」的环境里，这是六篇里唯一直接降低加模型边际成本的机制。</div>
+    </div>
+    <div class="card">
+      <div class="t rd">硬边界</div>
+      <div class="b">依赖任务标签，开放域新任务要先建节点；<br>图规模随查询与模型增长，训练成本高于纯嵌入；<br>不直接建模 token 预算；<br>80 条是论文设置，不是通用保证。</div>
+    </div>
+  </div>
+  <div class="callout cy"><b>为什么不能按精度卖。</b>统一重测里 GraphRouter 的 AvgAcc 为 70.29，属于头部但与 EmbedLLM（71.24）、Avengers（71.94）相近；换骨干嵌入后为 69.60 / 68.05 / 70.29，几乎不动【原文】。图结构没有带来可观的精度溢价——溢价在接入成本上。</div>
+  <div class="src">GraphRouter：arXiv 2410.03834（ICLR 2025）· 三种性能—成本设置下综合 Reward 至少领先基线 12.3%</div>
+  <div class="notes"><b>约 2 分钟。</b>交互版里可以点「接入新模型」看探针路径接入、EdgePred 的 argmax 重新计算——注意接入后是重新前向改变 argmax，不是改标签；面板会标出「预测 ≠ 标签」的查询，那是 EdgePred 的真实误差。再点「全量重训」看 RouterDC 式对照。</div>
+</section>
+
+<!-- ============ 9 OrcaRouter ============ -->
+<section class="slide">
+  <div class="kicker">闭环层</div>
+  <h2>OrcaRouter：奖励设计是现成的三目标模板</h2>
+  <div class="formula">r<sub>t</sub> = w<sub>q</sub>·g<sub>t</sub> − w<sub>c</sub>·c̃<sub>t</sub> − w<sub>ℓ</sub>·ℓ̃<sub>t</sub> − p<sub>t</sub></div>
+  <div class="grid2">
+    <div class="card">
+      <div class="t">可取点</div>
+      <div class="b">四项奖励里<b>三项是系统面信号</b>（成本、时延、运维惩罚）；<br>离线用全信息奖励矩阵的<b>闭式解</b>一次算所有臂；<br>在线<b>只更新被选中的臂</b>，可冻结也可续。<br>上下文 424 维＝40 词法 + 384 MiniLM【原文】。</div>
+    </div>
+    <div class="card">
+      <div class="t rd">硬边界</div>
+      <div class="b">pick-flip <b>16.7%</b>，加 0.02 平手规则降到 <b>2.4%</b>，代价是掉 0.86 分【原文】；<br>奖励权重人工设定，权重漂移＝策略漂移；<br>线上只有超时/限流/格式失败时，只能可靠学运维项，<b>不能无偏更新质量项</b>。</div>
+    </div>
+  </div>
+  <div class="callout"><b>与时延轴接上。</b>LLMRouterBench 指出目前没有方法显式优化性能-成本-时延三目标【原文】——Orca 的奖励结构正好是这条线的现成模板。</div>
+  <div class="src">OrcaRouter：arXiv 2605.30736（2026）· RouterArena 提交 S=72.08（榜单分，非准确率）</div>
+  <div class="notes"><b>约 2 分钟。</b>三种部署模式要分清：自适应 LinUCB、冻结利用（θ̂ 固定、α=0，仍按 argmax θ̂ᵀx 选臂）、固定臂基线（论文的 hard-coded 消融）。S=72.08 是榜单分不是准确率，相对固定臂的 +1.77 还伴随十倍榜单成本。交互版里开「分布漂移」再开「在线更新」，能看到 Orca 的价值只在漂移时体现。</div>
+</section>
+
+<!-- ============ 10 IRT-Router ============ -->
+<section class="slide">
+  <div class="kicker">解释层</div>
+  <h2>IRT-Router：采购与合规的通行证</h2>
+  <div class="formula">P̂(q, M) = σ( <b>a<sub>q</sub></b><sup>⊤</sup><b>θ<sub>M</sub></b> − <b>b<sub>q</sub></b> )</div>
+  <div class="grid2">
+    <div class="card">
+      <div class="t">可取点</div>
+      <div class="b">能力谱 θ × 难度 b 可<b>画图审计</b>，回答「为什么这个行业模型该上 32B 而不是 72B」；<br>新查询冷启动 warm-up 作用于<b>输入嵌入</b>：e<sub>q</sub> ← (1−λ)e<sub>q</sub> + λe<sub>q</sub><sup>warm</sup>，再由已训练 W<sub>a</sub>,W<sub>b</sub> 算难度——<b>不是</b>直接借邻居的 a/b 参数。</div>
+    </div>
+    <div class="card">
+      <div class="t rd">硬边界</div>
+      <div class="b"><b>单调性假设</b>对专长型小模型不成立——而「专精位」恰恰是当前生态最看重的；<br>引入未见 LLM 时路由 ACC 仅 <b>0.67</b>，作者自认泛化不足；<br>成本按输出定价近似为常数，不看实际 token 数。</div>
+    </div>
+  </div>
+  <div class="callout cy"><b>定位。</b>不必用它做最终决策，但很适合做「选型评审报告」与「路由决策日志」的解释器。统一重测几乎不奖励可解释性——它的价值来自评审流程，不来自榜单。</div>
+  <div class="src">IRT-Router：ACL 2025 Long pp.15629–15644 · arXiv 2506.01048</div>
+  <div class="notes"><b>约 2 分钟。</b>交互版里点热图任意格子，看逐题难度 b_q 与能力谱；「代码专精 7B」在代码题上会反超 Pro 72B——那格才是真正违反单调性的地方。warm-up 演示的是嵌入混合（一次性，不退火），不是把邻居的难度参数借过来。这两个点之前在页面上是画错的，已修。</div>
+</section>
+
+<!-- ============ 11 RouterDC ============ -->
+<section class="slide">
+  <div class="kicker">表示层</div>
+  <h2>RouterDC：只取数据侧技巧</h2>
+  <div class="grid2">
+    <div class="card">
+      <div class="t">可取点</div>
+      <div class="b">正例不是「所有答对模型」，而是<b>得分最高的 top-K₊</b>（实验 K₊=3）；负例取 bottom-K₋ 且<b>判分 s &lt; 0.5</b>；<br>q↔q 项用预训练嵌入经 t-SNE+k-means 做<b>无监督聚类</b>（不用模型偏好标签）。<br>本质是「别把『哪些也行』的监督丢掉」。</div>
+    </div>
+    <div class="card">
+      <div class="t rd">硬边界</div>
+      <div class="b"><b>换模型必须重训</b>——它把模型固定成了嵌入参数，这正是 GraphRouter 要解决的结构问题；<br>对判分质量敏感（判错＝标签错）；<br>只建模单轮，不建模输出预算。</div>
+    </div>
+  </div>
+  <div class="src">RouterDC：arXiv 2409.19886（NeurIPS 2024）· 相对最佳单体 ID +2.76pp / OOD +1.90pp</div>
+  <div class="notes"><b>约 2 分钟。</b>交互版里可以拖查询点看双对比的拉/推箭头，切「单标签对照」看步进轨迹与损失读数真的变化（之前是空对照，只换标签）。注意正负例是按判分 s 选的，不是按路由分 cos——用 cos 选会变成自证循环。λ 取论文设置 1。+2.76pp 的口径是相对最佳单体模型平均准确率，不是对所有路由基线的统一增幅。</div>
+</section>
+
+<!-- ============ 12 LLMRouterBench 是什么 ============ -->
+<section class="slide">
+  <div class="kicker">统一重测 · 独立一篇</div>
+  <h2>LLMRouterBench：把六篇放回同一坐标系</h2>
+  <div class="grid3">
+    <div class="card"><div class="n">21 × 33</div><div class="b">数据集 × 模型<br><span class="mini">400K+ 实例 · 23,945 prompt · ≈1.8B token</span></div></div>
+    <div class="card"><div class="n am">10</div><div class="b">路由基线<br><span class="mini">9 个有开源实现 + OpenRouter</span></div></div>
+    <div class="card"><div class="n vi">$2,771</div><div class="b">API 成本<br><span class="mini">+ 1K GPU 小时（A800）；约 $500 用于 LLM 判分</span></div></div>
+  </div>
+  <table style="margin-top:18px">
+    <tr><th></th><th>性能导向</th><th>性能-成本</th></tr>
+    <tr><td><b>模型池</b></td><td>20 个 ~7B 轻量模型</td><td>13 个旗舰模型（8 家供应商）</td></tr>
+    <tr><td><b>数据集</b></td><td>15 个</td><td>10 个</td></tr>
+    <tr><td><b>规模</b></td><td>11,480 prompt / 229,600 实例 / 745.0M token</td><td>12,446 prompt / 161,520 实例 / 1,030.3M token</td></tr>
+    <tr><td><b>基线</b></td><td>RouterDC · EmbedLLM · MODEL-SAT · GraphRouter · Avengers</td><td>HybridLLM · FrugalGPT · RouteLLM · GraphRouter · Avengers-Pro · OpenRouter</td></tr>
+  </table>
+  <div class="mini">三模块：Collector（统一 API、缓存/重试/成本追踪）· Evaluator（数据集专属判分）· Adaptor（转算法专属输入、固定 seed 切分）。70/30 切分，5 个随机种子取平均。</div>
+  <div class="src">arXiv 2601.07206v1（2026-01-12，CC BY 4.0）· github.com/ynulihao/LLMRouterBench</div>
+  <div class="notes"><b>约 2 分钟。</b>与既有基准的差别：RouterBench（8 数据集/3 基线/仅性能-成本）、EmbedLLM（10/1）、RouterEval（12/4）、FusionFactory（14/5）、RouterArena（23/0，把路由系统当黑盒）。LLMRouterBench 是唯一同时支持两种范式、统一模型池、10 个基线并公开数据的。边界也要说清：不含垂直领域、超长上下文与多模态；时延分析是近似的。</div>
+</section>
+
+<!-- ============ 13 指标体系 ============ -->
+<section class="slide">
+  <div class="kicker">统一重测 · 指标</div>
+  <h2>三基线与五个指标</h2>
+  <div class="grid3">
+    <div class="card"><div class="t">ℛ Random</div><div class="b">逐实例随机选模型<br><span class="mini">下界</span></div></div>
+    <div class="card"><div class="t am">ℬ Best Single</div><div class="b">事后选平均准确率最高的单模型<br><span class="mini">Qwen3-8B · 68.01%</span></div></div>
+    <div class="card"><div class="t gr">𝒪 Oracle</div><div class="b">逐实例选一个能答对的模型<br><span class="mini">多个都答对时取成本最低 · 91.64%</span></div></div>
+  </div>
+  <div class="formula" style="font-size:24px">Gain@b = mean<sub>d</sub>( Acc(a,d)/Acc(b,d) − 1 )　·　Gap@𝒪 = mean<sub>d</sub>( 1 − Acc(a,d)/Acc(𝒪,d) )</div>
+  <ul>
+    <li><b>PerfGain</b> = AvgAcc(θ*)/AvgAcc(ℬ) − 1，θ* 是忽略成本的最高准确率配置。</li>
+    <li><b>CostSave</b> = 1 − Cost(θ†)/Cost(ℬ)，θ† 是不劣于 ℬ 的最省钱配置。</li>
+    <li><b>ParetoDist</b> = 配置族到前沿的平均归一化 L1 距离，越小越贴前沿。</li>
+  </ul>
+  <div class="src">指标定义见论文 §3.4 · 交互版评估实验室的实现已按数据集取平均，与公式一致</div>
+  <div class="notes"><b>约 2 分钟。</b>Oracle 多个都答对时取成本最低者——这条细节决定了 CostSave 的口径。指标定义在论文 §3.4；交互版的评估实验室实现已按数据集取平均，与公式一致。这是页面审查中发现并修掉的一个口径错误。</div>
+</section>
+
+<!-- ============ 14 六大发现 ============ -->
+<section class="slide">
+  <div class="kicker">统一重测 · 发现</div>
+  <h2>六条发现，四条在削弱「算法更准」</h2>
+  <ul>
+    <li class="g"><b>互补性成立</b>，没有单模型通吃：数学常由 Intern-S1-mini / Qwen3-8B 领先，代码由 Qwen-Coder / Fin-R1，逻辑与情感各有其主。</li>
+    <li class="a"><b>头部方法相近，而且可以免训练。</b>EmbedLLM、GraphRouter、MODEL-SAT、Avengers 在四项指标上相近；Avengers 靠聚类、<b>不需要神经网络训练</b>。它们接近 Dataset Oracle（73.10），说明大量收益来自<b>粗粒度领域结构</b>，不是精细决策边界。</li>
+    <li class="r"><b>与 Oracle 的差距仍大，主因是 model-recall failure。</b>在「至多三个专家答对」的 <b>410 条</b>（占测试集 <b>11.9%</b>）上，Avengers 与 EmbedLLM 只有 <b>24.6%</b> 与 <b>23.2%</b>。</li>
+    <li class="v"><b>骨干嵌入影响有限。</b>把 gte-Qwen2-7B-instruct 换成 nli-bert-base 或 all-MiniLM-L6-v2（22.7M），GraphRouter / EmbedLLM / Avengers 的 AvgAcc 几乎不动。</li>
+    <li class="a"><b>池扩大收益递减，精选子集更好。</b>按平均准确率选 top-k 持续优于随机选择——<b>精心策展可以胜过单纯扩池</b>。</li>
+    <li class="g"><b>时延是第三条轴。</b>τ²-Bench 上 Qwen3-Thinking 与 GLM-4.6 性能成本相近，时延却差 <b>262.1s vs 32.4s</b>；目前没有方法显式优化三目标。</li>
+  </ul>
+  <div class="src">arXiv 2601.07206v1 §4.2 · 性能-成本设置：头部方法最高 +4% AvgAcc、最高 31.7% 成本节省；Avengers-Pro 近乎支配 Pareto 前沿</div>
+  <div class="notes"><b>约 3 分钟，这是全场的转折点。</b>第 2、4、5 条直接削弱「算法更准」的溢价：头部相近、免训练可进头部、嵌入影响有限、扩池收益递减。第 3 条是唯一指向「还有大量可挖」的发现，而且论文给的方向是改进不确定性或难度估计、或显式提升稀有专家召回——这正好是后面机制注入推演里 IRT 那一格。第 6 条给 Orca 的三目标奖励提供了落点。性能-成本设置的补充：OpenRouter −24.7%，二元路由（HybridLLM、FrugalGPT）在保住 Best Single 准确率的同时换成本很吃力。</div>
+</section>
+
+<!-- ============ 15 裁判映射 ============ -->
+<section class="slide">
+  <div class="kicker">统一重测 · 裁判</div>
+  <h2>统一重测没有推翻六篇，它重新给六篇定了价</h2>
+  <table>
+    <tr><th>六篇</th><th>是否被重测</th><th>裁判结论</th><th>对口径的影响</th></tr>
+    <tr><td><b>RouterDC</b></td><td>是</td><td>AvgAcc 61.33，<b>低于</b> Best Single 68.01</td><td>表示层精度价值下调；「默认起点」定位撤销</td></tr>
+    <tr><td><b>GraphRouter</b></td><td>是</td><td>70.29，头部之一；换骨干几乎不动</td><td>精度不构成壁垒；价值改写为<b>变更成本</b></td></tr>
+    <tr><td><b>IRT-Router</b></td><td>否</td><td>—</td><td>解释层不受裁判影响，属评审刚需</td></tr>
+    <tr><td><b>CARROT</b></td><td>否</td><td>其「随机强模型基线无增益」与 OpenRouter −24.7% 互为印证</td><td>方法论层价值上调</td></tr>
+    <tr><td><b>OrcaRouter</b></td><td>否</td><td>—</td><td>闭环层按工程价值保留；三目标奖励与论文时延轴同向</td></tr>
+    <tr><td><b>vLLM SR</b></td><td>否</td><td>但商业黑盒路由为负增益</td><td>容器层价值上调：<b>自持信号与决策层</b></td></tr>
+  </table>
+  <div class="callout"><b>一句话：</b>精度溢价的估值下调，工程与口径资产的估值上调。</div>
+  <div class="notes"><b>约 2 分钟。</b>这张表是 09 报告 §3.6 的核心产出，也是本次汇报相对 07 报告最重要的新增内容。IRT/CARROT/Orca/vLLM SR 都没被重测，所以它们的定价来自工程与评审价值，不是榜单。提醒听众：不要把「没被重测」读成「已被验证」——这四篇的数字分属不同基准，只能定性比较。</div>
+</section>
+
+<!-- ============ 16 机制注入推演 ============ -->
+<section class="slide">
+  <div class="kicker">推演 · 把六篇加回同一张表</div>
+  <h2>加进去之后，bench 指标往哪走</h2>
+  <table>
+    <tr><th>注入</th><th>Best Single</th><th>Oracle</th><th>最强路由 Gain@ℬ</th><th>Gap@𝒪</th><th>稀有命中</th><th>均成本</th></tr>
+    <tr><td><b>基线（全关）</b></td><td>65.5%</td><td>96.4%</td><td>+7.1%（嵌入）</td><td>27.4%</td><td>1/2</td><td>$0.280</td></tr>
+    <tr><td>+ vLLM SR 信号层</td><td>—</td><td>—</td><td>商业路由 <b>−4.8% → +7.1%</b></td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>+ CARROT 成本口径</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td><b>$0.343</b></td></tr>
+    <tr><td>+ GraphRouter 探针接入</td><td>—</td><td><b>100.0%</b></td><td>+7.1%</td><td>31.0%</td><td>1/<b>3</b></td><td>—</td></tr>
+    <tr><td>+ IRT 难度估计</td><td>—</td><td>—</td><td><b>+21.4%</b></td><td><b>20.2%</b></td><td><b>2/2</b></td><td>$0.276</td></tr>
+    <tr><td>+ RouterDC 多标签监督</td><td>—</td><td>—</td><td>+7.1%（不变）</td><td>27.4%（不变）</td><td>1/2</td><td><b>$0.245</b></td></tr>
+    <tr><td>+ 分布漂移</td><td><b>52.4%</b></td><td>—</td><td><b>−50.0%</b></td><td>44.0%</td><td>3/6</td><td>—</td></tr>
+    <tr><td>+ 漂移 + OrcaRouter</td><td>52.4%</td><td>—</td><td><b>−12.5%</b></td><td>22.6%</td><td><b>5/6</b></td><td>—</td></tr>
+  </table>
+  <div class="mini">【推演】论文没有测过这些组合。每个机制的效果方向对应论文指出的缺口，上限受论文结论约束（头部方法相近、池扩大收益递减）。</div>
+  <div class="notes"><b>约 3 分钟，这是最值得互动的一页。</b>四个能讲故事的结论：① IRT 难度估计是唯一显著提升召回的机制（稀有 1/2→2/2，Gap@𝒪 27.4%→20.2%），正好对上论文发现③建议的方向；② RouterDC 多标签监督不提高准确率、只降成本（$0.280→$0.245），符合「头部方法相近」；③ GraphRouter 探针接入让 Oracle 到 100%，但稀有题从 2 条变 3 条、命中 1/3——池大了稀有题也多了；④ Orca 的价值只在漂移时体现（−50% → −12.5%，稀有 3/6 → 5/6），稳态下不改变任何指标。演示时切到交互版的机制注入面板，逐个开关给听众看。</div>
+</section>
+
+<!-- ============ 17 组合成系统 ============ -->
+<section class="slide">
+  <div class="kicker">组合</div>
+  <h2>信号层只描述，决策层只选择，执行层只执行，观测层只记账</h2>
+  <div class="grid2">
+    <div class="card">
+      <div class="t">算法插槽（谁负责估什么）</div>
+      <div class="b">请求画像（规则+嵌入，周）· 质量估计 q̂（RouterDC/GraphRouter/IRT，月）· 成本估计 ĉ（CARROT Φ̂ / R2 预算曲线，月）· 决策合成（CARROT plug-in / 加权打分 / DSL，随时）· 在线修正（OrcaRouter，分钟–小时）· 编排与审计（布尔 DSL 版本化，周）</div>
+    </div>
+    <div class="card">
+      <div class="t am">落地第一周就要定的五张表</div>
+      <div class="b">质量表 A[q,m] · 成本表 C[q,m] · 探针表 P[m,probe] · 决策日志 D[t]（<b>必须含选择概率</b>）· 反馈表 R[t]（必须含缺失标记）<br><span class="mini">D 与 R 用 request_id 关联；Bandit 每次只观测被选臂，没有选择概率就无法做 IPS/DR 离策略评估。</span></div>
+    </div>
+  </div>
+  <div class="callout"><b>组合原则：</b>同一请求或同一流量域内<b>只设一个主决策算法</b>，其余作为对照或明确兜底的下一跳，避免同一次决策出现互相矛盾的归因。不同任务域可在 DSL 里分流，但每个域仍要固定主算法、版本与回退链。</div>
+  <div class="notes"><b>约 2 分钟。</b>系统部分的要点不在组件多，而在职责清：四层之间用 request_id 串起来，任何一层缺数据，后面的估计与验收都会失真。昇腾集群里 C 表建议同时保留原始 token、卡秒、价格与归因版本：token 对齐论文，卡秒核算容量，货币由价格快照事后换算；排队时间属于时延不能加进卡秒，KV 未命中的额外 prefill 已体现在执行卡秒中，重复相加会双重计费。</div>
+</section>
+
+<!-- ============ 18 四阶段验收 ============ -->
+<section class="slide">
+  <div class="kicker">验收</div>
+  <h2>先证明「值得」，再证明「安全」</h2>
+  <table>
+    <tr><th>阶段</th><th>必须回答的问题</th><th>通过条件</th></tr>
+    <tr><td><b>① 离线回放</b></td><td>路由器是否优于简单基线</td><td>达到预注册的质量—成本目标，配对 bootstrap 给区间而非点估计</td></tr>
+    <tr><td><b>② Shadow</b></td><td>决策是否稳定、开销是否可接受</td><td>无高危决策，开销在预算内，结果可复现</td></tr>
+    <tr><td><b>③ 灰度 A/B</b></td><td>真实系统收益是否为正</td><td>质量非劣且资源/业务收益覆盖新增开销；回滚演练通过</td></tr>
+    <tr><td><b>④ 在线学习</b></td><td>持续更新是否优于冻结策略</td><td>护栏不触发、增益可持续；异常时自动回到最近稳定版本</td></tr>
+  </table>
+  <div class="src">四阶段与报告 §4.5 表 11 一致 · 漂移监控六类量与「突变先告警定位、不开在线学习」见讲义</div>
+  <div class="notes"><b>约 2 分钟。</b>与统一重测的衔接：离线回放阶段的基线设置建议直接借用 LLMRouterBench 的 ℛ/ℬ/𝒪 口径与 Gain@b、Gap@𝒪，这样内部评测才能与外部基准对话。另外「突变时第一动作是告警、定位、必要时回滚，不开在线学习」——数据管线故障也会被 Bandit 当成奖励漂移，自动学习只会放大错误。</div>
+</section>
+
+<!-- ============ 19 昇腾两次改写 ============ -->
+<section class="slide">
+  <div class="kicker">落地实例</div>
+  <h2>昇腾是后端实例，路由层与它是 HTTP 松耦合</h2>
+  <div class="grid2">
+    <div class="card">
+      <div class="t">改写① 成本口径</div>
+      <div class="b">美元/千次 → <b>NPU 卡秒 + 排队时延两本账</b>；<br>排队归时延，不加进卡秒；<br>KV 未命中的额外 prefill 已含在 t<sub>P</sub>，<b>不重复计费</b>；<br>价格快照只负责把原始资源量换算成货币。</div>
+    </div>
+    <div class="card">
+      <div class="t am">改写② 决策空间</div>
+      <div class="b">选模型 → <b>选实例、选 P/D 配比、选缓存亲和</b>；<br>但要拿这层收益，多数情况下<b>需要扩展 Coordinator</b>——上层网关目前没有官方接口做联合 P/D 选点。</div>
+    </div>
+  </div>
+  <div class="mini">七个子生态里，「路由控制」是<b>第三方/自研的跨生态公共层，不是华为官方组件</b>。ModelArts 只是把执行迁移到云端：若云端未暴露实例选点接口，只能复用接入点 A/C，S6 的 B 类能力必须另行适配或降级。</div>
+  <div class="notes"><b>约 2 分钟。</b>这一页是上次汇报后按评审意见改过的：原来说「昇腾最有特色的一层」，实际上路由层管不到 PD 那一层。三条要讲清：① 三个接入点是决策类型不是产品名；② 卡秒与排队是两本账，错误记账演示（交互版可切）会显示「账面优化、实际变贵」；③ 落地前有八条必须核验的清单（锁兼容栈、确认服务路径、验证 SR 部署形态、打通三层观测、验证预算生效、验证 PD/亲和边界、实测新增开销、实测信号模型与故障路径）。</div>
+</section>
+
+<!-- ============ 20 路线图 ============ -->
+<section class="slide">
+  <div class="kicker">路线图</div>
+  <h2>P0–P3：门槛是串联的</h2>
+  <div class="grid2">
+    <div class="card"><div class="t">P0 观测 · 2 周</div><div class="b">五张表；D<sub>set</sub> 与 ΔQ<sub>oracle</sub>；成本感知 oracle；四类简单基线<br><span class="mini">门槛：留出集上存在足以覆盖路由全成本的头空间且区间稳定；否则只做 P1</span></div></div>
+    <div class="card"><div class="t am">P1 静态路由 · 4–6 周</div><div class="b">S1 网关 + 布尔 DSL + 二元阈值；五表日志；shadow、灰度与回滚<br><span class="mini">门槛：达到预注册的质量非劣与成本目标；P95 路由开销 &lt;20ms【建议阈值】</span></div></div>
+    <div class="card"><div class="t vi">P2 学习型路由 · 8–12 周</div><div class="b">S2 选模 + S3 能力画像 + S4 预算路由<br><span class="mini">门槛：时间外/领域外均优于简单基线，质量—成本改善有置信区间</span></div></div>
+    <div class="card"><div class="t rd">P3 在线闭环 · 季度级</div><div class="b">S5 在线更新 + S6 亲和/PD 路由；离策略评估与自动护栏<br><span class="mini">门槛：pick-flip &lt;5%【建议阈值】；在线优于冻结对照，可自动回滚</span></div></div>
+  </div>
+  <div class="callout"><b>跳过门槛的代价不是多做无用功，而是失去「收益来自哪里」的归因能力</b>——而这恰恰是下一轮迭代唯一能依赖的东西。</div>
+  <div class="notes"><b>约 2 分钟。</b>五类反模式：没算头空间就上学习算法；把论文的美元成本直接当卡秒用或重复计费；同一请求让两套主算法同时给最终决策却没有优先级与回退链；在线学习默认开启；只监控「省了多少钱」不监控质量。交互版里打开「头空间不足」开关，P2/P3 会被门禁锁死。</div>
+</section>
+
+<!-- ============ 21 生态缺口 ============ -->
+<section class="slide">
+  <div class="kicker">登记 · 不展开</div>
+  <h2>还有一块没人解决</h2>
+  <div class="formula" style="font-size:26px">Gap@𝒪 的主因：<b>model-recall failure</b></div>
+  <ul>
+    <li class="r">在「至多三个专家答对」的 <b>410 条</b>查询（占测试集 <b>11.9%</b>）上，Avengers 与 EmbedLLM 的准确率只有 <b>24.6%</b> 与 <b>23.2%</b>【原文】。</li>
+    <li><b>六篇里没有一篇专门优化它。</b>IRT 的语言能描述这类题，GraphRouter 的图能把专精模型连进来，可两者的训练目标都不是「把稀有但关键的专家召回来」。</li>
+    <li class="a">论文给的方向：改进<b>不确定性或难度估计</b>，或<b>显式提升稀有专家的召回</b>；另一条线索是<b>池策展</b>——按覆盖度或多样性挑一个小而互补的集合。</li>
+  </ul>
+  <div class="callout"><b>本报告只登记这一空白，不给方案。</b>补稀有正确题的办法偏工程（补专精位、裁池），不是换一个路由器。</div>
+  <div class="notes"><b>约 1 分钟。</b>这一页刻意不讲方案，是给后续立项留口子。如果被追问「那你们打算怎么做」，可以说：机制注入推演显示 IRT 式难度估计是唯一显著提升召回的方向，但那是推演不是实测；真正的做法要先在自己的观测表上确认稀有题占比，再决定是补专精模型还是改路由器。</div>
+</section>
+
+<!-- ============ 22 结论 ============ -->
+<section class="slide">
+  <div class="kicker">结论</div>
+  <h2>如果只记三件事</h2>
+  <div class="grid3">
+    <div class="card"><div class="n">1</div><div class="b"><b>先量头空间。</b>ΔQ<sub>oracle</sub> 相对最强单模型与随机基线的剩余头空间覆盖不了标注、信号与网关开销时，正确决策是不做，或只做静态价差路由。</div></div>
+    <div class="card"><div class="n am">2</div><div class="b"><b>按资产选，不按分数选。</b>容器决定能不能上线与回滚，方法论决定值不值得上，变更成本决定加一个模型多贵，闭环决定漂了怎么办。</div></div>
+    <div class="card"><div class="n vi">3</div><div class="b"><b>别把选模交给黑盒。</b>商业路由相对 Best Single −24.7%；自持信号与决策层，才能把其他资产装进去，出事也能退回上一版。</div></div>
+  </div>
+  <div class="callout cy" style="margin-top:22px"><b>还有四件事本报告没有回答，需要在目标集群上实测：</b>本业务的实际 oracle 头空间及其时间稳定性 · 卡秒归因在 continuous batching 与 PD 分离下的可加性误差 · vLLM SR 在 NPU 上的信号开销与回退路径 · P/D 联合选点相对「只选模型」的增量收益。</div>
+  <div class="notes"><b>约 2 分钟。</b>这四件事的答案会改写工程量估计，但不会改写判断框架。收尾时把话题引到「你们这边的模型池是什么形态」——同质池还是互补池、有没有任务标签、模型多久换一次——这三个答案基本决定了该从哪一层资产开始。</div>
+</section>
+
+<!-- ============ 23 结尾 ============ -->
+<section class="slide cover">
+  <div class="kicker">谢谢</div>
+  <h1>问答与讨论</h1>
+  <div class="sub">交互版每个机制都能动手试：<b>presentation/language-routing/index-3.html</b><br>完整论证与出处：<b>09_语言路由总报告_资产分层与统一重测.md</b></div>
+  <div class="meta">
+    论文出处：arXiv 2601.07206v1 · 2603.04444 · 2410.03834 · 2605.30736 · 2506.01048 · 2409.19886 · 2502.03261<br>
+    标注约定：【原文】可溯源 · 【推演】未实测 · 【示意】模拟数据 · 【建议阈值】待标定
+  </div>
+  <div class="notes"><b>常见提问准备。</b><br>
+  <b>Q：既然头部方法相近，为什么还要上学习算法？</b>A：头部相近指的是在统一评测的精度指标上；资产分层里学习算法买的是变更成本、可解释性与漂移适应，不是精度。是否需要取决于缺哪一环。<br>
+  <b>Q：−24.7% 是不是对 OpenRouter 不公平？</b>A：论文注明 OpenRouter 用平台自有池，与基准池不同且用户不可配置。所以这条结论的正确读法是「不要把选模交给黑盒」，不是「OpenRouter 一定差」。<br>
+  <b>Q：机制注入推演可信吗？</b>A：不可信到能当结论用。它是同一张观测表上的方向性推演，用来说明「哪个机制对应哪个缺口」，真实效果必须在自家观测表上测。<br>
+  <b>Q：昇腾上到底能省多少？</b>A：现在给不出数字。论文的美元成本不能换算成卡秒收益，必须同负载对照实测。</div>
+</section>
+
+</div></div>
+<div id="hint">← → 翻页 · N 备注 · F 全屏 · P 打印</div>
+
+<script>
+"use strict";
+const slides=[...document.querySelectorAll(".slide")];
+let i=0;
+function show(n){
+  i=Math.max(0,Math.min(slides.length-1,n));
+  slides.forEach((s,k)=>s.classList.toggle("on",k===i));
+  document.getElementById("bar").style.width=((i+1)/slides.length*100)+"%";
+  document.querySelectorAll(".pageno").forEach(p=>p.remove());
+  const p=document.createElement("div");
+  p.className="pageno";p.textContent=(i+1)+" / "+slides.length;
+  slides[i].appendChild(p);
+  try{location.hash="p"+(i+1);}catch(e){}
+}
+function fit(){
+  const d=document.getElementById("deck");
+  const s=Math.min(window.innerWidth/1280,window.innerHeight/720);
+  d.style.transform="scale("+s+")";
+}
+window.addEventListener("resize",fit);
+document.addEventListener("keydown",e=>{
+  const k=e.key;
+  if(k==="ArrowRight"||k===" "||k==="PageDown"){e.preventDefault();show(i+1);}
+  else if(k==="ArrowLeft"||k==="PageUp"){e.preventDefault();show(i-1);}
+  else if(k==="Home"){show(0);}
+  else if(k==="End"){show(slides.length-1);}
+  else if(k==="n"||k==="N"){document.body.classList.toggle("shownotes");}
+  else if(k==="f"||k==="F"){if(!document.fullscreenElement)document.documentElement.requestFullscreen();else document.exitFullscreen();}
+  else if(k==="p"||k==="P"){window.print();}
+});
+document.addEventListener("click",e=>{if(e.target.closest(".notes"))return;show(i+1);});
+const h=parseInt((location.hash||"").replace("#p",""),10);
+fit();show(isNaN(h)?0:h-1);
+</script>
+</body>
+</html>
