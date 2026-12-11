@@ -281,6 +281,7 @@ details.acc[open] summary{color:var(--cy);margin-bottom:8px}
     <a href="#headroom">头空间实验室</a>
     <a href="#ascend">昇腾落地</a>
     <a href="#baselines">必备对照</a>
+    <a href="#rbench">评估实验室</a>
     <a href="#finale">结论与参考</a>
   </div>
   <div class="simbadge">模拟数据均为【示意】</div>
@@ -897,6 +898,111 @@ default -> plus</textarea>
   </div>
 </section>
 
+<!-- ================= LLMRouterBench 评估实验室 ================= -->
+<section class="station" id="rbench">
+  <div class="reveal">
+    <div class="kicker">Benchmark · arXiv 2601.07206（2026-01-12）</div>
+    <h2>LLMRouterBench <span class="grad">评估实验室</span>：统一重测，谁在裸泳</h2>
+    <div class="lead">大规模基准 + 统一框架：<b>21 数据集 × 33 模型 × 10 路由基线</b>，双范式（性能导向 / 性能-成本权衡）统一重测。核心发现【原文】：互补性成立，但<b>许多方法在统一评测下表现相近</b>，部分新方法乃至商业路由（OpenRouter）<b>不能可靠胜过 Best Single</b>；与 Oracle 的差距主要来自<b>「唯一正确模型」召回失败</b>；骨干嵌入影响有限；模型池扩大收益递减，<b>精心策展胜过堆规模</b>。下方用一张示意观测表重演这套评估方法。</div>
+    <div class="statline">
+      <div class="stat"><div class="num">23,945</div><div class="lab">prompts</div><div class="cal">Table 2 精确口径（摘要称 400K+ 实例）</div></div>
+      <div class="stat"><div class="num">391,645</div><div class="lab">instances</div><div class="cal">21 数据集 × 33 模型</div></div>
+      <div class="stat"><div class="num vi">≈1.8B</div><div class="lab">tokens</div><div class="cal">745.0M（性能）+ 1,030.3M（性能-成本）</div></div>
+      <div class="stat"><div class="num am">$2,771.84</div><div class="lab">API 成本</div><div class="cal">+ ≈1K GPU 小时（轻量池）</div></div>
+      <div class="stat"><div class="num gr">10</div><div class="lab">路由基线</div><div class="cal">RouterDC · MODEL-SAT · EmbedLLM · HybridLLM · RouteLLM · FrugalGPT · GraphRouter · Avengers(-Pro) · OpenRouter</div></div>
+    </div>
+  </div>
+
+  <div class="reveal" style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px">
+    <div class="infoblock"><div class="t">Collector · 采集器</div><div class="c">统一 API 对接候选 LLM：<b>缓存、重试、成本追踪</b>，把所有模型输出收敛成标准化观测格式（每 prompt × 每模型的正确性/成本）——这就是报告 §3.0 那张观测表 A 的工业级来源。</div></div>
+    <div class="infoblock"><div class="t vi">Evaluator · 评估器</div><div class="c"><b>数据集专属判分</b>（数学/代码/逻辑/知识/情感/指令遵循/工具使用各有判法），保证跨模型公平比较；指标见右侧公式。</div></div>
+    <div class="infoblock"><div class="t am">Adaptor · 适配器</div><div class="c">标准化格式 → 各算法专属输入，<b>同一随机种子固定 train/test 切分</b>；公开路由实现只需最小改动即可接入——可复现统一评测的关键。</div></div>
+  </div>
+
+  <div class="vizbar reveal" style="margin-top:18px">
+    <span class="mini">评测范式（双模型池）</span>
+    <button class="chipbtn sel" id="rbModePerf">性能导向 · 20 个 ~7B 轻量模型 × 15 数据集</button>
+    <button class="chipbtn" id="rbModeCost">性能-成本 · 13 个旗舰（8 厂商）× 10 数据集</button>
+    <span class="mini">轻量池剔除「全员都差」的过难集；旗舰池剔除已饱和集【原文】</span>
+  </div>
+
+  <div class="modgrid reveal" style="margin-top:12px">
+    <div class="vizcard">
+      <div id="rbPerfPanel">
+        <div class="mini" style="margin-bottom:8px">统一评测【示意重演】：14 条查询 × 5 个轻量模型（A 数学 / B 代码 / C 通才 / D 情感指令 / E 逻辑知识），8 种路由策略跑同一张表。点矩阵任意行查看每条查询的「唯一正确模型」与各路由选择。</div>
+        <div id="rbMatrix"></div>
+        <div class="explain" id="rbInspect" style="min-height:44px">点击矩阵行 → 查看该查询的正确集合与各路由命中情况。</div>
+        <div class="tblwrap" style="margin-top:10px"><table class="tbl" id="rbTable"></table></div>
+        <div class="mini" style="margin-top:10px">「唯一正确模型」召回率（lone-correct recall）——Gap@𝒪 的主要来源【原文诊断的示意重演】</div>
+        <div id="rbRecall" style="margin-top:6px"></div>
+        <div class="vizbar">
+          <button class="ctrl" id="rbAblation">换骨干编码器（消融）</button>
+          <span class="mini" id="rbAblationNote">嵌入路由当前骨干：MiniLM【示意】</span>
+        </div>
+        <div class="vizbar">
+          <span class="mini">模型池规模 k</span>
+          <input type="range" id="rbPool" min="2" max="5" value="5">
+          <span class="lv" id="rbPoolVal">5</span>
+          <button class="ctrl" id="rbCurate" style="border-color:var(--gr);color:var(--gr)">精心策展（最优 3 模型子集）</button>
+          <span class="mini" id="rbPoolStats"></span>
+        </div>
+        <div class="vizhint">💡 <b>玩法</b>：看商业路由那行——AvgAcc 与 Best Single 打平、lone 召回 0/4，这就是「不能可靠胜过简单基线」；换骨干编码器 AvgAcc 几乎不动（论文消融结论）；把池规模从 5 拖到 2 看 Oracle 收益递减，再点「精心策展」——选对 3 个比堆满 5 个更值钱。</div>
+      </div>
+      <div id="rbCostPanel" style="display:none">
+        <canvas id="rbPareto" style="height:360px"></canvas>
+        <div class="vizbar">
+          <span class="mini">阈值路由配置 t（难题比例送通才 C，其余送最便宜 A）</span>
+          <input type="range" id="rbT" min="0" max="100" value="50">
+          <span class="lv" id="rbTVal">0.50</span>
+          <button class="chipbtn" id="rbThetaStar">θ* 最高精度</button>
+          <button class="chipbtn" id="rbThetaDag">θ† 质量非劣最省钱</button>
+        </div>
+        <div class="statline" id="rbCostStats"></div>
+        <div class="vizhint">💡 <b>玩法</b>：每个点 = 一个路由配置或单模型；紫线 = Pareto 前沿（S = 全部路由配置 + 全部单模型，Oracle 仅作参考不参与前沿）。θ* = 忽略成本的最高 AvgAcc 配置；θ† = AvgAcc ≥ Best Single 的最省钱配置。<b>PerfGain</b> 与 <b>CostSave</b> 都相对 Best Single 定义——「降本不降质」必须这样量。ParetoDist = 配置族到前沿的平均归一化 L1 距离，越小越贴前沿。成本含级联重试的每次尝试（FrugalGPT 式要付多跳钱）。本示意里阈值族 PerfGain=0（只打平 Best Single）、CostSave≈4.8%——正是论文「并非所有路由都成功」的写照；切回性能面板看，静态/嵌入/图式路由才真正胜过基线。</div>
+      </div>
+    </div>
+    <div class="info">
+      <div class="infoblock"><div class="t">指标定义【原文 §3.4】</div>
+        <div class="formula" style="font-size:13px">Gain@b = mean<sub>d</sub>( Acc(a,d)/Acc(b,d) − 1 ), b∈{ℛ,ℬ}</div>
+        <div class="formula" style="font-size:13px">Gap@𝒪 = mean<sub>d</sub>( 1 − Acc(a,d)/Acc(𝒪,d) )</div>
+        <div class="formula" style="font-size:13px">PerfGain = AvgAcc(θ*)/AvgAcc(ℬ) − 1</div>
+        <div class="formula" style="font-size:13px">CostSave = 1 − Cost(θ†)/Cost(ℬ)</div>
+        <div class="formula" style="font-size:13px">ParetoDist = mean<sub>θ</sub> min<sub>y*∈𝒫</sub> ‖θ̃ − ỹ*‖₁</div>
+        <div class="c">三基线：ℛ 随机（下界）、ℬ 事后最强单模型、𝒪 事后逐题选对（多个正确时取<b>成本最小</b>）。θ* = argmax AvgAcc；θ† = argmin Cost s.t. AvgAcc ≥ AvgAcc(ℬ)。</div>
+      </div>
+      <div class="infoblock"><div class="t am">六大发现【原文】</div><div class="c"><ul>
+        <li><b>互补性成立</b>：没有单模型通吃所有域（性能与成本效率都是）；</li>
+        <li><b>头部方法相近</b>，甚至可以不做神经网络训练；</li>
+        <li>部分新方法含<b>商业路由不敌 Best Single</b>，也不能可靠「降本不降质」；</li>
+        <li><b>Gap@𝒪 仍大</b>，主因是 lone-correct 召回失败；</li>
+        <li><b>骨干嵌入影响有限</b>（消融）；</li>
+        <li><b>池扩大收益递减</b>，精心策展的子集显著更好；Avengers-Pro 达 Pareto 最优；框架支持<b>时延感知</b>分析 → 性能-成本-时延三目标。</li>
+      </ul></div></div>
+      <div class="infoblock"><div class="t vi">与本报告的关系</div><div class="c">LLMRouterBench 的观测表 = 报告 §3.0 的 A；三基线 = §1.5 四类基线的子集；Gap@𝒪 = oracle 头空间的另一种归一化；ParetoDist 与 CARROT 的质量-成本前沿同构；时延感知 = 昇腾第三本账（排队/TTFT）。<b>基准方法可直接搬进 P0 观测与 P1/P2 验收。</b></div></div>
+    </div>
+  </div>
+
+  <div class="reveal" style="margin-top:24px">
+    <div class="kicker">广义落地 · 这套评估方法能服务哪些场景</div>
+    <div class="tblwrap">
+      <table class="tbl">
+        <tr><th>基准能力 / 维度</th><th>广义落地场景</th><th>落地效果评估动作</th></tr>
+        <tr><td><b>双模式统一评测</b>（性能 / 性能-成本）</td><td>企业多模型网关、MaaS 平台、政企推理平台验收</td><td>同一观测表跑两套口径：质量非劣 + 卡秒/美元降本，对应报告 P1/P2 门槛</td></tr>
+        <tr><td><b>Gain@ℬ / CostSave</b>（必须胜过最强单模型）</td><td>客服分层、代码助手 / IDE 插件、办公 Copilot 选型</td><td>「上了路由不如直接买最强模型」一票否决；降本须以质量非劣为前提</td></tr>
+        <tr><td><b>Gap@𝒪 + lone-correct 召回</b></td><td>法律/医疗/金融合规问答、高价值长尾请求</td><td>归因「只有专精模型答对的题」漏给了谁；驱动模型池补专精位而非换路由器</td></tr>
+        <tr><td><b>ParetoDist / 前沿分析</b></td><td>模型采购与池策展、云厂商比价</td><td>配置族贴前沿程度作为采购评分；curation &gt; scale，先裁池再调路由</td></tr>
+        <tr><td><b>时延感知扩展</b>（性能-成本-时延）</td><td>边缘云协同、实时对话、昇腾 PD/亲和路由</td><td>第三本账：排队/TTFT/TPOT 入评测，对应 S6 同负载对照</td></tr>
+        <tr><td><b>Collector 成本追踪 + 缓存/重试</b></td><td>任何多模型服务的 FinOps 归因</td><td>token/卡秒/价格快照分列；级联多跳每次尝试都计费</td></tr>
+        <tr><td><b>Adaptor 固定 seed 切分</b></td><td>离线回放、shadow 对比、回归测试</td><td>可复现统一评测 = 报告四阶段验收的第一阶段基建</td></tr>
+        <tr><td><b>观测表同构</b>（prompt×model 正确性）</td><td>时序 TSFM 选型（GIFT-Eval/fev-bench）、异常检测器选型（ADBench/TSB-AD）</td><td>报告 §7 三方向共用骨架：换数据表与质量函数，不换评估架构</td></tr>
+        <tr><td><b>域覆盖</b>（工具使用 τ²-Bench / 情感 MELD / 指令 ArenaHard）</td><td>Agent 步骤级路由、情感客服、指令遵循类产品</td><td>按域拆 Acc(a,d)，避免平均分掩盖单域退化</td></tr>
+        <tr><td><b>商业路由不敌简单基线</b>的发现</td><td>自研 vs 采购路由决策评审</td><td>用自家观测表统一重测商业路由，再决定买不买</td></tr>
+      </table>
+    </div>
+    <div class="mini" style="margin-top:8px">出处：arXiv:2601.07206v1（核查 2026-12-10）· <a href="https://github.com/ynulihao/LLMRouterBench" target="_blank">GitHub</a> · 西工大 / 上海人工智能实验室（Hao Li 等）· 本页模拟器为【示意重演】，复现的是论文的<b>定性结论与指标定义</b>，不是论文数值。</div>
+  </div>
+</section>
+
 <!-- ================= 结论 ================= -->
 <section class="station" id="finale">
   <div class="reveal">
@@ -960,7 +1066,8 @@ default -> plus</textarea>
         RouterDC <a href="https://arxiv.org/abs/2409.19886" target="_blank">2409.19886</a> ·
         CARROT <a href="https://arxiv.org/abs/2502.03261" target="_blank">2502.03261</a> ·
         RouteLLM <a href="https://arxiv.org/abs/2406.18665" target="_blank">2406.18665</a> ·
-        R2-Router <a href="https://arxiv.org/abs/2602.02823" target="_blank">2602.02823</a><br>
+        R2-Router <a href="https://arxiv.org/abs/2602.02823" target="_blank">2602.02823</a> ·
+        LLMRouterBench <a href="https://arxiv.org/abs/2601.07206" target="_blank">2601.07206</a>（<a href="https://github.com/ynulihao/LLMRouterBench" target="_blank">代码</a>）<br>
         昇腾：<a href="https://github.com/Ascend/MindIE-Motor" target="_blank">MindIE-Motor</a> ·
         <a href="https://mindie-motor.readthedocs.io/zh-cn/stable/user_guide/features/pd_disaggregation/" target="_blank">PD 分离</a> ·
         <a href="https://mindie-motor.readthedocs.io/zh-cn/stable/user_guide/features/kvcache_affinity/" target="_blank">KV 亲和</a> ·
@@ -1048,6 +1155,27 @@ function r2Strong(b){return {q:0.93-0.25*Math.exp(-b/900),c:0.8+b/1024*1.1};}
 function r2Weak(b){return {q:0.74-0.30*Math.exp(-b/700),c:0.15+b/1024*0.25};}
 /* CPT(x%): min strong-call ratio with PGR>=x; PGR(r)=r^k (示意曲线形状) */
 function cptAt(k,target){return Math.pow(target,1/k);}
+
+/* LLMRouterBench metric math (arXiv 2601.07206 §3.4) — pure, smoke-testable */
+function rbGain(accA,accB){return accA/accB-1;}
+function rbGapO(accA,accO){return 1-accA/accO;}
+function paretoFrontier(pts){
+  return pts.filter(p=>!pts.some(q=>q!==p&&q.x<=p.x&&q.y>=p.y&&(q.x<p.x||q.y>p.y)));
+}
+function paretoDistL1(pts,frontier,xmax,ymax){
+  if(!pts.length||!frontier.length)return 0;
+  let s=0;
+  pts.forEach(p=>{
+    let best=1e9;
+    frontier.forEach(f=>{
+      const d=Math.abs(p.x/xmax-f.x/xmax)+Math.abs(p.y/ymax-f.y/ymax);
+      if(d<best)best=d;
+    });
+    s+=best;
+  });
+  return s/pts.length;
+}
+function mulberry32(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
 
 /* canvas viz manager */
 const vizs=[];
@@ -2244,6 +2372,239 @@ const PRESETS=[
   }
   $("#r2Budget").onchange=function(){bi=BUD.indexOf(parseInt(this.value,10));if(bi<0)bi=2;renderR2();};
   renderR2();
+})();
+
+/* ============ LLMRouterBench evaluation lab (arXiv 2601.07206, 示意重演) ============ */
+(function(){
+  const NAMES=["A 数学专精","B 代码专精","C 通才","D 情感指令","E 逻辑知识"];
+  const COSTS=[0.10,0.12,0.30,0.15,0.18];
+  const QDOM=["math","math","math","code","code","code","logic","logic","knowledge","knowledge","affective","instruction","tool","tool"];
+  const MAT=[
+    [1,0,1,0,0],[1,0,1,0,1],[1,0,0,0,0],
+    [0,1,1,0,0],[0,0,1,1,0],[0,1,0,0,0],
+    [0,0,1,0,1],[1,0,1,0,1],
+    [0,0,1,1,1],[0,0,0,0,0],
+    [0,0,0,1,0],
+    [0,0,1,1,0],
+    [0,1,1,0,0],[0,1,0,0,0]
+  ];
+  const N=MAT.length,K=5;
+  const LONE=[];MAT.forEach((r,i)=>{if(r.reduce((a,b)=>a+b,0)===1)LONE.push(i);});
+  const colMean=[];for(let m=0;m<K;m++){let s=0;for(let i=0;i<N;i++)s+=MAT[i][m];colMean.push(s/N);}
+  let bestM=0;colMean.forEach((v,m)=>{if(v>colMean[bestM])bestM=m;});
+  const accB=colMean[bestM];
+  function accOf(p){let s=0;for(let i=0;i<N;i++)s+=MAT[i][p[i]];return s/N;}
+  function costOf(p){let s=0;for(let i=0;i<N;i++)s+=COSTS[p[i]];return s/N;}
+  function loneOf(p){let h=0;LONE.forEach(i=>{if(MAT[i][p[i]])h++;});return h/LONE.length;}
+  const DOMMAP={
+    static:{math:0,code:1,logic:4,knowledge:4,affective:3,instruction:3,tool:1},
+    embed0:{math:0,code:1,logic:2,knowledge:2,affective:2,instruction:2,tool:2},
+    embed1:{math:0,code:1,logic:4,knowledge:3,affective:2,instruction:2,tool:2},
+    graph:{math:0,code:1,logic:4,knowledge:2,affective:3,instruction:3,tool:2}
+  };
+  function mapPicks(mp){return QDOM.map(d=>mp[d]);}
+  function oraclePicks(){return MAT.map(r=>{const c=[];r.forEach((v,m)=>{if(v)c.push(m);});if(!c.length)return 0;return c.reduce((a,b)=>COSTS[a]<=COSTS[b]?a:b);});}
+  function randomPicks(){const rng=mulberry32(42);return MAT.map(()=>Math.floor(rng()*K));}
+  function commercialPicks(){const p=MAT.map(()=>2);p[3]=1;p[12]=1;return p;}
+  function cascadePicks(){
+    const order=[0,1,3,4,2];const rng=mulberry32(7);
+    const picks=[],costs=[];
+    MAT.forEach(r=>{
+      let chosen=order[order.length-1],spent=0;
+      for(const m of order){
+        spent+=COSTS[m];
+        if(r[m]){if(rng()<0.85){chosen=m;break;}}
+        else{if(rng()<0.15){chosen=m;break;}}
+        chosen=m;
+      }
+      picks.push(chosen);costs.push(spent);
+    });
+    return {picks,cost:costs.reduce((a,b)=>a+b,0)/N};
+  }
+  let embedVariant=0;
+  function buildRouters(){
+    const casc=cascadePicks();
+    const list=[
+      {n:"Random ℛ",p:randomPicks(),c:null,col:C.tx3,base:true},
+      {n:"Best Single ℬ",p:MAT.map(()=>bestM),c:null,col:C.bl,base:true},
+      {n:"Oracle 𝒪",p:oraclePicks(),c:null,col:C.gr,base:true},
+      {n:"静态规则",p:mapPicks(DOMMAP.static),c:null,col:C.am},
+      {n:"嵌入式(RouterDC式)",p:mapPicks(embedVariant?DOMMAP.embed1:DOMMAP.embed0),c:null,col:C.cy},
+      {n:"图式(GraphRouter式)",p:mapPicks(DOMMAP.graph),c:null,col:C.vi},
+      {n:"级联(FrugalGPT式)",p:casc.picks,c:casc.cost,col:"#f472b6"},
+      {n:"商业(OpenRouter式)",p:commercialPicks(),c:null,col:C.rd}
+    ];
+    return list.map(r=>{r.acc=accOf(r.p);r.cost=(r.c!=null)?r.c:costOf(r.p);r.lone=loneOf(r.p);return r;});
+  }
+  let ROUTERS=buildRouters();
+  const accR=ROUTERS[0].acc, accO=ROUTERS[2].acc;
+  function stat(lab,num,cal){return '<div class="stat"><div class="num">'+num+'</div><div class="lab">'+lab+'</div><div class="cal">'+cal+'</div></div>';}
+
+  function renderTable(){
+    let html="<tr><th>路由</th><th>AvgAcc</th><th>Gain@ℛ</th><th>Gain@ℬ</th><th>Gap@𝒪</th><th>lone 召回</th><th>均成本 $</th></tr>";
+    ROUTERS.forEach(r=>{
+      const gr=r.acc/accR-1, gb=r.acc/accB-1, go=1-r.acc/accO;
+      const hl=r.n.indexOf("商业")===0?" style='background:rgba(248,113,113,.07)'":"";
+      html+="<tr"+hl+"><td><b style='color:"+r.col+"'>"+r.n+"</b></td><td>"+(r.acc*100).toFixed(1)+"%</td><td>"+(gr>=0?"+":"")+(gr*100).toFixed(1)+"%</td><td>"+(gb>=0?"+":"")+(gb*100).toFixed(1)+"%</td><td>"+(go*100).toFixed(1)+"%</td><td>"+Math.round(r.lone*LONE.length)+"/"+LONE.length+"</td><td>"+r.cost.toFixed(3)+"</td></tr>";
+    });
+    $("#rbTable").innerHTML=html;
+  }
+  function renderMatrix(){
+    const g=$("#rbMatrix");g.innerHTML="";
+    const grid=document.createElement("div");grid.className="heatgrid";grid.style.gridTemplateColumns="128px repeat(5,1fr)";
+    grid.appendChild(document.createElement("div"));
+    NAMES.forEach(n=>{const d=document.createElement("div");d.className="ht";d.textContent=n.split(" ")[0];grid.appendChild(d);});
+    MAT.forEach((row,i)=>{
+      const l=document.createElement("div");l.className="hl";l.style.cursor="pointer";
+      l.textContent="q"+(i+1)+" "+QDOM[i]+(LONE.includes(i)?" ★":"");
+      l.onclick=()=>inspect(i);
+      grid.appendChild(l);
+      row.forEach(v=>{
+        const cell=document.createElement("div");cell.className="hc";
+        cell.style.background=v?"rgba(74,222,128,.85)":"rgba(34,49,90,.6)";
+        cell.style.color=v?"#06101f":"var(--tx3)";
+        cell.textContent=v;
+        cell.onclick=()=>inspect(i);
+        grid.appendChild(cell);
+      });
+    });
+    g.appendChild(grid);
+  }
+  function inspect(i){
+    const correct=[];MAT[i].forEach((v,m)=>{if(v)correct.push(NAMES[m]);});
+    let html="<b>q"+(i+1)+" · "+QDOM[i]+"</b> · 正确集合："+(correct.length?correct.join("、"):"无（Oracle 也救不了）")+(LONE.includes(i)?" · <b style='color:var(--am)'>★ lone-correct</b>":"")+"<br>";
+    ROUTERS.forEach(r=>{
+      const hit=MAT[i][r.p[i]];
+      html+="<span style='color:"+r.col+"'>"+r.n.split("(")[0]+"</span>→"+NAMES[r.p[i]].split(" ")[0]+(hit?" ✓":" ✗")+" · ";
+    });
+    $("#rbInspect").innerHTML=html;
+  }
+  function renderRecall(){
+    const box=$("#rbRecall");box.innerHTML="";
+    ROUTERS.forEach(r=>{
+      const row=document.createElement("div");row.className="armrow";
+      row.innerHTML="<div class='an' style='color:"+r.col+"'>"+r.n.split("(")[0]+"<small>"+(r.base?"基线":"路由方法")+"</small></div><div class='armbar'><div class='est' style='width:"+Math.max(2,r.lone*100)+"%;background:"+r.col+"'></div></div><div class='am2'>"+Math.round(r.lone*LONE.length)+"/"+LONE.length+"</div>";
+      box.appendChild(row);
+    });
+  }
+  $("#rbAblation").onclick=function(){
+    embedVariant=1-embedVariant;
+    this.classList.toggle("on",embedVariant===1);
+    ROUTERS=buildRouters();
+    $("#rbAblationNote").textContent="当前骨干："+(embedVariant?"BGE 式（已换）":"MiniLM")+"【示意】· 嵌入路由 AvgAcc "+(ROUTERS[4].acc*100).toFixed(1)+"%（几乎不变）";
+    renderTable();renderRecall();
+  };
+  const POOL_ORDER=[2,0,1,4,3];
+  function subsetStats(ms){
+    let orc=0;MAT.forEach(r=>{if(ms.some(m=>r[m]))orc++;});
+    return {orc:orc/N,best:Math.max.apply(null,ms.map(m=>colMean[m]))};
+  }
+  function renderPool(){
+    const k=+$("#rbPool").value;$("#rbPoolVal").textContent=k;
+    const s=subsetStats(POOL_ORDER.slice(0,k));
+    $("#rbPoolStats").innerHTML="Oracle(k)="+(s.orc*100).toFixed(1)+"% · BestSingle(k)="+(s.best*100).toFixed(1)+"%";
+  }
+  $("#rbPool").oninput=renderPool;
+  $("#rbCurate").onclick=()=>{
+    let best=null;
+    for(let a=0;a<5;a++)for(let b=a+1;b<5;b++)for(let c=b+1;c<5;c++){
+      const ms=[a,b,c],s=subsetStats(ms);
+      if(!best||s.orc>best.s.orc)best={ms,s};
+    }
+    const first3=subsetStats(POOL_ORDER.slice(0,3));
+    $("#rbPoolStats").innerHTML="策展 3 = {"+best.ms.map(m=>NAMES[m].split(" ")[0]).join(",")+"} Oracle <b style='color:var(--gr)'>"+(best.s.orc*100).toFixed(1)+"%</b> vs 前 3 个 "+(first3.orc*100).toFixed(1)+"% —— curation &gt; scale【示意重演】";
+  };
+
+  /* ---- performance-cost mode ---- */
+  const HARD={math:.85,code:.75,logic:.6,knowledge:.65,affective:.25,instruction:.4,tool:.8};
+  const orderIdx=MAT.map((_,i)=>i).sort((a,b)=>HARD[QDOM[b]]-HARD[QDOM[a]]||a-b);
+  function familyPicks(t){const nC=Math.round(t*N);const p=MAT.map(()=>0);orderIdx.slice(0,nC).forEach(i=>p[i]=2);return p;}
+  const TGRID=[];for(let i=0;i<=20;i++)TGRID.push(i/20);
+  const family=TGRID.map(t=>{const p=familyPicks(t);return {t,x:costOf(p),y:accOf(p)};});
+  let curT=0.5;
+  const singles=NAMES.map((n,m)=>({x:COSTS[m],y:colMean[m],label:n.split(" ")[0]}));
+  function routerPoints(){return ROUTERS.filter(r=>!r.base).map(r=>({x:r.cost,y:r.acc,label:r.n.split("(")[0],col:r.col}));}
+  function buildS(){return [...family.map(f=>({x:f.x,y:f.y})),...singles.map(s=>({x:s.x,y:s.y})),...routerPoints().map(p=>({x:p.x,y:p.y}))];}
+  let thetaStar=null,thetaDag=null,frontier=[],pdist=0,perfGain=0,costSave=null;
+  function computeCostMetrics(){
+    const S=buildS();
+    frontier=paretoFrontier(S);
+    const xmax=Math.max.apply(null,S.map(p=>p.x)),ymax=Math.max.apply(null,S.map(p=>p.y));
+    pdist=paretoDistL1(family,frontier,xmax,ymax);
+    thetaStar=family.reduce((a,b)=>b.y>a.y?b:a);
+    const elig=family.filter(f=>f.y>=accB-1e-9);
+    thetaDag=elig.length?elig.reduce((a,b)=>b.x<a.x?b:a):null;
+    perfGain=thetaStar.y/accB-1;
+    costSave=thetaDag?1-thetaDag.x/COSTS[bestM]:null;
+  }
+  function renderCostStats(){
+    const p=familyPicks(curT);
+    $("#rbCostStats").innerHTML=
+      stat("PerfGain",(perfGain*100).toFixed(1)+"%","θ* 最高精度 vs ℬ")+
+      stat("CostSave",costSave===null?"N/A":(costSave*100).toFixed(1)+"%",costSave===null?"无质量非劣配置":"θ† 质量非劣最省钱")+
+      stat("ParetoDist",pdist.toFixed(3),"配置族→前沿归一化 L1")+
+      stat("当前 t="+curT.toFixed(2),(accOf(p)*100).toFixed(1)+"%","AvgAcc · $"+costOf(p).toFixed(3));
+  }
+  makeCanvas("rbPareto",(ctx,w,h)=>{
+    if(w<10)return;
+    ctx.clearRect(0,0,w,h);
+    const S=buildS();
+    const xmax=Math.max.apply(null,S.map(p=>p.x).concat([0.35]))*1.12, ymax=1.0;
+    const pad={l:46,r:16,t:20,b:30},pw=w-pad.l-pad.r,ph=h-pad.t-pad.b;
+    const X=x=>pad.l+x/xmax*pw, Y=y=>pad.t+(1-y/ymax)*ph;
+    ctx.strokeStyle="rgba(34,49,90,.8)";ctx.lineWidth=1;ctx.fillStyle=C.tx3;ctx.font="10px Consolas,monospace";
+    for(let g=0;g<=4;g++){const y=pad.t+ph*g/4;ctx.beginPath();ctx.moveTo(pad.l,y);ctx.lineTo(w-pad.r,y);ctx.stroke();ctx.textAlign="right";ctx.fillText((1-g/4).toFixed(2),pad.l-6,y+3);}
+    ctx.textAlign="center";ctx.fillText("平均成本 $/查询 →",pad.l+pw/2,h-8);
+    /* frontier */
+    const fr=frontier.slice().sort((a,b)=>a.x-b.x);
+    ctx.strokeStyle="rgba(139,124,246,.9)";ctx.lineWidth=2;ctx.beginPath();
+    fr.forEach((p,i)=>{i?ctx.lineTo(X(p.x),Y(p.y)):ctx.moveTo(X(p.x),Y(p.y));});
+    ctx.stroke();
+    /* family curve */
+    ctx.strokeStyle=C.cy;ctx.lineWidth=2;ctx.beginPath();
+    family.forEach((f,i)=>{i?ctx.lineTo(X(f.x),Y(f.y)):ctx.moveTo(X(f.x),Y(f.y));});
+    ctx.stroke();
+    /* singles */
+    singles.forEach(s=>{
+      ctx.fillStyle="rgba(167,180,208,.9)";ctx.beginPath();ctx.arc(X(s.x),Y(s.y),5,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle=C.tx2;ctx.font="10px 'Microsoft YaHei',sans-serif";ctx.textAlign="center";ctx.fillText(s.label,X(s.x),Y(s.y)-9);
+    });
+    /* routers */
+    routerPoints().forEach(p=>{
+      ctx.fillStyle=p.col;ctx.beginPath();ctx.arc(X(p.x),Y(p.y),5.5,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle=p.col;ctx.font="700 10px 'Microsoft YaHei',sans-serif";ctx.textAlign="center";ctx.fillText(p.label,X(p.x),Y(p.y)+16);
+    });
+    /* oracle reference */
+    const oc=ROUTERS[2].cost;
+    ctx.save();ctx.shadowColor=C.gr;ctx.shadowBlur=12;ctx.fillStyle=C.gr;
+    ctx.beginPath();ctx.moveTo(X(oc),Y(accO)-7);ctx.lineTo(X(oc)+7,Y(accO)+5);ctx.lineTo(X(oc)-7,Y(accO)+5);ctx.closePath();ctx.fill();ctx.restore();
+    ctx.fillStyle=C.gr;ctx.font="700 10.5px 'Microsoft YaHei',sans-serif";ctx.textAlign="center";ctx.fillText("Oracle(参考)",X(oc),Y(accO)-12);
+    /* theta markers */
+    if(thetaStar){ctx.strokeStyle=C.gr;ctx.lineWidth=2;ctx.beginPath();ctx.arc(X(thetaStar.x),Y(thetaStar.y),10,0,Math.PI*2);ctx.stroke();ctx.fillStyle=C.gr;ctx.font="700 10px Consolas,monospace";ctx.fillText("θ*",X(thetaStar.x),Y(thetaStar.y)-14);}
+    if(thetaDag){ctx.strokeStyle=C.am;ctx.lineWidth=2;ctx.beginPath();ctx.arc(X(thetaDag.x),Y(thetaDag.y),10,0,Math.PI*2);ctx.stroke();ctx.fillStyle=C.am;ctx.font="700 10px Consolas,monospace";ctx.fillText("θ†",X(thetaDag.x)+16,Y(thetaDag.y)+4);}
+    /* current */
+    const cp=familyPicks(curT);
+    ctx.save();ctx.shadowColor="#fff";ctx.shadowBlur=10;ctx.strokeStyle="#fff";ctx.lineWidth=1.6;
+    ctx.beginPath();ctx.arc(X(costOf(cp)),Y(accOf(cp)),8,0,Math.PI*2);ctx.stroke();ctx.restore();
+    ctx.fillStyle=C.tx3;ctx.font="10px Consolas,monospace";ctx.textAlign="left";
+    ctx.fillText("紫=Pareto前沿(S=配置+单模型) · 青=阈值配置族 · 白圈=当前t【示意】",pad.l+6,pad.t+12);
+  });
+  $("#rbT").oninput=function(){curT=this.value/100;$("#rbTVal").textContent=curT.toFixed(2);renderCostStats();};
+  $("#rbThetaStar").onclick=()=>{if(thetaStar){curT=thetaStar.t;$("#rbT").value=Math.round(curT*100);$("#rbTVal").textContent=curT.toFixed(2);renderCostStats();}};
+  $("#rbThetaDag").onclick=()=>{if(thetaDag){curT=thetaDag.t;$("#rbT").value=Math.round(curT*100);$("#rbTVal").textContent=curT.toFixed(2);renderCostStats();}};
+  $("#rbModePerf").onclick=function(){
+    this.classList.add("sel");$("#rbModeCost").classList.remove("sel");
+    $("#rbPerfPanel").style.display="";$("#rbCostPanel").style.display="none";
+  };
+  $("#rbModeCost").onclick=function(){
+    this.classList.add("sel");$("#rbModePerf").classList.remove("sel");
+    $("#rbPerfPanel").style.display="none";$("#rbCostPanel").style.display="";
+    computeCostMetrics();renderCostStats();
+  };
+
+  renderMatrix();renderTable();renderRecall();renderPool();
+  computeCostMetrics();renderCostStats();
+  inspect(2);
 })();
 
 /* ============ Ascend stack + paths ============ */
