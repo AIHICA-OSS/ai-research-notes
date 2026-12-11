@@ -825,10 +825,10 @@ default -> plus</textarea>
     <div class="reveal" style="margin-top:24px">
       <div class="kicker am">验收闭环 · 四阶段（先证明「值得」，再证明「安全」）</div>
       <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:10px">
-        <div class="infoblock"><div class="t">① 离线回放</div><div class="c"><b>能否优于简单基线</b><br>设计上取时间外+领域外留出集；四类基线；同判分器同成本口径。<br>通过标准是达到预注册质量—成本目标，配对 bootstrap 给区间而非点估计。</div></div>
-        <div class="infoblock"><div class="t vi">② Shadow</div><div class="c"><b>决策是否稳定、开销是否可接受</b><br>设计上取只打分不改流量；记录候选分、pick-flip、P95/P99 路由开销、异常与回退率。<br>通过标准是无高危决策、开销在预算内、可复现。</div></div>
-        <div class="infoblock"><div class="t am">③ 灰度 A/B</div><div class="c"><b>真实系统收益是否为正</b><br>设计上取同时间段随机分流；固定模型/引擎/策略版本；同看质量、E2E、卡秒、缓存命中与错误率。<br>通过标准是质量非劣且收益覆盖新增开销；回滚演练通过。</div></div>
-        <div class="infoblock"><div class="t rd">④ 在线学习</div><div class="c"><b>持续更新是否优于冻结</b><br>设计上取带选择概率的探索流量 + 离策略评估；冻结策略作对照；限定更新频率与探索预算。<br>通过标准是护栏不触发、增益可持续；异常自动回最近稳定版。</div></div>
+        <div class="infoblock"><div class="t">① 离线回放</div><div class="c"><b>能否优于简单基线？</b><br>设计上取时间外+领域外留出集；四类基线；同判分器同成本口径。<br>通过标准是达到预注册质量—成本目标，配对 bootstrap 给区间而非点估计。</div></div>
+        <div class="infoblock"><div class="t vi">② Shadow</div><div class="c"><b>决策是否稳定、开销是否可接受？</b><br>设计上取只打分不改流量；记录候选分、pick-flip、P95/P99 路由开销、异常与回退率。<br>通过标准是无高危决策、开销在预算内、可复现。</div></div>
+        <div class="infoblock"><div class="t am">③ 灰度 A/B</div><div class="c"><b>真实系统收益是否为正？</b><br>设计上取同时间段随机分流；固定模型/引擎/策略版本；同看质量、E2E、卡秒、缓存命中与错误率。<br>通过标准是质量非劣且收益覆盖新增开销；回滚演练通过。</div></div>
+        <div class="infoblock"><div class="t rd">④ 在线学习</div><div class="c"><b>持续更新是否优于冻结？</b><br>设计上取带选择概率的探索流量 + 离策略评估；冻结策略作对照；限定更新频率与探索预算。<br>通过标准是护栏不触发、增益可持续；异常自动回最近稳定版。</div></div>
       </div>
       <div class="vizbar">
         <span class="mini">漂移监控六量：</span>
@@ -1039,7 +1039,7 @@ default -> plus</textarea>
         <tr><td><b>尾延迟</b></td><td>HaluGate 全量开启</td><td>P95/P99 劣化</td><td>只对高价值请求开；比例与长尾监控</td></tr>
         <tr><td><b>版本漂移</b></td><td>Motor/vLLM-Ascend 频繁迭代，stable/latest 混用</td><td>文档与行为不符</td><td>锁 release + 镜像 digest；升级前回归核验清单</td></tr>
       </table>
-      <div class="mini" style="margin-top:6px">前三类决定「值不值得做」，中间四类决定「做得稳不稳」，后两类决定「养不养得起」——前一类结论直接改写后一类的必要性。</div>
+      <div class="mini" style="margin-top:6px">这九类风险按阶段分成三组。前一组的结论会直接改写后一组还有没有必要做：值不值得做没结论，做得稳不稳就无从谈起；做得稳不稳没把握，养不养得起也不必先算。</div>
     </details>
     <div class="concl">
       <div class="ccard"><h3>① 路由是带约束的效用决策</h3><div class="c">当分类器会在质量不可观测、成本非定值、分布漂移三处连续失手；当决策问题才会把预算、实例、缓存与安全纳入可行动作集。</div></div>
