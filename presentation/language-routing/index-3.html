@@ -299,6 +299,13 @@ details.acc[open] summary{color:var(--cy);margin-bottom:8px}
 .csdesc{font-size:12.5px;color:var(--tx2);line-height:1.7;background:var(--bg2);border:1px solid var(--line);border-radius:var(--r-sm);padding:10px 13px;margin-top:10px;min-height:52px}
 .csdesc b{color:var(--am)}
 
+.modflow{display:flex;gap:6px;align-items:stretch;flex-wrap:wrap;margin-top:4px}
+.mfnode{flex:1;min-width:128px;background:var(--bg2);border:1px solid var(--line);border-radius:var(--r-ctl);padding:11px 12px;cursor:pointer;transition:transform .2s var(--ease),border-color .2s var(--ease),background .2s var(--ease);text-align:center}
+.mfnode:hover{border-color:var(--cy);transform:translateY(-2px)}
+.mfnode.sel{border-color:var(--cy);background:color-mix(in srgb,var(--cy) 8%,transparent)}
+.mfnode .mn2{font-size:13px;font-weight:600;letter-spacing:-.01em}
+.mfnode .mi2{font-size:10.5px;color:var(--tx3);font-family:var(--mono);margin-top:4px;line-height:1.45}
+.mfarrow{display:flex;align-items:center;color:var(--tx3);font-size:14px;flex:none}
 @media (max-width:1080px){
   .labgrid,.modgrid,.stackgrid{grid-template-columns:1fr}
   .road,.scengrid,.concl{grid-template-columns:1fr 1fr}
@@ -323,7 +330,7 @@ details.acc[open] summary{color:var(--cy);margin-bottom:8px}
     <a href="#lab">路由实验室</a>
     <a href="#chain">六篇资产分层</a>
     <a href="#headroom">头空间实验室</a>
-    <a href="#ascend">昇腾落地</a>
+    <a href="#ascend">适用场景</a>
     <a href="#baselines">必备对照</a>
     <a href="#rbench">评估实验室</a>
     <a href="#finale">结论与参考</a>
@@ -345,7 +352,7 @@ details.acc[open] summary{color:var(--cy);margin-bottom:8px}
     <div class="herostats">
       <div class="hstat"><div class="v" id="lgCount">0</div><div class="k">已路由请求</div></div>
       <div class="hstat"><div class="v gr" id="lgQuality">—</div><div class="k">平均预估质量</div></div>
-      <div class="hstat"><div class="v am" id="lgCost">0</div><div class="k">总卡秒【示意】</div></div>
+      <div class="hstat"><div class="v am" id="lgCost">0</div><div class="k">总资源成本【示意】</div></div>
       <div class="hstat"><div class="v gr" id="lgSave">—</div><div class="k">vs 始终72B 省</div></div>
       <div class="hstat"><div class="v rd" id="lgBlock">0</div><div class="k">护栏拦截</div></div>
     </div>
@@ -426,7 +433,7 @@ details.acc[open] summary{color:var(--cy);margin-bottom:8px}
         <button class="chipbtn sel" data-hr="comp">互补池</button>
         <button class="chipbtn" data-hr="homo">同质池</button>
         <button class="chipbtn" data-hr="zero">零覆盖</button>
-        <span class="mini" style="margin-left:8px">成本【示意】：7B=1 · 32B=3 · 72B=8 · 专精=2 卡秒/查询</span>
+        <span class="mini" style="margin-left:8px">成本【示意】：7B=1 · 32B=3 · 72B=8 · 专精=2 资源成本/查询</span>
       </div>
       <div id="hrMatrix" style="margin-top:12px"></div>
       <div class="vizbar">
@@ -445,10 +452,10 @@ details.acc[open] summary{color:var(--cy);margin-bottom:8px}
         <div class="formula" style="font-size:13.5px">ΔQ<sub>oracle</sub> = mean<sub>i</sub> max<sub>m</sub> y<sub>im</sub> − max<sub>m</sub> mean<sub>i</sub> y<sub>im</sub></div>
         <div class="formula" style="font-size:13.5px;white-space:normal">D<sub>set</sub> = (至少一个答对 − 全部答对) / 至少一个答对</div>
         <div class="formula" style="font-size:13.5px">H<sub>λ</sub> = mean<sub>i</sub> max<sub>m</sub>(q−λc) − max<sub>m</sub> mean<sub>i</sub>(q−λc)</div>
-        <div class="c">连续质量任务不硬套 0/1 集合公式，直接用 ΔQ<sub>oracle</sub> 与成本感知 oracle；只有质量头空间回答不了「同质量能省多少卡秒」。</div>
+        <div class="c">连续质量任务不硬套 0/1 集合公式，直接用 ΔQ<sub>oracle</sub> 与成本感知 oracle；只有质量头空间回答不了「同质量能省多少资源成本」。</div>
       </div>
       <div class="infoblock"><div class="t am">立项门槛（四条同时）</div><div class="c"><ul><li>相对最强单模型/始终最便宜/随机强模型/静态规则四类基线有稳定增益；</li><li>时间外/领域外留出集仍成立；</li><li>配对 bootstrap 置信区间排除零增益；</li><li>增益覆盖全量标注 + 信号提取 + 网关运维成本。</li></ul></div></div>
-      <div class="infoblock"><div class="t vi">五类收益，不作通用排序</div><div class="c"><b>模型互补性</b>（潜在最大、最不确定）· <b>价差</b>（规则简单，但总成本须实测）· <b>预算维度</b>（R2 的做法是强模型配短预算，胜过弱模型配全量输出）· <b>缓存与安全</b>（与选模正交，净收益单独实测）· <b>实例与阶段放置</b>（昇腾特色，分对照实测）。几项最优决策彼此冲突，亲和与均衡、缓存命中让选模贬值、护栏抬高固定开销。</div></div>
+      <div class="infoblock"><div class="t vi">五类收益，不作通用排序</div><div class="c"><b>模型互补性</b>（潜在最大、最不确定）· <b>价差</b>（规则简单，但总成本须实测）· <b>预算维度</b>（R2 的做法是强模型配短预算，胜过弱模型配全量输出）· <b>缓存与安全</b>（与选模正交，净收益单独实测）· <b>实例与阶段放置</b>（调度层能力，分对照实测）。几项最优决策彼此冲突，亲和与均衡、缓存命中让选模贬值、护栏抬高固定开销。</div></div>
     </div>
   </div>
 </section>
@@ -525,6 +532,13 @@ default -> plus</textarea>
       <div class="infoblock"><div class="t rd">硬边界</div><div class="c"><ul><li>规则与 DSL 要人维护，模型池变化策略要跟着改；</li><li>HaluGate Detector+NLI 抬高尾时延；</li><li>关键信号失准（领域分类漂移）带偏整条链；</li><li>给骨架，不给「该用哪个算法」的答案。</li></ul></div></div>
     </div>
   </div>
+  <div class="reveal" style="margin-top:18px">
+    <div class="vizcard">
+      <div class="mini" style="margin-bottom:10px"><b>模块结构</b>：点击任一模块，看它的职责、输入输出与失效边界。箭头表示数据流向。</div>
+      <div class="modflow" id="mf-sr"></div>
+      <div class="explain" id="mfd-sr" style="min-height:78px">点击上方模块查看详情。</div>
+    </div>
+  </div>
 </section>
 
 <!-- ================= 06 CARROT ================= -->
@@ -575,6 +589,13 @@ default -> plus</textarea>
       <div class="infoblock"><div class="t rd">硬边界</div><div class="c">全信息采集（每模型每查询 token+质量）比只采对错更贵；速率保证依赖假设；新模型/输出分布变化需补数据重估。保留原始 token+质量时，价格变化只需重算价格列——不能一概写「价格一变就重训」。μ 与「降本 30%」无一一对应，改权重要重新校准验收。</div></div>
     </div>
   </div>
+  <div class="reveal" style="margin-top:18px">
+    <div class="vizcard">
+      <div class="mini" style="margin-bottom:10px"><b>模块结构</b>：点击任一模块，看它的职责、输入输出与失效边界。箭头表示数据流向。</div>
+      <div class="modflow" id="mf-carrot"></div>
+      <div class="explain" id="mfd-carrot" style="min-height:78px">点击上方模块查看详情。</div>
+    </div>
+  </div>
 </section>
 
 <!-- ================= 02 GraphRouter ================= -->
@@ -608,6 +629,13 @@ default -> plus</textarea>
         </div>
       </div>
       <div class="infoblock"><div class="t rd">硬边界</div><div class="c"><ul><li>依赖任务标签，开放域新任务先建节点；</li><li>图规模增长，训练成本高于纯嵌入；</li><li>不建模 token 预算；</li><li>探针覆盖度、能力/价格描述与分布匹配影响泛化。</li></ul></div></div>
+    </div>
+  </div>
+  <div class="reveal" style="margin-top:18px">
+    <div class="vizcard">
+      <div class="mini" style="margin-bottom:10px"><b>模块结构</b>：点击任一模块，看它的职责、输入输出与失效边界。箭头表示数据流向。</div>
+      <div class="modflow" id="mf-graph"></div>
+      <div class="explain" id="mfd-graph" style="min-height:78px">点击上方模块查看详情。</div>
     </div>
   </div>
 </section>
@@ -686,6 +714,13 @@ default -> plus</textarea>
       <div class="infoblock"><div class="t rd">硬边界</div><div class="c"><ul><li>鲁棒性短板集中在几处。pick-flip 16.7%（平手规则→2.4%，−0.86 分）；</li><li>奖励权重人工设定，权重漂移=策略漂移；</li><li>需要稳定低延迟奖励回流，否则更新变噪声；</li><li>榜单是冻结评估；线上只有超时/限流/格式失败时只能学运维项，不能无偏更新质量项。</li></ul></div></div>
     </div>
   </div>
+  <div class="reveal" style="margin-top:18px">
+    <div class="vizcard">
+      <div class="mini" style="margin-bottom:10px"><b>模块结构</b>：点击任一模块，看它的职责、输入输出与失效边界。箭头表示数据流向。</div>
+      <div class="modflow" id="mf-orca"></div>
+      <div class="explain" id="mfd-orca" style="min-height:78px">点击上方模块查看详情。</div>
+    </div>
+  </div>
 </section>
 
 <!-- ================= 04 IRT-Router ================= -->
@@ -740,6 +775,13 @@ default -> plus</textarea>
       <div class="infoblock"><div class="t rd">硬边界</div><div class="c"><ul><li>单调性假设对专长型小模型不成立（代码专精 7B 被系统性低估）；</li><li>成本按输出定价近似常数，不看实际 token。</li></ul></div></div>
     </div>
   </div>
+  <div class="reveal" style="margin-top:18px">
+    <div class="vizcard">
+      <div class="mini" style="margin-bottom:10px"><b>模块结构</b>：点击任一模块，看它的职责、输入输出与失效边界。箭头表示数据流向。</div>
+      <div class="modflow" id="mf-irt"></div>
+      <div class="explain" id="mfd-irt" style="min-height:78px">点击上方模块查看详情。</div>
+    </div>
+  </div>
 </section>
 
 <!-- ================= 05 RouterDC ================= -->
@@ -779,47 +821,59 @@ default -> plus</textarea>
       <div class="infoblock"><div class="t rd">硬边界</div><div class="c"><ul><li><b>换模型要重训嵌入</b>（GraphRouter 补的正是这个洞）；</li><li>判分质量敏感——判错=标签错；</li><li>只建模单轮，不建模输出预算，遇推理模型低估「强模型+短输出」。</li></ul></div></div>
     </div>
   </div>
+  <div class="reveal" style="margin-top:18px">
+    <div class="vizcard">
+      <div class="mini" style="margin-bottom:10px"><b>模块结构</b>：点击任一模块，看它的职责、输入输出与失效边界。箭头表示数据流向。</div>
+      <div class="modflow" id="mf-dc"></div>
+      <div class="explain" id="mfd-dc" style="min-height:78px">点击上方模块查看详情。</div>
+    </div>
+  </div>
 </section>
 
 
 
-<!-- ================= 昇腾落地 ================= -->
+<!-- ================= 适用场景 ================= -->
 <section class="station" id="ascend">
   <div class="reveal">
-    <div class="kicker am">Part 2 · CANN / MindIE 落地实例</div>
-    <h2>昇腾生态：两次关键<span class="grad">改写</span></h2>
-    <div class="lead"><b>改写① 落在成本口径上</b>，美元/千次 → NPU 卡秒 + 排队时延两本账，KV 未命中不重复计费。<b>改写② 落在决策空间上</b>，选模型 → 选实例、选 P/D 配比、选缓存亲和。点击生态层查看边界；切换路径看组件如何串联。</div>
+    <div class="kicker am">Part 2 · 落地：适用场景</div>
+    <h2>这套方法<span class="grad">服务谁</span>，收益在哪归零</h2>
+    <div class="lead">它服务的是「有一组模型要分派」的场景，<b>不依赖任何一家的生态</b>。点击左侧场景看它需要哪类资产、关键评估动作是什么；下面「收益归零」列出的是更该先看的一栏——这些情况下上路由就是花钱买复杂度。</div>
   </div>
 
-  <div class="vizbar reveal" style="margin-top:18px">
-    <span class="mini">组合路径（按现有资产选一套，不堆满）</span>
-    <button class="chipbtn sel" data-path="A">A 轻量开放栈</button>
-    <button class="chipbtn" data-path="B">B MindIE 原生</button>
-    <button class="chipbtn" data-path="C">C Motor 集群</button>
-    <button class="chipbtn" data-path="D">D 华为云托管</button>
-  </div>
-  <div class="stackgrid reveal" style="margin-top:12px">
-    <div class="stack" id="ecoStack"></div>
-    <div class="panel" id="ecoDetail" style="min-height:280px">
-      <h4 class="am">子生态详情</h4>
-      <div class="c" id="ecoDetailBody" style="font-size:13px;color:var(--tx2);line-height:1.8">点击左侧任意一层。</div>
+  <div class="stackgrid reveal" style="margin-top:18px">
+    <div class="stack" id="scenStack"></div>
+    <div class="panel" id="scenDetail" style="min-height:300px">
+      <h4 class="am">场景详情</h4>
+      <div class="c" id="scenDetailBody" style="font-size:13px;color:var(--tx2);line-height:1.8">点击左侧任意场景。</div>
     </div>
   </div>
 
   <div class="reveal" style="margin-top:36px">
-    <div class="kicker am">三个接入点 · 三类决策类型</div>
+    <div class="kicker am">收益归零的场景 · 比适用场景更重要</div>
     <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:10px">
-      <div class="infoblock"><div class="t">A · 入口网关（控制面）</div><div class="c">SR 一类网关按模型服务 <b>endpoint</b> 选择；纯 CPU 部署不占 NPU。官方 Ascend 页允许信号/决策模型 device:npu:N 上 NPU，但<b>明确标为尚未 validated</b>，device:auto 不会自动选 NPU——先做 CPU 回退。「x86/aarch64 网关 + 昇腾后端」是待实测的 HTTP 集成拓扑。【原文】</div></div>
-      <div class="infoblock"><div class="t vi">B · Motor 调度层（资源面）</div><div class="c">Coordinator 是 OpenAI 业务入口并负责<b>单请求调度</b>（选哪对 P/D、哪个实例、缓存是否亲和）；Controller 管生命周期，不参与每请求转发。实时消费 Motor 指标需<b>自建拉取、缓存与策略适配</b>；HPA 只管副本数，不管单请求选点。</div></div>
-      <div class="infoblock"><div class="t am">C · 引擎层（预算面）</div><div class="c">请求级预算靠 OpenAI <b>max_tokens</b> / SR request_params.max_tokens_limit 转发前裁剪。MindIE 的 maxOutputLen 是 C++ 请求属性、maxIterTimes 是全局上限、maxBatchSize/maxPrefillBatchSize/maxQueueDelayMicroseconds 是 <b>ScheduleConfig 服务配置</b>，都按服务级生效，参数名不能互套。【原文】</div></div>
+      <div class="infoblock"><div class="t rd">模型池同质或差异不可预测</div><div class="c">互补性不足，路由收益≈价差。<b>正确决策是只做静态价差路由</b>，不上学习算法。CARROT 在 RouterBench 上的实证正是这一条。</div></div>
+      <div class="infoblock"><div class="t rd">只有运维信号回流</div><div class="c">线上只有超时/限流/格式失败时，<b>只能可靠学运维项，不能无偏更新质量项</b>。在线更新默认冻结，先补质量奖励链路。</div></div>
+      <div class="infoblock"><div class="t rd">决策日志没有选择概率</div><div class="c">无法做 IPS/DR 离策略评估，灰度结论不可信。确定性日志不能凭空还原未选臂的反事实。<b>补日志字段后再灰度。</b></div></div>
+      <div class="infoblock"><div class="t am">只有二元强弱、没有预算维度</div><div class="c">遇到推理模型会低估「强模型 + 短输出」。补预算维度，或明确接受这个盲区。</div></div>
+      <div class="infoblock"><div class="t am">判分器不可靠</div><div class="c">判错等于标签错，RouterDC 的正负例与 CARROT 的 Φ̂ 估计都会偏。<b>先修判分器，再谈路由。</b></div></div>
+      <div class="infoblock"><div class="t am">反馈只覆盖部分用户且无缺失标记</div><div class="c">训练样本有选择偏差。必须保留缺失标记并评估反馈覆盖偏差。</div></div>
+    </div>
+  </div>
+
+  <div class="reveal" style="margin-top:36px">
+    <div class="kicker am">三个通用改写 · 与厂商无关</div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:10px">
+      <div class="infoblock"><div class="t">改写① 成本口径</div><div class="c">论文的 ĉ 常是美元/千次；自建集群至少要<b>资源成本</b>与<b>排队/执行时延</b>两本账。排队属于时延不加进资源成本；缓存未命中的额外计算已含在执行成本里，<b>重复相加会双重计费</b>；价格快照只负责换算成货币。【推演】</div></div>
+      <div class="infoblock"><div class="t vi">改写② 决策空间</div><div class="c">扩到「选（模型，预算）」是路由层自己能做的；再扩到「选实例、选资源池配比、选缓存亲和」<b>要看调度器给不给按请求选点的接口</b>——不是路由层能自己拿到的，别把「可选」读成「既有」。【推演】</div></div>
+      <div class="infoblock"><div class="t am">改写③ 信号面</div><div class="c">论文默认「同一模型的所有实例等价」，而生产环境里不同角色实例、冷热缓存成本能差数倍。<b>不看系统面，算出来的「最便宜模型」在系统层可能最贵。</b>【推演】</div></div>
     </div>
   </div>
 
   <div class="modhead reveal" style="margin-top:44px">
-    <div class="modno" style="background:linear-gradient(135deg,var(--am),var(--rd))">PD</div>
+    <div class="modno" style="background:linear-gradient(135deg,var(--am),var(--rd))">账</div>
     <div>
-      <div class="modkicker" style="color:var(--am)">昇腾最有特色的一层 · S6</div>
-      <h2 style="font-size:24px">PD 分离 + 前缀缓存：看 KV 如何流动，账如何记</h2>
+      <div class="modkicker" style="color:var(--am)">通用改写① · 成本口径演示</div>
+      <h2 style="font-size:24px">分段执行 + 前缀缓存：看 KV 如何流动，账如何记</h2>
     </div>
   </div>
   <div class="modgrid reveal">
@@ -834,19 +888,18 @@ default -> plus</textarea>
         <button class="ctrl danger" id="pdWrong">错误记账演示：关</button>
       </div>
       <div class="ledger">
-        <div class="lcard"><div class="lk">资源成本 · 卡秒（n_P·t_P + n_D·t_D）</div><div class="lv2" id="pdCard">0.00</div><div class="ln" id="pdCardNote">独占口径【示意】；共享卡秒需按 batch 权重分摊</div></div>
-        <div class="lcard"><div class="lk">时延 · 排队（属于 l，不属于 c）</div><div class="lv2 am" id="pdQueue">0.00 s</div><div class="ln">排队记时延；KV 未命中的额外 prefill 已含在 t_P，不能再加一遍</div></div>
+        <div class="lcard"><div class="lk">资源成本（n_P·t_P + n_D·t_D）</div><div class="lv2" id="pdCard">0.00</div><div class="ln" id="pdCardNote">独占口径【示意】；共享资源需按 batch 权重分摊</div></div>
+        <div class="lcard"><div class="lk">时延 · 排队（属于 l，不属于 c）</div><div class="lv2 am" id="pdQueue">0.00 s</div><div class="ln">排队记时延；缓存未命中的额外计算已含在 t_P，不能再加一遍</div></div>
       </div>
     </div>
     <div class="info">
-      <div class="infoblock"><div class="t am">与 GPU 方案的五个差异【推演】</div><div class="c"><ul>
-        <li><b>成本时延分账</b>，卡秒 c = n_P·t_P + n_D·t_D；排队归 l；prefill 不重复计；</li>
-        <li><b>continuous batching</b> 改写单请求成本，须在目标并发下实测合批，不能独占卡秒线性相加；</li>
-        <li><b>PD 分离</b>把决策扩成选一对 (P,D)，P 偏计算 D 偏访存，每段都要执行；</li>
-        <li><b>前缀缓存</b>使换模型/实例有隐性成本，不能固定写「翻倍」；命中不合格旧答案也不应返回；</li>
-        <li><b>信号模型上 NPU</b> 算独立账（mmBERT 处理 8K token 时 CPU 9.7s、GPU 0.24s【原文】，非所有请求都 41×）。</li>
+      <div class="infoblock"><div class="t am">成本口径的四个要点【推演】</div><div class="c"><ul>
+        <li><b>成本时延分账</b>，资源成本 c = n_P·t_P + n_D·t_D；排队归 l；缓存未命中的额外计算不重复计；</li>
+        <li><b>连续批处理</b>会改写单请求成本，须在目标并发下实测合批，不能拿独占口径线性相加；</li>
+        <li><b>分段执行</b>把一次推理拆成协同的两段，决策可扩成选一对 (P,D)，但每段都要执行；</li>
+        <li><b>前缀缓存</b>使换模型/实例有隐性成本，不能固定写「翻倍」；命中不合格旧答案也不应返回。</li>
       </ul></div></div>
-      <div class="infoblock"><div class="t">版本事实【原文】</div><div class="c">Motor <b>3.2.0</b>（stable）配 vLLM-Ascend <b>0.30.0</b>；3.3.0b1 配 0.32 RC 属测试线。MindIE-Service 与 Motor 不默认串联；参数名不能互套；SR 的 NPU 信号路径尚未 validated，先做 CPU 回退。HPA 只管副本数，不管单请求选点。</div></div>
+      <div class="infoblock"><div class="t">落地前必须核验（节选）</div><div class="c">锁完整兼容栈（版本 + 镜像 digest）· 确认服务路径与扩展点 · 验证网关部署形态与回退 · 打通三层观测适配并用 request_id 关联 · <b>验证预算真正生效</b>（看上游收到的值，不只看客户端请求）· 验证调度与亲和边界 · 实测新增开销 · 实测信号模型与故障路径。<b>任一条未过，后面所有收益数字都不成立。</b></div></div>
       <div class="callout"><b>结论是</b>论文的记账方式只能借结构，不能借数值。成本函数必须自己定义、自己归因，用同负载对照实验回答。</div>
     </div>
   </div>
@@ -860,7 +913,7 @@ default -> plus</textarea>
     </div>
     <div class="road" id="roadmap"></div>
     <div class="scengrid" id="scenGrid"></div>
-    <div class="callout" style="margin-top:14px"><b>五类反模式</b>是没算头空间就上学习算法 · 美元当卡秒/重复计费 · 同域两套主算法无回退链 · 在线学习默认开启 · 只监控省钱不监控质量。<b>验收闭环</b>走离线回放 → Shadow → 灰度 A/B → 在线学习，先证明「值得」再证明「安全」；五张数据表（A质量/C成本/P探针/D决策日志/R反馈）用 request_id 关联，D 必须记录选择概率供 IPS/DR 离策略评估。</div>
+    <div class="callout" style="margin-top:14px"><b>五类反模式</b>是没算头空间就上学习算法 · 美元当资源成本/重复计费 · 同域两套主算法无回退链 · 在线学习默认开启 · 只监控省钱不监控质量。<b>验收闭环</b>走离线回放 → Shadow → 灰度 A/B → 在线学习，先证明「值得」再证明「安全」；五张数据表（A质量/C成本/P探针/D决策日志/R反馈）用 request_id 关联，D 必须记录选择概率供 IPS/DR 离策略评估。</div>
 
     <div class="reveal" style="margin-top:24px">
       <div class="kicker am">冷启动五步 · 新模型进池（点击切换）</div>
@@ -879,7 +932,7 @@ default -> plus</textarea>
       <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:10px">
         <div class="infoblock"><div class="t">① 离线回放</div><div class="c"><b>能否优于简单基线？</b><br>设计上取时间外+领域外留出集；四类基线；同判分器同成本口径。<br>通过标准是达到预注册质量—成本目标，配对 bootstrap 给区间而非点估计。</div></div>
         <div class="infoblock"><div class="t vi">② Shadow</div><div class="c"><b>决策是否稳定、开销是否可接受？</b><br>设计上取只打分不改流量；记录候选分、pick-flip、P95/P99 路由开销、异常与回退率。<br>通过标准是无高危决策、开销在预算内、可复现。</div></div>
-        <div class="infoblock"><div class="t am">③ 灰度 A/B</div><div class="c"><b>真实系统收益是否为正？</b><br>设计上取同时间段随机分流；固定模型/引擎/策略版本；同看质量、E2E、卡秒、缓存命中与错误率。<br>通过标准是质量非劣且收益覆盖新增开销；回滚演练通过。</div></div>
+        <div class="infoblock"><div class="t am">③ 灰度 A/B</div><div class="c"><b>真实系统收益是否为正？</b><br>设计上取同时间段随机分流；固定模型/引擎/策略版本；同看质量、E2E、资源成本、缓存命中与错误率。<br>通过标准是质量非劣且收益覆盖新增开销；回滚演练通过。</div></div>
         <div class="infoblock"><div class="t rd">④ 在线学习</div><div class="c"><b>持续更新是否优于冻结？</b><br>设计上取带选择概率的探索流量 + 离策略评估；冻结策略作对照；限定更新频率与探索预算。<br>通过标准是护栏不触发、增益可持续；异常自动回最近稳定版。</div></div>
       </div>
       <div class="vizbar">
@@ -895,13 +948,13 @@ default -> plus</textarea>
         <table class="tbl">
           <tr><th>表</th><th>一行代表</th><th>必备字段/口径</th><th>用途</th></tr>
           <tr><td><b>A 质量表</b> A[q,m]</td><td>一条查询 × 一个模型</td><td>查询/模型版本、质量分、判分器版本、是否截断</td><td>质量估计、oracle 头空间（采集贵）</td></tr>
-          <tr><td><b>C 成本表</b> C[q,m]</td><td>一次执行的资源消耗</td><td>输入/输出 token、P/D 卡秒、排队与执行时间、batch 归因方法、价格快照</td><td>成本估计、质量—成本前沿</td></tr>
+          <tr><td><b>C 成本表</b> C[q,m]</td><td>一次执行的资源消耗</td><td>输入/输出 token、分段资源成本、排队与执行时间、batch 归因方法、价格快照</td><td>成本估计、质量—成本前沿</td></tr>
           <tr><td><b>P 探针表</b> P[m,probe]</td><td>新模型 × 探针查询</td><td>探针版本、质量/成本、任务标签</td><td>GraphRouter 新模型接入（低–中成本）</td></tr>
           <tr><td><b>D 决策日志</b> D[t]</td><td>一次线上路由决策</td><td>request_id、信号快照、候选集与各候选分、选中动作、<b>选择概率</b>、策略/特征/模型版本、路由时延、超时/回退</td><td>审计、回放、shadow 对比、归因</td></tr>
-          <tr><td><b>R 反馈表</b> R[t]</td><td>决策随后到达的结果</td><td>request_id、即时/延迟质量、卡秒、TTFT/TPOT/E2E、错误码、反馈时间、判分器版本、<b>缺失标记</b></td><td>奖励构造、监控、Orca 更新</td></tr>
+          <tr><td><b>R 反馈表</b> R[t]</td><td>决策随后到达的结果</td><td>request_id、即时/延迟质量、资源成本、TTFT/TPOT/E2E、错误码、反馈时间、判分器版本、<b>缺失标记</b></td><td>奖励构造、监控、Orca 更新</td></tr>
         </table>
       </div>
-      <div class="mini" style="margin-top:6px">D 与 R 用 request_id 关联；Bandit 每次只观测被选臂，必须保留上下文、选中动作与当时策略版本，否则无法复现训练样本、无法区分「策略变差」与「流量变了」。随机探索记录行为策略 propensity 供 IPS/DR；确定性日志不能凭空还原未选臂反事实。日志默认脱敏/假名化，原始 prompt/PII 按最小留存单独控制。昇腾 C 表同时保留原始 token、卡秒、价格与归因版本，其中 token 对齐论文、卡秒核算容量、货币由价格快照事后换算。</div>
+      <div class="mini" style="margin-top:6px">D 与 R 用 request_id 关联；Bandit 每次只观测被选臂，必须保留上下文、选中动作与当时策略版本，否则无法复现训练样本、无法区分「策略变差」与「流量变了」。随机探索记录行为策略 propensity 供 IPS/DR；确定性日志不能凭空还原未选臂反事实。日志默认脱敏/假名化，原始 prompt/PII 按最小留存单独控制。自建集群 C 表同时保留原始 token、资源成本、价格与归因版本，其中 token 对齐论文、资源成本核算容量、货币由价格快照事后换算。</div>
     </div>
   </div>
 </section>
@@ -1022,7 +1075,7 @@ default -> plus</textarea>
         <li><b>骨干嵌入影响有限</b>（消融）；</li>
         <li><b>池扩大收益递减</b>，精心策展的子集显著更好；Avengers-Pro 达 Pareto 最优；框架支持<b>时延感知</b>分析 → 性能-成本-时延三目标。</li>
       </ul></div></div>
-      <div class="infoblock"><div class="t vi">与本报告的关系</div><div class="c">LLMRouterBench 的观测表 = 07 报告 §3.0 的 A；三基线中 ℛ≈随机强模型、ℬ=最强单模型，对应 §1.5 四类基线里的两条；𝒪 是头空间上界（Gap@𝒪 的分子），不参与基线对比，另两条（始终最便宜 / 静态规则）需自建；Gap@𝒪 = oracle 头空间的另一种归一化；ParetoDist 与 CARROT 的质量-成本前沿同构；时延感知 = 昇腾第三本账（排队/TTFT）。<b>基准方法可直接搬进 P0 观测与 P1/P2 验收。</b></div></div>
+      <div class="infoblock"><div class="t vi">与本报告的关系</div><div class="c">LLMRouterBench 的观测表 = 07 报告 §3.0 的 A；三基线中 ℛ≈随机强模型、ℬ=最强单模型，对应 §1.5 四类基线里的两条；𝒪 是头空间上界（Gap@𝒪 的分子），不参与基线对比，另两条（始终最便宜 / 静态规则）需自建；Gap@𝒪 = oracle 头空间的另一种归一化；ParetoDist 与 CARROT 的质量-成本前沿同构；时延感知 = 第三本账（排队/TTFT）。<b>基准方法可直接搬进 P0 观测与 P1/P2 验收。</b></div></div>
     </div>
   </div>
 
@@ -1049,19 +1102,19 @@ default -> plus</textarea>
     <div class="tblwrap">
       <table class="tbl">
         <tr><th>基准能力 / 维度</th><th>广义落地场景</th><th>落地效果评估动作</th></tr>
-        <tr><td><b>双模式统一评测</b>（性能 / 性能-成本）</td><td>企业多模型网关、MaaS 平台、政企推理平台验收</td><td>同一观测表跑两套口径：质量非劣 + 美元降本（换算卡秒需替换成本表），对应报告 P1/P2 门槛</td></tr>
+        <tr><td><b>双模式统一评测</b>（性能 / 性能-成本）</td><td>企业多模型网关、MaaS 平台、政企推理平台验收</td><td>同一观测表跑两套口径：质量非劣 + 美元降本（换算资源成本需替换成本表），对应报告 P1/P2 门槛</td></tr>
         <tr><td><b>Gain@ℬ / CostSave</b>（必须胜过最强单模型）</td><td>客服分层、代码助手 / IDE 插件、办公 Copilot 选型</td><td>「上了路由不如直接买最强模型」一票否决；降本须以质量非劣为前提</td></tr>
         <tr><td><b>Gap@𝒪 + 稀有正确召回</b></td><td>法律/医疗/金融合规问答、高价值长尾请求</td><td>归因「只有专精模型答对的题」漏给了谁；驱动模型池补专精位而非换路由器</td></tr>
         <tr><td><b>ParetoDist / 前沿分析</b></td><td>模型采购与池策展、云厂商比价</td><td>配置族贴前沿程度作为采购评分；curation &gt; scale，先裁池再调路由</td></tr>
-        <tr><td><b>时延感知扩展</b>（性能-成本-时延）</td><td>边缘云协同、实时对话、昇腾 PD/亲和路由</td><td>第三本账：排队/TTFT/TPOT 入评测，对应 S6 同负载对照</td></tr>
-        <tr><td><b>Collector 成本追踪 + 缓存/重试</b></td><td>任何多模型服务的 FinOps 归因</td><td>token/卡秒/价格快照分列；级联多跳每次尝试都计费</td></tr>
+        <tr><td><b>时延感知扩展</b>（性能-成本-时延）</td><td>边缘云协同、实时对话、分段执行/亲和路由</td><td>第三本账：排队/TTFT/TPOT 入评测，对应 S6 同负载对照</td></tr>
+        <tr><td><b>Collector 成本追踪 + 缓存/重试</b></td><td>任何多模型服务的 FinOps 归因</td><td>token/资源成本/价格快照分列；级联多跳每次尝试都计费</td></tr>
         <tr><td><b>Adaptor 固定 seed 切分</b></td><td>离线回放、shadow 对比、回归测试</td><td>可复现统一评测 = 报告四阶段验收的第一阶段基建</td></tr>
         <tr><td><b>观测表同构</b>（prompt×model 正确性）</td><td>时序 TSFM 选型（GIFT-Eval/fev-bench）、异常检测器选型（ADBench/TSB-AD）</td><td>报告 §7 三方向共用骨架：换数据表与质量函数，不换评估架构</td></tr>
         <tr><td><b>域覆盖</b>（工具使用 τ²-Bench / 情感 MELD / 指令 ArenaHard）</td><td>Agent 步骤级路由、情感客服、指令遵循类产品</td><td>按域拆 Acc(a,d)，避免平均分掩盖单域退化（τ²-Bench 评任务成功率，非逐步选模）</td></tr>
         <tr><td><b>商业路由不敌简单基线</b>的发现</td><td>自研 vs 采购路由决策评审</td><td>用自家观测表统一重测商业路由，再决定买不买</td></tr>
       </table>
     </div>
-    <div class="mini" style="margin-top:8px;color:var(--am)">边界在于，基准只覆盖英文单轮文本与 API 美元成本，不含中文/长上下文/RAG/多模态、PD 分离与卡秒、安全护栏；70/30 随机切属同分布留出，不等于时间外/领域外漂移。</div>
+    <div class="mini" style="margin-top:8px;color:var(--am)">边界在于，基准只覆盖英文单轮文本与 API 美元成本，不含中文/长上下文/RAG/多模态、分段执行与资源成本、安全护栏；70/30 随机切属同分布留出，不等于时间外/领域外漂移。</div>
     <div class="mini" style="margin-top:8px">出处是 arXiv:2601.07206v1（核查 2026-12-11）· <a href="https://github.com/ynulihao/LLMRouterBench" target="_blank">GitHub</a> · 西工大 / 上海人工智能实验室（Hao Li 等）· 本页模拟器只做【示意重演】，复现的是论文的<b>定性结论与指标定义</b>，具体数值不对应论文。</div>
   </div>
 </section>
@@ -1071,7 +1124,7 @@ default -> plus</textarea>
   <div class="reveal">
     <div class="kicker">Conclusion</div>
     <h2>六篇一页对照 · <span class="grad">只可定性比较</span></h2>
-    <div class="mini" style="margin-top:12px">六个数字分属 RouterBench / RouterArena / MMLU-Pro 等不同基准与模型池，互不通约、不能横向加减，也不能折算为昇腾收益承诺。</div>
+    <div class="mini" style="margin-top:12px">六个数字分属 RouterBench / RouterArena / MMLU-Pro 等不同基准与模型池，互不通约、不能横向加减，也不能折算为某个集群的收益承诺。</div>
     <div class="tblwrap">
       <table class="tbl">
         <tr><th>论文</th><th>资产层</th><th>机制</th><th>关键数字【原文】</th><th>统一重测怎么说</th><th>硬边界</th><th>落点</th></tr>
@@ -1091,9 +1144,9 @@ default -> plus</textarea>
         <tr><td><b>模型池</b></td><td>通用 LLM + 推理模型</td><td>TSFM + 专用监督模型</td><td>跨模态检测器</td></tr>
         <tr><td><b>请求信号 x</b></td><td>语义、模态、轮次、风险</td><td>序列画像、协变量可得性</td><td>模态、标注量、污染率</td></tr>
         <tr><td><b>质量形态</b></td><td>0/1 或偏好排序</td><td>连续误差（MASE/CRPS 越低越好，先定义 q=−r 并归一化）</td><td>排序 / 连续（VUS-PR）</td></tr>
-        <tr><td><b>成本单位</b></td><td>token / 卡秒</td><td>卡秒 / 窗口</td><td>标注 + 误报运维代价</td></tr>
+        <tr><td><b>成本单位</b></td><td>token / 资源成本</td><td>资源成本 / 窗口</td><td>标注 + 误报运维代价</td></tr>
         <tr><td><b>基准即标注</b></td><td>RouterBench / RouterArena / LLMRouterBench</td><td>GIFT-Eval / fev-bench / TIME</td><td>ADBench / MVTec AD 2 / TSB-AD</td></tr>
-        <tr><td><b>昇腾落点</b></td><td>网关 + Motor + 引擎</td><td>训练/推理任务调度</td><td>在线检测服务</td></tr>
+        <tr><td><b>落点</b></td><td>网关 + 调度层 + 引擎</td><td>训练/推理任务调度</td><td>在线检测服务</td></tr>
       </table>
     </div>
     <div class="mini reveal" style="margin-top:8px">选型矩阵就是静态路由（决策由人选、写死在文档里）。迁移成本【推演】：LLM → 异常检测 → 时序预测（质量信号 0/1 → 排序 → 连续回归，标注成本递进）；换的是数据表与质量函数，架构不动。AD 线最该继承的教训：指标选错（PA 争议）曾让整批方法结论失真——<b style="color:var(--tx)">奖励函数是路由设计里的第一性部分，上线后再调已晚</b>。</div>
@@ -1102,14 +1155,14 @@ default -> plus</textarea>
       <table class="tbl">
         <tr><th>风险</th><th>触发条件</th><th>后果</th><th>对策</th></tr>
         <tr><td><b>互补性不足</b></td><td>模型池同质或差异不可预测</td><td>收益≈价差，投入打水漂</td><td>oracle 与简单基线前置；不满足只做静态价差</td></tr>
-        <tr><td><b>成本口径错配</b></td><td>照抄美元成本或重复计费</td><td>流量引向「便宜但排队久」</td><td>token/卡秒/价格分列；排队归时延；prefill 不重复计</td></tr>
-        <tr><td><b>缓存被路由破坏</b></td><td>频繁跨模型/跨实例切换</td><td>命中率下降，卡秒上升</td><td>联合评估缓存与选模；亲和+过载策略实测</td></tr>
+        <tr><td><b>成本口径错配</b></td><td>照抄美元成本或重复计费</td><td>流量引向「便宜但排队久」</td><td>token/资源成本/价格分列；排队归时延；缓存未命中不重复计</td></tr>
+        <tr><td><b>缓存被路由破坏</b></td><td>频繁跨模型/跨实例切换</td><td>命中率下降，资源成本上升</td><td>联合评估缓存与选模；亲和+过载策略实测</td></tr>
         <tr><td><b>信号漂移</b></td><td>领域分类器过期</td><td>整条决策链系统性偏</td><td>监控信号置信度与输入分布；周审 DSL</td></tr>
         <tr><td><b>奖励噪声/投毒</b></td><td>稀疏反馈、判分器故障、恶意反馈</td><td>策略抖动或收敛到退化解</td><td>默认冻结；反馈覆盖监控；限速探索；异常自动回滚</td></tr>
         <tr><td><b>反事实评估失真</b></td><td>日志无选择概率或只留被选结果</td><td>离策略评估偏置，误判新策略</td><td>D 日志保留 propensity；小流量随机探索 + IPS/DR</td></tr>
         <tr><td><b>隐私与合规</b></td><td>决策日志存原始 prompt/PII</td><td>日志成为新的敏感数据集中点</td><td>假名化、字段最小化、访问控制、分级留存</td></tr>
         <tr><td><b>尾延迟</b></td><td>HaluGate 全量开启</td><td>P95/P99 劣化</td><td>只对高价值请求开；比例与长尾监控</td></tr>
-        <tr><td><b>版本漂移</b></td><td>Motor/vLLM-Ascend 频繁迭代，stable/latest 混用</td><td>文档与行为不符</td><td>锁 release + 镜像 digest；升级前回归核验清单</td></tr>
+        <tr><td><b>版本漂移</b></td><td>推理引擎与调度组件频繁迭代，stable/latest 混用</td><td>文档与行为不符</td><td>锁 release + 镜像 digest；升级前回归核验清单</td></tr>
       </table>
       <div class="mini" style="margin-top:6px">这九类风险按阶段分成三组。前一组的结论会直接改写后一组还有没有必要做：值不值得做没结论，做得稳不稳就无从谈起；做得稳不稳没把握，养不养得起也不必先算。</div>
     </details>
@@ -1117,12 +1170,12 @@ default -> plus</textarea>
       <div class="ccard"><h3>① 路由是带约束的效用决策</h3><div class="c">当分类器会在质量不可观测、成本非定值、分布漂移三处连续失手；当决策问题才会把预算、实例、缓存与安全纳入可行动作集。</div></div>
       <div class="ccard vi"><h3>② 六篇按资产分层读</h3><div class="c">容器 → 方法论 → 变更成本 → 闭环 → 解释 → 表示。统一重测把表示与结构的精度溢价压低、把容器与方法论抬高；选型问的是缺哪类资产，不是谁分高。</div></div>
       <div class="ccard am"><h3>③ 收益上限在数据里</h3><div class="c">oracle 头空间是立项闸门，不能当汇报数字；覆盖不了标注+信号+网关开销时，正确决策是不做，或只做静态价差路由。</div></div>
-      <div class="ccard am"><h3>④ 昇腾两次改写</h3><div class="c">成本口径（卡秒/排队/KV）+ 决策空间（实例/PD/亲和），都只能用同负载对照实验回答。</div></div>
-      <div class="ccard gr" style="grid-column:span 2"><h3>⑤ 观测 → 静态 → 学习 → 在线，不能跳级</h3><div class="c">价值不止于稳，还要<b>可归因</b>，每阶段收益说得清来自哪里，出问题知道回退到哪一版。四件待实测的事情是本业务 oracle 头空间稳定性 · 卡秒归因可加性误差 · SR 在 NPU 的信号开销与回退 · P/D 联合选点的增量收益。</div></div>
+      <div class="ccard am"><h3>④ 成本口径与决策空间</h3><div class="c">成本口径（资源成本/排队/缓存）+ 决策空间（预算/实例/亲和），都只能用同负载对照实验回答。</div></div>
+      <div class="ccard gr" style="grid-column:span 2"><h3>⑤ 观测 → 静态 → 学习 → 在线，不能跳级</h3><div class="c">价值不止于稳，还要<b>可归因</b>，每阶段收益说得清来自哪里，出问题知道回退到哪一版。四件待实测的事情是本业务 oracle 头空间稳定性 · 资源成本归因可加性误差 · 网关信号模型的开销与回退 · 联合选点的增量收益。</div></div>
     </div>
     <div class="callout rd reveal" style="margin-top:14px"><b>还有一块没人解决，这里只登记，不给方案。</b>统一重测把与 Oracle 的差距主要归到 <b>model-recall failure</b>：在「至多三个模型答对」的 410 条查询（占测试集 11.9%）上，Avengers 与 EmbedLLM 的准确率只有 24.6% 与 23.2%。六篇都没有专门优化它。IRT 的语言能描述这类题，GraphRouter 的图能把专精模型连进来，可两者的训练目标都不是「把稀有但关键的专家召回来」。论文给的方向是改进不确定性或难度估计，或者显式提高稀有专家的召回；另一条线索是<b>池策展</b>，按覆盖度或多样性挑一个小而互补的集合。</div>
     <div class="panel reveal" style="margin-top:18px">
-      <h4>参考（论文核查 2026-12-11 · 昇腾文档核查 2026-12-07）</h4>
+      <h4>参考（论文核查 2026-12-11）</h4>
       <div class="c" style="font-size:12.8px;color:var(--tx2);line-height:2">
         vLLM SR <a href="https://arxiv.org/abs/2603.04444" target="_blank">2603.04444</a> / <a href="https://arxiv.org/abs/2510.08731" target="_blank">2510.08731</a> ·
         GraphRouter <a href="https://arxiv.org/abs/2410.03834" target="_blank">2410.03834</a> ·
@@ -1132,12 +1185,7 @@ default -> plus</textarea>
         CARROT <a href="https://arxiv.org/abs/2502.03261" target="_blank">2502.03261</a> ·
         RouteLLM <a href="https://arxiv.org/abs/2406.18665" target="_blank">2406.18665</a> ·
         R2-Router <a href="https://arxiv.org/abs/2602.02823" target="_blank">2602.02823</a> ·
-        LLMRouterBench <a href="https://arxiv.org/abs/2601.07206" target="_blank">2601.07206</a>（<a href="https://github.com/ynulihao/LLMRouterBench" target="_blank">代码</a>）<br>
-        昇腾：<a href="https://github.com/Ascend/MindIE-Motor" target="_blank">MindIE-Motor</a> ·
-        <a href="https://mindie-motor.readthedocs.io/zh-cn/stable/user_guide/features/pd_disaggregation/" target="_blank">PD 分离</a> ·
-        <a href="https://mindie-motor.readthedocs.io/zh-cn/stable/user_guide/features/kvcache_affinity/" target="_blank">KV 亲和</a> ·
-        <a href="https://vllm-sr.ai/zh-hans/docs/installation/ascend-npu/" target="_blank">SR Ascend（NPU 未 validated）</a> ·
-        <a href="https://support.huaweicloud.com/intl/en-us/inference-modelarts/inference-modelarts-0128.html" target="_blank">ModelArts 自定义引擎</a>
+        LLMRouterBench <a href="https://arxiv.org/abs/2601.07206" target="_blank">2601.07206</a>（<a href="https://github.com/ynulihao/LLMRouterBench" target="_blank">代码</a>）
       </div>
     </div>
   </div>
@@ -1300,6 +1348,71 @@ window.addEventListener("scroll",()=>{
 },{passive:true});
 $$(".chainnode").forEach(n=>n.onclick=()=>{const t=document.getElementById(n.dataset.goto);if(t)t.scrollIntoView({behavior:"smooth"});});
 
+
+/* ============ 模块结构互动（六篇各一套） ============ */
+const MODFLOW={
+ sr:[
+  {n:"信号层 Signal",io:"请求体 → 13 类信号",b:"并行提取：关键词/正则等亚毫秒启发式、语义嵌入、领域分类、PII/越狱风险、输入模态、推理需求、对话轮次等。<b>不能统称全部亚毫秒</b>。出处：论文 §3。",f:"关键信号失准（如领域分类漂移）会带偏整条决策链。"},
+  {n:"决策层 Decision",io:"信号 → 候选集 + 预算",b:"强类型<b>布尔 DSL</b> 编排决策树，优先级早退（首条命中生效，default 兜底）；可版本化、可灰度、可回滚。论文 §4 的 Prop.2 说明 AND/OR/NOT 递归规则树可实现任意策略。",f:"规则与 DSL 要人维护，模型池变化时策略要跟着改。"},
+  {n:"插件层 Plugin",io:"决策 + 请求/响应 → 改写或拦截",b:"语义缓存、PII 脱敏、越狱护栏、选模插件链、情景记忆 + ReflectionGate；<b>HaluGate 三阶段</b>：Sentinel（非事实性查询直接跳过）→ Detector（token 级幻觉 span）→ NLI explanation（区分 contradiction 与 neutral）。",f:"Detector 与 NLI 会抬高尾时延，应按请求价值与风险门控。"},
+  {n:"观测回环",io:"执行结果 → 指标与奖励",b:"TTFT/TPOT/E2E、决策轨迹、错误码回流到决策层校准；固定 seed 切分保证可复现。",f:"反馈缺失或延迟会让校准失真；只有运维信号时不能无偏更新质量项。"}
+ ],
+ carrot:[
+  {n:"全信息数据采集",io:"查询 × 模型池 → 训练数据",b:"每条查询跑遍模型池，记录<b>真实输入/输出 token 与质量</b>——这是 SPROUT 的做法（14 模型 × 约 4.5 万 prompt × 6 基准）。",f:"比只采对错更贵；这是 CARROT 最大的落地成本。"},
+  {n:"Φ̂ 估计",io:"训练数据 + 查询特征 X → E[Y|X]",b:"学的是<b>条件期望风险矩阵</b>（M×K），<b>所有指标越低越好</b>——准确率必须先转成 1−acc。估计的是 Φ 而不是某个固定权重的路由器。",f:"速率保证依赖 Hölder 平滑与 margin 假设，是上下界匹配而非无条件精确达到下界。"},
+  {n:"plug-in 决策",io:"Φ̂ + 权重 μ → argmin",b:"ĝ_μ = argmin_m Σ_k μ_k·Φ̂_mk。<b>Φ̂ 固定，滑 μ 只重算 argmin，不必重训</b>——这是它相对其他路由器的关键好处。",f:"μ 与「降本 30%」没有一一映射，不能只改一个权重就宣布目标达成。"},
+  {n:"验证集校准",io:"配置族 Θ → θ* / θ†",b:"在验证集上扫 μ 重新校准并验收，产出 PerfGain / CostSave / ParetoDist。价格变化时<b>只重算价格列</b>（前提是估计器保留了原始 token 与质量）。",f:"新模型或输出分布变化需要补数据/重估。"}
+ ],
+ graph:[
+  {n:"异构图构建",io:"查询 + 任务标签 + 模型池 → 三类节点与边",b:"节点三类：<b>任务 / 查询 / LLM</b>；初始边特征含质量与成本。能力表示成与任务/查询的关系，而不是固定嵌入参数。",f:"依赖任务标签，开放域新任务要先建节点；图规模随查询与模型增长。"},
+  {n:"Reward 标定标签",io:"训练查询 × 模型的质量成本 → 0/1 标签",b:"按质量—成本 Reward 找每条训练查询的最佳 LLM，<b>最佳边标 1、其余 0</b>。这是边分类的训练目标。",f:"判分质量决定标签质量；判错等于标签错。"},
+  {n:"EdgePred 训练",io:"图 + 标签 → 边分类器",b:"GNN 消息传递后输出 <b>edge logits</b>，以边分类目标训练（论文 Eq.4）。<b>不是</b>推理时回归边属性再临时加权。",f:"训练成本高于纯嵌入；不直接建模 token 预算。"},
+  {n:"推理 argmax",io:"测试查询 → 选中模型",b:"选 logits 最大的候选 LLM。EdgePred 的预测与 Reward 标签可能不一致——那正是它的训练信号。",f:"依赖图结构泛化；分布漂移后需重训或补探针。"},
+  {n:"新模型探针接入",io:"80 条查询交互 + 能力/价格描述 → 新节点与边",b:"inductive few-shot：从训练集<b>均匀抽出 80 条</b>查询交互，探针查询自带任务归属，新模型经「任务→查询→新模型」路径进图，<b>不重训已训练 GNN</b>。",f:"80 条是论文设置而非通用保证；探针覆盖度、能力/价格描述与分布匹配都会影响泛化。"}
+ ],
+ orca:[
+  {n:"特征提取",io:"请求 → 424 维上下文",b:"<b>40 维手工词法特征 + 384 维 MiniLM 句向量</b>（论文 §2.2）。",f:"释义扰动会让嵌入漂移、选中臂翻转（pick-flip 16.7%，加 0.02 平手规则降到 2.4%，代价是掉 0.86 分）。"},
+  {n:"离线全信息预热",io:"全信息奖励矩阵 → 所有臂的 θ̂",b:"闭式解 <b>θ̂_a=(XᵀX+λI)⁻¹Xᵀr_a</b> 一次算所有臂——上线前一次性完成。",f:"漂移后预热等于回到过期知识；池子在一个部署/评估区间内固定。"},
+  {n:"LinUCB 打分",io:"上下文 x + 每臂 θ̂ → s_a",b:"<b>s_a = xᵀθ̂_a + α√(xᵀA_a⁻¹x)</b>：利用项 + 探索项。冻结利用模式 = θ̂ 固定 + α=0，仍按 argmax θ̂ᵀx 选臂。",f:"α 需人工设定；权重漂移等于策略漂移。"},
+  {n:"在线只更新被选臂",io:"选中臂的奖励 → 更新该臂",b:"只更新被选中的那个臂（论文 §2.5），可选冻结或持续两种模式——这是唯一能落地的更新粒度。",f:"奖励稀疏、延迟或选择偏差会让更新变噪声；需要稳定低延迟的奖励回流。"},
+  {n:"奖励回流",io:"执行结果 → 四项奖励",b:"<b>质量 − 成本 − 时延 − 运维惩罚</b>（限流、格式失败），四项里<b>三项是系统面信号</b>——这是它比其他论文更接近生产的原因。",f:"线上只有超时/限流/格式失败时，只能可靠学运维项，不能无偏更新质量项。"}
+ ],
+ irt:[
+  {n:"嵌入",io:"查询 → 查询嵌入 e_q",b:"查询侧的输入表示；新查询没有历史作答时噪声较大。",f:"冷启动时嵌入不准，W_b 估出的难度有偏。"},
+  {n:"能力谱与题目参数",io:"答对矩阵 → θ_M / b_q / a_q",b:"LLM 是考生（隐能力 <b>θ_M</b>），查询是题目（难度 <b>b_q</b>、区分度 <b>a_q</b>）；NIRT 再加能力相关性向量 r_q（UMAP+HDBSCAN 聚类 + LLM 标注每簇，测试查询 5-NN 近似）。",f:"<b>单调性假设</b>（能力越强越可能答对）对专长型小模型不成立。"},
+  {n:"答对概率",io:"θ_M + a_q + b_q → P̂",b:"<b>P̂ = σ(a_qᵀθ_M − b_q)</b>，可直接画图审计。",f:"成本按输出定价近似为常数，不看实际 token 数。"},
+  {n:"决策",io:"P̂ + 成本 → 选模型",b:"<b>S(q,M) = αP̂ − βC(M)</b>，α+β=1。",f:"引入未见 LLM 时路由 ACC 仅 0.67，作者自认泛化不足。"},
+  {n:"冷启动 warm-up",io:"e_q + k 近邻均值 → 混合嵌入",b:"作用于<b>输入嵌入</b>：e_q ← (1−λ)e_q + λe_q^warm，再由已训练 W_a、W_b 算难度/区分度。<b>不是</b>直接借邻居的 a/b 参数，也没有时间退火。",f:"与「未见 LLM 接入」是两项不同实验，不能混谈。"}
+ ],
+ dc:[
+  {n:"查询编码器",io:"查询 → f(q)",b:"查询侧一个编码器，<b>少于 100M 参数</b>；原文强调开销较小。",f:"没有给出跨硬件通用的「10 ms」保证。"},
+  {n:"模型嵌入",io:"模型池 → 每模型 e_m",b:"每个 LLM 一个可学习嵌入，路由分数直接取<b>余弦相似度</b> s(q,m)=cos(f(q), e_m)。",f:"<b>换模型必须重训</b>——它把模型固定成了嵌入参数，这正是 GraphRouter 要解决的结构问题。"},
+  {n:"判分与正负例构造",io:"模型预测 vs gold label → I⁺ / I⁻",b:"正例<b>不是</b>「所有答对模型」，而是<b>得分最高的 top-K₊</b>（实验 K₊=3）；负例取 bottom-K₋ 且<b>判分 s &lt; 0.5</b>。论文 §3.3。",f:"对判分质量敏感——判错等于标签错。"},
+  {n:"双对比损失",io:"f(q) + e_m + 正负例 → ℒ",b:"<b>ℒ = ℒ_q↔m + λℒ_q↔q</b>（λ=1）。q↔q 项用预训练嵌入经 t-SNE+k-means 做<b>无监督聚类</b>（不用模型偏好标签），同簇相互借力。",f:"只建模单轮，不建模输出预算——遇到推理模型会低估「强模型 + 短输出」。"},
+  {n:"推理",io:"查询 → 选中模型",b:"只需<b>一次编码 + 候选打分</b>，取 cos 最大者。",f:"换模型或输出分布变化需要重训。"}
+ ]
+};
+function renderModFlow(id){
+  const box=$("#mf-"+id), det=$("#mfd-"+id);
+  if(!box||!MODFLOW[id])return;
+  const list=MODFLOW[id];
+  box.innerHTML="";
+  const nodes=[];
+  list.forEach((m,i)=>{
+    if(i){const a=document.createElement("div");a.className="mfarrow";a.textContent="→";box.appendChild(a);}
+    const n=document.createElement("div");n.className="mfnode";
+    n.innerHTML='<div class="mn2">'+m.n+'</div><div class="mi2">'+m.io+'</div>';
+    n.onclick=()=>{
+      nodes.forEach(x=>x.classList.remove("sel"));
+      n.classList.add("sel");
+      det.innerHTML="<b>"+m.n+"</b>　<span style='font-family:var(--mono);font-size:11px;color:var(--tx3)'>"+m.io+"</span><br>"+m.b+(m.f?"<br><span style='color:var(--am)'>失效边界："+m.f+"</span>":"");
+    };
+    nodes.push(n);box.appendChild(n);
+  });
+  nodes[0].click();
+}
+Object.keys(MODFLOW).forEach(renderModFlow);
+
 /* ============ shared routing model (示意) ============ */
 const MODELS=[
   {id:"flash",name:"Flash · 7B",tier:"轻量档",qBase:0.55,rate:0.9,speed:1.0,aff:{code:0.05,math:-0.18,writing:0.14,chat:0.32}},
@@ -1446,7 +1559,7 @@ const PRESETS=[
       rr(ctx,nd.x-72,nd.y-30,144,60,11); ctx.fill(); ctx.stroke();
       ctx.shadowBlur=0; ctx.textAlign="center";
       ctx.fillStyle=C.tx; ctx.font="700 13px 'Segoe UI','Microsoft YaHei',sans-serif"; ctx.fillText(m.name,nd.x,nd.y-8);
-      ctx.fillStyle=C.tx3; ctx.font="9.5px Consolas,monospace"; ctx.fillText(m.tier+" · NPU 执行",nd.x,nd.y+6);
+      ctx.fillStyle=C.tx3; ctx.font="9.5px Consolas,monospace"; ctx.fillText(m.tier+" · 加速卡执行",nd.x,nd.y+6);
       ctx.fillStyle=ca(C.bg2,.9); rr(ctx,nd.x-56,nd.y+13,112,6,3); ctx.fill();
       ctx.fillStyle=i===2?C.vi:C.cy; rr(ctx,nd.x-56,nd.y+13,112*loads[i],6,3); ctx.fill();
       ctx.restore();
@@ -1574,7 +1687,7 @@ const PRESETS=[
     mix.forEach((n,i)=>{const d=document.createElement("div");d.style.width=n+"%";d.style.background=colors[i];d.textContent=n>6?MODELS[i].name.split(" ")[0]+" "+n:"";mb.appendChild(d);});
     const done=Math.max(1,100-blocked-cached);
     $("#srStats").innerHTML=
-      '<div class="stat"><div class="num">'+(cost/done).toFixed(1)+'</div><div class="lab">平均卡秒/请求</div><div class="cal">示意批处理</div></div>'+
+      '<div class="stat"><div class="num">'+(cost/done).toFixed(1)+'</div><div class="lab">平均资源成本/请求</div><div class="cal">示意批处理</div></div>'+
       '<div class="stat"><div class="num am">'+(lat/100).toFixed(2)+'s</div><div class="lab">平均时延</div><div class="cal">HaluGate 抬尾时延</div></div>'+
       '<div class="stat"><div class="num gr">'+cached+'</div><div class="lab">缓存命中</div><div class="cal">省一次推理</div></div>'+
       '<div class="stat"><div class="num rd">'+blocked+'</div><div class="lab">拦截</div><div class="cal">DSL block '+riskBlock+" · PII "+(blocked-riskBlock)+" · Halu 捕获 "+haluCatch+"</div></div>"+
@@ -2313,7 +2426,7 @@ const PRESETS=[
     ctx.strokeStyle=ca(C.line,.8);ctx.lineWidth=1;ctx.fillStyle=C.tx3;ctx.font="10px Consolas,monospace";
     for(let g=0;g<=4;g++){const q=QMIN+g*(QMAX-QMIN)/4;const y=Y(q);ctx.beginPath();ctx.moveTo(pad.l,y);ctx.lineTo(w-pad.r,y);ctx.stroke();ctx.textAlign="right";ctx.fillText(q.toFixed(2),pad.l-6,y+3);}
     for(let k=0;k<=7;k++){const c=cmaxNow*k/7;ctx.textAlign="center";ctx.fillText(c.toFixed(1),X(c),h-14);}
-    ctx.fillText("资源成本（卡秒【示意】）→",pad.l+pw/2,h-2);
+    ctx.fillText("资源成本【示意】→",pad.l+pw/2,h-2);
     if(showHead){
       ctx.fillStyle=ca(C.cy,.08);
       ctx.fillRect(pad.l,Y(ORACLE.q),pw,Y(BEST_SINGLE)-Y(ORACLE.q));
@@ -2360,7 +2473,7 @@ const PRESETS=[
   });
   function refreshReadout(){
     const bp=ACT[pick()];
-    $("#carrotPick").innerHTML="当前 argmin：<b style='color:var(--cy)'>"+bp.l+"</b> · q̂ "+bp.q.toFixed(2)+" · ĉ "+(bp.c*priceFactor).toFixed(1)+" 卡秒 · μ=(1, "+lambda.toFixed(2)+")";
+    $("#carrotPick").innerHTML="当前 argmin：<b style='color:var(--cy)'>"+bp.l+"</b> · q̂ "+bp.q.toFixed(2)+" · ĉ "+(bp.c*priceFactor).toFixed(1)+" 资源成本 · μ=(1, "+lambda.toFixed(2)+")";
     renderMatrix();
   }
   $("#carrotLambda").oninput=function(){lambda=this.value/100;$("#carrotLambdaVal").textContent=lambda.toFixed(2);refreshReadout();};
@@ -2495,7 +2608,7 @@ const PRESETS=[
     ctx.strokeStyle=ca(C.line,.8);ctx.lineWidth=1;ctx.fillStyle=C.tx3;ctx.font="10px Consolas,monospace";
     for(let g=0;g<=4;g++){const q=0.45+g*0.13;const y=Y(q);ctx.beginPath();ctx.moveTo(pad.l,y);ctx.lineTo(w-pad.r,y);ctx.stroke();ctx.textAlign="right";ctx.fillText(q.toFixed(2),pad.l-6,y+3);}
     for(let c=0;c<=10;c+=2){ctx.textAlign="center";ctx.fillText(c+"",X(c),h-14);}
-    ctx.fillText("成本（卡秒【示意】）→",pad.l+pw/2,h-2);
+    ctx.fillText("成本【示意】→",pad.l+pw/2,h-2);
     function curve(fn,color,label){
       ctx.strokeStyle=color;ctx.lineWidth=2.2;ctx.beginPath();
       BUD.forEach((b,i)=>{const p=fn(b);i?ctx.lineTo(X(p.c),Y(p.q)):ctx.moveTo(X(p.c),Y(p.q));});
@@ -2529,10 +2642,10 @@ const PRESETS=[
     else if(dc<0){v.innerHTML="<b style='color:var(--am)'>成本更低，质量略逊</b>";}
     else{v.innerHTML="<b style='color:var(--tx2)'>预算拉满，回到单点抽象</b>";}
     $("#r2Stats").innerHTML=
-      stat("强@"+BUD[bi],s.q.toFixed(2),"q̂ · ĉ "+s.c.toFixed(2)+" 卡秒")+
-      stat("弱@8192",wf.q.toFixed(2),"q̂ · ĉ "+wf.c.toFixed(2)+" 卡秒")+
+      stat("强@"+BUD[bi],s.q.toFixed(2),"q̂ · ĉ "+s.c.toFixed(2)+" 资源成本")+
+      stat("弱@8192",wf.q.toFixed(2),"q̂ · ĉ "+wf.c.toFixed(2)+" 资源成本")+
       stat("Δ质量",(dq>=0?"+":"")+(dq*100).toFixed(1)+"pp","强短 − 弱全")+
-      stat("Δ成本",(dc>=0?"+":"")+dc.toFixed(2),"卡秒"+(BUD[bi]<=512?" · ⚠ 盯截断率":""));
+      stat("Δ成本",(dc>=0?"+":"")+dc.toFixed(2),"资源成本"+(BUD[bi]<=512?" · ⚠ 盯截断率":""));
   }
   $("#r2Budget").onchange=function(){bi=BUD.indexOf(parseInt(this.value,10));if(bi<0)bi=2;renderR2();};
   renderR2();
@@ -2888,38 +3001,31 @@ const PRESETS=[
   inspect(2);
 })();
 
-/* ============ Ascend stack + paths ============ */
+/* ============ 适用场景清单 ============ */
 (function(){
-  const ECO=[
-    {n:"硬件资源",c:"Ascend 910/950 · Atlas · 超节点",col:C.rd,b:"提供 NPU、显存、互连与机型约束。<b>硬件适配 ≠ 所有特性组合可用</b>。决定模型池、并发上限、P/D 配比与拓扑约束。",paths:["A","B","C"]},
-    {n:"计算与通信",c:"CANN GE/ACL/aclnn · Ascend C · ATB · AOE · HCCL",col:C.am,b:"图编译、算子、设备与集合通信。<b>路由算法不直接调用</b>；通过主模型与信号模型效率影响 ĉ、l̂。",paths:["A","B","C"]},
-    {n:"推理引擎",c:"MindIE-LLM · vLLM-Ascend · SGLang",col:C.gr,b:"执行推理、continuous batching、KV 管理。<b>属于不同路径，配置名与能力不能互套</b>；vLLM-Ascend/SGLang 是开放栈组件，不是 MindIE 子组件。产出 token、TTFT/TPOT、错误与资源数据。",paths:["A","B","C"]},
-    {n:"服务与请求调度",c:"MindIE-Service · MindIE-Motor（Controller/Coordinator）",col:C.cy,b:"Service 是 MindIE-LLM 服务入口；Motor Controller 管生命周期、Coordinator 提供 OpenAI 入口并做单请求调度（P/D pair、KV 亲和、实例指标）。<b>两者不默认串联</b>；Motor 后端接 vLLM-Ascend/SGLang。",paths:["B","C"]},
-    {n:"集群调度与设备运维",c:"MindCluster · K8s · Volcano · Device Plugin · Operators · NPU Exporter",col:C.bl,b:"NPU 资源发现、容器挂载、副本与设备指标；<b>不负责语义选模</b>。NPU Exporter 接 Prometheus/Telegraf，与 Motor 请求指标分层采集。HPA 只管副本数。",paths:["C"]},
-    {n:"华为云托管（可选）",c:"ModelArts · SWR · OBS/SFS Turbo · AOM/LTS · IAM",col:C.vi,b:"托管镜像/模型与在线服务。<b>不是本地 Motor 接口的云上翻版</b>：不假设暴露 Coordinator/KV 亲和/自定义选点；云端 request_id、指标、日志、权限需独立映射。",paths:["D"]},
-    {n:"路由控制（第三方/自研）",c:"vLLM Semantic Router · 自定义网关 · 策略与观测",col:C.cy,b:"信号、DSL/学习策略、预算、灰度、审计与回退。<b>不是华为官方组件</b>。统一消费各子生态只读信号，输出模型/预算/资源池决策，不越权替代底层调度。",paths:["A","B","C","D"]}
+  const SCENES=[
+    {n:"企业多模型网关 / MaaS 平台验收",c:"决策类型：选模型 · 资产：容器 + 方法论",col:C.cy,b:"同一观测表跑两套口径（性能 / 性能-成本）：<b>质量非劣 + 降本</b>；Gain@ℬ 一票否决——「上了路由不如直接买最强模型」直接否掉。落地动作：先把四类简单基线与头空间算清楚，再谈选型。"},
+    {n:"客服分层 / 代码助手 / 办公 Copilot 选型",c:"决策类型：二元强弱 · 资产：容器",col:C.gr,b:"用 CPT@95 与配对置信区间对比简单基线；<b>降本须以质量非劣为前提</b>。注意只有二元强弱时，遇到推理模型会低估「强模型 + 短输出」。"},
+    {n:"合规问答 / 高价值长尾请求",c:"决策类型：稀有正确题召回 · 资产：解释 + 变更成本",col:C.vi,b:"归因「只有专精模型答对的题」漏给了谁；<b>驱动模型池补专精位而不是换路由器</b>。这正是统一重测指出的 Gap@𝒪 主因（model-recall failure）。"},
+    {n:"模型采购 / 池策展 / 云厂商比价",c:"决策类型：池组成 · 资产：变更成本",col:C.am,b:"用配置族贴前沿的程度（ParetoDist）作为采购评分；<b>curation &gt; scale，先裁池再调路由</b>。统一重测的结论是池扩大收益递减、精选子集更好。"},
+    {n:"实时对话 / 边缘云协同",c:"决策类型：性能-成本-时延 · 资产：闭环",col:C.rd,b:"第三本账入评测：排队 / TTFT / TPOT。<b>必须同负载对照</b>——统一重测指出目前没有方法显式优化三目标，这层收益要自己测。"},
+    {n:"FinOps 归因 / 离线回放 / 回归测试",c:"决策类型：成本口径与可复现性 · 资产：方法论 + 容器",col:C.bl,b:"token / 资源成本 / 价格快照分列，级联多跳每次尝试都计费；决策日志<b>必须保留选择概率</b>供 IPS/DR 离策略评估，固定 seed 切分保证可复现。"},
+    {n:"时序 TSFM 选型 / 异常检测器选型",c:"决策类型：换数据表不换架构 · 资产：全部",col:C.cy,b:"观测表同构（查询 × 模型正确性）：换的是<b>数据表与质量函数</b>（0/1 → MASE/CRPS 越低越好 → VUS-PR），不换评估架构。迁移成本 LLM → 异常检测 → 时序预测递进。"},
+    {n:"自研 vs 采购路由决策评审",c:"决策类型：商业路由重测 · 资产：容器",col:C.am,b:"用自家观测表<b>统一重测商业路由</b>，再决定买不买。统一重测里 OpenRouter 相对 Best Single 为 −24.7%，但它用平台自有池且不可配置——正确读法是「不要把选模交给黑盒」。"}
   ];
-  const PATHDESC={A:"CPU SR/自研网关 → vLLM-Ascend → CANN → Atlas。快速验证选模/预算/开销（PoC-A）；不自带 Motor 的 PD/KV/HPA。",B:"SR/自研网关 → MindIE-Service → MindIE-LLM → CANN。复用已有 MindIE 资产；不把 Motor 能力当 Service 自带。",C:"SR/自研网关 → Motor → vLLM-Ascend/SGLang → CANN；MindCluster/K8s/NPU Exporter 资源层配合（PoC-B）。需要 PD/KV/HPA 时选它。",D:"SR/自研网关 → ModelArts 在线服务；SWR 镜像 + OBS 模型 + LTS/AOM + IAM（PoC-C）。减少底层运维；接口独立适配。"};
-  let curPath="A",sel=6;
-  const stack=$("#ecoStack");
-  ECO.forEach((e,i)=>{
+  let sel=0;
+  const stack=$("#scenStack");
+  SCENES.forEach((s,i)=>{
     const row=document.createElement("div");row.className="srow";row.dataset.i=i;
-    row.innerHTML='<span class="dot" style="background:'+e.col+'"></span><span class="nm">'+e.n+'</span><span class="cp">'+e.c+'</span><span class="pathmark"></span>';
+    row.innerHTML='<span class="dot" style="background:'+s.col+'"></span><span class="nm">'+s.n+'</span><span class="cp">'+s.c+'</span>';
     row.onclick=()=>{sel=i;render();};
     stack.appendChild(row);
   });
   function render(){
-    $$("#ecoStack .srow").forEach((row,i)=>{
-      const e=ECO[i];
-      row.classList.toggle("sel",i===sel);
-      const on=e.paths.includes(curPath);
-      row.classList.toggle("onpath",on);
-      row.querySelector(".pathmark").textContent=on?"路径 "+curPath:"";
-    });
-    const e=ECO[sel];
-    $("#ecoDetailBody").innerHTML="<b style='color:"+e.col+"'>"+e.n+"</b><br><span style='font-family:var(--mono);font-size:11px;color:var(--tx3)'>"+e.c+"</span><br><br>"+e.b+"<br><br><b style='color:var(--am)'>路径 "+curPath+"：</b>"+PATHDESC[curPath];
+    $$("#scenStack .srow").forEach((row,i)=>row.classList.toggle("sel",i===sel));
+    const s=SCENES[sel];
+    $("#scenDetailBody").innerHTML="<b style='color:"+s.col+"'>"+s.n+"</b><br><span style='font-family:var(--mono);font-size:11px;color:var(--tx3)'>"+s.c+"</span><br><br>"+s.b;
   }
-  $$("[data-path]").forEach(b=>b.onclick=()=>{curPath=b.dataset.path;$$("[data-path]").forEach(x=>x.classList.toggle("sel",x===b));render();});
   render();
 })();
 
@@ -2947,13 +3053,13 @@ const PRESETS=[
     if(st.wrong){
       el.textContent=(card+st.queue+st.tP).toFixed(2);
       el.className="lv2 rd";
-      $("#pdCardNote").innerHTML="<b style='color:var(--rd)'>错误：排队计入卡秒 + prefill 重复计费</b> —— 账面优化，实际变贵";
+      $("#pdCardNote").innerHTML="<b style='color:var(--rd)'>错误：排队计入资源成本 + 缓存未命中重复计费</b> —— 账面优化，实际变贵";
     }else{
       el.textContent=card.toFixed(2);
       el.className="lv2";
       $("#pdCardNote").innerHTML=st.hit
-        ?"<b style='color:var(--gr)'>命中：复用 "+REUSED+" 块不计入卡秒</b>，只算新算的 "+(TOTAL-REUSED)+" 块 · 独占口径【示意】"
-        :"未命中：全量 "+TOTAL+" 块都算 prefill 卡秒 · 独占口径【示意】，共享卡秒需按 batch 权重分摊";
+        ?"<b style='color:var(--gr)'>命中：复用 "+REUSED+" 块不计入资源成本</b>，只算新算的 "+(TOTAL-REUSED)+" 块 · 独占口径【示意】"
+        :"未命中：全量 "+TOTAL+" 块都算执行资源成本 · 独占口径【示意】，共享资源需按 batch 权重分摊";
     }
     $("#pdQueue").textContent=st.queue.toFixed(2)+" s";
   }
@@ -2962,7 +3068,7 @@ const PRESETS=[
     if(st.flash>0)st.flash-=dt;
     if(st.phase==="prefill"){
       st.blocks=Math.min(TOTAL,st.blocks+dt*6);
-      /* 卡秒只计新算的块：命中时复用块不重复计费（报告 §5.4「KV 未命中的额外 prefill 已含在 t_P，不能再加一遍」的对偶） */
+      /* 资源成本只计新算的块：命中时复用块不重复计费（报告 §5.4「KV 未命中的额外 prefill 已含在 t_P，不能再加一遍」的对偶） */
       st.tP=Math.max(0,st.blocks-(st.hit?REUSED:0))*0.12;
       if(st.blocks>=TOTAL)st.phase="transfer";
       updateLedger();
@@ -3046,7 +3152,7 @@ const PRESETS=[
   const DESC=[
     "<b>① 探针离线评测：</b>用覆盖领域、难度、长度和风险的探针表做离线评测。GraphRouter 的少量交互边与 IRT 的冷启动估计能减少训练成本，但<b>不能替代安全、质量与吞吐验收</b>。",
     "<b>② Shadow：</b>新模型/新策略只打分不改流量；记录候选分、pick-flip、P95/P99 路由开销、异常与回退率。无高危决策、开销在预算内、结果可复现才放行。",
-    "<b>③ 小流量 A/B：</b>同时间段随机分流；固定模型/引擎/策略版本；同时看质量、E2E、卡秒、缓存命中与错误率。质量非劣且收益覆盖新增开销。",
+    "<b>③ 小流量 A/B：</b>同时间段随机分流；固定模型/引擎/策略版本；同时看质量、E2E、资源成本、缓存命中与错误率。质量非劣且收益覆盖新增开销。",
     "<b>④ 样本量/置信达标：</b>配对 bootstrap 置信区间排除零增益；增益覆盖标注+信号+网关全成本；回滚演练通过。界值与灰度时长实验前冻结，不能看到结果再调。",
     "<b>⑤ 并入主策略：</b>达标后才并入。在线更新仍默认冻结——离策略评估与 shadow 合格后才限量开启，异常自动回到最近稳定版本。"
   ];
@@ -3062,9 +3168,9 @@ const PRESETS=[
 (function(){
   const PHASES=[
     {n:"P0",t:"观测",w:"2 周",b:"五张表（A质量/C成本/P探针/D决策日志/R反馈）；D_set 与 ΔQ_oracle；四类简单基线。",g:"门槛：头空间覆盖路由全成本且区间稳定，否则只做 P1。"},
-    {n:"P1",t:"静态路由",w:"4–6 周",b:"S1 网关 + 布尔 DSL + 二元阈值；shadow、灰度与回滚。",g:"门槛：预注册质量非劣与成本目标；P95 路由开销 <20ms【建议阈值】。"},
-    {n:"P2",t:"学习型路由",w:"8–12 周",b:"S2 选模 + S3 能力画像 + S4 预算路由。",g:"门槛：时间外/领域外均优于简单基线，改善有置信区间。"},
-    {n:"P3",t:"在线闭环",w:"季度级",b:"S5 在线更新 + S6 亲和/PD 路由；离策略评估与自动护栏。",g:"门槛：pick-flip <5%【建议阈值】；在线优于冻结对照，可自动回滚。"}
+    {n:"P1",t:"静态路由",w:"4–6 周",b:"① 网关 + 布尔 DSL + 二元阈值；shadow、灰度与回滚。",g:"门槛：预注册质量非劣与成本目标；P95 路由开销 <20ms【建议阈值】。"},
+    {n:"P2",t:"学习型路由",w:"8–12 周",b:"② 选模 + ③ 能力画像 + ④ 预算路由。",g:"门槛：时间外/领域外均优于简单基线，改善有置信区间。"},
+    {n:"P3",t:"在线闭环",w:"季度级",b:"⑤ 在线更新 + ⑥ 分段执行与亲和；离策略评估与自动护栏。",g:"门槛：pick-flip <5%【建议阈值】；在线优于冻结对照，可自动回滚。"}
   ];
   const road=$("#roadmap");
   PHASES.forEach(p=>{
@@ -3080,12 +3186,12 @@ const PRESETS=[
     });
   };
   const SCEN=[
-    {n:"S1 前置分流 ★先做",w:"3–4 人周",e:4,b:"SR 骨架 + RouteLLM 式二元阈值（Flash+Pro 两后端）。CPT@95% 配对区间优于基线；超时回退默认模型。",cls:"first"},
-    {n:"S2 多模型池选模",w:"6–8 人周",e:8,b:"插 RouterDC/GraphRouter；前提是 oracle 头空间为正。数据采集占一半工程量。",cls:""},
-    {n:"S3 能力画像审计",w:"3 人周",e:3,b:"IRT 能力谱+难度谱，供选型评审；不直接省钱，缩短评审周期。",cls:""},
-    {n:"S4 Token 预算路由",w:"4–6 人周",e:6,b:"(model, budget, max_tokens_cap)；分预算档报截断率与答案完整率。标定最贵。",cls:""},
-    {n:"S5 在线自适应",w:"5–6 人周",e:6,b:"Orca 预热+LinUCB；默认冻结，离策略评估+shadow 后限量开启，异常自动回退。",cls:""},
-    {n:"S6 会话亲和 PD ★特色",w:"6–8 人周",e:8,b:"Coordinator 选 P/D pair + KV 亲和；亲和与均衡天然冲突，过载破 pin 须影子流量专项测试。",cls:"star"}
+    {n:"① 前置分流 ★先做",w:"3–4 人周",e:4,b:"网关骨架 + 二元阈值（两后端）。CPT@95% 配对区间优于基线；超时回退默认模型。",cls:"first"},
+    {n:"② 多模型池选模",w:"6–8 人周",e:8,b:"插 RouterDC / GraphRouter；前提是 oracle 头空间为正且覆盖路由开销。数据采集占一半工程量。",cls:""},
+    {n:"③ 能力画像审计",w:"3 人周",e:3,b:"IRT 能力谱 + 难度谱，供选型评审；不直接省钱，缩短评审周期。",cls:""},
+    {n:"④ Token 预算路由",w:"4–6 人周",e:6,b:"(model, budget, max_tokens_cap)；分预算档报截断率与答案完整率。标定最贵。",cls:""},
+    {n:"⑤ 在线自适应",w:"5–6 人周",e:6,b:"Orca 预热 + LinUCB；默认冻结，离策略评估 + shadow 后限量开启，异常自动回退。",cls:""},
+    {n:"⑥ 分段执行与亲和",w:"6–8 人周",e:8,b:"选一对 (P,D) + 前缀亲和；<b>要看调度器给不给按请求选点的接口</b>。亲和与均衡天然冲突，过载破 pin 须影子流量专项测试。",cls:"star"}
   ];
   const sg=$("#scenGrid");
   SCEN.forEach(s=>{
